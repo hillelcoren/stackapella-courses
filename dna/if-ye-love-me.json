@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "if-ye-love-me",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 58,
+    "high": 72,
+    "semitones": 14
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 71,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.94,
+  "climaxAt": 0.17,
+  "opening": [
+    "do",
+    "re",
+    "mi",
+    "re"
+  ],
+  "ending": [
+    "la",
+    "fa",
+    "sol"
+  ],
+  "difficulty": {
+    "melody": 45,
+    "parts": {
+      "soprano": 45,
+      "alto": 42,
+      "tenor": 42,
+      "bass": 51
+    }
+  },
+  "kin": [
+    {
+      "id": "row-row-row",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "re",
+        "mi",
+        "re"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

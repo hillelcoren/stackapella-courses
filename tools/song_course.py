@@ -168,6 +168,12 @@ SONGS = {
     "cantique-de-jean-racine": "with the song",
     # New library song, built 2026-11-18 from Goldfarb's Synagogue Melodies for the High Holy Days (1926).
     "shema-yisrael": "with the song",
+    # January's year-round choral songs (2026-12-03), from ai-marketing's search ranking.
+    "if-ye-love-me": "with the song",
+    "jesu-joy-of-mans-desiring": "with the song",
+    "panis-angelicus": "with the song",
+    "sicut-cervus": "with the song",
+    "how-can-i-keep-from-singing": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")

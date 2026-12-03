@@ -1,0 +1,111 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "panis-angelicus",
+  "templateVersion": 2,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 68,
+    "high": 78,
+    "semitones": 10
+  },
+  "scale": {
+    "notes": 8,
+    "kind": "chromatic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "fi",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 122,
+    "scotchSnaps": 0,
+    "dottedPairs": 18,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.78,
+  "climaxAt": 0.1,
+  "opening": [
+    "mi",
+    "re",
+    "do",
+    "mi"
+  ],
+  "ending": [
+    "do",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 39,
+    "parts": {
+      "soprano": 39,
+      "alto": 45,
+      "tenor": 35,
+      "bass": 36
+    }
+  },
+  "kin": [
+    {
+      "id": "ezekiel-saw-the-wheel",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "sol",
+        "mi",
+        "re",
+        "do",
+        "mi",
+        "re",
+        "do",
+        "la",
+        "sol"
+      ],
+      "beat": 76.0,
+      "theirBeat": 41.0
+    },
+    {
+      "id": "comin-thro-the-rye",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "sol",
+        "mi",
+        "fa",
+        "re",
+        "fa",
+        "mi",
+        "re",
+        "do",
+        "re"
+      ],
+      "beat": 152.0,
+      "theirBeat": 24.0
+    },
+    {
+      "id": "come-thou-fount",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "mi",
+        "re",
+        "do",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}
