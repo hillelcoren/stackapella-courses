@@ -1,0 +1,1104 @@
+{
+    "id": "first-song",
+    "version": 1,
+    "reviewed": false,
+    "title": {
+        "en": "Your first song",
+        "es": "Tu primera canción"
+    },
+    "units": [
+        {
+            "id": "first-song",
+            "title": {
+                "en": "Amazing Grace",
+                "es": "Amazing Grace"
+            },
+            "lessons": [
+                {
+                    "id": "first-song-tune",
+                    "title": {
+                        "en": "The tune",
+                        "es": "La melodía"
+                    },
+                    "minutes": 2,
+                    "strictness": "relaxed",
+                    "unscored": true,
+                    "steps": [
+                        {
+                            "kind": "learn",
+                            "listen": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 0,
+                                        "length": 1,
+                                        "step": -5,
+                                        "lyric": "A-"
+                                    },
+                                    {
+                                        "beat": 1,
+                                        "length": 2,
+                                        "step": 0,
+                                        "lyric": "maz-"
+                                    },
+                                    {
+                                        "beat": 3,
+                                        "length": 0.5,
+                                        "step": 4,
+                                        "lyric": "ing"
+                                    },
+                                    {
+                                        "beat": 3.5,
+                                        "length": 0.5,
+                                        "step": 0
+                                    },
+                                    {
+                                        "beat": 4,
+                                        "length": 1.5,
+                                        "step": 4,
+                                        "lyric": "grace,"
+                                    },
+                                    {
+                                        "beat": 6,
+                                        "length": 1,
+                                        "step": 2,
+                                        "lyric": "how"
+                                    },
+                                    {
+                                        "beat": 7,
+                                        "length": 2,
+                                        "step": 0,
+                                        "lyric": "sweet"
+                                    },
+                                    {
+                                        "beat": 9,
+                                        "length": 1,
+                                        "step": -3,
+                                        "lyric": "the"
+                                    },
+                                    {
+                                        "beat": 10,
+                                        "length": 2,
+                                        "step": -5,
+                                        "lyric": "sound"
+                                    }
+                                ],
+                                "turn": false,
+                                "with": [
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 1,
+                                                "length": 5.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 5,
+                                                "step": 0
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            },
+                            "headline": {
+                                "en": "Now sing the tune, over your own note.",
+                                "es": "Ahora canta la melodía sobre tu propia nota."
+                            },
+                            "steps": [
+                                {
+                                    "title": {
+                                        "en": "Hear where it goes",
+                                        "es": "Escucha hacia dónde va"
+                                    },
+                                    "detail": {
+                                        "en": "Up first, then down to its lowest note",
+                                        "es": "Primero sube y luego baja hasta su nota más grave"
+                                    }
+                                },
+                                {
+                                    "title": {
+                                        "en": "Think of the next note",
+                                        "es": "Piensa en la nota siguiente"
+                                    },
+                                    "detail": {
+                                        "en": "Before you leave this one",
+                                        "es": "Antes de dejar la que cantas"
+                                    }
+                                },
+                                {
+                                    "title": {
+                                        "en": "Breathe after \"grace\"",
+                                        "es": "Respira después de \"grace\""
+                                    },
+                                    "detail": {
+                                        "en": "Quick and quiet",
+                                        "es": "Rápido y sin ruido"
+                                    }
+                                }
+                            ],
+                            "visual": "words",
+                            "reviewed": false
+                        },
+                        {
+                            "kind": "try",
+                            "text": {
+                                "en": "Find the tune's notes one at a time. Each one waits until you find it.",
+                                "es": "Busca las notas de la melodía una por una. Cada una te espera hasta que la encuentres."
+                            },
+                            "exercise": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 0,
+                                        "length": 2,
+                                        "step": -5,
+                                        "lyric": "A-"
+                                    },
+                                    {
+                                        "beat": 2,
+                                        "length": 2,
+                                        "step": 0,
+                                        "lyric": "maz-"
+                                    },
+                                    {
+                                        "beat": 4,
+                                        "length": 2,
+                                        "step": 4,
+                                        "lyric": "grace"
+                                    },
+                                    {
+                                        "beat": 6,
+                                        "length": 2,
+                                        "step": 2,
+                                        "lyric": "how"
+                                    },
+                                    {
+                                        "beat": 8,
+                                        "length": 2,
+                                        "step": 0,
+                                        "lyric": "sweet"
+                                    },
+                                    {
+                                        "beat": 10,
+                                        "length": 2,
+                                        "step": -3,
+                                        "lyric": "the"
+                                    },
+                                    {
+                                        "beat": 12,
+                                        "length": 2,
+                                        "step": -5,
+                                        "lyric": "sound"
+                                    }
+                                ],
+                                "turn": false,
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            }
+                        },
+                        {
+                            "kind": "play",
+                            "text": {
+                                "en": "Hear the line, then sing it: \"Amazing grace, how sweet the sound\", or just \"oo\".",
+                                "es": "Escucha la frase y luego cántala: \"Amazing grace, how sweet the sound\", o solo \"oo\" (una u)."
+                            },
+                            "exercise": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 0,
+                                        "length": 1,
+                                        "step": -5,
+                                        "lyric": "A-"
+                                    },
+                                    {
+                                        "beat": 1,
+                                        "length": 2,
+                                        "step": 0,
+                                        "lyric": "maz-"
+                                    },
+                                    {
+                                        "beat": 3,
+                                        "length": 0.5,
+                                        "step": 4,
+                                        "lyric": "ing"
+                                    },
+                                    {
+                                        "beat": 3.5,
+                                        "length": 0.5,
+                                        "step": 0
+                                    },
+                                    {
+                                        "beat": 4,
+                                        "length": 1.5,
+                                        "step": 4,
+                                        "lyric": "grace,"
+                                    },
+                                    {
+                                        "beat": 6,
+                                        "length": 1,
+                                        "step": 2,
+                                        "lyric": "how"
+                                    },
+                                    {
+                                        "beat": 7,
+                                        "length": 2,
+                                        "step": 0,
+                                        "lyric": "sweet"
+                                    },
+                                    {
+                                        "beat": 9,
+                                        "length": 1,
+                                        "step": -3,
+                                        "lyric": "the"
+                                    },
+                                    {
+                                        "beat": 10,
+                                        "length": 2,
+                                        "step": -5,
+                                        "lyric": "sound"
+                                    }
+                                ],
+                                "turn": true,
+                                "score": "heard",
+                                "with": [
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 1,
+                                                "length": 5.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 14,
+                                                "length": 5.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 20,
+                                                "length": 5,
+                                                "step": 0
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            }
+                        }
+                    ],
+                    "endLine": {
+                        "en": "Next: the low part. Four long notes on \"oo\".",
+                        "es": "Lo siguiente: la voz grave. Cuatro notas largas en \"oo\" (una u)."
+                    }
+                },
+                {
+                    "id": "first-song-low",
+                    "title": {
+                        "en": "The low part",
+                        "es": "La voz grave"
+                    },
+                    "minutes": 2,
+                    "strictness": "relaxed",
+                    "unscored": true,
+                    "steps": [
+                        {
+                            "kind": "learn",
+                            "listen": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 1,
+                                        "length": 2.5,
+                                        "step": -5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 4,
+                                        "length": 3,
+                                        "step": -5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 7,
+                                        "length": 3,
+                                        "step": -3,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 10,
+                                        "length": 2,
+                                        "step": -5,
+                                        "lyric": "oo"
+                                    }
+                                ],
+                                "turn": false,
+                                "with": [
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 1,
+                                                "length": 5.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 5,
+                                                "step": 0
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 0,
+                                                "length": 1,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 1,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 3,
+                                                "length": 0.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 3.5,
+                                                "length": 0.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 4,
+                                                "length": 1.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 6,
+                                                "length": 1,
+                                                "step": 2
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 9,
+                                                "length": 1,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 10,
+                                                "length": 2,
+                                                "step": -5
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            },
+                            "headline": {
+                                "en": "The low part is four long notes: a floor for your tune to stand on.",
+                                "es": "La voz grave son cuatro notas largas: el suelo en el que se apoya tu melodía."
+                            },
+                            "steps": [
+                                {
+                                    "title": {
+                                        "en": "Start low",
+                                        "es": "Empieza abajo"
+                                    },
+                                    "detail": {
+                                        "en": "On the tune's first note, \"A-\"",
+                                        "es": "En la primera nota de la melodía, la de \"A-\""
+                                    }
+                                },
+                                {
+                                    "title": {
+                                        "en": "Make each note last",
+                                        "es": "Alarga cada nota"
+                                    },
+                                    "detail": {
+                                        "en": "Soft and even, on \"oo\"",
+                                        "es": "Suave y estable, en \"oo\" (una u)"
+                                    }
+                                },
+                                {
+                                    "title": {
+                                        "en": "Let the tune move",
+                                        "es": "Deja que la melodía se mueva"
+                                    },
+                                    "detail": {
+                                        "en": "Your part hardly does",
+                                        "es": "Tu voz apenas se mueve"
+                                    }
+                                }
+                            ],
+                            "visual": "steady",
+                            "reviewed": false
+                        },
+                        {
+                            "kind": "try",
+                            "text": {
+                                "en": "Find the notes: the low one, one step up, and back down. Each waits until you find it.",
+                                "es": "Busca las notas: la grave, un grado más arriba y otra vez abajo. Cada una te espera hasta que la encuentres."
+                            },
+                            "exercise": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 0,
+                                        "length": 2,
+                                        "step": -5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 2,
+                                        "length": 2,
+                                        "step": -3,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 4,
+                                        "length": 2,
+                                        "step": -5,
+                                        "lyric": "oo"
+                                    }
+                                ],
+                                "turn": false,
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            }
+                        },
+                        {
+                            "kind": "play",
+                            "text": {
+                                "en": "Hear the line, then sing the low part on \"oo\". Breathe whenever you need to.",
+                                "es": "Escucha la frase y luego canta la voz grave en \"oo\" (una u). Respira cuando lo necesites."
+                            },
+                            "exercise": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 1,
+                                        "length": 2.5,
+                                        "step": -5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 4,
+                                        "length": 3,
+                                        "step": -5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 7,
+                                        "length": 3,
+                                        "step": -3,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 10,
+                                        "length": 2,
+                                        "step": -5,
+                                        "lyric": "oo"
+                                    }
+                                ],
+                                "turn": true,
+                                "score": "heard",
+                                "with": [
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 1,
+                                                "length": 5.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 14,
+                                                "length": 5.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 20,
+                                                "length": 5,
+                                                "step": 0
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 0,
+                                                "length": 1,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 1,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 3,
+                                                "length": 0.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 3.5,
+                                                "length": 0.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 4,
+                                                "length": 1.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 6,
+                                                "length": 1,
+                                                "step": 2
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 9,
+                                                "length": 1,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 10,
+                                                "length": 2,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 13,
+                                                "length": 1,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 14,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 16,
+                                                "length": 0.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 16.5,
+                                                "length": 0.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 17,
+                                                "length": 1.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 19,
+                                                "length": 1,
+                                                "step": 2
+                                            },
+                                            {
+                                                "beat": 20,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 22,
+                                                "length": 1,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 23,
+                                                "length": 2,
+                                                "step": -5
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            }
+                        }
+                    ],
+                    "endLine": {
+                        "en": "Next: the high part, the last of the four.",
+                        "es": "Lo siguiente: la voz aguda, la última de las cuatro."
+                    }
+                },
+                {
+                    "id": "first-song-high",
+                    "title": {
+                        "en": "The high part",
+                        "es": "La voz aguda"
+                    },
+                    "minutes": 2,
+                    "strictness": "relaxed",
+                    "unscored": true,
+                    "steps": [
+                        {
+                            "kind": "learn",
+                            "listen": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 1,
+                                        "length": 3,
+                                        "step": 4,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 4,
+                                        "length": 3,
+                                        "step": 7,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 7,
+                                        "length": 1.5,
+                                        "step": 5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 9,
+                                        "length": 1,
+                                        "step": 5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 10,
+                                        "length": 2,
+                                        "step": 4,
+                                        "lyric": "oo"
+                                    }
+                                ],
+                                "turn": false,
+                                "with": [
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 1,
+                                                "length": 5.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 5,
+                                                "step": 0
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 0,
+                                                "length": 1,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 1,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 3,
+                                                "length": 0.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 3.5,
+                                                "length": 0.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 4,
+                                                "length": 1.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 6,
+                                                "length": 1,
+                                                "step": 2
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 9,
+                                                "length": 1,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 10,
+                                                "length": 2,
+                                                "step": -5
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 1,
+                                                "length": 2.5,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 4,
+                                                "length": 3,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 3,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 10,
+                                                "length": 2,
+                                                "step": -5
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            },
+                            "headline": {
+                                "en": "The high part sits above the tune. It's the last of the four.",
+                                "es": "La voz aguda va por encima de la melodía. Es la última de las cuatro."
+                            },
+                            "steps": [
+                                {
+                                    "title": {
+                                        "en": "Find your first note",
+                                        "es": "Busca tu primera nota"
+                                    },
+                                    "detail": {
+                                        "en": "It's the tune's note on \"grace\"",
+                                        "es": "Es la de la melodía en \"grace\""
+                                    }
+                                },
+                                {
+                                    "title": {
+                                        "en": "One jump up",
+                                        "es": "Un salto hacia arriba"
+                                    },
+                                    "detail": {
+                                        "en": "Then small steps back down",
+                                        "es": "Y vuelve a bajar por grados"
+                                    }
+                                },
+                                {
+                                    "title": {
+                                        "en": "Stay up there",
+                                        "es": "Quédate arriba"
+                                    },
+                                    "detail": {
+                                        "en": "The tune moves below you",
+                                        "es": "La melodía se mueve por debajo"
+                                    }
+                                }
+                            ],
+                            "visual": "harmony",
+                            "reviewed": false
+                        },
+                        {
+                            "kind": "try",
+                            "text": {
+                                "en": "Find the notes: the first, the jump up, and two steps down. Each waits until you find it.",
+                                "es": "Busca las notas: la primera, el salto hacia arriba y dos grados hacia abajo. Cada una te espera hasta que la encuentres."
+                            },
+                            "exercise": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 0,
+                                        "length": 2,
+                                        "step": 4,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 2,
+                                        "length": 2,
+                                        "step": 7,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 4,
+                                        "length": 2,
+                                        "step": 5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 6,
+                                        "length": 2,
+                                        "step": 4,
+                                        "lyric": "oo"
+                                    }
+                                ],
+                                "turn": false,
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            }
+                        },
+                        {
+                            "kind": "play",
+                            "text": {
+                                "en": "Hear the line, then sing the high part on \"oo\". Breathe whenever you need to.",
+                                "es": "Escucha la frase y luego canta la voz aguda en \"oo\" (una u). Respira cuando lo necesites."
+                            },
+                            "exercise": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 1,
+                                        "length": 3,
+                                        "step": 4,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 4,
+                                        "length": 3,
+                                        "step": 7,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 7,
+                                        "length": 1.5,
+                                        "step": 5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 9,
+                                        "length": 1,
+                                        "step": 5,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 10,
+                                        "length": 2,
+                                        "step": 4,
+                                        "lyric": "oo"
+                                    }
+                                ],
+                                "turn": true,
+                                "score": "heard",
+                                "with": [
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 1,
+                                                "length": 5.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 14,
+                                                "length": 5.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 20,
+                                                "length": 5,
+                                                "step": 0
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 0,
+                                                "length": 1,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 1,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 3,
+                                                "length": 0.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 3.5,
+                                                "length": 0.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 4,
+                                                "length": 1.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 6,
+                                                "length": 1,
+                                                "step": 2
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 9,
+                                                "length": 1,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 10,
+                                                "length": 2,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 13,
+                                                "length": 1,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 14,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 16,
+                                                "length": 0.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 16.5,
+                                                "length": 0.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 17,
+                                                "length": 1.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 19,
+                                                "length": 1,
+                                                "step": 2
+                                            },
+                                            {
+                                                "beat": 20,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 22,
+                                                "length": 1,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 23,
+                                                "length": 2,
+                                                "step": -5
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 1,
+                                                "length": 2.5,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 4,
+                                                "length": 3,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 3,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 10,
+                                                "length": 2,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 14,
+                                                "length": 2.5,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 17,
+                                                "length": 3,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 20,
+                                                "length": 3,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 23,
+                                                "length": 2,
+                                                "step": -5
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            }
+                        }
+                    ],
+                    "endLine": {
+                        "en": "That's all four parts of the line.",
+                        "es": "Ya están las cuatro voces de la frase."
+                    }
+                }
+            ]
+        }
+    ]
+}

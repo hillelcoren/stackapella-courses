@@ -313,7 +313,7 @@
             "turn": "true: hear it, then sing it back; false: sing over the drone or chords",
             "drone": "{ step, fadeAfter?, fadeOver? }: a held note under it; with fadeAfter it fades to silence from that many beats after the exercise's start (the listen phase included) over fadeOver beats (4 by default); fadeAfter: beats until it fades out, so do is heard first and the line is then read alone",
             "chords": "[{ beat, root, quality, bass }]: chords under it, root in semitones from home",
-            "score": "how it's starred: hold, or a registered scorer (web/js/lesson-scores.js)",
+            "score": "how it's starred: hold, or a registered scorer (web/js/lesson-scores.js); or heard, in an unscored lesson only: any take heard passes, with no percent (Your first song's parts)",
             "show": "vibrato: describe a held note's vibrato after the take",
             "generous": "the first lesson's kinder stars",
             "base": "flip: steps laid from the singer's flip note (Yodeling); flipKey: the same, moved up to three semitones (or one down) so the tag's home note, two below, is in the line's key (lineKey), else its V, else its IV: a song's yodel tag; whistle: steps laid from the singer's kept whistle note (`personal.whistle`, Whistling)",
@@ -441,7 +441,7 @@
             "description"
         ]
     },
-    "lessonUnscored": "unscored: true makes a lesson practice only: no stars, no XP, no progress or practice record, and its end shows endLine (words) in place of a score; minutes says how long it takes. Every wave target in it is scored: false, and it has no play, record or use step (the cool-down, course/cooldown.json).",
+    "lessonUnscored": "unscored: true makes a lesson practice only: no stars, no XP, no progress or practice record, and its end shows endLine (words) in place of a score; minutes says how long it takes. Every wave target in it is scored: false, and it has no record, use or home step, and no play step but one whose exercise has score: \"heard\" (the cool-down, course/cooldown.json; Your first song's parts, course/first-song.json).",
     "lessonVariants": "variants: { \"<experiment id>-<arm>\": { steps, minutes? } }: in an A/B test (docs/experiments.md), a device drawn into that arm gets these steps in place of the lesson's; everything else (id, title, findsHome) stays the lesson's, and arm a or a device not drawn gets the lesson as written. The id must be in course/format/experiments.json. Removing the losing arm is deleting the variant, or moving its steps into the lesson.",
     "courseGame": "game: optional, game mode's rules for this course (First steps to belting's voice-health review: no game pressure); every field optional, absent = as everywhere. replayXp: false = a lesson already starred pays no XP when sung again (the first finish pays as usual); combo: false = no combo counter, bonus pop-ups or combo bonus XP on its steps; streak: false = its lesson ends show no streak chip and no Streak! burst; meter: \"plain\" (its only value) = its takes keep the plain bars, never game mode's power-bar or level-meter look. The lesson view applies them as one of the course's lessons opens and drops them as it closes, so every other course keeps everything.",
     "lessonQuiet": "quiet: true = game mode's moments off for this lesson (no pop-ups, fanfares, title card or celebration); the arcade look stays. Optional, absent = false (First steps to belting's spiritual line).",

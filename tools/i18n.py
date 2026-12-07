@@ -15,7 +15,7 @@ it's translated again, never a stale sentence (docs/languages-plan.md, "Keeping 
     python3 -I tools/i18n.py add <lang> <course> <file.json>
                                                       merges a JSON map {english: translation} into the language's file
 
-<course> is free (course/course.json), cooldown, songs (every song course in course/songs: one file, since their
+<course> is free (course/course.json), cooldown, first-song, songs (every song course in course/songs: one file, since their
 words repeat), catalogue (course/plus/courses.json: each course's title, line and safety note, as the course lists
 show them), or a Plus course's id. tools/course_check.py fails when a course file and its language file disagree.
 """
@@ -39,6 +39,8 @@ def courses():
     out = {"free": [COURSE / "course.json"]}
     if (COURSE / "cooldown.json").exists():
         out["cooldown"] = [COURSE / "cooldown.json"]
+    if (COURSE / "first-song.json").exists():
+        out["first-song"] = [COURSE / "first-song.json"]
     for c in json.loads((COURSE / "plus" / "courses.json").read_text())["courses"]:
         if c.get("file"):
             out[c["id"]] = [COURSE / "plus" / c["file"]]
