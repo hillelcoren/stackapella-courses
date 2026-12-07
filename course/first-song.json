@@ -17,6 +17,151 @@
             },
             "lessons": [
                 {
+                    "id": "first-song-held",
+                    "title": {
+                        "en": "The held note",
+                        "de": "Der gehaltene Ton",
+                        "es": "La nota sostenida"
+                    },
+                    "minutes": 1,
+                    "strictness": "relaxed",
+                    "unscored": true,
+                    "steps": [
+                        {
+                            "kind": "play",
+                            "text": {
+                                "en": "Hear the line, then hold your note on \"oo\" to the end. Run out of air? Breathe and come back to your note.",
+                                "de": "Hör dir die Zeile an, dann halte deinen Ton auf \"oo\" (ein langes u wie in \"Schuh\") bis zum Ende. Geht dir die Luft aus? Atme und komm zu deinem Ton zurück.",
+                                "es": "Escucha la frase y luego sostén tu nota en \"oo\" (una u) hasta el final. ¿Te quedas sin aire? Respira y vuelve a tu nota."
+                            },
+                            "exercise": {
+                                "tempo": 80,
+                                "notes": [
+                                    {
+                                        "beat": 1,
+                                        "length": 5.5,
+                                        "step": 0,
+                                        "lyric": "oo"
+                                    },
+                                    {
+                                        "beat": 7,
+                                        "length": 5,
+                                        "step": 0,
+                                        "lyric": "oo"
+                                    }
+                                ],
+                                "turn": true,
+                                "score": "heard",
+                                "with": [
+                                    {
+                                        "notes": [
+                                            {
+                                                "beat": 0,
+                                                "length": 1,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 1,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 3,
+                                                "length": 0.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 3.5,
+                                                "length": 0.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 4,
+                                                "length": 1.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 6,
+                                                "length": 1,
+                                                "step": 2
+                                            },
+                                            {
+                                                "beat": 7,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 9,
+                                                "length": 1,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 10,
+                                                "length": 2,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 13,
+                                                "length": 1,
+                                                "step": -5
+                                            },
+                                            {
+                                                "beat": 14,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 16,
+                                                "length": 0.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 16.5,
+                                                "length": 0.5,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 17,
+                                                "length": 1.5,
+                                                "step": 4
+                                            },
+                                            {
+                                                "beat": 19,
+                                                "length": 1,
+                                                "step": 2
+                                            },
+                                            {
+                                                "beat": 20,
+                                                "length": 2,
+                                                "step": 0
+                                            },
+                                            {
+                                                "beat": 22,
+                                                "length": 1,
+                                                "step": -3
+                                            },
+                                            {
+                                                "beat": 23,
+                                                "length": 2,
+                                                "step": -5
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "keyRange": {
+                                    "down": 0,
+                                    "up": 0
+                                }
+                            }
+                        }
+                    ],
+                    "endLine": {
+                        "en": "Next: the tune, over your own note.",
+                        "de": "Als Nächstes: die Melodie, über deinem eigenen Ton.",
+                        "es": "Lo siguiente: la melodía sobre tu propia nota."
+                    }
+                },
+                {
                     "id": "first-song-tune",
                     "title": {
                         "en": "The tune",
