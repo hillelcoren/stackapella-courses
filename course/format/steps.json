@@ -104,9 +104,10 @@
                 "visual",
                 "listen",
                 "reviewed",
-                "byPart"
+                "byPart",
+                "voice"
             ],
-            "about": "A headline, up to three cards, a picture; may play an example (listen: an exercise)"
+            "about": "A headline, up to three cards, a picture; may play an example (listen: an exercise). voice: clip slots (course/plus/clips.json), in order, each a person saying or singing something here. Every one is an extra (Hillel, 2026-12-07: \"Make sure courses work with/without record audio, it just upgrades once we have it\"): it plays once a take is accepted and loaded, in its own language, and without it the step is whole and nothing waits, so no words lean on it."
         },
         "try": {
             "web": "yes",

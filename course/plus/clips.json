@@ -14,7 +14,585 @@
             "en": "A yodeler, or a singer who flips cleanly between chest and head voice on purpose"
         }
     },
+    "sessions": [
+        {
+            "id": "beginner",
+            "name": {
+                "en": "The beginner course's voice"
+            },
+            "minutes": 60,
+            "clips": [
+                "stackapella-course.hello",
+                "stackapella-course.song-harmony",
+                "stackapella-course.song-tune",
+                "stackapella-course.song-low",
+                "stackapella-course.song-high",
+                "stackapella-course.unit-2",
+                "stackapella-course.unit-3",
+                "stackapella-course.unit-4",
+                "stackapella-course.unit-5",
+                "stackapella-course.unit-6",
+                "stackapella-course.unit-7",
+                "stackapella-course.unit-8",
+                "stackapella-course.breath",
+                "stackapella-course.hold",
+                "stackapella-course.vowels",
+                "stackapella-course.words",
+                "stackapella-course.two-lines",
+                "stackapella-course.dynamics",
+                "stackapella-course.high-vowels",
+                "stackapella-course.shape"
+            ]
+        },
+        {
+            "id": "pop",
+            "name": {
+                "en": "Pop's tone colours and styled line"
+            },
+            "minutes": 20,
+            "clips": [
+                "pop.breathy",
+                "pop.bright",
+                "pop.twang",
+                "pop.styled"
+            ]
+        },
+        {
+            "id": "breath",
+            "name": {
+                "en": "Breath onsets and ends"
+            },
+            "minutes": 20,
+            "clips": [
+                "breath.onset-balanced",
+                "breath.onset-breathy",
+                "breath.onset-hard",
+                "breath.end-steady",
+                "breath.end-ranout"
+            ]
+        },
+        {
+            "id": "yodel",
+            "name": {
+                "en": "Yodeling's flips"
+            },
+            "minutes": 20,
+            "clips": [
+                "yodel.hook-clean",
+                "yodel.hook-slid",
+                "yodel.roll-clean",
+                "yodel.roll-smeared"
+            ]
+        },
+        {
+            "id": "vibrato",
+            "name": {
+                "en": "Vibrato"
+            },
+            "minutes": 20,
+            "clips": [
+                "vibrato.straight",
+                "vibrato.natural",
+                "vibrato.wobble",
+                "vibrato.straight-high",
+                "vibrato.natural-high",
+                "vibrato.bloom",
+                "vibrato.wide",
+                "vibrato.steered"
+            ]
+        }
+    ],
     "clips": [
+        {
+            "id": "stackapella-course.hello",
+            "course": "stackapella-course",
+            "lesson": "1-comfortable",
+            "used": [],
+            "sing": {
+                "en": "Say the words with a bit of a grin, nearly laughing on \"silly\", and sing the \"Ooo\": one soft note, two to three seconds, near where you talk, and let it fade. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "Hey. This can feel a bit silly, so I'll go first. Ooo. Okay, your turn. Whatever note comes out.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "Hola. Esto da un poco de vergüenza, así que empiezo yo. Uuu. Bueno, te toca. La nota que salga."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 10,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.song-harmony",
+            "course": "stackapella-course",
+            "lesson": "1-comfortable",
+            "used": [],
+            "sing": {
+                "en": "Pleased for them. Slow down on the last two words. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "Hear that? Your one note, and a song all around it. That's harmony.",
+            "language": "en",
+            "later": {
+                "es": "¿Oíste eso? Tu nota, y una canción a su alrededor. Eso es armonía."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.song-tune",
+            "course": "stackapella-course",
+            "lesson": "first-song-tune",
+            "used": [],
+            "sing": {
+                "en": "Looking forward to it. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "Okay, the tune. Then we'll hear it with your own note.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "Bueno, la melodía. Luego la oímos junto a tu propia nota."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.song-low",
+            "course": "stackapella-course",
+            "lesson": "first-song-low",
+            "used": [],
+            "sing": {
+                "en": "Low and unhurried. Stretch \"lazy\". Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "Now go underneath. Four long notes, nice and lazy.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "Ahora, por debajo. Cuatro notas largas, sin ninguna prisa."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.song-high",
+            "course": "stackapella-course",
+            "lesson": "first-song-high",
+            "used": [],
+            "sing": {
+                "en": "Bright, nearly there. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "Last one! Up over the tune. Then all four parts are you.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "¡La última! Por encima de la melodía. Y las cuatro voces serán tuyas."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unit-2",
+            "course": "stackapella-course",
+            "lesson": "2-hold",
+            "used": [],
+            "sing": {
+                "en": "Own up to it. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "Let's hold one note, nice and steady. If it wobbles, so does mine.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "Vamos a sostener una nota, bien estable. ¿Que tiembla? La mía también."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unit-3",
+            "course": "stackapella-course",
+            "lesson": "3-steps-up",
+            "used": [],
+            "sing": {
+                "en": "Easy, like crossing a stream. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "Okay, now we move. Little steps first, then a jump. No rush.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "Bueno, ahora nos movemos. Primero pasitos, luego un salto. Sin prisa."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unit-4",
+            "course": "stackapella-course",
+            "lesson": "4-words",
+            "used": [],
+            "sing": {
+                "en": "Encouraging. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "You've got the notes. Let's give them some words, one breath at a time.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "Ya tienes las notas. Ahora les ponemos letra, sin correr."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unit-5",
+            "course": "stackapella-course",
+            "lesson": "5-drone",
+            "used": [],
+            "sing": {
+                "en": "Let them hear that you love it. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "This is my favorite bit. Two notes at once, and one is you.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "Esto es lo que más me gusta. Dos notas a la vez, y una es tuya."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unit-6",
+            "course": "stackapella-course",
+            "lesson": "6-hold",
+            "used": [],
+            "sing": {
+                "en": "Letting them in on a secret. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "Ever wonder who holds a song up? Low and middle voices. Your turn.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "¿Sabes quién sostiene una canción? Las voces graves y las de en medio. Te toca."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unit-7",
+            "course": "stackapella-course",
+            "lesson": "7-blend",
+            "used": [],
+            "sing": {
+                "en": "Dry. Don't push the joke. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "Four parts, all you. At least nobody's late for rehearsal.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "Cuatro voces, y todas tuyas. Así nadie llega tarde al ensayo."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unit-8",
+            "course": "stackapella-course",
+            "lesson": "8-dynamics",
+            "used": [],
+            "sing": {
+                "en": "Warm and direct. Say it as written: the words show on screen. Talk as you would to a friend, with a second of quiet before and after. Dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "say": "You know the notes. Now sing it like you mean it.",
+            "language": "en",
+            "step": 0,
+            "later": {
+                "es": "Ya te sabes las notas. Ahora cántalas con el corazón."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.breath",
+            "course": "stackapella-course",
+            "lesson": "1-breath",
+            "step": 0,
+            "used": [
+                "1-breath"
+            ],
+            "sing": {
+                "en": "A low, quiet breath in through an open mouth, then a slow, even \"sss\" for about three seconds, then another easy breath and \"oo\" on your comfortable note for about three seconds. One voice, dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "language": "any",
+            "check": "level",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 9,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.hold",
+            "course": "stackapella-course",
+            "lesson": "2-hold",
+            "step": 0,
+            "used": [
+                "2-hold"
+            ],
+            "sing": {
+                "en": "Two \"oo\"s on your comfortable note, about two seconds each, with a short gap between them. The first slides up into the note from below; the second starts right on it. Make the difference easy to hear. One voice, dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "language": "any",
+            "check": "level",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.vowels",
+            "course": "stackapella-course",
+            "lesson": "2-vowels",
+            "step": 0,
+            "used": [
+                "2-vowels"
+            ],
+            "sing": {
+                "en": "\"Oo\", \"oh\", \"ah\" on your comfortable note, about two seconds each and joined up: the note stays the same and only your mouth changes. One voice, dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.words",
+            "course": "stackapella-course",
+            "lesson": "4-words",
+            "step": 0,
+            "used": [
+                "4-words"
+            ],
+            "sing": {
+                "en": "\"Amazing grace\", the first two words of the song, slowly and clearly, with \"-ing\" sung over its two notes. Start \"A-\" about five semitones below your comfortable note. One voice, dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "language": "any",
+            "pitch": {
+                "low": -5,
+                "high": 4
+            },
+            "seconds": 5,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.two-lines",
+            "course": "stackapella-course",
+            "lesson": "4-phrasing",
+            "step": 0,
+            "used": [
+                "4-phrasing"
+            ],
+            "sing": {
+                "en": "The first two lines of Amazing Grace, \"Amazing grace, how sweet the sound\" and \"that saved a wretch like me\", each in one breath, with a breath we can hear between them. Not slow: about seventeen seconds in all. Start \"A-\" about five semitones below your comfortable note. One voice, dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "language": "any",
+            "pitch": {
+                "low": -5,
+                "high": 7
+            },
+            "seconds": 17,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.dynamics",
+            "course": "stackapella-course",
+            "lesson": "8-dynamics",
+            "step": 0,
+            "used": [
+                "8-dynamics"
+            ],
+            "sing": {
+                "en": "Three notes on \"oo\": your comfortable note, one step up, and back, the last one the longest. Start strong and end soft. Never push. One voice, dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "language": "any",
+            "pitch": {
+                "low": 0,
+                "high": 2
+            },
+            "seconds": 6,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.high-vowels",
+            "course": "stackapella-course",
+            "lesson": "8-high-vowels",
+            "step": 0,
+            "used": [
+                "8-high-vowels"
+            ],
+            "sing": {
+                "en": "Four notes climbing from your comfortable note (do, mi, sol, la), the top one the longest: first on \"ah\", dropping your jaw as you climb, then, after a breath, on \"ee\", letting the top note turn toward \"ih\", as in \"sit\". If the top is high for you, start lower. One voice, dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "language": "any",
+            "pitch": {
+                "low": 0,
+                "high": 9
+            },
+            "seconds": 11,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.shape",
+            "course": "stackapella-course",
+            "lesson": "8-phrasing",
+            "step": 0,
+            "used": [
+                "8-phrasing"
+            ],
+            "sing": {
+                "en": "Seven notes on \"loo\", up four steps and back down (do, re, mi, fa, mi, re, do), the top and the last held longer, all in one breath: louder toward the top, softer at the end. One voice, dry, no reverb, in a quiet room, at a medium volume."
+            },
+            "language": "any",
+            "pitch": {
+                "low": 0,
+                "high": 5
+            },
+            "seconds": 8,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
         {
             "id": "vibrato.straight",
             "course": "vibrato",
@@ -169,7 +747,8 @@
             "course": "vibrato",
             "used": [
                 "vib-1-hear",
-                "vib-4-bloom"
+                "vib-4-bloom",
+                "8-vibrato"
             ],
             "sing": {
                 "en": "One held \"ah\": straight for about a second and a half, then let your vibrato in. Dry, no reverb, in a quiet room, at a medium volume."
