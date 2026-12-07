@@ -4,21 +4,24 @@
     "reviewed": false,
     "title": {
         "en": "Your first song",
-        "es": "Tu primera canción"
+        "es": "Tu primera canción",
+        "de": "Dein erstes Lied"
     },
     "units": [
         {
             "id": "first-song",
             "title": {
                 "en": "Amazing Grace",
-                "es": "Amazing Grace"
+                "es": "Amazing Grace",
+                "de": "Amazing Grace"
             },
             "lessons": [
                 {
                     "id": "first-song-tune",
                     "title": {
                         "en": "The tune",
-                        "es": "La melodía"
+                        "es": "La melodía",
+                        "de": "Die Melodie"
                     },
                     "minutes": 2,
                     "strictness": "relaxed",
@@ -107,37 +110,44 @@
                             },
                             "headline": {
                                 "en": "Now sing the tune, over your own note.",
-                                "es": "Ahora canta la melodía sobre tu propia nota."
+                                "es": "Ahora canta la melodía sobre tu propia nota.",
+                                "de": "Jetzt singst du die Melodie, über deinem eigenen Ton."
                             },
                             "steps": [
                                 {
                                     "title": {
                                         "en": "Hear where it goes",
-                                        "es": "Escucha hacia dónde va"
+                                        "es": "Escucha hacia dónde va",
+                                        "de": "Hör, wohin sie geht"
                                     },
                                     "detail": {
                                         "en": "Up first, then down to its lowest note",
-                                        "es": "Primero sube y luego baja hasta su nota más grave"
+                                        "es": "Primero sube y luego baja hasta su nota más grave",
+                                        "de": "Erst hinauf, dann hinunter bis zu ihrem tiefsten Ton"
                                     }
                                 },
                                 {
                                     "title": {
                                         "en": "Think of the next note",
-                                        "es": "Piensa en la nota siguiente"
+                                        "es": "Piensa en la nota siguiente",
+                                        "de": "Denk an den nächsten Ton"
                                     },
                                     "detail": {
                                         "en": "Before you leave this one",
-                                        "es": "Antes de dejar la que cantas"
+                                        "es": "Antes de dejar la que cantas",
+                                        "de": "Bevor du diesen verlässt"
                                     }
                                 },
                                 {
                                     "title": {
                                         "en": "Breathe after \"grace\"",
-                                        "es": "Respira después de \"grace\""
+                                        "es": "Respira después de \"grace\"",
+                                        "de": "Atme nach \"grace\""
                                     },
                                     "detail": {
                                         "en": "Quick and quiet",
-                                        "es": "Rápido y sin ruido"
+                                        "es": "Rápido y sin ruido",
+                                        "de": "Kurz und leise"
                                     }
                                 }
                             ],
@@ -148,7 +158,8 @@
                             "kind": "try",
                             "text": {
                                 "en": "Find the tune's notes one at a time. Each one waits until you find it.",
-                                "es": "Busca las notas de la melodía una por una. Cada una te espera hasta que la encuentres."
+                                "es": "Busca las notas de la melodía una por una. Cada una te espera hasta que la encuentres.",
+                                "de": "Such die Töne der Melodie, einen nach dem anderen. Jeder wartet, bis du ihn findest."
                             },
                             "exercise": {
                                 "tempo": 80,
@@ -207,7 +218,8 @@
                             "kind": "play",
                             "text": {
                                 "en": "Hear the line, then sing it: \"Amazing grace, how sweet the sound\", or just \"oo\".",
-                                "es": "Escucha la frase y luego cántala: \"Amazing grace, how sweet the sound\", o solo \"oo\" (una u)."
+                                "es": "Escucha la frase y luego cántala: \"Amazing grace, how sweet the sound\", o solo \"oo\" (una u).",
+                                "de": "Hör dir die Zeile an, dann sing sie: \"Amazing grace, how sweet the sound\" oder einfach \"oo\" (ein langes u wie in \"Schuh\")."
                             },
                             "exercise": {
                                 "tempo": 80,
@@ -303,14 +315,16 @@
                     ],
                     "endLine": {
                         "en": "Next: the low part. Four long notes on \"oo\".",
-                        "es": "Lo siguiente: la voz grave. Cuatro notas largas en \"oo\" (una u)."
+                        "es": "Lo siguiente: la voz grave. Cuatro notas largas en \"oo\" (una u).",
+                        "de": "Als Nächstes: die tiefe Stimme. Vier lange Töne auf \"oo\"."
                     }
                 },
                 {
                     "id": "first-song-low",
                     "title": {
                         "en": "The low part",
-                        "es": "La voz grave"
+                        "es": "La voz grave",
+                        "de": "Die tiefe Stimme"
                     },
                     "minutes": 2,
                     "strictness": "relaxed",
@@ -419,37 +433,44 @@
                             },
                             "headline": {
                                 "en": "The low part is four long notes: a floor for your tune to stand on.",
-                                "es": "La voz grave son cuatro notas largas: el suelo en el que se apoya tu melodía."
+                                "es": "La voz grave son cuatro notas largas: el suelo en el que se apoya tu melodía.",
+                                "de": "Die tiefe Stimme hat vier lange Töne: der Boden, auf dem deine Melodie steht."
                             },
                             "steps": [
                                 {
                                     "title": {
                                         "en": "Start low",
-                                        "es": "Empieza abajo"
+                                        "es": "Empieza abajo",
+                                        "de": "Fang tief an"
                                     },
                                     "detail": {
                                         "en": "On the tune's first note, \"A-\"",
-                                        "es": "En la primera nota de la melodía, la de \"A-\""
+                                        "es": "En la primera nota de la melodía, la de \"A-\"",
+                                        "de": "Auf dem ersten Ton der Melodie, bei \"A-\""
                                     }
                                 },
                                 {
                                     "title": {
                                         "en": "Make each note last",
-                                        "es": "Alarga cada nota"
+                                        "es": "Alarga cada nota",
+                                        "de": "Lass jeden Ton lange klingen"
                                     },
                                     "detail": {
                                         "en": "Soft and even, on \"oo\"",
-                                        "es": "Suave y estable, en \"oo\" (una u)"
+                                        "es": "Suave y estable, en \"oo\" (una u)",
+                                        "de": "Leise und gleichmäßig, auf \"oo\""
                                     }
                                 },
                                 {
                                     "title": {
                                         "en": "Let the tune move",
-                                        "es": "Deja que la melodía se mueva"
+                                        "es": "Deja que la melodía se mueva",
+                                        "de": "Lass die Melodie wandern"
                                     },
                                     "detail": {
                                         "en": "Your part hardly does",
-                                        "es": "Tu voz apenas se mueve"
+                                        "es": "Tu voz apenas se mueve",
+                                        "de": "Deine Stimme bewegt sich kaum"
                                     }
                                 }
                             ],
@@ -460,7 +481,8 @@
                             "kind": "try",
                             "text": {
                                 "en": "Find the notes: the low one, one step up, and back down. Each waits until you find it.",
-                                "es": "Busca las notas: la grave, un grado más arriba y otra vez abajo. Cada una te espera hasta que la encuentres."
+                                "es": "Busca las notas: la grave, un grado más arriba y otra vez abajo. Cada una te espera hasta que la encuentres.",
+                                "de": "Such die Töne: den tiefen, einen Schritt höher und wieder zurück. Jeder wartet, bis du ihn findest."
                             },
                             "exercise": {
                                 "tempo": 80,
@@ -495,7 +517,8 @@
                             "kind": "play",
                             "text": {
                                 "en": "Hear the line, then sing the low part on \"oo\". Breathe whenever you need to.",
-                                "es": "Escucha la frase y luego canta la voz grave en \"oo\" (una u). Respira cuando lo necesites."
+                                "es": "Escucha la frase y luego canta la voz grave en \"oo\" (una u). Respira cuando lo necesites.",
+                                "de": "Hör dir die Zeile an, dann sing die tiefe Stimme auf \"oo\" (ein langes u wie in \"Schuh\"). Atme, wann immer du musst."
                             },
                             "exercise": {
                                 "tempo": 80,
@@ -656,14 +679,16 @@
                     ],
                     "endLine": {
                         "en": "Next: the high part, the last of the four.",
-                        "es": "Lo siguiente: la voz aguda, la última de las cuatro."
+                        "es": "Lo siguiente: la voz aguda, la última de las cuatro.",
+                        "de": "Als Nächstes: die hohe Stimme, die letzte der vier."
                     }
                 },
                 {
                     "id": "first-song-high",
                     "title": {
                         "en": "The high part",
-                        "es": "La voz aguda"
+                        "es": "La voz aguda",
+                        "de": "Die hohe Stimme"
                     },
                     "minutes": 2,
                     "strictness": "relaxed",
@@ -802,37 +827,44 @@
                             },
                             "headline": {
                                 "en": "The high part sits above the tune. It's the last of the four.",
-                                "es": "La voz aguda va por encima de la melodía. Es la última de las cuatro."
+                                "es": "La voz aguda va por encima de la melodía. Es la última de las cuatro.",
+                                "de": "Die hohe Stimme liegt über der Melodie. Sie ist die letzte der vier."
                             },
                             "steps": [
                                 {
                                     "title": {
                                         "en": "Find your first note",
-                                        "es": "Busca tu primera nota"
+                                        "es": "Busca tu primera nota",
+                                        "de": "Such deinen ersten Ton"
                                     },
                                     "detail": {
                                         "en": "It's the tune's note on \"grace\"",
-                                        "es": "Es la de la melodía en \"grace\""
+                                        "es": "Es la de la melodía en \"grace\"",
+                                        "de": "Es ist der Melodieton bei \"grace\""
                                     }
                                 },
                                 {
                                     "title": {
                                         "en": "One jump up",
-                                        "es": "Un salto hacia arriba"
+                                        "es": "Un salto hacia arriba",
+                                        "de": "Ein Sprung nach oben"
                                     },
                                     "detail": {
                                         "en": "Then small steps back down",
-                                        "es": "Y vuelve a bajar por grados"
+                                        "es": "Y vuelve a bajar por grados",
+                                        "de": "Dann in kleinen Schritten zurück"
                                     }
                                 },
                                 {
                                     "title": {
                                         "en": "Stay up there",
-                                        "es": "Quédate arriba"
+                                        "es": "Quédate arriba",
+                                        "de": "Bleib oben"
                                     },
                                     "detail": {
                                         "en": "The tune moves below you",
-                                        "es": "La melodía se mueve por debajo"
+                                        "es": "La melodía se mueve por debajo",
+                                        "de": "Die Melodie bewegt sich unter dir"
                                     }
                                 }
                             ],
@@ -843,7 +875,8 @@
                             "kind": "try",
                             "text": {
                                 "en": "Find the notes: the first, the jump up, and two steps down. Each waits until you find it.",
-                                "es": "Busca las notas: la primera, el salto hacia arriba y dos grados hacia abajo. Cada una te espera hasta que la encuentres."
+                                "es": "Busca las notas: la primera, el salto hacia arriba y dos grados hacia abajo. Cada una te espera hasta que la encuentres.",
+                                "de": "Such die Töne: den ersten, den Sprung nach oben und zwei Schritte hinunter. Jeder wartet, bis du ihn findest."
                             },
                             "exercise": {
                                 "tempo": 80,
@@ -884,7 +917,8 @@
                             "kind": "play",
                             "text": {
                                 "en": "Hear the line, then sing the high part on \"oo\". Breathe whenever you need to.",
-                                "es": "Escucha la frase y luego canta la voz aguda en \"oo\" (una u). Respira cuando lo necesites."
+                                "es": "Escucha la frase y luego canta la voz aguda en \"oo\" (una u). Respira cuando lo necesites.",
+                                "de": "Hör dir die Zeile an, dann sing die hohe Stimme auf \"oo\" (ein langes u wie in \"Schuh\"). Atme, wann immer du musst."
                             },
                             "exercise": {
                                 "tempo": 80,
@@ -1095,7 +1129,8 @@
                     ],
                     "endLine": {
                         "en": "That's all four parts of the line.",
-                        "es": "Ya están las cuatro voces de la frase."
+                        "es": "Ya están las cuatro voces de la frase.",
+                        "de": "Das sind alle vier Stimmen der Zeile."
                     }
                 }
             ]
