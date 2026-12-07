@@ -1,0 +1,279 @@
+{
+ "id": "amazing-grace-line",
+ "version": 1,
+ "reviewed": false,
+ "hidden": true,
+ "title": "Amazing Grace: the first line",
+ "description": "The first line of Amazing Grace for one singer, part by part: the held note, the tune, a low part and a high part, all inside one octave around the singer's own note. Never listed: the app opens it for a new singer's first song.",
+ "difficulty": "beginner",
+ "genre": [
+  "hymn",
+  "gospel"
+ ],
+ "style": "straight",
+ "tempo": 80,
+ "key": "G",
+ "timeSignature": "3/4",
+ "pickupBeats": 1,
+ "credits": {
+  "words": "John Newton (1779)",
+  "tune": "\"New Britain\", American folk hymn (1829)",
+  "arrangement": "Stackapella"
+ },
+ "licence": {
+  "words": "public domain: published 1779",
+  "tune": "public domain: published 1829",
+  "arrangement": "original, written for Stackapella. One singer sings all four parts, so every part stays between D4 and D5, five semitones below the held G4 to seven above. The soprano is the song's own tune and the tenor its own held note, an octave up; the bass (the low part) and the alto (the high part, above the tune) are new. Accepted: the alto is above the soprano, the parts share one octave, and D is the lowest note of every G chord, since the tune itself ends on the lowest note of the octave; the low part meets the tune in unison on \"the sound\"; and the breaths are quick ones, in different places in each part, with no rest written.",
+  "recordings": "synthesized guides",
+  "checked": null,
+  "source": "the first line of amazing-grace.json, whose sources are in that file; \"sound\" is held two beats, since no second line follows"
+ },
+ "makers": [
+  {
+   "name": "John Newton",
+   "role": "words",
+   "died": 1807,
+   "nationality": "GB"
+  },
+  {
+   "name": "E. O. Excell",
+   "role": "edition",
+   "died": 1921,
+   "nationality": "US"
+  }
+ ],
+ "firstPublished": {
+  "year": 1835,
+  "country": "US"
+ },
+ "order": [
+  "tenor",
+  "soprano",
+  "bass",
+  "alto"
+ ],
+ "chords": [
+  {
+   "beat": 0,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 4,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 7,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 10,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "sections": [
+  {
+   "name": "Line 1",
+   "startBeat": 0,
+   "endBeat": 12,
+   "phrases": [
+    [
+     0,
+     12
+    ]
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "key": "soprano",
+   "name": "Soprano",
+   "range": {
+    "low": 62,
+    "high": 71
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "A-",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "maz-"
+     },
+     {
+      "beat": 3,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "ing"
+     },
+     {
+      "beat": 3.5,
+      "length": 0.5,
+      "pitch": 67
+     },
+     {
+      "beat": 4,
+      "length": 2,
+      "pitch": 71,
+      "lyric": "grace,"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "how",
+      "br": true
+     },
+     {
+      "beat": 7,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "sweet"
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "the"
+     },
+     {
+      "beat": 10,
+      "length": 2,
+      "pitch": 62,
+      "lyric": "sound"
+     }
+    ]
+   },
+   "melody": true
+  },
+  {
+   "key": "alto",
+   "name": "Alto",
+   "range": {
+    "low": 71,
+    "high": 74
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 1,
+      "length": 3,
+      "pitch": 71,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 4,
+      "length": 3,
+      "pitch": 74
+     },
+     {
+      "beat": 7,
+      "length": 2,
+      "pitch": 72
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 10,
+      "length": 2,
+      "pitch": 71
+     }
+    ]
+   }
+  },
+  {
+   "key": "tenor",
+   "name": "Tenor",
+   "range": {
+    "low": 67,
+    "high": 67
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 1,
+      "length": 6,
+      "pitch": 67,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 7,
+      "length": 5,
+      "pitch": 67,
+      "lyric": "oo",
+      "br": true
+     }
+    ]
+   }
+  },
+  {
+   "key": "bass",
+   "name": "Bass",
+   "range": {
+    "low": 62,
+    "high": 64
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 1,
+      "length": 3,
+      "pitch": 62,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 4,
+      "length": 3,
+      "pitch": 62,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 7,
+      "length": 3,
+      "pitch": 64
+     },
+     {
+      "beat": 10,
+      "length": 2,
+      "pitch": 62
+     }
+    ]
+   }
+  }
+ ],
+ "voicings": {
+  "4": [
+   "soprano",
+   "alto",
+   "tenor",
+   "bass"
+  ]
+ }
+}
