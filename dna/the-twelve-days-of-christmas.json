@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "the-twelve-days-of-christmas",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 62,
+    "high": 76,
+    "semitones": 14
+  },
+  "scale": {
+    "notes": 8,
+    "kind": "chromatic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "fi",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 577,
+    "scotchSnaps": 0,
+    "dottedPairs": 1,
+    "syncopations": 7
+  },
+  "phraseEndHold": 2.81,
+  "climaxAt": 0.03,
+  "opening": [
+    "sol",
+    "do",
+    "ti",
+    "do"
+  ],
+  "ending": [
+    "do",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 45,
+    "parts": {
+      "soprano": 45,
+      "alto": 23,
+      "tenor": 24,
+      "bass": 40
+    }
+  },
+  "kin": [
+    {
+      "id": "hark-the-herald",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "do",
+        "ti",
+        "do"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}
