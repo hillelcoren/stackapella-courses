@@ -206,7 +206,7 @@ Nobody knows. The tune is Tempus adest floridum, a Latin spring song whose earli
 ## Sing next
 
 - [God Rest Ye Merry, Gentlemen](/songs/god-rest-ye): another English carol that Bramley and Stainer's Victorian book made standard.
-- [Deck the Halls](/songs/deck-the-halls): another old tune that a Victorian writer gave new English words.
+- [The Twelve Days of Christmas](/songs/the-twelve-days-of-christmas): the counting song of the season the story is set in.
 - [Riu Riu Chiu](/songs/riu-riu-chiu): another carol from a 16th-century songbook, printed in Venice in 1556.
 
 ## Sources

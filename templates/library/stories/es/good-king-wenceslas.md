@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: good king wenceslas historia | good king wenceslas significado | good king wenceslas letra significado | quién escribió good king wenceslas | villancico del rey wenceslao | san wenceslao villancico
-translatedFrom: 2b417b419699
+translatedFrom: 6fd7efe34909
 original: The Condensed Vocal Parts to the Carols for Christmas-tide (1854), HathiTrust | https://catalog.hathitrust.org/Record/011630024
 listen: UCSB Cylinder Audio Archive, grabación de 1921, instrumental, con campanas de iglesia, un popurrí que incluye Good King Wenceslas | https://www.library.ucsb.edu/OBJID/Cylinder12124
 ---
@@ -247,7 +247,7 @@ Nadie lo sabe. La melodía es Tempus adest floridum, una canción latina de prim
 ## Canta después
 
 - [God Rest Ye Merry, Gentlemen](/songs/god-rest-ye): otro villancico inglés que el libro victoriano de Bramley y Stainer convirtió en un clásico.
-- [Deck the Halls](/songs/deck-the-halls): otra melodía antigua a la que un escritor victoriano puso una nueva letra inglesa.
+- [The Twelve Days of Christmas](/songs/the-twelve-days-of-christmas): la canción de contar de los días en que ocurre la historia.
 - [Riu, Riu, Chiu](/songs/riu-riu-chiu): otro villancico de un cancionero del siglo XVI, impreso en Venecia en 1556.
 
 ## Fuentes

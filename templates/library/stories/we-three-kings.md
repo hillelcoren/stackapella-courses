@@ -159,7 +159,7 @@ In Hopkins's printing of 1863, Gaspard sings verse 2 with gold, Melchior verse 3
 
 - [The First Noel](/songs/the-first-noel): the same star and the same three gifts, told from the shepherds' fields to the wise men.
 - [O Little Town of Bethlehem](/songs/o-little-town-of-bethlehem): another American carol by an Episcopal clergyman of the 1860s.
-- [Good King Wenceslas](/songs/good-king-wenceslas): a carol of the same years whose verses are shared out among singers, the king's and the page's.
+- [The Twelve Days of Christmas](/songs/the-twelve-days-of-christmas): the counting song of the days that lead up to Epiphany.
 
 ## Sources
 

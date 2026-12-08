@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: we three kings significado | we three kings historia | quién escribió we three kings | we three kings of orient are significado | we three kings letra en español | villancico de los reyes magos en inglés
-translatedFrom: 7d57eb6875d6
+translatedFrom: 9af29636ab79
 original: Carols, Hymns, and Songs, Nueva York, 1863, pp. 12 a 13, Internet Archive | https://archive.org/details/carolshym00hopk/page/n19/mode/1up
 ---
 
@@ -189,7 +189,7 @@ En la impresión de Hopkins de 1863, Gaspard canta la estrofa 2 con el oro, Melc
 
 - [The First Noel](/songs/the-first-noel): la misma estrella y los mismos tres regalos, desde los campos de los pastores hasta los Magos.
 - [O Little Town of Bethlehem](/songs/o-little-town-of-bethlehem): otro villancico estadounidense de un clérigo episcopaliano de la década de 1860.
-- [Good King Wenceslas](/songs/good-king-wenceslas): un villancico de los mismos años cuyas estrofas se reparten entre cantantes, las del rey y las del paje.
+- [The Twelve Days of Christmas](/songs/the-twelve-days-of-christmas): la canción de contar de los días que llevan a la Epifanía.
 
 ## Fuentes
 
