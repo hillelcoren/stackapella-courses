@@ -16,89 +16,39 @@
     },
     "sessions": [
         {
-            "id": "beginner",
+            "id": "hour",
             "name": {
-                "en": "The beginner course's voice"
+                "en": "A one-hour session",
+                "es": "Una sesión de una hora"
             },
             "minutes": 60,
             "clips": [
-                "stackapella-course.hello",
-                "stackapella-course.song-harmony",
-                "stackapella-course.song-tune",
-                "stackapella-course.song-low",
-                "stackapella-course.song-high",
+                "stackapella-course.vowels",
+                "stackapella-course.hold",
+                "stackapella-course.hold-plain",
+                "stackapella-course.breath",
+                "stackapella-course.words",
+                "stackapella-course.two-lines",
+                "vibrato.bloom",
+                "breath.onset-balanced",
+                "breath.onset-breathy",
+                "breath.onset-hard",
                 "stackapella-course.unit-2",
                 "stackapella-course.unit-3",
                 "stackapella-course.unit-4",
                 "stackapella-course.unit-5",
-                "stackapella-course.unit-6",
-                "stackapella-course.unit-7",
-                "stackapella-course.unit-8",
-                "stackapella-course.breath",
-                "stackapella-course.hold",
-                "stackapella-course.vowels",
-                "stackapella-course.words",
-                "stackapella-course.two-lines",
-                "stackapella-course.dynamics",
-                "stackapella-course.high-vowels",
-                "stackapella-course.shape"
-            ]
-        },
-        {
-            "id": "pop",
-            "name": {
-                "en": "Pop's tone colours and styled line"
-            },
-            "minutes": 20,
-            "clips": [
-                "pop.breathy",
-                "pop.bright",
-                "pop.twang",
-                "pop.styled"
-            ]
-        },
-        {
-            "id": "breath",
-            "name": {
-                "en": "Breath onsets and ends"
-            },
-            "minutes": 20,
-            "clips": [
-                "breath.onset-balanced",
-                "breath.onset-breathy",
-                "breath.onset-hard",
-                "breath.end-steady",
-                "breath.end-ranout"
-            ]
-        },
-        {
-            "id": "yodel",
-            "name": {
-                "en": "Yodeling's flips"
-            },
-            "minutes": 20,
-            "clips": [
-                "yodel.hook-clean",
-                "yodel.hook-slid",
-                "yodel.roll-clean",
-                "yodel.roll-smeared"
-            ]
-        },
-        {
-            "id": "vibrato",
-            "name": {
-                "en": "Vibrato"
-            },
-            "minutes": 20,
-            "clips": [
-                "vibrato.straight",
-                "vibrato.natural",
-                "vibrato.wobble",
-                "vibrato.straight-high",
-                "vibrato.natural-high",
-                "vibrato.bloom",
-                "vibrato.wide",
-                "vibrato.steered"
+                "stackapella-course.unit-1-match",
+                "stackapella-course.unit-1-high-low",
+                "stackapella-course.unheard",
+                "stackapella-course.song-low",
+                "stackapella-course.song-high",
+                "stackapella-course.song-tune",
+                "stackapella-course.song-harmony",
+                "stackapella-course.song-done",
+                "stackapella-course.back-1",
+                "stackapella-course.back-2",
+                "stackapella-course.back-3",
+                "stackapella-course.hello"
             ]
         }
     ],
@@ -107,21 +57,21 @@
             "id": "stackapella-course.hello",
             "course": "stackapella-course",
             "lesson": "1-comfortable",
+            "step": 0,
             "used": [],
             "sing": {
-                "en": "With a bit of a grin. Sing one soft \"Ooo\", for two or three seconds.",
-                "es": "Con una media sonrisa. Canta el \"Ooo\" (suena \"u\"), suave, dos o tres segundos."
+                "en": "The very first thing anyone hears. Smile first. The \"Ooo\" is soft, two or three seconds, on your note. A small stop after \"hear you\", then plain fact.",
+                "es": "Lo primero que se oye. Empieza con una sonrisa. El \"Ooo\" (suena \"u\"), suave, dos o tres segundos, en tu nota. Una pausa corta después de \"hear you\" y luego, muy en serio."
             },
-            "say": "Hey. This can feel a bit silly, so I'll go first. Ooo. Okay, your turn. Whatever note comes out.",
+            "say": "Hey. This can feel a bit silly, so I'll go first. Ooo. That's mine. Yours is next: any easy note, high or low. And don't worry, I can't hear you. I'm a recording.",
             "language": "en",
-            "step": 0,
             "later": {
-                "es": "Hola. Esto da un poco de vergüenza, así que empiezo yo. Uuu. Bueno, te toca. La nota que salga."
+                "es": "Hola. Esto da un poco de vergüenza, así que empiezo yo. Uuu. Esa es la mía. Ahora la tuya: cualquier nota cómoda, aguda o grave. Y no te preocupes, no te oigo. Soy una grabación."
             },
             "pitch": {
                 "step": 0
             },
-            "seconds": 10,
+            "seconds": 18,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -135,18 +85,15 @@
             "lesson": "1-comfortable",
             "used": [],
             "sing": {
-                "en": "Pleased for them. Slow down on the last two words.",
-                "es": "Con alegría por quien acaba de cantar. Más despacio en las dos últimas palabras."
+                "en": "They've just sung their first note. Really pleased, then a secret.",
+                "es": "Acaban de cantar su primera nota. Con mucha alegría, y luego como un secreto."
             },
-            "say": "Hear that? Your one note, and a song all around it. That's harmony.",
+            "say": "That was you in there! Next time, you get to sing with yourself. It's a bit strange. You'll like it.",
             "language": "en",
             "later": {
-                "es": "¿Oíste eso? Tu nota, y una canción a su alrededor. Eso es armonía."
+                "es": "¡Esa voz era la tuya! La próxima vez cantarás contigo. Es un poco raro. Te va a gustar."
             },
-            "pitch": {
-                "step": 0
-            },
-            "seconds": 5,
+            "seconds": 9,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -158,21 +105,18 @@
             "id": "stackapella-course.song-tune",
             "course": "stackapella-course",
             "lesson": "first-song-tune",
+            "step": 0,
             "used": [],
             "sing": {
-                "en": "Looking forward to it.",
-                "es": "Con ganas de empezar."
+                "en": "They're about to sing the tune over their own voice. As if introducing two friends.",
+                "es": "Están a punto de cantar la melodía sobre su propia voz. Como si presentaras a dos amistades."
             },
-            "say": "Okay, the tune. Then we'll hear it with your own note.",
+            "say": "Ready for a duet? It's you, and you. I think you'll get along.",
             "language": "en",
-            "step": 0,
             "later": {
-                "es": "Bueno, la melodía. Luego la oímos junto a tu propia nota."
+                "es": "¿Cantamos a dúo? Tú, contigo. Creo que se van a llevar bien."
             },
-            "pitch": {
-                "step": 0
-            },
-            "seconds": 5,
+            "seconds": 6,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -184,21 +128,18 @@
             "id": "stackapella-course.song-low",
             "course": "stackapella-course",
             "lesson": "first-song-low",
+            "step": 0,
             "used": [],
             "sing": {
-                "en": "Low and unhurried. Stretch \"lazy\".",
-                "es": "Grave y sin prisa. Alarga \"lazy\"."
+                "en": "They're about to sing their first song's low part. Sit back, unhurried.",
+                "es": "Están a punto de cantar la voz grave de su primera canción. Con calma, sin prisa."
             },
-            "say": "Now go underneath. Four long notes, nice and lazy.",
+            "say": "The low part is like a sofa. Get comfy, don't push, and let the tune sit on top.",
             "language": "en",
-            "step": 0,
             "later": {
-                "es": "Ahora, por debajo. Cuatro notas largas, sin ninguna prisa."
+                "es": "La voz grave es como un sofá. Acomódate, no fuerces y deja que la melodía se siente encima."
             },
-            "pitch": {
-                "step": 0
-            },
-            "seconds": 5,
+            "seconds": 8,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -210,21 +151,18 @@
             "id": "stackapella-course.song-high",
             "course": "stackapella-course",
             "lesson": "first-song-high",
+            "step": 0,
             "used": [],
             "sing": {
-                "en": "Bright: nearly there.",
-                "es": "Con voz alegre: ya casi está."
+                "en": "They're about to sing their first song's last part. Bright, then the last sentence as plain fact.",
+                "es": "Están a punto de cantar la última voz de su primera canción. Con alegría, y la última frase muy en serio."
             },
-            "say": "Last one! Up over the tune. Then all four parts are you.",
+            "say": "One more part, nice and light, and you're a choir. All you. At least nobody's late for rehearsal.",
             "language": "en",
-            "step": 0,
             "later": {
-                "es": "¡La última! Por encima de la melodía. Y las cuatro voces serán tuyas."
+                "es": "Una voz más, bien ligera, y ya eres un coro. Todo con tu voz. Al menos nadie llega tarde al ensayo."
             },
-            "pitch": {
-                "step": 0
-            },
-            "seconds": 5,
+            "seconds": 9,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -236,21 +174,18 @@
             "id": "stackapella-course.unit-2",
             "course": "stackapella-course",
             "lesson": "2-hold",
+            "step": 0,
             "used": [],
             "sing": {
-                "en": "As if you're owning up to it.",
-                "es": "Como quien confiesa algo."
+                "en": "They're starting unit 2. Own up to it, quietly.",
+                "es": "Empiezan la unidad 2. Confiésalo en voz baja."
             },
-            "say": "Let's hold one note, nice and steady. If it wobbles, so does mine.",
+            "say": "A steady note is just steady air. And if yours wobbles, don't worry. Mine does too, mostly when people are watching.",
             "language": "en",
-            "step": 0,
             "later": {
-                "es": "Vamos a sostener una nota, bien estable. ¿Que tiembla? La mía también."
+                "es": "Una nota estable no es más que aire estable. Y si la tuya tiembla, no te preocupes. La mía también, sobre todo cuando me miran."
             },
-            "pitch": {
-                "step": 0
-            },
-            "seconds": 5,
+            "seconds": 9,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -262,21 +197,18 @@
             "id": "stackapella-course.unit-3",
             "course": "stackapella-course",
             "lesson": "3-steps-up",
+            "step": 0,
             "used": [],
             "sing": {
-                "en": "Easy and unhurried.",
-                "es": "Con calma y sin prisa."
+                "en": "They're starting unit 3. As if you're passing on a tip.",
+                "es": "Empiezan la unidad 3. Como quien da un consejo."
             },
-            "say": "Okay, now we move. Little steps first, then a jump. No rush.",
+            "say": "Okay, now we move. One trick: hear the next note in your head before you sing it.",
             "language": "en",
-            "step": 0,
             "later": {
-                "es": "Bueno, ahora nos movemos. Primero pasitos, luego un salto. Sin prisa."
+                "es": "Bueno, ahora nos movemos. Un truco: oye la nota siguiente en tu cabeza antes de cantarla."
             },
-            "pitch": {
-                "step": 0
-            },
-            "seconds": 5,
+            "seconds": 7,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -288,21 +220,18 @@
             "id": "stackapella-course.unit-4",
             "course": "stackapella-course",
             "lesson": "4-words",
+            "step": 0,
             "used": [],
             "sing": {
-                "en": "Encouraging.",
-                "es": "Dando ánimos."
+                "en": "They're starting unit 4. Like telling a friend.",
+                "es": "Empiezan la unidad 4. Como si hablaras con alguien de confianza."
             },
-            "say": "You've got the notes. Let's give them some words, one breath at a time.",
+            "say": "Time for words. Say the line first, like you're telling a friend. Then sing it just the same way.",
             "language": "en",
-            "step": 0,
             "later": {
-                "es": "Ya tienes las notas. Ahora les ponemos letra, sin correr."
+                "es": "Llega la letra. Primero di la frase, como si se la contaras a alguien. Luego cántala igual."
             },
-            "pitch": {
-                "step": 0
-            },
-            "seconds": 5,
+            "seconds": 8,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -314,21 +243,18 @@
             "id": "stackapella-course.unit-5",
             "course": "stackapella-course",
             "lesson": "5-drone",
+            "step": 0,
             "used": [],
             "sing": {
-                "en": "Let them hear that you love it.",
-                "es": "Que se note que te encanta."
+                "en": "They're starting unit 5. Let them hear you love it.",
+                "es": "Empiezan la unidad 5. Que se note que te encanta."
             },
-            "say": "This is my favorite bit. Two notes at once, and one is you.",
+            "say": "This is my favorite part. Two notes at once, and one is you. If you get pulled off yours, just come back.",
             "language": "en",
-            "step": 0,
             "later": {
-                "es": "Esto es lo que más me gusta. Dos notas a la vez, y una es tuya."
+                "es": "Esta es mi parte favorita. Dos notas a la vez, y una es tuya. Si te vas de la tuya, vuelve y ya está."
             },
-            "pitch": {
-                "step": 0
-            },
-            "seconds": 5,
+            "seconds": 9,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -340,6 +266,7 @@
             "id": "stackapella-course.unit-6",
             "course": "stackapella-course",
             "lesson": "6-hold",
+            "step": 0,
             "used": [],
             "sing": {
                 "en": "Letting them in on a secret.",
@@ -347,12 +274,8 @@
             },
             "say": "Ever wonder who holds a song up? Low and middle voices. Your turn.",
             "language": "en",
-            "step": 0,
             "later": {
                 "es": "¿Sabes quién sostiene una canción? Las voces graves y las de en medio. Te toca."
-            },
-            "pitch": {
-                "step": 0
             },
             "seconds": 5,
             "style": "spoken",
@@ -366,6 +289,7 @@
             "id": "stackapella-course.unit-7",
             "course": "stackapella-course",
             "lesson": "7-blend",
+            "step": 0,
             "used": [],
             "sing": {
                 "en": "Deadpan.",
@@ -373,12 +297,8 @@
             },
             "say": "Four parts, all you. At least nobody's late for rehearsal.",
             "language": "en",
-            "step": 0,
             "later": {
                 "es": "Cuatro voces, y todas tuyas. Así nadie llega tarde al ensayo."
-            },
-            "pitch": {
-                "step": 0
             },
             "seconds": 5,
             "style": "spoken",
@@ -392,6 +312,7 @@
             "id": "stackapella-course.unit-8",
             "course": "stackapella-course",
             "lesson": "8-dynamics",
+            "step": 0,
             "used": [],
             "sing": {
                 "en": "Warm and direct.",
@@ -399,12 +320,8 @@
             },
             "say": "You know the notes. Now sing it like you mean it.",
             "language": "en",
-            "step": 0,
             "later": {
                 "es": "Ya te sabes las notas. Ahora cántalas con el corazón."
-            },
-            "pitch": {
-                "step": 0
             },
             "seconds": 5,
             "style": "spoken",
@@ -423,15 +340,15 @@
                 "1-breath"
             ],
             "sing": {
-                "en": "Breathe in quietly. A slow \"sss\", three seconds. Breathe in again. Then \"oo\" on your note, three seconds.",
-                "es": "Toma aire sin ruido. Un \"sss\" lento, tres segundos. Vuelve a tomar aire. Luego \"u\" en tu nota, tres segundos."
+                "en": "Breathe in through your mouth, just loud enough to hear. A slow, even \"sss\", four seconds. Breathe in again. Then \"oo\" on your note, four seconds. Stop while there's air left.",
+                "es": "Toma aire por la boca, que apenas se oiga. Un \"sss\" lento y parejo, cuatro segundos. Vuelve a tomar aire. Luego \"u\" en tu nota, cuatro segundos. Para cuando aún te quede aire."
             },
             "language": "any",
             "check": "level",
             "pitch": {
                 "step": 0
             },
-            "seconds": 9,
+            "seconds": 11,
             "style": "plain",
             "voices": "any",
             "skill": "any",
@@ -448,15 +365,18 @@
                 "2-hold"
             ],
             "sing": {
-                "en": "Sing \"oo\" twice, two seconds each. The first time, slide up into the note. The second, start right on it.",
-                "es": "Canta \"u\" dos veces, dos segundos cada una. La primera, sube deslizándote hasta la nota. La segunda, empieza justo en ella."
+                "en": "They're learning to start a note cleanly. Sing each \"ooo\" for two seconds. Slide into the first from a little below. Start the second cleanly.",
+                "es": "Están aprendiendo a empezar una nota limpia. Canta cada \"ooo\" (suena \"u\") dos segundos. En la primera, sube deslizándote desde un poco más abajo. La segunda, empiézala limpia."
             },
-            "language": "any",
-            "check": "level",
+            "say": "Sliding up: ooo. Right on it: ooo. That second one's the one we want.",
+            "language": "en",
+            "later": {
+                "es": "Subiendo: uuu. Directa: uuu. Esa segunda es la que buscamos."
+            },
             "pitch": {
                 "step": 0
             },
-            "seconds": 6,
+            "seconds": 9,
             "style": "plain",
             "voices": "any",
             "skill": "any",
@@ -473,8 +393,8 @@
                 "2-vowels"
             ],
             "sing": {
-                "en": "\"Oo, oh, ah\" on one note, joined up, two seconds each.",
-                "es": "\"U, o, a\" en una sola nota, unidas, dos segundos cada una."
+                "en": "Sing \"oo, oh, ah\" on one note, joined up, two seconds each. Same loudness all the way.",
+                "es": "Canta \"u, o, a\" en una sola nota, unidas, dos segundos cada una. Con la misma fuerza todo el tiempo."
             },
             "language": "any",
             "pitch": {
@@ -494,18 +414,19 @@
             "lesson": "4-words",
             "step": 0,
             "used": [
-                "4-words"
+                "4-words",
+                "first-song-tune"
             ],
             "sing": {
-                "en": "Sing \"Amazing grace\", slowly and clearly. Start on the note we play.",
-                "es": "Canta \"Amazing grace\", despacio y con claridad. Empieza en la nota que tocamos."
+                "en": "Sing \"Amazing grace, how sweet the sound\", clearly, at an easy walking pace. The plain tune: \"-ing\" has two notes. Start on the note we play.",
+                "es": "Canta \"Amazing grace, how sweet the sound\", con claridad, a paso tranquilo. La melodía tal cual: \"-ing\" lleva dos notas. Empieza en la nota que tocamos."
             },
             "language": "any",
             "pitch": {
                 "low": -5,
                 "high": 4
             },
-            "seconds": 5,
+            "seconds": 9,
             "style": "plain",
             "voices": "any",
             "skill": "any",
@@ -522,8 +443,8 @@
                 "4-phrasing"
             ],
             "sing": {
-                "en": "Sing \"Amazing grace, how sweet the sound, that saved a wretch like me\". One breath for each line, and let us hear the breath between. Start on the note we play.",
-                "es": "Canta \"Amazing grace, how sweet the sound, that saved a wretch like me\". Una respiración para cada verso, y que se oiga cómo tomas aire entre los dos. Empieza en la nota que tocamos."
+                "en": "Sing \"Amazing grace, how sweet the sound, that saved a wretch like me\". One breath for each line, and let us hear the breath between. The plain tune. Start on the note we play.",
+                "es": "Canta \"Amazing grace, how sweet the sound, that saved a wretch like me\". Una respiración para cada verso, y que se oiga cómo tomas aire entre los dos. La melodía tal cual. Empieza en la nota que tocamos."
             },
             "language": "any",
             "pitch": {
@@ -607,6 +528,190 @@
             },
             "seconds": 8,
             "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.hold-plain",
+            "course": "stackapella-course",
+            "lesson": "2-hold",
+            "step": 0,
+            "used": [
+                "2-hold"
+            ],
+            "sing": {
+                "en": "Now the same two \"oo\"s, with no talking, two seconds each. Slide into the first from a little below. Start the second cleanly.",
+                "es": "Ahora las mismas dos \"u\", sin hablar, dos segundos cada una. En la primera, sube deslizándote desde un poco más abajo. La segunda, empiézala limpia."
+            },
+            "language": "es",
+            "check": "level",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unit-1-match",
+            "course": "stackapella-course",
+            "lesson": "1-match",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're about to find a note. Let them off the hook. Slide the \"Ooo\" up to your note, and hold it two seconds.",
+                "es": "Están a punto de buscar una nota. Quítales presión. Sube el \"Ooo\" (suena \"u\") deslizándote hasta tu nota y sostenlo dos segundos."
+            },
+            "say": "If you miss the note, start low and slide up till it clicks. Ooo. There! That's not cheating. I do it too.",
+            "language": "en",
+            "later": {
+                "es": "Si no das con la nota, empieza abajo y sube deslizándote hasta que encaje. Uuu. ¡Ahí! No es trampa. Yo también lo hago."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 11,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unit-1-high-low",
+            "course": "stackapella-course",
+            "lesson": "1-high-low",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're about to sing higher and lower. Really raise your eyebrows.",
+                "es": "Están a punto de cantar más agudo y más grave. Levanta las cejas de verdad."
+            },
+            "say": "When the notes go up, my eyebrows go up too. It doesn't help. I still do it.",
+            "language": "en",
+            "later": {
+                "es": "Cuando las notas suben, mis cejas también. No sirve de nada. Lo hago igual."
+            },
+            "seconds": 7,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.unheard",
+            "course": "stackapella-course",
+            "lesson": "1-match",
+            "used": [],
+            "sing": {
+                "en": "The app couldn't hear them. No fuss at all.",
+                "es": "La app no pudo oírles. Sin darle importancia."
+            },
+            "say": "We didn't catch that one. It happens. Come a bit closer, and sing it like you're talking across a table.",
+            "language": "en",
+            "later": {
+                "es": "Esa no la oímos bien. Pasa. Acércate un poco y cántala como si hablaras con alguien al otro lado de la mesa."
+            },
+            "seconds": 9,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.song-done",
+            "course": "stackapella-course",
+            "lesson": "first-song-high",
+            "used": [],
+            "sing": {
+                "en": "They've just sung all four parts. The warmest of all. Mean it.",
+                "es": "Acaban de cantar las cuatro voces. La más cálida de todas. Dilo de verdad."
+            },
+            "say": "All four parts, all you. I wish I could hear it. Go and play it for someone who can.",
+            "language": "en",
+            "later": {
+                "es": "Las cuatro voces, y todas tuyas. Ojalá pudiera oírlas. Ve a ponérselas a alguien que sí pueda."
+            },
+            "seconds": 8,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.back-1",
+            "course": "stackapella-course",
+            "lesson": "1-comfortable",
+            "used": [],
+            "sing": {
+                "en": "They're back another day. Like opening the door to a friend.",
+                "es": "Vuelven otro día. Como quien le abre la puerta a alguien querido."
+            },
+            "say": "You're back! I kept your note warm.",
+            "language": "en",
+            "later": {
+                "es": "¡Volviste! Te guardé la nota calentita."
+            },
+            "seconds": 4,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.back-2",
+            "course": "stackapella-course",
+            "lesson": "1-comfortable",
+            "used": [],
+            "sing": {
+                "en": "They're back another day. Caught in the middle of something.",
+                "es": "Vuelven otro día. Como si te pillaran en mitad de algo."
+            },
+            "say": "Oh good, it's you. I was just humming.",
+            "language": "en",
+            "later": {
+                "es": "Ah, qué bien, eres tú. Estaba tarareando."
+            },
+            "seconds": 4,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.back-3",
+            "course": "stackapella-course",
+            "lesson": "1-comfortable",
+            "used": [],
+            "sing": {
+                "en": "They're back after a week or more. Matter of fact.",
+                "es": "Vuelven después de una semana o más. Sin darle importancia."
+            },
+            "say": "Been a while? I didn't notice. I'm a recording.",
+            "language": "en",
+            "later": {
+                "es": "¿Cuánto tiempo, no? Ni me di cuenta. Soy una grabación."
+            },
+            "seconds": 5,
+            "style": "spoken",
             "voices": "any",
             "skill": "any",
             "fallback": {
@@ -1515,8 +1620,8 @@
                 "br-3-onset"
             ],
             "sing": {
-                "en": "A short \"ah\", with a tiny catch at the start, like the middle of \"uh-oh\". Gently.",
-                "es": "Una \"a\" corta, con un pequeño golpe de voz al empezar, como entre las dos partes de \"oh-oh\". Con suavidad."
+                "en": "A short \"ah\", with a tiny catch at the start, like the middle of \"uh-oh\". Gently, once or twice only.",
+                "es": "Una \"a\" corta, con un pequeño golpe de voz al empezar, como entre las dos partes de \"oh-oh\". Con suavidad, una o dos veces nada más."
             },
             "check": "level",
             "pitch": {

@@ -105,6 +105,7 @@
           "steps": [
             {
               "kind": "learn",
+              "voice": ["stackapella-course.unit-1-match"],
               "listen": {
                 "tempo": 72,
                 "notes": [
@@ -232,6 +233,7 @@
           "steps": [
             {
               "kind": "learn",
+              "voice": ["stackapella-course.unit-1-high-low"],
               "headline": {
                 "en": "Notes go higher or lower than your easy note. Hearing which way helps you land them.",
                 "es": "Las notas suben o bajan desde tu nota fácil. Oír hacia dónde van te ayuda a dar con ellas.",
@@ -699,7 +701,7 @@
           "steps": [
             {
               "kind": "learn",
-              "voice": ["stackapella-course.unit-2", "stackapella-course.hold"],
+              "voice": ["stackapella-course.unit-2", "stackapella-course.hold", "stackapella-course.hold-plain"],
               "headline": {
                 "en": "A steady note doesn't wobble or slide. It's what makes voices sound good together.",
                 "es": "Una nota estable no tiembla ni se desliza. Es lo que hace que las voces suenen bien juntas.",
