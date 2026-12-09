@@ -13,11 +13,11 @@ alsoKnownAs: The One Horse Open Sleigh; Cascabel; Navidad, Navidad
 wikidata: Q406845
 quote: Oh! what joy it is to ride / In a one horse open sleigh.
 quoteSource: ditson1857
-updated: 2026-11-13
-checked: 2026-11-13
+updated: 2026-12-09
+checked: 2026-12-09
 reviewed: true
 searches: jingle bells historia | quién escribió jingle bells | jingle bells significado | jingle bells es una canción de navidad | jingle bells origen minstrel | jingle bells dominio público | cascabel villancico origen | navidad navidad hoy es navidad origen
-translatedFrom: 72ddc2d91c9b
+translatedFrom: b44c8ae669a1
 original: The One Horse Open Sleigh (1857), Library of Congress | https://www.loc.gov/item/2023812429/
 listen: National Jukebox, grabación de 1916, un popurrí que incluye Jingle Bells | https://archive.org/details/loc-jukebox-18721-favorite-college-songs || National Jukebox, grabación de 1922, instrumental, un popurrí que incluye Jingle Bells | https://archive.org/details/loc-jukebox-43957-hortense
 ---
@@ -217,9 +217,9 @@ Sí. Pierpont publicó la letra y la música en 1857 y murió en 1893 [^ditson18
 
 Según la NASA y el Smithsonian, sí. El 16 de diciembre de 1965 la tripulación de la Gemini 6 la tocó en órbita, Wally Schirra en una pequeña armónica Hohner y Tom Stafford con unos cascabeles pequeños [^nasm-story][^nasa]. El National Air and Space Museum del Smithsonian lo llama "the first musical interlude from space" (el primer interludio musical desde el espacio), y la NASA llama a la armónica y los cascabeles "the first musical instruments played in outer space" (los primeros instrumentos musicales tocados en el espacio exterior) [^nasm-story][^nasa]. Los dos instrumentos están en la colección del museo [^nasm-harmonica].
 
-### ¿Qué voz canta la melodía?
+### ¿Qué es un "one-horse open sleigh"?
 
-En nuestro arreglo la soprano canta la melodía. Con dos cantantes tienes la melodía y la contralto, sobre todo una sexta por debajo; con tres, se suma el bajo, que trota en "dm" en la estrofa y hace sonar "jing" en el estribillo; el tenor, sobre todo en Sol, completa las cuatro.
+Un trineo pequeño sin techo, tirado por un solo caballo sobre la nieve. En la canción da para un paseo alocado: el caballo lleva cascabeles, en una estrofa los pasajeros vuelcan en un montón de nieve y la última aconseja enganchar un caballo veloz y ponerse en cabeza [^ditson1857]. También fue el primer título de la canción: "The One Horse Open Sleigh" en 1857, y "Jingle Bells, or The One Horse Open Sleigh" en 1859 [^ditson1857][^hamill].
 
 ## Canta después
 

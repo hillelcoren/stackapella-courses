@@ -13,10 +13,10 @@ alsoKnownAs: The One Horse Open Sleigh
 wikidata: Q406845
 quote: Oh! what joy it is to ride / In a one horse open sleigh.
 quoteSource: ditson1857
-updated: 2026-11-13
-checked: 2026-11-13
+updated: 2026-12-09
+checked: 2026-12-09
 reviewed: true
-searches: who wrote jingle bells originally | what year was jingle bells written | was jingle bells written for thanksgiving | was jingle bells a minstrel song | is jingle bells a christmas song | jingle bells history minstrel | is jingle bells public domain | jingle bells meaning origin
+searches: who wrote jingle bells originally | what year was jingle bells written | was jingle bells written for thanksgiving | was jingle bells a minstrel song | is jingle bells a christmas song | jingle bells history minstrel | is jingle bells public domain | jingle bells meaning origin | what is a one horse open sleigh
 original: The One Horse Open Sleigh (1857), Library of Congress | https://www.loc.gov/item/2023812429/
 listen: National Jukebox, 1916 recording, a medley that includes Jingle Bells | https://archive.org/details/loc-jukebox-18721-favorite-college-songs || National Jukebox, 1922 recording, instrumental, a medley that includes Jingle Bells | https://archive.org/details/loc-jukebox-43957-hortense
 ---
@@ -168,9 +168,9 @@ Yes. Pierpont published the words and music in 1857 and died in 1893 [^ditson185
 
 By NASA's and the Smithsonian's accounts, yes. On 16 December 1965 the Gemini 6 crew played it in orbit, Wally Schirra on a small Hohner harmonica and Tom Stafford on small bells [^nasm-story][^nasa]. The Smithsonian's National Air and Space Museum calls it "the first musical interlude from space", and NASA calls the harmonica and bells "the first musical instruments played in outer space" [^nasm-story][^nasa]. Both instruments are in the museum's collection [^nasm-harmonica].
 
-### Which part sings the tune?
+### What is a one-horse open sleigh?
 
-The soprano sings the tune in our arrangement. With two singers you have the tune and the alto, mostly a sixth below it; with three, add the bass, trotting on "dm" in the verse and ringing "jing" in the chorus; the tenor, mostly on G, makes four.
+A small sleigh with no roof, pulled by a single horse over the snow. In the song it makes for a wild ride: the horse wears bells, one verse tips the riders into a snowdrift, and the last says to hitch up a fast horse and take the lead [^ditson1857]. It was also the song's first title: "The One Horse Open Sleigh" in 1857, then "Jingle Bells, or The One Horse Open Sleigh" in 1859 [^ditson1857][^hamill].
 
 ## Sing next
 
