@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: loch lomond significado | loch lomond historia | quién escribió loch lomond | loch lomond letra traducción | high road low road significado | cómo se pronuncia loch lomond
-translatedFrom: 0b34d3b1ee7f
+translatedFrom: c561f1eeef4e
 original: Songs of Scotland, p. 228, Internet Archive | https://archive.org/details/songsofscotlands00unse/page/n249/mode/1up
 listen: National Jukebox, grabación de 1905 | https://www.loc.gov/item/jukebox-121041/
 ---

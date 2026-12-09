@@ -16,7 +16,7 @@ updated: 2026-11-12
 checked: 2026-11-12
 reviewed: true
 searches: home on the range significado | home on the range historia | quién escribió home on the range | home on the range letra en español | home on the range canción de kansas
-translatedFrom: 263fa5a62089
+translatedFrom: 2330b433dc2f
 original: Lomax, Cowboy Songs and Other Frontier Ballads (1910), Internet Archive | https://archive.org/details/cowboysongsother00lomauoft/page/n70/mode/1up
 ---
 

@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: auld lang syne significado | auld lang syne traducción | quién escribió auld lang syne | auld lang syne historia | por qué se canta auld lang syne en año nuevo
-translatedFrom: 862a4f8c0150
+translatedFrom: 7d63b85263a0
 original: The Scots Musical Museum, Internet Archive | https://archive.org/details/scotsmusicalmuv300john/page/n22
 listen: National Jukebox, grabación de 1918 | https://www.loc.gov/item/jukebox-28325/ || National Jukebox, grabación de 1908 | https://www.loc.gov/item/jukebox-422466/
 ---

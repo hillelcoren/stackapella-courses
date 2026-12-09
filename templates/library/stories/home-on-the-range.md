@@ -25,7 +25,7 @@ Home on the Range, also sung as "Oh, Give Me a Home Where the Buffalo Roam", is 
 
 ## Where it comes from
 
-**A doctor on Beaver Creek.** Brewster Higley, born in Ohio, had practised medicine in Indiana before he took up a homestead in Smith County, Kansas, in 1871 [^mechem][^kansapedia][^ohs-marker]. He lived first in a dugout and later in a log cabin on Beaver Creek [^kansapedia][^mechem]. There, about 1873, he wrote a poem in praise of the prairie, My Western Home [^mechem][^kansapedia-higley]. The local paper, the Smith County Pioneer, printed it, but that issue no longer survives. The paper's own reprint of 1914 dates it to 1873, as does the Kansas Historical Society's entry on Higley; its entry on the song says early 1874 [^mechem][^kansapedia-higley][^kansapedia].
+**A doctor on Beaver Creek.** Brewster Higley, born in Ohio, had practiced medicine in Indiana before he took up a homestead in Smith County, Kansas, in 1871 [^mechem][^kansapedia][^ohs-marker]. He lived first in a dugout and later in a log cabin on Beaver Creek [^kansapedia][^mechem]. There, about 1873, he wrote a poem in praise of the prairie, My Western Home [^mechem][^kansapedia-higley]. The local paper, the Smith County Pioneer, printed it, but that issue no longer survives. The paper's own reprint of 1914 dates it to 1873, as does the Kansas Historical Society's entry on Higley; its entry on the song says early 1874 [^mechem][^kansapedia-higley][^kansapedia].
 
 ![[2]]
 
