@@ -50,6 +50,34 @@
                 "stackapella-course.back-3",
                 "stackapella-course.hello"
             ]
+        },
+        {
+            "id": "extras",
+            "name": {
+                "en": "Extras, another day if you like",
+                "es": "Extras, otro día si quieres"
+            },
+            "minutes": 40,
+            "clips": [
+                "stackapella-course.unit-6",
+                "stackapella-course.unit-7",
+                "stackapella-course.unit-8",
+                "stackapella-course.dynamics",
+                "stackapella-course.shape",
+                "breath.end-steady",
+                "breath.end-ranout",
+                "vibrato.straight",
+                "vibrato.natural",
+                "vibrato.wide",
+                "vibrato.wobble",
+                "vibrato.straight-high",
+                "vibrato.natural-high",
+                "vibrato.steered",
+                "pop.breathy",
+                "pop.bright",
+                "pop.styled",
+                "pop.twang"
+            ]
         }
     ],
     "clips": [
@@ -269,15 +297,15 @@
             "step": 0,
             "used": [],
             "sing": {
-                "en": "Letting them in on a secret.",
-                "es": "Como quien cuenta un secreto."
+                "en": "They're starting unit 6. Letting them in on a secret.",
+                "es": "Quien aprende empieza la unidad 6. Como quien cuenta un secreto."
             },
-            "say": "Ever wonder who holds a song up? Low and middle voices. Your turn.",
+            "say": "Low and middle voices hold the whole song up. Your ear will want to follow the tune. Let it listen. You stay put.",
             "language": "en",
             "later": {
-                "es": "¿Sabes quién sostiene una canción? Las voces graves y las de en medio. Te toca."
+                "es": "Las voces graves y las de en medio sostienen toda la canción. Tu oído va a querer irse con la melodía. Déjalo escuchar. Tú quédate en tu sitio."
             },
-            "seconds": 5,
+            "seconds": 9,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -292,15 +320,15 @@
             "step": 0,
             "used": [],
             "sing": {
-                "en": "Deadpan.",
-                "es": "Muy en serio, como si no fuera broma."
+                "en": "They're starting unit 7. Passing on a tip.",
+                "es": "Quien aprende empieza la unidad 7. Como quien da un consejo."
             },
-            "say": "Four parts, all you. At least nobody's late for rehearsal.",
+            "say": "Four parts, all you. The trick to blending: if you can't hear the others, sing a little softer.",
             "language": "en",
             "later": {
-                "es": "Cuatro voces, y todas tuyas. Así nadie llega tarde al ensayo."
+                "es": "Cuatro voces, y todas tuyas. El truco para empastar: si no oyes a las demás, canta un poco más suave."
             },
-            "seconds": 5,
+            "seconds": 8,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
@@ -315,8 +343,8 @@
             "step": 0,
             "used": [],
             "sing": {
-                "en": "Warm and direct.",
-                "es": "Con calidez y sin rodeos."
+                "en": "They're starting unit 8. Warm and direct.",
+                "es": "Quien aprende empieza la unidad 8. Con calidez y sin rodeos."
             },
             "say": "You know the notes. Now sing it like you mean it.",
             "language": "en",
@@ -468,8 +496,8 @@
                 "8-dynamics"
             ],
             "sing": {
-                "en": "Three notes on \"oo\": your note, one up, and back. Start strong, end soft, and hold the last.",
-                "es": "Tres notas con \"u\": la tuya, una más arriba y otra vez la tuya. Empieza fuerte, termina suave y sostén la última."
+                "en": "Three notes on \"oo\": your note, one up, and back. Start strong, never shouted. End soft, and hold the last.",
+                "es": "Tres notas con \"u\": la tuya, una más arriba y otra vez la tuya. Empieza fuerte, sin gritar. Termina suave y sostén la última."
             },
             "language": "any",
             "pitch": {
@@ -518,8 +546,8 @@
                 "8-phrasing"
             ],
             "sing": {
-                "en": "\"Loo\", up four notes and back down: do re mi fa mi re do. One breath, loudest at the top.",
-                "es": "\"Lu\", sube y baja: do re mi fa mi re do. En una sola respiración, con más fuerza arriba."
+                "en": "\"Loo\", up four notes and back down: do re mi fa mi re do. One breath, louder to the top, softer at the end. Hold the top note and the last.",
+                "es": "\"Lu\", sube cuatro notas y baja: do re mi fa mi re do. En una sola respiración, con más fuerza arriba y más suave al final. Sostén la nota de arriba y la última."
             },
             "language": "any",
             "pitch": {
@@ -721,9 +749,7 @@
         {
             "id": "vibrato.straight",
             "course": "vibrato",
-            "used": [
-                "vib-1-hear"
-            ],
+            "used": [],
             "sing": {
                 "en": "Hold \"ah\" for three seconds, with no vibrato. Light and calm.",
                 "es": "Sostén \"a\" tres segundos, sin vibrato. Con ligereza y calma."
@@ -731,6 +757,7 @@
             "pitch": {
                 "step": 0
             },
+            "lesson": "vib-1-hear",
             "seconds": 3,
             "style": "straight",
             "voices": "any",
@@ -757,10 +784,7 @@
         {
             "id": "vibrato.natural",
             "course": "vibrato",
-            "used": [
-                "vib-1-hear",
-                "vib-2-echo"
-            ],
+            "used": [],
             "sing": {
                 "en": "Hold \"ah\" for three seconds, with your natural vibrato.",
                 "es": "Sostén \"a\" tres segundos, con tu vibrato natural."
@@ -768,6 +792,7 @@
             "pitch": {
                 "step": 0
             },
+            "lesson": "vib-1-hear",
             "seconds": 3,
             "style": "vibrato",
             "voices": "any",
@@ -797,9 +822,7 @@
         {
             "id": "vibrato.wide",
             "course": "vibrato",
-            "used": [
-                "vib-2-echo"
-            ],
+            "used": [],
             "sing": {
                 "en": "Hold \"ah\" for three seconds, with a wider vibrato than your natural one.",
                 "es": "Sostén \"a\" tres segundos, con un vibrato más amplio que el tuyo."
@@ -807,6 +830,7 @@
             "pitch": {
                 "step": 0
             },
+            "lesson": "vib-2-echo",
             "seconds": 3,
             "style": "vibrato-wide",
             "voices": "any",
@@ -836,9 +860,7 @@
         {
             "id": "vibrato.wobble",
             "course": "vibrato",
-            "used": [
-                "vib-1-hear"
-            ],
+            "used": [],
             "sing": {
                 "en": "Hold \"ah\" for three seconds, with a slow, wide wobble: about three waves a second.",
                 "es": "Sostén \"a\" tres segundos, con una ondulación lenta y amplia: unas tres ondas por segundo."
@@ -846,6 +868,7 @@
             "pitch": {
                 "step": 0
             },
+            "lesson": "vib-1-hear",
             "seconds": 3,
             "style": "wobble",
             "voices": "any",
@@ -915,9 +938,7 @@
         {
             "id": "vibrato.straight-high",
             "course": "vibrato",
-            "used": [
-                "vib-1-hear"
-            ],
+            "used": [],
             "sing": {
                 "en": "Hold \"ah\" on this higher note, with no vibrato.",
                 "es": "Sostén \"a\" en esta nota más aguda, sin vibrato."
@@ -925,6 +946,7 @@
             "pitch": {
                 "step": 5
             },
+            "lesson": "vib-1-hear",
             "seconds": 3,
             "style": "straight",
             "voices": "any",
@@ -951,9 +973,7 @@
         {
             "id": "vibrato.natural-high",
             "course": "vibrato",
-            "used": [
-                "vib-1-hear"
-            ],
+            "used": [],
             "sing": {
                 "en": "Hold \"ah\" on this higher note, with your natural vibrato.",
                 "es": "Sostén \"a\" en esta nota más aguda, con tu vibrato natural."
@@ -961,6 +981,7 @@
             "pitch": {
                 "step": 5
             },
+            "lesson": "vib-1-hear",
             "seconds": 3,
             "style": "vibrato",
             "voices": "any",
@@ -990,9 +1011,7 @@
         {
             "id": "vibrato.steered",
             "course": "vibrato",
-            "used": [
-                "vib-2-echo"
-            ],
+            "used": [],
             "sing": {
                 "en": "Rock evenly between two close notes on \"ah\", about three times a second.",
                 "es": "Con \"a\", oscila con regularidad entre dos notas cercanas, unas tres veces por segundo."
@@ -1000,6 +1019,7 @@
             "pitch": {
                 "step": 0
             },
+            "lesson": "vib-2-echo",
             "seconds": 3,
             "style": "steered",
             "voices": "any",
@@ -1105,15 +1125,16 @@
         {
             "id": "pop.styled",
             "course": "pop",
-            "used": ["pop-2-hear"],
+            "used": [],
             "sing": {
-                "en": "Sing \"Down in the valley, the valley so low\". Slide up into \"val-\", and let \"low\" fall away. Start on the note we play.",
-                "es": "Canta \"Down in the valley, the valley so low\". Sube deslizándote a \"val-\" y deja caer \"low\". Empieza en la nota que tocamos."
+                "en": "Only if you're comfortable with a country sound; skip any you're not. Sing \"Down in the valley, the valley so low\". Slide up into \"val-\", and let \"low\" fall away. Start on the note we play.",
+                "es": "Solo si te sientes a gusto con un sonido country; salta los que no. Canta \"Down in the valley, the valley so low\". Sube deslizándote a \"val-\" y deja caer \"low\". Empieza en la nota que tocamos."
             },
             "pitch": {
                 "low": -5,
                 "high": 4
             },
+            "lesson": "pop-2-hear",
             "seconds": 10,
             "style": "scoop-fall",
             "voices": "any",
@@ -1148,15 +1169,16 @@
         {
             "id": "pop.breathy",
             "course": "pop",
-            "used": ["pop-3-colours"],
+            "used": [],
             "sing": {
-                "en": "Sing \"Down in the valley, the valley so low\". Breathy and quiet. Start on the note we play.",
-                "es": "Canta \"Down in the valley, the valley so low\". Con aire en la voz y bajito. Empieza en la nota que tocamos."
+                "en": "Only if you're comfortable with a country sound; skip any you're not. Sing \"Down in the valley, the valley so low\". Breathy and quiet. Start on the note we play.",
+                "es": "Solo si te sientes a gusto con un sonido country; salta los que no. Canta \"Down in the valley, the valley so low\". Con aire en la voz y bajito. Empieza en la nota que tocamos."
             },
             "pitch": {
                 "low": -5,
                 "high": 4
             },
+            "lesson": "pop-3-colours",
             "seconds": 10,
             "style": "breathy",
             "voices": "any",
@@ -1170,15 +1192,16 @@
         {
             "id": "pop.bright",
             "course": "pop",
-            "used": ["pop-3-colours"],
+            "used": [],
             "sing": {
-                "en": "Sing \"Down in the valley, the valley so low\". Clear and bright. Start on the note we play.",
-                "es": "Canta \"Down in the valley, the valley so low\". Con un sonido claro y brillante. Empieza en la nota que tocamos."
+                "en": "Only if you're comfortable with a country sound; skip any you're not. Sing \"Down in the valley, the valley so low\". Clear and bright. Start on the note we play.",
+                "es": "Solo si te sientes a gusto con un sonido country; salta los que no. Canta \"Down in the valley, the valley so low\". Con un sonido claro y brillante. Empieza en la nota que tocamos."
             },
             "pitch": {
                 "low": -5,
                 "high": 4
             },
+            "lesson": "pop-3-colours",
             "seconds": 10,
             "style": "bright",
             "voices": "any",
@@ -1192,15 +1215,16 @@
         {
             "id": "pop.twang",
             "course": "pop",
-            "used": ["pop-3-colours"],
+            "used": [],
             "sing": {
-                "en": "Sing \"Down in the valley, the valley so low\". With a little country twang. Start on the note we play.",
-                "es": "Canta \"Down in the valley, the valley so low\". Con un poco de twang, al estilo country. Empieza en la nota que tocamos."
+                "en": "Only if you're comfortable with a country sound; skip any you're not. Sing \"Down in the valley, the valley so low\". With a little country twang. Start on the note we play.",
+                "es": "Solo si te sientes a gusto con un sonido country; salta los que no. Canta \"Down in the valley, the valley so low\". Con un poco de twang, al estilo country. Empieza en la nota que tocamos."
             },
             "pitch": {
                 "low": -5,
                 "high": 4
             },
+            "lesson": "pop-3-colours",
             "seconds": 10,
             "style": "twang",
             "voices": "any",
@@ -1474,9 +1498,7 @@
         {
             "id": "breath.end-steady",
             "course": "breath",
-            "used": [
-                "br-2-end"
-            ],
+            "used": [],
             "sing": {
                 "en": "Hold \"oo\" for six seconds, steady to the end.",
                 "es": "Sostén \"u\" seis segundos, estable hasta el final."
@@ -1484,6 +1506,7 @@
             "pitch": {
                 "step": 0
             },
+            "lesson": "br-2-end",
             "seconds": 6,
             "style": "steady-end",
             "voices": "any",
@@ -1507,9 +1530,7 @@
         {
             "id": "breath.end-ranout",
             "course": "breath",
-            "used": [
-                "br-2-end"
-            ],
+            "used": [],
             "sing": {
                 "en": "Hold \"oo\" for six seconds, and let the last second sag, as if you were running out of air. Only pretend.",
                 "es": "Sostén \"u\" seis segundos y deja que el último decaiga, como si se te acabara el aire. Solo fíngelo."
@@ -1517,6 +1538,7 @@
             "pitch": {
                 "step": 0
             },
+            "lesson": "br-2-end",
             "seconds": 6,
             "style": "ran-out",
             "voices": "any",
