@@ -3,7 +3,7 @@ title: For Unto Us a Child Is Born: el coro de El Mesías de Handel, su historia
 description: El coro de Handel sobre Isaías 9:6, escrito en Londres en agosto de 1741 a partir de un dúo italiano fechado el 3 de julio. Su historia y su significado.
 lead: El coro de Navidad de El Mesías de Handel, sobre las palabras de Isaías "Porque un niño nos es nacido", escrito en Londres en 1741 y estrenado en Dublín en 1742. Cantamos las voces de Handel.
 words: Isaías 9:6 en la versión King James, elegido por Charles Jennens (1700 a 1773) para El Mesías
-tune: George Frideric Handel (1685 a 1759), El Mesías (Messiah), primera parte, agosto de 1741, a partir de su dúo italiano No, di voi non vuò fidarmi, de julio de 1741
+tune: George Frideric Handel (1685 a 1759), El Mesías (Messiah), primera parte, agosto de 1741, a partir de su dúo italiano No, di voi non vo' fidarmi, de julio de 1741
 earliestPrinting: 1767, la primera partitura completa impresa de El Mesías, Londres: Randall and Abell
 earliestPrintingSource: prout1902
 language: inglés
@@ -16,7 +16,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: for unto us a child is born handel | for unto us a child is born letra en español | porque un niño nos es nacido handel | for unto us a child is born significado | for unto us a child is born el mesías | for unto us a child is born versículo | admirable consejero handel
-translatedFrom: 3f5411697d6f
+translatedFrom: bd32d727b36b
 listen: Internet Archive, grabación antigua del Sheffield Choir | https://archive.org/details/78_messiah-for-unto-us-a-child-is-born_sheffield-choir-the || Internet Archive, grabación de banda de 1912 | https://archive.org/details/78_for-unto-us-a-child-is-born_the-black-diamonds-band-handel_gbia3036765a
 original: La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 12, p. 93, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n118/mode/1up
 ---
@@ -27,7 +27,7 @@ For Unto Us a Child Is Born ("Porque un niño nos es nacido") es el coro de la p
 
 **La letra.** La letra de El Mesías está hecha de versículos de la Biblia, elegidos y ordenados por Charles Jennens, un rico aficionado a la música, nacido en 1700 en una familia de Gopsall, en Leicestershire [^dnb-jennens][^dnb-handel]. El 10 de julio de 1741 escribió a su amigo Edward Holdsworth que esperaba que Handel pusiera música a "otra colección de la Escritura que he hecho para él": "El tema es el Mesías" [^vickers2023][^jhcorr]. En la primera parte, Jennens pasa de las profecías de consuelo de Isaías al nacimiento: el bajo canta Isaías 9:2, "The people that walked in darkness have seen a great light" ("El pueblo que andaba en tinieblas vió gran luz"), y el coro responde con el versículo 6, antes de que los pastores reciban la noticia del ángel [^wordbook1750][^kjv][^vickers2023].
 
-**La música y el dúo que hay detrás.** Handel empezó El Mesías el 22 de agosto de 1741 y terminó la primera parte, y con ella este coro, el 28 de agosto [^grove1880][^vickers2023][^autograph]. No empezó de cero. El 3 de julio de 1741, siete semanas antes, había fechado un dúo de cámara italiano para dos voces, No, di voi non vo' fidarmi ("No, no quiero fiarme de ustedes"), HWV 189,, y su música sirvió de modelo para este coro y para otro coro de El Mesías, "All we like sheep have gone astray" (todos nosotros nos descarriamos como ovejas) [^tobin][^vickers2023]. Handel reutilizaba a menudo su propia música: el editor de la Halle Handel Edition vincula otros dos coros de El Mesías con otro dúo, fechado el 1 de julio de 1741 [^tobin][^vickers2023]. Algunos críticos pensaron que las melodías de los dúos iban mejor con su letra italiana que con la Escritura, entre ellos Edward Dent en 1934, según cuenta ese editor [^tobin].
+**La música y el dúo que hay detrás.** Handel empezó El Mesías el 22 de agosto de 1741 y terminó la primera parte, y con ella este coro, el 28 de agosto [^grove1880][^vickers2023][^autograph]. No empezó de cero. El 3 de julio de 1741, siete semanas antes, había fechado un dúo de cámara italiano para dos voces, No, di voi non vo' fidarmi ("No, no quiero fiarme de ustedes"), HWV 189, y su música sirvió de modelo para este coro y para otro coro de El Mesías, "All we like sheep have gone astray" (todos nosotros nos descarriamos como ovejas) [^tobin][^vickers2023]. Handel reutilizaba a menudo su propia música: el editor de la Halle Handel Edition vincula otros dos coros de El Mesías con otro dúo, fechado el 1 de julio de 1741 [^tobin][^vickers2023]. Algunos críticos pensaron que las melodías de los dúos iban mejor con su letra italiana que con la Escritura, entre ellos Edward Dent en 1934, según cuenta ese editor [^tobin].
 
 **Dublín y Londres.** El Mesías se estrenó en Dublín, en la Musick Hall de Fishamble Street, a mediodía del martes 13 de abril de 1742, a beneficio del socorro de los presos, el Mercer's Hospital y la Charitable Infirmary [^townsend1852][^grove1880]. Se pidió a las damas que dejaran en casa el miriñaque y a los caballeros la espada, para que cupiera más gente [^townsend1852][^schoelcher1857], y acudieron más de 700 personas [^townsend1852][^vickers2023]. El Faulkner's Dublin Journal escribió que "faltan palabras para expresar el exquisito deleite que proporcionó" [^townsend1852][^schoelcher1857]. Londres lo oyó en el teatro de Covent Garden el 23 de marzo de 1743, anunciado como "A New Sacred Oratorio" (un nuevo oratorio sacro) [^grove1880][^vickers2023][^tobin]. El libreto londinense de 1750, el que leímos, imprime este coro en su página 6, bajo el lema que Jennens eligió para la portada, "Majora canamus", "cantemos cosas más altas" [^wordbook1750][^vickers2023].
 
@@ -37,7 +37,7 @@ For Unto Us a Child Is Born ("Porque un niño nos es nacido") es el coro de la p
 
 ### Cronología
 
-- 1741: Handel fecha su dúo italiano No, di voi non vuò fidarmi el 3 de julio [^tobin][^vickers2023]
+- 1741: Handel fecha su dúo italiano No, di voi non vo' fidarmi el 3 de julio [^tobin][^vickers2023]
 - 1741: Handel escribe la primera parte de El Mesías, con este coro, entre el 22 y el 28 de agosto [^grove1880][^vickers2023]
 - 1742: El estreno, en Dublín, el 13 de abril [^townsend1852][^grove1880]
 - 1743: El primer concierto en Londres, en Covent Garden, el 23 de marzo [^grove1880][^vickers2023]

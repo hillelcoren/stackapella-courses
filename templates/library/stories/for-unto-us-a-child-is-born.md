@@ -3,7 +3,7 @@ title: For Unto Us a Child Is Born: Handel's Messiah chorus, its history and mea
 description: Handel's chorus on Isaiah 9:6, written in London in August 1741 from an Italian duet he had dated 3 July. Its history, meaning and the four parts.
 lead: The Christmas chorus of Handel's Messiah, on the prophet Isaiah's words "For unto us a child is born", written in London in August 1741 and first heard in Dublin in 1742. We sing Handel's own four voice parts.
 words: Isaiah 9:6 in the King James Version, chosen by Charles Jennens (1700 to 1773) for Messiah
-tune: George Frideric Handel (1685 to 1759), Messiah, Part One, August 1741, reworking his Italian duet No, di voi non vuò fidarmi of July 1741
+tune: George Frideric Handel (1685 to 1759), Messiah, Part One, August 1741, reworking his Italian duet No, di voi non vo' fidarmi of July 1741
 earliestPrinting: 1767, the first complete printed score of Messiah, London: Randall and Abell
 earliestPrintingSource: prout1902
 language: English
@@ -26,7 +26,7 @@ For Unto Us a Child Is Born is the chorus from Part One of Messiah, George Fride
 
 **The words.** Messiah's words are verses from the Bible, chosen and ordered by Charles Jennens, a rich amateur of music, born in 1700 into a family of Gopsall, in Leicestershire [^dnb-jennens][^dnb-handel]. On 10 July 1741 he wrote to his friend Edward Holdsworth that he hoped Handel would set "another Scripture Collection I have made for him": "The Subject is Messiah" [^vickers2023][^jhcorr]. In Part One Jennens moves from Isaiah's prophecies of comfort to the birth: the bass sings Isaiah 9:2, "The people that walked in darkness have seen a great light", and the chorus answers with verse 6, before the shepherds hear the angel's news [^wordbook1750][^kjv][^vickers2023].
 
-**The music, and the duet behind it.** Handel began Messiah on 22 August 1741 and finished Part One, this chorus with it, on 28 August [^grove1880][^vickers2023][^autograph]. He did not start from nothing. On 3 July 1741, seven weeks earlier, he had dated an Italian chamber duet for two voices, No, di voi non vo' fidarmi ("No, I will not trust you"), HWV 189,, and its music became the model for this chorus and for a second Messiah chorus, "All we like sheep have gone astray" [^tobin][^vickers2023]. Handel often reused his own music: the editor of the Halle Handel Edition traces two more Messiah choruses to another duet, dated 1 July 1741 [^tobin][^vickers2023]. Some critics have thought the duet tunes fitted their Italian words better than Scripture, among them Edward Dent in 1934, as that editor reports [^tobin].
+**The music, and the duet behind it.** Handel began Messiah on 22 August 1741 and finished Part One, this chorus with it, on 28 August [^grove1880][^vickers2023][^autograph]. He did not start from nothing. On 3 July 1741, seven weeks earlier, he had dated an Italian chamber duet for two voices, No, di voi non vo' fidarmi ("No, I will not trust you"), HWV 189, and its music became the model for this chorus and for a second Messiah chorus, "All we like sheep have gone astray" [^tobin][^vickers2023]. Handel often reused his own music: the editor of the Halle Handel Edition traces two more Messiah choruses to another duet, dated 1 July 1741 [^tobin][^vickers2023]. Some critics have thought the duet tunes fitted their Italian words better than Scripture, among them Edward Dent in 1934, as that editor reports [^tobin].
 
 **Dublin and London.** Messiah was first performed in Dublin, in the Musick Hall in Fishamble Street, at noon on Tuesday 13 April 1742, for prisoners' relief, Mercer's Hospital and the Charitable Infirmary [^townsend1852][^grove1880]. Ladies were asked to leave their hooped skirts at home and gentlemen their swords, to make room for more people [^townsend1852][^schoelcher1857], and above 700 came [^townsend1852][^vickers2023]. Faulkner's Dublin Journal wrote that "Words are wanting to express the exquisite Delight it afforded" [^townsend1852][^schoelcher1857]. London heard it at the Covent Garden theatre on 23 March 1743, billed as "A New Sacred Oratorio" [^grove1880][^vickers2023][^tobin]. The London wordbook of 1750 that we read prints this chorus on its page 6, under the motto Jennens chose for the title page, "Majora canamus", "let us sing of greater things" [^wordbook1750][^vickers2023].
 
@@ -36,7 +36,7 @@ For Unto Us a Child Is Born is the chorus from Part One of Messiah, George Fride
 
 ### Timeline
 
-- 1741: Handel dates his Italian duet No, di voi non vuò fidarmi on 3 July [^tobin][^vickers2023]
+- 1741: Handel dates his Italian duet No, di voi non vo' fidarmi on 3 July [^tobin][^vickers2023]
 - 1741: Handel writes Part One of Messiah, with this chorus, between 22 and 28 August [^grove1880][^vickers2023]
 - 1742: The first performance, in Dublin, on 13 April [^townsend1852][^grove1880]
 - 1743: The first London performance, at Covent Garden on 23 March [^grove1880][^vickers2023]
