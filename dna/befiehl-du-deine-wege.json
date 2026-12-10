@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "befiehl-du-deine-wege",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 64,
+    "high": 76,
+    "semitones": 12
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 56,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.62,
+  "climaxAt": 0.82,
+  "opening": [
+    "mi",
+    "la",
+    "sol",
+    "fa"
+  ],
+  "ending": [
+    "re",
+    "sol",
+    "mi"
+  ],
+  "difficulty": {
+    "melody": 31,
+    "parts": {
+      "soprano": 31,
+      "alto": 23,
+      "tenor": 29,
+      "bass": 54
+    }
+  },
+  "kin": [
+    {
+      "id": "wenn-ich-einmal-soll-scheiden",
+      "kind": "sharedRun",
+      "notes": 18,
+      "solfa": [
+        "sol",
+        "la",
+        "sol",
+        "fa",
+        "mi",
+        "do",
+        "ti",
+        "do",
+        "re",
+        "do",
+        "ti",
+        "la",
+        "ti",
+        "mi",
+        "fa",
+        "mi",
+        "re",
+        "sol"
+      ],
+      "beat": 40.0,
+      "theirBeat": 42.0
+    }
+  ]
+}
