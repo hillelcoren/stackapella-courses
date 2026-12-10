@@ -1,5 +1,5 @@
 ---
-title: Thine Be the Glory (Thine Is the Glory): history, meaning and the words explained
+title: Thine Be the Glory: history, meaning and the words explained
 description: Swiss pastor Edmond Budry wrote it in French in 1884. Richard Birch Hoyle's English of 1923 is sung to Handel's "See, the conqu'ring hero comes".
 lead: Edmond Budry's French Easter hymn of 1884 in Richard Birch Hoyle's English of 1923, sung to Handel's "See, the conqu'ring hero comes". We sing all three verses in the four parts of Cantate Domino (Geneva, 1925).
 words: Edmond Louis Budry (1854 to 1932), in French, 1884; English by Richard Birch Hoyle (1875 to 1939), 1923

@@ -1,4 +1,4 @@
-# Thine Be the Glory (Thine Is the Glory): image rights evidence
+# Thine Be the Glory: image rights evidence
 
 Checked 2026-12-10. Originals in raw/ (downloaded with plain curl from archive.org, Wikimedia Commons and the Library of
 Congress, one request at a time, spaced out, generic user agent); finals made with sips only (BMP round trip strips

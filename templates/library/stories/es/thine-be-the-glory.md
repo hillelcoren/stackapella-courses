@@ -1,5 +1,5 @@
 ---
-title: Thine Be the Glory (Thine Is the Glory): historia, significado y la letra explicada
+title: Thine Be the Glory: historia, significado y la letra explicada
 description: El pastor suizo Edmond Budry lo escribió en francés en 1884. El inglés de Richard Birch Hoyle (1923) se canta con "See, the conqu'ring hero comes", de Handel.
 lead: Himno francés de Pascua de Edmond Budry (1884), en el inglés de Richard Birch Hoyle (1923), con la melodía de Handel "See, the conqu'ring hero comes". Cantamos las tres estrofas a las cuatro voces de Cantate Domino (Ginebra, 1925).
 words: Edmond Louis Budry (1854 a 1932), en francés, 1884; versión inglesa de Richard Birch Hoyle (1875 a 1939), 1923
@@ -20,7 +20,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: quién escribió thine be the glory | quién compuso la música de thine be the glory | thine be the glory historia | thine be the glory historia del himno | melodía de thine be the glory | thine be the glory handel | es thine be the glory un himno de pascua | es thine be the glory un himno de funeral | thine is the glory himno
-translatedFrom: 8d948f9b49f6
+translatedFrom: 6fe330266cc5
 ---
 
 Thine Be the Glory, que muchos himnarios llaman Thine Is the Glory, es un himno de Pascua que se canta con la melodía del coro de Handel "See, the conqu'ring hero comes" [^hymnary-text][^hymntime-thine][^stf313]. Nació en francés como "À toi la gloire, ô Ressuscité!", escrito en 1884 por el pastor suizo Edmond Budry [^cantate1925][^hymntime-thine]. Su primera impresión conocida fue en Lausana en 1885 [^canterbury-atoi][^hymntime-thine]. Richard Birch Hoyle, un pastor bautista inglés [^canterbury-hoyle][^hymntime-hoyle], hizo la versión inglesa en 1923 para Cantate Domino, el himnario de la World's Student Christian Federation, la federación mundial de estudiantes cristianos [^cantate1925][^canterbury-atoi]. Allí empieza "Thine is the glory" (tuya es la gloria) [^cantate1925][^canterbury-thine]. Sigue siendo un himno de Pascua: Singing the Faith, el himnario metodista británico, lo coloca en Pascua, y la cuarta edición del Church Hymnary, en Pascua y en funerales [^stf313][^hymnary-ch4].
