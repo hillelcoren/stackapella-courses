@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SATB = {"soprano", "alto", "tenor", "bass"}
 BARBERSHOP = {"tenor", "lead", "baritone", "bass"}
 NEEDS = ["id", "version", "title", "tempo", "key", "timeSignature", "parts"]
-PER_BAR = {"4/4": 4, "3/4": 3, "2/4": 2, "6/8": 2}
+PER_BAR = {"4/4": 4, "3/4": 3, "2/4": 2, "6/8": 2, "12/8": 4}
 problems = []
 
 
