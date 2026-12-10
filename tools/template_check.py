@@ -66,6 +66,10 @@ def check(path):
                 problems.append(f"{where} {part.get('key')}: a note at beat {beat} starts before the one before it ends")
             if not low <= pitch <= high:
                 problems.append(f"{where} {part.get('key')}: pitch {pitch} at beat {beat} is outside its range {low} to {high}")
+            if note.get("br") and not note.get("lyric"):
+                # A breath mark starts a new line in Sing, so it sits on a sung word, never inside a melisma (the app's
+                # arrangement check refuses it too: "a phrase starts with no syllable").
+                problems.append(f"{where} {part.get('key')}: a breath mark at beat {beat} is on a note with no syllable")
             end = beat + length
         pitches = [n.get("pitch") for n in notes if isinstance(n.get("pitch"), (int, float))]
         if rng is not None and pitches and (low, high) != (min(pitches), max(pitches)):
