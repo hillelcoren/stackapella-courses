@@ -114,12 +114,14 @@
             "flutter": "unknown",
             "fields": [
                 "kind",
+                "headline",
+                "voice",
                 "text",
                 "exercise",
                 "textByPart"
             ],
             "exercise": "play",
-            "about": "Wait for me: each note plays and waits until it's found; unscored"
+            "about": "Wait for me: each note plays and waits until it's found; unscored headline: a short title over text, as a sung step's."
         },
         "play": {
             "web": "yes",
@@ -127,6 +129,7 @@
             "fields": [
                 "kind",
                 "headline",
+                "voice",
                 "text",
                 "exercise",
                 "measures",
@@ -136,7 +139,7 @@
                 "songPiece"
             ],
             "exercise": "play",
-            "about": "Hear it, then sing it back (turn: true), or sing over a drone or chords (turn: false); scored. headline: a short title over text, where the app shows the step in turns (Listen, then Your turn); text still says what to do on its own, as the site's lesson pages show it alone. from: the song (a template id) its own notes are taken from, so its altSong stands in where that song is withheld. songPiece: true makes it a song piece (docs/song-snippets-plan.md in the app's repo): a real song's line (exercise.song) at the lesson's end that never sets the stars, is always relaxed and stays out of the score history; behind the app's song_pieces switch, and left out where its song is withheld (its altSong may stand in). Web only."
+            "about": "Hear it, then sing it back (turn: true), or sing over a drone or chords (turn: false); scored. voice: clip slots (course/plus/clips.json), a person saying something before it is sung, as a learn step's are. headline: a short title over text, where the app shows the step in turns (Listen, then Your turn); text still says what to do on its own, as the site's lesson pages show it alone. from: the song (a template id) its own notes are taken from, so its altSong stands in where that song is withheld. songPiece: true makes it a song piece (docs/song-snippets-plan.md in the app's repo): a real song's line (exercise.song) at the lesson's end that never sets the stars, is always relaxed and stays out of the score history; behind the app's song_pieces switch, and left out where its song is withheld (its altSong may stand in). Web only."
         },
         "home": {
             "web": "yes",

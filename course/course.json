@@ -221,7 +221,78 @@
                 "turn": true
               }
             }
-          ]
+          ],
+          "variants": {
+            "sing2-b": {
+              "steps": [
+                {
+                  "kind": "try",
+                  "voice": [
+                    "stackapella-course.unit-1-match"
+                  ],
+                  "headline": {
+                    "en": "Find the note",
+                    "de": "Finde den Ton",
+                    "es": "Encuentra la nota"
+                  },
+                  "text": {
+                    "en": "Listen, then sing the same note back: the first skill of singing harmony. Take your time: the note waits until you find it.",
+                    "de": "Hör zu, dann sing denselben Ton: die erste Fähigkeit beim mehrstimmigen Singen. Lass dir Zeit: Der Ton wartet, bis du ihn triffst.",
+                    "es": "Escucha y canta la misma nota: la primera habilidad para cantar a voces. Tómate tu tiempo: la nota te espera hasta que la encuentres."
+                  },
+                  "exercise": {
+                    "tempo": 72,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 4,
+                        "step": 0,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": false
+                  }
+                },
+                {
+                  "kind": "play",
+                  "headline": {
+                    "en": "Three notes in a row",
+                    "de": "Drei Töne hintereinander",
+                    "es": "Tres notas seguidas"
+                  },
+                  "text": {
+                    "en": "Listen, then sing them back on an \"oo\", like in \"moon\".",
+                    "de": "Hör zu, dann sing sie auf \"oo\" nach (ein langes u wie in \"Schuh\").",
+                    "es": "Escucha las tres notas y repítelas en \"oo\" (una u)."
+                  },
+                  "exercise": {
+                    "tempo": 72,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 3,
+                        "length": 2,
+                        "step": 2,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 6,
+                        "length": 2,
+                        "step": -3,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true
+                  }
+                }
+              ]
+            }
+          }
         },
         {
           "id": "1-high-low",
@@ -328,7 +399,96 @@
                 "turn": true
               }
             }
-          ]
+          ],
+          "variants": {
+            "sing2-b": {
+              "steps": [
+                {
+                  "kind": "play",
+                  "voice": [
+                    "stackapella-course.unit-1-high-low"
+                  ],
+                  "headline": {
+                    "en": "Up and back",
+                    "de": "Hoch und zurück",
+                    "es": "Arriba y de vuelta"
+                  },
+                  "text": {
+                    "en": "Notes go higher or lower than your easy note. Listen: up, then back. Then sing all three.",
+                    "de": "Töne liegen höher oder tiefer als dein Wohlfühlton. Hör zu: hoch und zurück. Dann sing alle drei.",
+                    "es": "Las notas suben o bajan desde tu nota fácil. Escucha: arriba y de vuelta. Luego canta las tres."
+                  },
+                  "exercise": {
+                    "tempo": 72,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 3,
+                        "length": 2,
+                        "step": 4,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 6,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true
+                  }
+                },
+                {
+                  "kind": "play",
+                  "headline": {
+                    "en": "Four notes",
+                    "de": "Vier Töne",
+                    "es": "Cuatro notas"
+                  },
+                  "text": {
+                    "en": "Listen to all four, then sing them back.",
+                    "de": "Hör dir alle vier an, dann sing sie nach.",
+                    "es": "Escucha las cuatro notas y luego repítelas."
+                  },
+                  "exercise": {
+                    "tempo": 72,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 3,
+                        "length": 2,
+                        "step": 4,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 6,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 9,
+                        "length": 2,
+                        "step": -3,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true
+                  }
+                }
+              ]
+            }
+          }
         },
         {
           "id": "1-breath",
@@ -436,7 +596,86 @@
                 }
               }
             }
-          ]
+          ],
+          "variants": {
+            "sing2-b": {
+              "steps": [
+                {
+                  "kind": "play",
+                  "voice": [
+                    "stackapella-course.breath"
+                  ],
+                  "headline": {
+                    "en": "Four beats, one breath",
+                    "de": "Vier Schläge, ein Atemzug",
+                    "es": "Cuatro tiempos, una respiración"
+                  },
+                  "text": {
+                    "en": "Breathe in low, shoulders still, then hold the note on \"oo\" for four beats. Stop if anything feels tight or hurts.",
+                    "de": "Atme tief ein, die Schultern bleiben ruhig, dann halte den Ton auf \"oo\" (ein langes u wie in \"Schuh\") vier Schläge lang. Hör auf, wenn sich etwas eng anfühlt oder wehtut.",
+                    "es": "Lleva el aire abajo, con los hombros quietos, y mantén la nota en \"oo\" (una u) cuatro tiempos. Para si notas tensión o dolor."
+                  },
+                  "exercise": {
+                    "tempo": 60,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 4,
+                        "step": 0,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true,
+                    "score": "hold"
+                  }
+                },
+                {
+                  "kind": "play",
+                  "headline": {
+                    "en": "One long note",
+                    "de": "Ein langer Ton",
+                    "es": "Una nota larga"
+                  },
+                  "text": {
+                    "en": "Listen, breathe in low, then hold it on \"oo\" to the end.",
+                    "de": "Hör zu, atme tief ein, dann halte ihn auf \"oo\" (ein langes u wie in \"Schuh\") bis zum Ende.",
+                    "es": "Escucha, lleva el aire abajo y mantén la nota en \"oo\" (una u) hasta el final."
+                  },
+                  "exercise": {
+                    "tempo": 60,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 6,
+                        "step": 0,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true,
+                    "score": "hold"
+                  }
+                },
+                {
+                  "kind": "play",
+                  "songPiece": true,
+                  "text": {
+                    "en": "Now the same thing in a real song: the end of Amazing Grace, \"was blind but now I see\", in one breath.",
+                    "de": "Jetzt dasselbe in einem echten Lied: das Ende von Amazing Grace, \"was blind but now I see\", in einem Atemzug.",
+                    "es": "Ahora lo mismo en una canción de verdad: el final de Amazing Grace, \"was blind but now I see\", en una sola respiración."
+                  },
+                  "exercise": {
+                    "song": {
+                      "template": "amazing-grace",
+                      "part": "soprano",
+                      "phrases": [
+                        3
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
         },
         {
           "id": "1-challenge",
@@ -525,7 +764,122 @@
               }
             }
           ],
-          "challenge": true
+          "challenge": true,
+          "variants": {
+            "sing2-b": {
+              "steps": [
+                {
+                  "kind": "play",
+                  "headline": {
+                    "en": "The first three",
+                    "de": "Die ersten drei",
+                    "es": "Las tres primeras"
+                  },
+                  "text": {
+                    "en": "Listen, then sing the first three notes back.",
+                    "de": "Hör zu, dann sing die ersten drei Töne nach.",
+                    "es": "Escucha y repite las tres primeras notas."
+                  },
+                  "exercise": {
+                    "tempo": 60,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 1,
+                        "step": 0,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 1,
+                        "length": 1,
+                        "step": 2,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 2,
+                        "length": 2,
+                        "step": 4,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true
+                  }
+                },
+                {
+                  "kind": "play",
+                  "headline": {
+                    "en": "The unit's challenge",
+                    "de": "Die Herausforderung der Einheit",
+                    "es": "El desafío de la unidad"
+                  },
+                  "text": {
+                    "en": "Listen, then sing all five notes back.",
+                    "de": "Hör zu, dann sing alle fünf Töne nach.",
+                    "es": "Escucha y repite las cinco notas."
+                  },
+                  "measures": {
+                    "en": "Scored on the five notes.",
+                    "de": "Bewertet: die fünf Töne.",
+                    "es": "Se puntúan las cinco notas."
+                  },
+                  "exercise": {
+                    "tempo": 60,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 1,
+                        "step": 0,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 1,
+                        "length": 1,
+                        "step": 2,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 2,
+                        "length": 1,
+                        "step": 4,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 3,
+                        "length": 1,
+                        "step": 2,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 4,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true
+                  }
+                },
+                {
+                  "kind": "play",
+                  "songPiece": true,
+                  "text": {
+                    "en": "Now the same thing in a real song: \"Row, row, row your boat\", the same small steps.",
+                    "de": "Jetzt dasselbe in einem echten Lied: \"Row, row, row your boat\", dieselben kleinen Schritte.",
+                    "es": "Ahora lo mismo en una canción de verdad: \"Row, row, row your boat\", los mismos pasos pequeños."
+                  },
+                  "exercise": {
+                    "song": {
+                      "template": "row-row-row",
+                      "part": "soprano",
+                      "phrases": [
+                        0
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
         }
       ],
       "boss": {
@@ -879,7 +1233,114 @@
                 }
               }
             }
-          ]
+          ],
+          "variants": {
+            "sing2-b": {
+              "steps": [
+                {
+                  "kind": "play",
+                  "voice": [
+                    "stackapella-course.unit-2",
+                    "stackapella-course.hold",
+                    "stackapella-course.hold-plain"
+                  ],
+                  "headline": {
+                    "en": "Three beats",
+                    "de": "Drei Schläge",
+                    "es": "Tres tiempos"
+                  },
+                  "text": {
+                    "en": "A steady note doesn't wobble or slide. Breathe low, start right on the note, and hold it for three beats.",
+                    "de": "Ein ruhiger Ton wackelt und rutscht nicht. Atme tief ein, setz genau auf dem Ton ein und halte ihn drei Schläge lang.",
+                    "es": "Una nota estable no tiembla ni se desliza. Lleva el aire abajo, empieza justo en la nota y mantenla tres tiempos."
+                  },
+                  "exercise": {
+                    "tempo": 72,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 3,
+                        "step": 0,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true,
+                    "score": "hold"
+                  }
+                },
+                {
+                  "kind": "play",
+                  "headline": {
+                    "en": "Five beats",
+                    "de": "Fünf Schläge",
+                    "es": "Cinco tiempos"
+                  },
+                  "text": {
+                    "en": "Listen, breathe low, then hold the note for all five beats.",
+                    "de": "Hör zu, atme tief ein, dann halte den Ton alle fünf Schläge lang.",
+                    "es": "Escucha, lleva el aire abajo y mantén la nota los cinco tiempos."
+                  },
+                  "exercise": {
+                    "tempo": 72,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 5,
+                        "step": 0,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true,
+                    "score": "hold"
+                  }
+                },
+                {
+                  "kind": "play",
+                  "headline": {
+                    "en": "Six beats",
+                    "de": "Sechs Schläge",
+                    "es": "Seis tiempos"
+                  },
+                  "text": {
+                    "en": "Listen, then hold the note steady to the end.",
+                    "de": "Hör zu, dann halte den Ton ruhig bis zum Schluss.",
+                    "es": "Escucha y mantén la nota estable hasta el final."
+                  },
+                  "exercise": {
+                    "tempo": 72,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 6,
+                        "step": 0,
+                        "lyric": "oo"
+                      }
+                    ],
+                    "turn": true,
+                    "score": "hold"
+                  }
+                },
+                {
+                  "kind": "play",
+                  "songPiece": true,
+                  "text": {
+                    "en": "Now the same thing in a real song: Home on the Range. Hold \"day\" steady to the end.",
+                    "de": "Jetzt dasselbe in einem echten Lied: Home on the Range. Halte \"day\" ruhig bis zum Schluss.",
+                    "es": "Ahora lo mismo en una canción de verdad: Home on the Range. Mantén \"day\" firme hasta el final."
+                  },
+                  "exercise": {
+                    "song": {
+                      "template": "home-on-the-range",
+                      "part": "soprano",
+                      "phrases": [
+                        3
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
         },
         {
           "id": "2-drone",
@@ -1104,7 +1565,102 @@
                 }
               }
             }
-          ]
+          ],
+          "variants": {
+            "sing2-b": {
+              "steps": [
+                {
+                  "kind": "play",
+                  "voice": [
+                    "stackapella-course.vowels"
+                  ],
+                  "headline": {
+                    "en": "Two vowels",
+                    "de": "Zwei Vokale",
+                    "es": "Dos vocales"
+                  },
+                  "text": {
+                    "en": "Your mouth changes shape, but the note stays the same. Listen, then sing \"oo\", then \"ah\", on one note.",
+                    "de": "Dein Mund ändert die Form, aber der Ton bleibt gleich. Hör zu, dann sing \"oo\" (ein langes u wie in \"Schuh\") und danach \"ah\", auf einem Ton.",
+                    "es": "La boca cambia de forma, pero la nota sigue igual. Escucha y canta \"oo\" (una u) y luego \"ah\" en una sola nota."
+                  },
+                  "exercise": {
+                    "tempo": 72,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 2,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "ah"
+                      }
+                    ],
+                    "turn": true
+                  }
+                },
+                {
+                  "kind": "play",
+                  "headline": {
+                    "en": "Three vowels, one note",
+                    "de": "Drei Vokale, ein Ton",
+                    "es": "Tres vocales, una nota"
+                  },
+                  "text": {
+                    "en": "Listen, then sing all three vowels.",
+                    "de": "Hör zu, dann sing alle drei Vokale.",
+                    "es": "Escucha y canta las tres vocales."
+                  },
+                  "exercise": {
+                    "tempo": 72,
+                    "notes": [
+                      {
+                        "beat": 0,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "oo"
+                      },
+                      {
+                        "beat": 2,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "oh"
+                      },
+                      {
+                        "beat": 4,
+                        "length": 2,
+                        "step": 0,
+                        "lyric": "ah"
+                      }
+                    ],
+                    "turn": true
+                  }
+                },
+                {
+                  "kind": "play",
+                  "songPiece": true,
+                  "text": {
+                    "en": "Now the same thing in a real song: Drunken Sailor. \"What shall we do with a\" stays on one note while the words change.",
+                    "de": "Jetzt dasselbe in einem echten Lied: Drunken Sailor. \"What shall we do with a\" bleibt auf einem Ton, während die Wörter wechseln.",
+                    "es": "Ahora lo mismo en una canción de verdad: Drunken Sailor. \"What shall we do with a\" se queda en una nota mientras cambian las palabras."
+                  },
+                  "exercise": {
+                    "song": {
+                      "template": "drunken-sailor",
+                      "part": "soprano",
+                      "phrases": [
+                        0
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
         },
         {
           "id": "2-challenge",
