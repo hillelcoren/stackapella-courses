@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "god-so-loved-the-world-stainer",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 62,
+    "high": 79,
+    "semitones": 17
+  },
+  "scale": {
+    "notes": 8,
+    "kind": "chromatic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "fi",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "3/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 157,
+    "scotchSnaps": 0,
+    "dottedPairs": 10,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.14,
+  "climaxAt": 0.85,
+  "opening": [
+    "mi",
+    "re",
+    "sol",
+    "fi"
+  ],
+  "ending": [
+    "re",
+    "mi",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 50,
+    "parts": {
+      "soprano": 50,
+      "alto": 28,
+      "tenor": 44,
+      "bass": 44
+    }
+  },
+  "kin": [
+    {
+      "id": "shoshanat-yaakov",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "re",
+        "do",
+        "ti",
+        "la",
+        "sol",
+        "do",
+        "mi",
+        "re",
+        "do"
+      ],
+      "beat": 56.0,
+      "theirBeat": 37.0
+    }
+  ]
+}
