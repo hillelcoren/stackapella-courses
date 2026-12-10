@@ -258,6 +258,15 @@ def check_rights(song, where):
             line = f"{song['title']} {name} Part" + (" (Melody)" if part.get("melody") else "")
             if len(line) > 60:
                 problems.append(f"{where}: its part page title \"{line}\" is {len(line)} characters, over 60: put the long name in aliases")
+    # Every part ends with the song: the app's rules want each section inside the song (which ends with its last note)
+    # and its ArrangementCheck wants the parts to end together (a held last chord where the print rests to the end).
+    ends = [max((n.get("beat", 0) + n.get("length", 0) for n in (p.get("guide") or {}).get("notes") or []), default=None)
+            for p in song.get("parts") or []]
+    ends = [e for e in ends if isinstance(e, (int, float))]
+    last = max((s.get("endBeat") for s in song.get("sections") or [] if isinstance(s.get("endBeat"), (int, float))), default=None)
+    together = "round" not in (song.get("genre") or [])  # a round's entries end one after another
+    if ends and last is not None and ((together and len({round(e, 6) for e in ends}) > 1) or abs(max(ends) - last) > 1e-6):
+        problems.append(f"{where}: the parts end at beats {sorted({round(e, 6) for e in ends})} and the last section at {last}: every part ends with the song")
     story = ROOT / "templates" / "library" / "stories" / f"{song.get('id')}.md" if isinstance(song.get("id"), str) else None
     if song.get("reviewed") and not song.get("versionOf") and story is not None and story.exists():
         # A song opens only on top of its reviewed story (ai-voice, 2026-12-10): the song page shows a story only when
