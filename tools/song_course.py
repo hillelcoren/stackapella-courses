@@ -188,6 +188,8 @@ SONGS = {
     "thine-be-the-glory": "with the song",
     # Lent and Easter, for choirs singing The Crucifixion this spring (2026-12-10).
     "god-so-loved-the-world-stainer": "with the song",
+    # Spring concerts: A German Requiem's chorus for choirs singing it in 2027 (2026-12-10).
+    "wie-lieblich-sind-deine-wohnungen": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")

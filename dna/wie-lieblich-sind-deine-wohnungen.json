@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "wie-lieblich-sind-deine-wohnungen",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 62,
+    "high": 80,
+    "semitones": 18
+  },
+  "scale": {
+    "notes": 10,
+    "kind": "chromatic",
+    "solfa": [
+      "do",
+      "re",
+      "me",
+      "mi",
+      "fa",
+      "fi",
+      "sol",
+      "la",
+      "te",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "3/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 212,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 5.13,
+  "climaxAt": 0.28,
+  "opening": [
+    "do",
+    "mi",
+    "fa",
+    "sol"
+  ],
+  "ending": [
+    "la",
+    "ti",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 51,
+    "parts": {
+      "soprano": 51,
+      "alto": 50,
+      "tenor": 62,
+      "bass": 63
+    }
+  },
+  "kin": [
+    {
+      "id": "ki-lo-naeh",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "mi",
+        "fa",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "good-christian-men-rejoice",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "mi",
+        "fa",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "in-dulci-jubilo",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "mi",
+        "fa",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}
