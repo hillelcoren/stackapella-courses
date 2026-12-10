@@ -15,7 +15,7 @@ quoteSource: firsted
 original: Rieter-Biedermann's first-edition vocal score (1868), No. IV, p. 51, Brahms-Institut Lübeck | https://brahmsinstitut.de/Archiv/web/bihl_digital/jb_erstdrucke/op_045_ka2h_s_051.html
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: how lovely is thy dwelling place | how lovely is thy dwelling place brahms | how lovely is thy dwelling place lyrics | how lovely is thy dwelling place hymn | how lovely is thy dwelling place brahms alto part | how lovely is thy dwelling place satb | wie lieblich sind deine wohnungen | wie lieblich sind deine wohnungen text | wie lieblich sind deine wohnungen psalm | wie lieblich sind deine wohnungen meaning | brahms requiem movement 4 translation | brahms german requiem 4th movement
 ---
 

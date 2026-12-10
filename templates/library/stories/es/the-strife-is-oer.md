@@ -17,9 +17,9 @@ quoteSource: hymnal1916
 original: The Hymnal (Iglesia Episcopal, 1916), n.º 173, p. 223, Internet Archive | https://archive.org/details/newhymnal0000vari/page/n296/mode/1up || Hymns Ancient and Modern (1861), himno 114, Internet Archive | https://archive.org/details/hymnsancientmode00unse/page/n173/mode/1up
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: the strife is o'er the battle done | the strife is o'er himno | the strife is o er the battle done significado | quién escribió the strife is o'er | melodía de the strife is o'er | the strife is o'er the battle done letra
-translatedFrom: d79717472243
+translatedFrom: 27f256ff4b2e
 ---
 
 The Strife Is O'er, the Battle Done es un himno de Pascua sobre la victoria de Cristo sobre la muerte. Su letra es la versión inglesa de Francis Pott, hecha hacia 1859 y publicada en 1861 [^julian1907v1][^hymnal1894], de un himno latino anónimo, Finita iam sunt proelia (también escrito Finita jam sunt praelia), "las batallas han terminado" [^canterbury-finita][^julian1907v1]. Su melodía, VICTORY, la adaptó de Palestrina William Henry Monk, el editor musical de Hymns Ancient and Modern, que la imprimió en 1861 [^ham1861][^hymnal1916]. Cada estrofa termina con un Aleluya, y el himno empieza con tres más. El diccionario de Julian señaló en 1907 que el himno estaba en "numerous hymnals" (numerosos himnarios) de Gran Bretaña y Estados Unidos [^julian1907v1], y los himnarios episcopales estadounidenses de 1894 y 1916 lo colocaron en Pascua [^hymnal1894][^hymnal1916].

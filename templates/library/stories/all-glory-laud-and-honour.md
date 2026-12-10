@@ -18,7 +18,7 @@ quoteSource: ham1868
 original: Hymns Ancient and Modern (1868), Hymn 86, Internet Archive | https://archive.org/details/hymnsancientmode00unse_0/page/n153 || Neale, Mediaeval Hymns and Sequences (1851), p. 22, Internet Archive | https://archive.org/details/mediaevalhymnsse00neal/page/n41
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: who wrote all glory laud and honor | all glory laud and honor meaning | all glory laud and honor lyrics | all glory laud and honor palm sunday | is all glory laud and honor an easter hymn | all glory laud and honor catholic hymn | is all glory laud and honor public domain
 ---
 

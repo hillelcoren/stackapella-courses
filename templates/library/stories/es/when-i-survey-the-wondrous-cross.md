@@ -17,9 +17,9 @@ quoteSource: sabbath1859
 original: Watts, Hymns and Spiritual Songs (1707), p. 189, Internet Archive | https://archive.org/details/bim_eighteenth-century_hymns-and-spiritual-song_watts-isaac_1707/page/n212 || The Sabbath Hymn and Tune Book (1859), p. 293, Internet Archive | https://archive.org/details/sabbathhymntuneb00maso/page/n299
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: quién escribió when i survey the wondrous cross | quién compuso la música de when i survey the wondrous cross | when i survey the wondrous cross significado | melodía original de when i survey the wondrous cross | when i survey the wondrous cross melodía hamburg | when i survey the wondrous cross melodía rockingham | when i survey the wondrous cross con o waly waly | es when i survey the wondrous cross de dominio público
-translatedFrom: e6fe0e24ac48
+translatedFrom: 587f8fa2aefb
 listen: Great 78 Project, grabación de un coro de iglesia de 1931, con ROCKINGHAM | https://archive.org/details/78_when-i-survey-the-wondrous-cross_choir-of-st-margarets-westminster-miller-herber_gbia0438074b
 ---
 

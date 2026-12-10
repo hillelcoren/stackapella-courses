@@ -18,9 +18,9 @@ quoteSource: hsp1739
 original: Hymns and Sacred Poems (1739), pp. 209 a 211, Internet Archive | https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_0 || Lyra Davidica (1708), p. 11, Internet Archive | https://archive.org/details/lyradavidicaorco00lond || A Church Hymnal (1870), himno 69, p. 9, Internet Archive | https://archive.org/details/churcomp00hutc
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: christ the lord is risen today historia | quién escribió christ the lord is risen today | christ the lord is risen today charles wesley | christ the lord is risen today significado | christ the lord is risen today o jesus christ is risen today | es christ the lord is risen today de dominio público | christ the lord is risen today letra
-translatedFrom: 61c929cc2b40
+translatedFrom: 5283269a107d
 ---
 
 Christ the Lord Is Risen Today es el himno de Charles Wesley para el Domingo de Resurrección. Lo imprimió en Londres en 1739, en el libro de Hymns and Sacred Poems que publicó con su hermano John, en once estrofas breves y sin ningún aleluya [^hsp1739][^julian]. Los aleluyas que hoy responden a cada verso llegaron con su melodía, EASTER HYMN, que ya estaba impresa en Londres en 1708 con otro himno de Pascua, "Jesus Christ is risen today" (Jesucristo ha resucitado hoy) [^lyra1708][^hymnary]. La primera impresión conocida de la letra de Wesley con esa melodía es el propio libro de melodías de los Wesley, de 1742, que ya responde a cada uno de sus versos con un "Hallelujah" [^hymnarchive][^clapp]. Cantamos cuatro estrofas, a las cuatro voces que William Henry Monk dio a la melodía en Hymns Ancient and Modern en 1861 [^ham1861][^hutchins1870].

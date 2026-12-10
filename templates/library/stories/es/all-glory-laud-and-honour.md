@@ -18,9 +18,9 @@ quoteSource: ham1868
 original: Hymns Ancient and Modern (1868), himno 86, Internet Archive | https://archive.org/details/hymnsancientmode00unse_0/page/n153 || Neale, Mediaeval Hymns and Sequences (1851), p. 22, Internet Archive | https://archive.org/details/mediaevalhymnsse00neal/page/n41
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: quién escribió all glory laud and honor | all glory laud and honor significado | all glory laud and honor letra | all glory laud and honor domingo de ramos | es all glory laud and honor un himno de pascua | all glory laud and honor himno católico | es all glory laud and honor de dominio público
-translatedFrom: 4ddec0e22790
+translatedFrom: ebab17d290ca
 ---
 
 All Glory, Laud and Honour, que los himnarios estadounidenses imprimen como All Glory, Laud, and Honor, es un himno para el Domingo de Ramos, el domingo anterior a la Pascua, cuando las iglesias recuerdan la entrada de Jesús en Jerusalén entre los hosannas de la multitud [^ham1861][^umh280][^kjv]. Su letra es la versión inglesa que John Mason Neale hizo de "Gloria, laus et honor", un himno latino de Teodulfo de Orleans, un obispo de la época de Carlomagno que murió en 821 [^neale1851][^julian1907][^cath-theodulf]. Su melodía, ST. THEODULPH, es de Melchior Teschner; la escribió para un himno alemán para los moribundos, y se imprimió en Leipzig en 1614 o 1615 [^zahn][^adb-teschner][^hymnary-tune]. Hymns Ancient and Modern unió esa letra a esa melodía en 1861, a cuatro voces de William Henry Monk [^ham1861][^hymnary-tune]. El latín se cantaba en las procesiones del Domingo de Ramos en la Edad Media, y el inglés todavía las encabeza [^julian1907][^hymnarchive-gloria][^eh1982].

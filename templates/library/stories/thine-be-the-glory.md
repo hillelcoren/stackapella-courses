@@ -18,7 +18,7 @@ quoteSource: novello1906
 original: Cantate Domino (1925), hymn 25, Internet Archive | https://archive.org/details/cantatedomino00gene/page/52 || Chants évangéliques (Lausanne, 1890), No. 30, Internet Archive | https://archive.org/details/chant00laus/page/43
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: who wrote thine be the glory | who wrote the music for thine be the glory | thine be the glory hymn history | thine be the glory hymn story | thine be the glory hymn tune | thine be the glory handel | is thine be the glory an easter hymn | is thine be the glory a funeral hymn | thine is the glory hymn
 ---
 

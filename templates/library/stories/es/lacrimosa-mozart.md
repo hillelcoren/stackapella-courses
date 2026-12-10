@@ -14,9 +14,9 @@ quote: Lacrimosa dies illa, qua resurget ex favilla judicandus homo reus.
 quoteSource: mw1877
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: lacrimosa mozart | lacrimosa significado | lacrimosa significado en español | lacrimosa letra en latín y español | lacrimosa traducción | lacrimosa requiem de mozart | quién terminó el lacrimosa de mozart | cuánto del lacrimosa escribió mozart | mozart terminó el lacrimosa | es el lacrimosa de dominio público
-translatedFrom: 7e81abd3fe90
+translatedFrom: 285c731214df
 original: La primera edición de la partitura, Breitkopf & Härtel (Leipzig, 1800), p. 89, Internet Archive | https://archive.org/details/missaprodefuncti00moza/page/n98/mode/1up
 listen: Internet Archive, grabación de 1928 | https://archive.org/details/78_requiem-lacrymosa_st-williams-strasbourg-choir-of
 ---

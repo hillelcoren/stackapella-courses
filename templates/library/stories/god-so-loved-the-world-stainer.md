@@ -14,7 +14,7 @@ quote: God so loved the world, that He gave His only begotten Son.
 quoteSource: novello
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: god so loved the world stainer | god so loved the world stainer lyrics | god so loved the world stainer text | stainer crucifixion god so loved the world | what verse is god so loved the world | what key is god so loved the world in | who wrote god so loved the world | what is stainer's crucifixion | god so loved the world stainer alto part | god so loved the world stainer tenor part | god so loved the world stainer bass part | god so loved the world stainer soprano
 listen: Internet Archive, 78 rpm record catalogued as 1928 | https://archive.org/details/78_god-so-loved-the-world_choir-of-city-temple-london-stainer-allan-brown_gbia3016194b
 original: Stainer, The Crucifixion (Novello, plate 8002), No. 9, p. 30, Internet Archive | https://archive.org/details/crucifixionmedit00stai_0/page/n37/mode/1up

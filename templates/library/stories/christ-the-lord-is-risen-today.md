@@ -18,7 +18,7 @@ quoteSource: hsp1739
 original: Hymns and Sacred Poems (1739), pp. 209 to 211, Internet Archive | https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_0 || Lyra Davidica (1708), p. 11, Internet Archive | https://archive.org/details/lyradavidicaorco00lond || A Church Hymnal (1870), Hymn 69, p. 9, Internet Archive | https://archive.org/details/churcomp00hutc
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: christ the lord is risen today history | who wrote christ the lord is risen today | christ the lord is risen today charles wesley | christ the lord is risen today meaning | christ the lord is risen today vs jesus christ is risen today | is christ the lord is risen today public domain | christ the lord is risen today lyrics
 ---
 

@@ -15,9 +15,9 @@ quoteSource: firsted
 original: Partitura vocal de la primera edición de Rieter-Biedermann (1868), n.º IV, p. 51, Brahms-Institut Lübeck | https://brahmsinstitut.de/Archiv/web/bihl_digital/jb_erstdrucke/op_045_ka2h_s_051.html
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: wie lieblich sind deine wohnungen traducción | wie lieblich sind deine wohnungen letra en español | wie lieblich sind deine wohnungen significado | wie lieblich sind deine wohnungen salmo | qué amables son tus moradas brahms | réquiem alemán de brahms cuarto movimiento | réquiem alemán de brahms traducción | how lovely is thy dwelling place brahms
-translatedFrom: c68696cff6ee
+translatedFrom: 55a2b2cad822
 ---
 
 "Wie lieblich sind deine Wohnungen", que los coros de habla inglesa conocen como "How lovely is thy dwelling place" ("Qué amables son tus moradas"), es el cuarto de los siete movimientos de Ein deutsches Requiem, Un réquiem alemán, de Johannes Brahms [^firsted][^imslp][^rnz]. Su letra son tres versículos del Salmo 84 en la Biblia alemana de Martín Lutero: qué amables son tus moradas, Señor de los ejércitos; mi alma anhela los atrios del Señor; dichosos los que habitan en tu casa [^luther1866][^imslp]. Es uno de los tres primeros movimientos que Brahms nombró: se lo envió a Clara Schumann en abril de 1865 como "n.º 4" [^litzmann][^henle]. Ocupa el centro de la obra terminada, en Mi bemol y a tres tiempos por compás, con la indicación de moverse a un paso moderado [^firsted][^imslp]. Cantamos las cuatro voces corales del propio Brahms, en alemán, en su tonalidad.

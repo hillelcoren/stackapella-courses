@@ -17,7 +17,7 @@ quoteSource: hymnal1916
 original: The Hymnal (Episcopal, 1916), No. 173, p. 223, Internet Archive | https://archive.org/details/newhymnal0000vari/page/n296/mode/1up || Hymns Ancient and Modern (1861), Hymn 114, Internet Archive | https://archive.org/details/hymnsancientmode00unse/page/n173/mode/1up
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: the strife is o'er the battle done | the strife is o'er the battle done hymn | the strife is o er the battle done meaning | who wrote the strife is o'er | the strife is o'er hymn tune | the strife is o'er the battle done lyrics
 ---
 
