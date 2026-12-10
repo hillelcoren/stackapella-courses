@@ -96,6 +96,7 @@ def check(path):
         if melodies and melodies[0] not in voicing:
             problems.append(f"{where}: voicing {count} leaves out the melody ({melodies[0]})")
     check_meters(song, where)
+    check_bar_numbers(song, where)
     check_respelling(song, where, parts)
     if "hidden" in song and not isinstance(song["hidden"], bool):
         problems.append(f"{where}: \"hidden\" is true or false")
@@ -167,6 +168,35 @@ def check_meters(song, where):
         if abs(bars - round(bars)) > 1e-6:
             problems.append(f"{where}: meters[{i}] at beat {beat} is not on a bar line of {current}")
         start, current = beat, sig
+
+
+def check_bar_numbers(song, where):
+    """The printed score's bar numbers (barNumbers, optional): each entry {beat, bar} says the bar starting at that beat is
+    printed bar `bar`, counting on by one from there. Each beat is on a bar line (after the pickup, and as the metre changes),
+    the beats go up, and the bars are whole numbers from 1 that go up."""
+    marks = song.get("barNumbers")
+    if marks is None:
+        return
+    if not isinstance(marks, list) or not marks:
+        problems.append(f"{where}: barNumbers must be a non-empty list of {{beat, bar}}")
+        return
+    pickup = song.get("pickupBeats", 0) or 0
+    runs = [(pickup, song.get("timeSignature"))] + [(m.get("beat"), m.get("timeSignature")) for m in song.get("meters") or [] if isinstance(m, dict)]
+    last_beat, last_bar = None, 0
+    for i, m in enumerate(marks):
+        beat, bar = (m or {}).get("beat"), (m or {}).get("bar")
+        if not isinstance(m, dict) or set(m) != {"beat", "bar"} or not isinstance(beat, (int, float)) or isinstance(bar, bool) or not isinstance(bar, int):
+            problems.append(f"{where}: barNumbers[{i}] is {{beat, bar}}, a beat and a whole bar number")
+            return
+        if bar < 1 or bar <= last_bar:
+            problems.append(f"{where}: barNumbers[{i}] bar {bar} must be 1 or more and above the one before")
+        if beat < pickup - 1e-6 or (last_beat is not None and beat <= last_beat + 1e-6):
+            problems.append(f"{where}: barNumbers[{i}] at beat {beat} must come after the pickup and after the entry before")
+        start, sig = max((r for r in runs if isinstance(r[0], (int, float)) and r[0] <= beat + 1e-6), key=lambda r: r[0], default=runs[0])
+        bars = (beat - start) / PER_BAR.get(sig, 4)
+        if abs(bars - round(bars)) > 1e-6:
+            problems.append(f"{where}: barNumbers[{i}] at beat {beat} is not on a bar line")
+        last_beat, last_bar = beat, bar
 
 
 ROLES = {"music", "words", "translation", "arrangement", "edition"}
