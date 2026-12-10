@@ -192,6 +192,8 @@ SONGS = {
     "wie-lieblich-sind-deine-wohnungen": "with the song",
     # Spring concerts: Mozart's Requiem for choirs singing it in 2027 (2026-12-10).
     "lacrimosa-mozart": "with the song",
+    # Passiontide, for choirs singing the St Matthew Passion (2026-12-10).
+    "wenn-ich-einmal-soll-scheiden": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
