@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: ave verum corpus significado | ave verum corpus traducción | ave verum corpus letra en español | ave verum corpus historia | quién escribió el ave verum corpus | ave verum corpus mozart
-translatedFrom: 726b60ab0621
+translatedFrom: 0e6f939ed52f
 original: Partitura autógrafa de Mozart (1791), Biblioteca Nacional de Austria | https://data.onb.ac.at/rep/1321BF0C
 listen: Internet Archive, grabación de 1923 | https://archive.org/details/AveVerum746Az || Internet Archive, grabación de 1914 | https://archive.org/details/aveverumgoldora
 ---
@@ -94,7 +94,7 @@ en la prueba de la muerte.
 
 La oración se compuso para la elevación de la hostia [^ah54][^mone]; un libro de oraciones católico posterior la recoge como oración privada "sub elevatione" [^julian], y André ofreció el motete de Mozart para ese mismo momento [^andre1808]. Una obra de referencia católica moderna dice que la oración ya no se usa en la liturgia [^nce].
 
-El motete de Mozart está en Re mayor, Adagio, alla breve, a dos pulsos por compás [^nma][^autograph]. Las cuerdas empiezan solas, tocan un breve interludio antes de "Cujus latus" y terminan solas [^nma]. Nuestro arreglo parte de la edición de 1880, en Re, con las cuatro voces de Mozart y la letra en latín, escrito aquí en pulsos de negra, con respiraciones para principiantes [^mw1880]. Se omiten la introducción y el final de las cuerdas, y su interludio se convierte en un compás de silencio. Es solo para cuatro cantantes, porque los acordes de Mozart necesitan las cuatro voces.
+El motete de Mozart está en Re mayor, Adagio, alla breve, a dos pulsos por compás [^nma][^autograph]. Las cuerdas y el órgano empiezan solos, tocan un breve interludio antes de "Cujus latus" y terminan solos [^nma]. Nuestro arreglo parte de la edición de 1880, en Re, con las cuatro voces de Mozart y la letra en latín, escrito aquí en pulsos de negra, cada nota como está impresa, con marcas de respiración para principiantes [^mw1880]. Se omiten la introducción y el final de las cuerdas, y su interludio se convierte en un compás de silencio. Es solo para cuatro cantantes, porque los acordes de Mozart necesitan las cuatro voces.
 
 ![[3]]
 

@@ -93,7 +93,7 @@ in the test of death.
 
 The prayer was made for the elevation of the host [^ah54][^mone], a later Catholic prayer book gives it as a private prayer "sub elevatione" [^julian], and André offered Mozart's motet for the same moment [^andre1808]. A modern Catholic reference work calls the prayer no longer in liturgical use [^nce].
 
-Mozart's motet is in D major, Adagio, alla breve, two beats to the bar [^nma][^autograph]. The strings begin alone, play a short interlude before "Cujus latus" and end alone [^nma]. Our arrangement is read from the 1880 edition, in D, with Mozart's four voice parts and the Latin words, written here in quarter-note beats with breaths for beginners [^mw1880]. The strings' introduction and ending are left out and their interlude becomes a bar's rest. It is for four singers only, because Mozart's chords need all four voices.
+Mozart's motet is in D major, Adagio, alla breve, two beats to the bar [^nma][^autograph]. The strings and organ begin alone, play a short interlude before "Cujus latus" and end alone [^nma]. Our arrangement is read from the 1880 edition, in D, with Mozart's four voice parts and the Latin words, written here in quarter-note beats, every note as printed, with breath marks for beginners [^mw1880]. The strings' introduction and ending are left out and their interlude becomes a bar's rest. It is for four singers only, because Mozart's chords need all four voices.
 
 ![[3]]
 
