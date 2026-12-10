@@ -1,6 +1,6 @@
 {
  "id": "lacrimosa-mozart",
- "version": 1,
+ "version": 2,
  "reviewed": true,
  "title": "Lacrimosa (Mozart Requiem)",
  "description": "The Lacrimosa from Mozart's Requiem, the slow, sighing movement Mozart left after eight bars and Franz Xaver Süssmayr completed, with its closing Amen, in Latin, for 4 singers, in the four voice parts exactly as the 1877 Breitkopf & Härtel complete edition prints them. The orchestra is left out, with its two-bar introduction, and its two-bar interlude becomes a bar's rest.",
@@ -14,8 +14,18 @@
  "style": "straight",
  "tempo": 48,
  "key": "Dm",
- "timeSignature": "6/8",
+ "timeSignature": "12/8",
  "pickupBeats": 0,
+ "barNumbers": [
+  {
+   "beat": 0,
+   "bar": 3
+  },
+  {
+   "beat": 72,
+   "bar": 22
+  }
+ ],
  "credits": {
   "words": "the Latin sequence Dies irae, its last stanzas (\"Lacrimosa dies illa\"), from the Requiem Mass",
   "tune": "Wolfgang Amadeus Mozart, Requiem K. 626 (1791), bars 1 to 8, completed by Franz Xaver Süssmayr",
@@ -24,10 +34,10 @@
  "licence": {
   "words": "public domain: the medieval Latin sequence Dies irae (13th century or earlier), sung as the 1877 edition prints it under the notes. The print gives the alto no words of its own on its first two pages (bars 3 to 13); the alto sings the words the other parts sing there.",
   "tune": "public domain: Mozart died 1791, Süssmayr died 1803",
-  "arrangement": "Mozart's and Süssmayr's own four voice parts (Mozart wrote bars 1 to 8, Süssmayr the rest and the Amen; both public domain) as Mozarts Werke, Serie XXIV, No. 1 prints them (Leipzig: Breitkopf & Härtel, plate W.A.M. 626; edited by Johannes Brahms, died 1897, public domain): every pitch, rhythm, tie, rest and syllable of bars 3 to 19 and 22 to 30, in D minor as printed, with the Latin words and punctuation as printed under the notes. Tied notes, and the same pitch slurred within one syllable, are sung as one note. No note is cut or shortened. Ours: the orchestra is left out, with its two-bar introduction (bars 1 and 2: the song starts on the voices' first \"La-\" in bar 3), and its two-bar interlude after \"Domine!\" (bars 20 and 21) becomes one bar's rest; the 12/8 is written in 6/8 with a dotted crotchet to the beat; and the tempo, 48 dotted crotchets a minute, since this print gives no tempo mark (Novello's vocal score marks Larghetto, quaver = 144, the same speed). Breaths are breath marks only, at the start of a word, never inside a word or a melisma: before \"La-crimosa\", \"qua resurget\" and \"judicandus\" (bars 3, 5, 7, 9, 11 and 13), \"Huic\" (bar 15), \"pie\" (bar 17), the second \"Jesu\" (bar 18), \"Dona\" (bar 22), each \"dona eis\" and \"requiem\" in bars 24 to 27 (each part at its own words), and \"Amen\" (bar 29). Where the print has no rest (bars 15 to 19 in every part, and the bass's bars 9 to 14), take the breath from the end of the note before, or stagger it with the singers beside you. For 4 singers only, as written: no voice part divides anywhere, and the chords need all four. Accepted exceptions (singable.py), all the composers' own notes: rules 1 and 2, the long lines where the print gives no rest or only a quaver's rest; rule 4, the soprano's F5 to A5 (\"judicandus homo reus\", bars 7 and 8; the high notes of \"Lacrimosa\", \"qua\", \"ex\" and \"ju-\"; \"Jesu\", bars 17 and 18), its C sharp 4 (\"re-\", bar 26) and its held D5 Amen; the alto's C sharp 5 and D5 (\"homo reus\", bar 8); the tenor's G4 (\"re-\", bar 11; \"e-\", bar 25) and F sharp 4 (\"na\", bar 24); the bass's B3 to D4 (\"judicandus homo reus\", \"Huic ergo parce, Deus, pie Jesu\", bars 7, 8 and 13 to 17, and \"Dona\", bar 24); rule 5, the slurred melismas in every part and the leaps as printed, among them the bass's C3 up to B flat 3 (bar 7), its octave leaps in bars 11 to 14, and the tenor's G4 down to G3 (bar 25); rule 6, the Amen's last chord held a whole bar (5 seconds); rule C, the alto above the soprano on \"us.\" (bar 8), the bass above the tenor (bars 13 and 14) and the tenor above the alto (bars 17 and 25).",
+  "arrangement": "Mozart's and Süssmayr's own four voice parts (Mozart wrote bars 1 to 8, Süssmayr the rest and the Amen; both public domain) as Mozarts Werke, Serie XXIV, No. 1 prints them (Leipzig: Breitkopf & Härtel, plate W.A.M. 626; edited by Johannes Brahms, died 1897, public domain): every pitch, rhythm, tie, rest and syllable of bars 3 to 19 and 22 to 30, in D minor as printed, with the Latin words and punctuation as printed under the notes. Tied notes, and the same pitch slurred within one syllable, are sung as one note. No note is cut or shortened. Ours: the orchestra is left out, with its two-bar introduction (bars 1 and 2: the song starts on the voices' first \"La-\" in bar 3), and its two-bar interlude after \"Domine!\" (bars 20 and 21) becomes one bar's rest; in 12/8 as printed, a dotted crotchet to the beat, so our bars are the print's; and the tempo, 48 dotted crotchets a minute, since this print gives no tempo mark (Novello's vocal score marks Larghetto, quaver = 144, the same speed). Breaths are breath marks only, at the start of a word, never inside a word or a melisma: before \"La-crimosa\", \"qua resurget\" and \"judicandus\" (bars 3, 5, 7, 9, 11 and 13), \"Huic\" (bar 15), \"pie\" (bar 17), the second \"Jesu\" (bar 18), \"Dona\" (bar 22), each \"dona eis\" and \"requiem\" in bars 24 to 27 (each part at its own words), and \"Amen\" (bar 29). Where the print has no rest (bars 15 to 19 in every part, and the bass's bars 9 to 14), take the breath from the end of the note before, or stagger it with the singers beside you. For 4 singers only, as written: no voice part divides anywhere, and the chords need all four. Accepted exceptions (singable.py), all the composers' own notes: rules 1 and 2, the long lines where the print gives no rest or only a quaver's rest; rule 4, the soprano's F5 to A5 (\"judicandus homo reus\", bars 7 and 8; the high notes of \"Lacrimosa\", \"qua\", \"ex\" and \"ju-\"; \"Jesu\", bars 17 and 18), its C sharp 4 (\"re-\", bar 26) and its held D5 Amen; the alto's C sharp 5 and D5 (\"homo reus\", bar 8); the tenor's G4 (\"re-\", bar 11; \"e-\", bar 25) and F sharp 4 (\"na\", bar 24); the bass's B3 to D4 (\"judicandus homo reus\", \"Huic ergo parce, Deus, pie Jesu\", bars 7, 8 and 13 to 17, and \"Dona\", bar 24); rule 5, the slurred melismas in every part and the leaps as printed, among them the bass's C3 up to B flat 3 (bar 7), its octave leaps in bars 11 to 14, and the tenor's G4 down to G3 (bar 25); rule 6, the Amen's last chord held a whole bar (5 seconds); rule C, the alto above the soprano on \"us.\" (bar 8), the bass above the tenor (bars 13 and 14) and the tenor above the alto (bars 17 and 25).",
   "recordings": "synthesized guides",
   "checked": null,
-  "source": "Wolfgang Amadeus Mozart's Werke, Serie 24 (Supplement), No. 1, Requiem, K. 626, Partitur (Leipzig: Breitkopf & Härtel; plate W.A.M. 626; IMSLP gives 1877 and Johannes Brahms as editor, neither printed on these pages), \"Lacrimosa.\", pp. 51 to 56, the voices in soprano, alto, tenor and bass clefs, read in D minor as printed; the 12/8 is written here in 6/8, a dotted crotchet to the beat, so each printed bar is two of ours; read from the scan at archive.org/details/imslp-in-d-minor-k626-mozart-wolfgang-amadeus (IMSLP #89746, from the Łódź University Library copy; page images 43 to 48)"
+  "source": "Wolfgang Amadeus Mozart's Werke, Serie 24 (Supplement), No. 1, Requiem, K. 626, Partitur (Leipzig: Breitkopf & Härtel; plate W.A.M. 626; IMSLP gives 1877 and Johannes Brahms as editor, neither printed on these pages), \"Lacrimosa.\", pp. 51 to 56, the voices in soprano, alto, tenor and bass clefs, read in D minor as printed; in 12/8, a dotted crotchet to the beat; read from the scan at archive.org/details/imslp-in-d-minor-k626-mozart-wolfgang-amadeus (IMSLP #89746, from the Łódź University Library copy; page images 43 to 48)"
  },
  "makers": [
   {
