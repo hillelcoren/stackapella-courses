@@ -196,6 +196,8 @@ SONGS = {
     "wenn-ich-einmal-soll-scheiden": "with the song",
     # Passiontide, for choirs singing the St Matthew Passion (2026-12-10).
     "befiehl-du-deine-wege": "with the song",
+    # Passiontide, for choirs singing the St John Passion (2026-12-10).
+    "wer-hat-dich-so-geschlagen": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
