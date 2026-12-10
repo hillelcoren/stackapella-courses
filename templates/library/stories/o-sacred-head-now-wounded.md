@@ -18,7 +18,7 @@ quoteSource: schaff1869
 original: Bach-Gesellschaft edition, vol. 4 (1854), p. 214, Internet Archive | https://archive.org/details/bach-gesellschaft-ausgabe || The Christian Lyre (New York, 1830), pp. 196 and 197, Internet Archive | https://archive.org/details/christianlyre00leav || Christ in Song (New York, 1869), pp. 178 to 181, Internet Archive | https://archive.org/details/christinsong00scha
 updated: 2026-12-11
 checked: 2026-12-11
-reviewed: false
+reviewed: true
 searches: o sacred head now wounded lyrics | o sacred head now wounded meaning | o sacred head now wounded history | o sacred head now wounded bach | o haupt voll blut und wunden translation | o haupt voll blut und wunden bach | who wrote o sacred head now wounded | who wrote the music for o sacred head now wounded | o sacred head now wounded public domain | what key is o sacred head now wounded
 ---
 
