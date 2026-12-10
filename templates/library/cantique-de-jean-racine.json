@@ -1,6 +1,6 @@
 {
  "id": "cantique-de-jean-racine",
- "version": 1,
+ "version": 2,
  "reviewed": true,
  "title": "Cantique de Jean Racine",
  "description": "Gabriel Fauré's Cantique on Jean Racine's French paraphrase of a Latin hymn, as Fauré wrote the four voices (printed in Paris about 1876), for 4 singers, in French: slow, soft and smooth. The basses begin and the other parts come in one by one. The organ's introduction and interlude are left out (the interlude becomes a rest of a few beats).",
@@ -24,7 +24,7 @@
  "licence": {
   "words": "public domain: Racine died 1699",
   "tune": "public domain: Fauré died 1924",
-  "arrangement": "Fauré's own four voice parts as F. Schoen printed them in Paris about 1876 (public domain), the organ left out, with breaths written in for beginners: a line's last note gives up half a beat or a beat, and where that was not enough the next line's first syllable starts half a beat later in every part that sings it (\"Di-vin\" in bar 27, \"que tout\" in bar 44, \"Dis-si-pe\" in bar 47), and the bass's \"nous\" (bar 21) starts a beat later, with the other parts. Two of Fauré's elisions in the bass are sung apart to make room for a breath: \"ble à ce\" (bar 61) in the tenor's rhythm, \"ble, à ce\", and \"gloi-re im-mor-tel-le\" (bar 70) with a breath before \"im-\", where the tenor breathes. Left out: the organ's introduction (bars 1 to 12; the song starts on the bass's entry) and its bars 32 to 38 (the choir's rest of seven and a half bars becomes five beats); the last chord is held three beats in place of two tied bars under a fermata. Bar numbers are the print's. Accepted exceptions (singable.py and the app's check), all Fauré's own notes: the soprano's range, up to G-flat5 on \"ta voix, Dis-\" (bar 47), to F5 ten times more (\"vin\" and the held note of \"Sau-\" in bar 28, \"son\" (bar 46), \"de\" (bar 47), \"si-\" (bar 48), \"la\" in bars 53 and 57, \"lois!\" in bar 59, \"de\" and the held note of \"tes\" in bar 72) and down to D-flat4 on the last two \"comblé!\"; the tenor's G-flat4 on \"Dis-\" (bar 48) and \"bli\" (bar 54); four to six seconds near the top or bottom of a range in every part; the slurred notes (melismas) in the alto, tenor and bass; the leaps, among them the bass's octaves F2 to F3 (bar 23) and A-flat3 to A-flat2 (bar 78) and its tritone C3 to G-flat3 (bar 77), the tenor's sixths E3 to C4 (bar 41) and A-flat3 to F4 (bar 42), the alto's tritones A4 to E-flat4 (bar 48) and F4 to C-flat5 (bars 28 and 72); the bass's sixteenth on \"be é-\" (bar 13), the short half of a dotted pickup; the doubled C in bars 22, 23, 41, 50 and 70, the dominant of F minor there, not a leading note; the tenor above the alto in bars 48 and 50; the soprano and bass in octaves from D-flat to C on \"gloi-re\" (bar 70); and the tenor's D-flat over a C chord in bar 50, an appoggiatura.",
+  "arrangement": "Fauré's own four voice parts exactly as F. Schoen printed them in Paris about 1876 (public domain), checked bar by bar against the Bibliothèque nationale de France copy on 2026-12-10: every pitch, rhythm, tie, slur and syllable as printed, in Fauré's key of D-flat, with no note cut or shortened. Breaths are breath marks only, at word boundaries; the singer takes the time from the note before. Elisions are sung as printed (\"ble à ce\", bar 61; \"gloi-re im-mor-tel-le\", bar 70, one note for \"re im-\"). Ours: the organ is left out, with its introduction (bars 1 to 12; the song starts on the bass's pickup in bar 13) and its interlude (bars 32 to 38, where the choir rests: the song goes straight from bar 31 to bar 39); the tempo (60, for Fauré's Andante, which has no metronome mark); and 4 singers only, on Fauré's four parts. The last chord is held two whole bars as printed (bars 88 and 89); its fermata is left to the singers. Accepted exceptions (singable.py and the app's check), all Fauré's own notes: the soprano's range, up to G-flat5 on \"ta voix, Dis-\" (bar 47) and F5 ten times more, down to D-flat4 on the last two \"comblé!\"; the tenor's G-flat4 on \"Dis-\" (bar 48) and \"bli\" (bar 54); four to six seconds near the top or bottom of a range in every part; long lines where Fauré gives no rest; the slurred notes (melismas) in the alto, tenor and bass; the leaps, among them the bass's octaves F2 to F3 (bar 23) and A-flat3 to A-flat2 (bar 78) and its tritone C3 to G-flat3 (bar 77), the tenor's sixths E3 to C4 (bar 41) and A-flat3 to F4 (bar 42), the alto's tritones A4 to E-flat4 (bar 48) and F4 to C-flat5 (bars 28 and 72); the bass's sixteenth on \"be é-\" (bar 13), the short half of a dotted pickup; the doubled C in bars 22, 23, 41, 50 and 70, the dominant of F minor there, not a leading note; the tenor above the alto in bars 48 and 50; and the tenor's D-flat over a C chord in bar 50, an appoggiatura.",
   "recordings": "synthesized guides",
   "checked": null,
   "source": "Écho des Maîtrises, collection nouvelle de chants religieux inédits des plus célèbres compositeurs modernes, publiée sous la direction de M. R. Bussine, première livraison, No. 10: Cantique de Jean Racine, chœur, \"A Monsieur César Franck\" (Paris: F. Schoen, undated, plate F. 309 S.; IMSLP dates a Schoen printing \"[1876?]\"), pp. 2 to 9, the earliest known printing; in D-flat, common time, Andante, written here in quarter-note beats as printed; the voices only. Read from the scan of the Bibliothèque nationale de France copy, Vmg. 17107 (I,10) (dépôt de la Société des Concerts du Conservatoire), digitized by Gallica."
@@ -162,7 +162,7 @@
   {
    "name": "Et de tes dons",
    "startBeat": 244,
-   "endBeat": 272,
+   "endBeat": 277,
    "phrases": [
     [
      244,
@@ -170,7 +170,7 @@
     ],
     [
      252,
-     272
+     277
     ]
    ]
   }
@@ -303,10 +303,10 @@
    "bass": null
   },
   {
-   "beat": 31.0,
-   "root": 5,
-   "quality": "min",
-   "bass": null
+   "beat": 30,
+   "root": 1,
+   "quality": "maj7",
+   "bass": 0
   },
   {
    "beat": 32.0,
@@ -414,6 +414,12 @@
    "beat": 55.0,
    "root": 5,
    "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 56.0,
+   "root": 8,
+   "quality": "dom7",
    "bass": null
   },
   {
@@ -1006,15 +1012,15 @@
   },
   {
    "beat": 197.0,
-   "root": 3,
-   "quality": "min7",
-   "bass": 1
+   "root": 0,
+   "quality": "dim",
+   "bass": null
   },
   {
    "beat": 198.0,
    "root": 6,
    "quality": "maj",
-   "bass": 1
+   "bass": 0
   },
   {
    "beat": 199.0,
@@ -1109,7 +1115,7 @@
   {
    "beat": 215.0,
    "root": 3,
-   "quality": "min7",
+   "quality": "dom7",
    "bass": 1
   },
   {
@@ -1307,8 +1313,8 @@
       "lyric": "len-"
      },
      {
-      "beat": 39.0,
-      "length": 0.5,
+      "beat": 39,
+      "length": 1,
       "pitch": 68,
       "lyric": "ce,"
      },
@@ -1333,7 +1339,7 @@
      },
      {
       "beat": 45,
-      "length": 2.5,
+      "length": 3,
       "pitch": 72,
       "lyric": "veur"
      },
@@ -1370,13 +1376,13 @@
      },
      {
       "beat": 53,
-      "length": 2.5,
+      "length": 3,
       "pitch": 72,
       "lyric": "yeux,"
      },
      {
-      "beat": 56.5,
-      "length": 0.5,
+      "beat": 56,
+      "length": 1,
       "pitch": 68,
       "lyric": "Di-",
       "br": true
@@ -1405,7 +1411,7 @@
      },
      {
       "beat": 61,
-      "length": 0.5,
+      "length": 1,
       "pitch": 75,
       "lyric": "veur"
      },
@@ -1467,7 +1473,7 @@
      },
      {
       "beat": 81,
-      "length": 0.5,
+      "length": 1,
       "pitch": 67,
       "lyric": "nous"
      },
@@ -1521,14 +1527,14 @@
       "lyric": "san-"
      },
      {
-      "beat": 91.0,
-      "length": 0.5,
+      "beat": 91,
+      "length": 1,
       "pitch": 73,
       "lyric": "te,"
      },
      {
-      "beat": 92.5,
-      "length": 0.5,
+      "beat": 92,
+      "length": 1,
       "pitch": 73,
       "lyric": "que",
       "br": true
@@ -1547,7 +1553,7 @@
      },
      {
       "beat": 97,
-      "length": 0.5,
+      "length": 1,
       "pitch": 69,
       "lyric": "fer,"
      },
@@ -1607,14 +1613,14 @@
       "lyric": "ta"
      },
      {
-      "beat": 107.0,
-      "length": 0.5,
+      "beat": 107,
+      "length": 1,
       "pitch": 78,
       "lyric": "voix,"
      },
      {
-      "beat": 108.5,
-      "length": 0.5,
+      "beat": 108,
+      "length": 1,
       "pitch": 78,
       "lyric": "Dis-",
       "br": true
@@ -1654,23 +1660,23 @@
       "pitch": 75
      },
      {
-      "beat": 115.0,
-      "length": 0.5,
+      "beat": 115,
+      "length": 1,
       "pitch": 73,
       "lyric": "meil"
      },
      {
-      "beat": 116.0,
-      "length": 1.0,
+      "beat": 116,
+      "length": 1,
       "pitch": 73,
-      "lyric": "d'u-",
+      "lyric": "d'une",
       "br": true
      },
      {
       "beat": 117,
-      "length": 1.0,
+      "length": 1,
       "pitch": 72,
-      "lyric": "ne â-"
+      "lyric": "â-"
      },
      {
       "beat": 118.0,
@@ -1877,8 +1883,8 @@
       "lyric": "of-"
      },
      {
-      "beat": 195.0,
-      "length": 0.5,
+      "beat": 195,
+      "length": 1,
       "pitch": 66,
       "lyric": "fre"
      },
@@ -1920,8 +1926,8 @@
       "lyric": "tel-"
      },
      {
-      "beat": 203.0,
-      "length": 0.5,
+      "beat": 203,
+      "length": 1,
       "pitch": 68,
       "lyric": "le"
      },
@@ -1961,8 +1967,8 @@
       "lyric": "dons"
      },
      {
-      "beat": 210.0,
-      "length": 0.5,
+      "beat": 210,
+      "length": 1,
       "pitch": 73
      },
      {
@@ -1998,7 +2004,7 @@
      },
      {
       "beat": 217,
-      "length": 2.0,
+      "length": 3,
       "pitch": 68,
       "lyric": "blé,"
      },
@@ -2038,8 +2044,8 @@
       "lyric": "dons"
      },
      {
-      "beat": 226.0,
-      "length": 0.5,
+      "beat": 226,
+      "length": 1,
       "pitch": 75
      },
      {
@@ -2125,7 +2131,7 @@
      },
      {
       "beat": 265,
-      "length": 2.0,
+      "length": 3,
       "pitch": 63,
       "lyric": "ne"
      },
@@ -2138,7 +2144,7 @@
      },
      {
       "beat": 269,
-      "length": 3,
+      "length": 8,
       "pitch": 61,
       "lyric": "blé!"
      }
@@ -2188,7 +2194,7 @@
      },
      {
       "beat": 29,
-      "length": 2.5,
+      "length": 3,
       "pitch": 65,
       "lyric": "nuit,"
      },
@@ -2230,8 +2236,8 @@
       "lyric": "len-"
      },
      {
-      "beat": 39.0,
-      "length": 0.5,
+      "beat": 39,
+      "length": 1,
       "pitch": 65,
       "lyric": "ce,"
      },
@@ -2256,7 +2262,7 @@
      },
      {
       "beat": 45,
-      "length": 0.5,
+      "length": 1,
       "pitch": 63,
       "lyric": "veur"
      },
@@ -2298,13 +2304,13 @@
       "lyric": "yeux,"
      },
      {
-      "beat": 55.0,
-      "length": 0.5,
+      "beat": 55,
+      "length": 1,
       "pitch": 68
      },
      {
-      "beat": 56.5,
-      "length": 0.5,
+      "beat": 56,
+      "length": 1,
       "pitch": 66,
       "lyric": "Di-",
       "br": true
@@ -2328,7 +2334,7 @@
      },
      {
       "beat": 61,
-      "length": 0.5,
+      "length": 1,
       "pitch": 70,
       "lyric": "veur"
      },
@@ -2390,7 +2396,7 @@
      },
      {
       "beat": 81,
-      "length": 0.5,
+      "length": 1,
       "pitch": 60,
       "lyric": "nous"
      },
@@ -2444,14 +2450,14 @@
       "lyric": "san-"
      },
      {
-      "beat": 91.0,
-      "length": 0.5,
+      "beat": 91,
+      "length": 1,
       "pitch": 70,
       "lyric": "te,"
      },
      {
-      "beat": 92.5,
-      "length": 0.5,
+      "beat": 92,
+      "length": 1,
       "pitch": 70,
       "lyric": "que",
       "br": true
@@ -2470,7 +2476,7 @@
      },
      {
       "beat": 97,
-      "length": 0.5,
+      "length": 1,
       "pitch": 65,
       "lyric": "fer,"
      },
@@ -2530,14 +2536,14 @@
       "lyric": "ta"
      },
      {
-      "beat": 107.0,
-      "length": 0.5,
+      "beat": 107,
+      "length": 1,
       "pitch": 66,
       "lyric": "voix,"
      },
      {
-      "beat": 108.5,
-      "length": 0.5,
+      "beat": 108,
+      "length": 1,
       "pitch": 70,
       "lyric": "Dis-",
       "br": true
@@ -2577,23 +2583,23 @@
       "lyric": "som-"
      },
      {
-      "beat": 115.0,
-      "length": 0.5,
+      "beat": 115,
+      "length": 1,
       "pitch": 70,
       "lyric": "meil"
      },
      {
-      "beat": 116.0,
-      "length": 1.0,
+      "beat": 116,
+      "length": 1,
       "pitch": 65,
-      "lyric": "d'u-",
+      "lyric": "d'une",
       "br": true
      },
      {
       "beat": 117,
-      "length": 1.0,
+      "length": 1,
       "pitch": 64,
-      "lyric": "ne â-"
+      "lyric": "â-"
      },
      {
       "beat": 118.0,
@@ -2646,7 +2652,7 @@
      },
      {
       "beat": 133,
-      "length": 0.5,
+      "length": 1,
       "pitch": 70,
       "lyric": "duit"
      },
@@ -2713,7 +2719,7 @@
      },
      {
       "beat": 149,
-      "length": 0.5,
+      "length": 1,
       "pitch": 68,
       "lyric": "duit"
      },
@@ -2792,8 +2798,8 @@
       "lyric": "of-"
      },
      {
-      "beat": 187.0,
-      "length": 1.0,
+      "beat": 187,
+      "length": 2,
       "pitch": 65,
       "lyric": "fre"
      },
@@ -2842,8 +2848,8 @@
       "lyric": "tel-"
      },
      {
-      "beat": 203.0,
-      "length": 0.5,
+      "beat": 203,
+      "length": 1,
       "pitch": 65,
       "lyric": "le"
      },
@@ -2878,8 +2884,8 @@
       "lyric": "dons"
      },
      {
-      "beat": 210.0,
-      "length": 0.5,
+      "beat": 210,
+      "length": 1,
       "pitch": 67
      },
      {
@@ -2915,7 +2921,7 @@
      },
      {
       "beat": 217,
-      "length": 1.5,
+      "length": 2,
       "pitch": 63,
       "lyric": "blé,"
      },
@@ -2955,8 +2961,8 @@
       "lyric": "dons"
      },
      {
-      "beat": 226.0,
-      "length": 0.5,
+      "beat": 226,
+      "length": 1,
       "pitch": 70
      },
      {
@@ -3042,7 +3048,7 @@
      },
      {
       "beat": 265,
-      "length": 2.0,
+      "length": 3,
       "pitch": 60,
       "lyric": "ne"
      },
@@ -3055,7 +3061,7 @@
      },
      {
       "beat": 269,
-      "length": 3,
+      "length": 8,
       "pitch": 61,
       "lyric": "blé!"
      }
@@ -3110,8 +3116,8 @@
       "lyric": "ran-"
      },
      {
-      "beat": 15.0,
-      "length": 0.5,
+      "beat": 15,
+      "length": 1,
       "pitch": 61,
       "lyric": "ce,"
      },
@@ -3136,7 +3142,7 @@
      },
      {
       "beat": 21,
-      "length": 1.5,
+      "length": 2,
       "pitch": 61,
       "lyric": "nel"
      },
@@ -3173,7 +3179,7 @@
      },
      {
       "beat": 29,
-      "length": 2.0,
+      "length": 3,
       "pitch": 61,
       "lyric": "cieux,"
      },
@@ -3215,8 +3221,8 @@
       "lyric": "len-"
      },
      {
-      "beat": 39.0,
-      "length": 0.5,
+      "beat": 39,
+      "length": 1,
       "pitch": 60,
       "lyric": "ce,"
      },
@@ -3241,7 +3247,7 @@
      },
      {
       "beat": 45,
-      "length": 0.5,
+      "length": 1,
       "pitch": 56,
       "lyric": "veur"
      },
@@ -3283,13 +3289,13 @@
       "lyric": "yeux,"
      },
      {
-      "beat": 55.0,
-      "length": 0.5,
+      "beat": 55,
+      "length": 1,
       "pitch": 56
      },
      {
-      "beat": 56.5,
-      "length": 0.5,
+      "beat": 56,
+      "length": 1,
       "pitch": 60,
       "lyric": "Di-",
       "br": true
@@ -3318,7 +3324,7 @@
      },
      {
       "beat": 61,
-      "length": 0.5,
+      "length": 1,
       "pitch": 63,
       "lyric": "veur"
      },
@@ -3380,7 +3386,7 @@
      },
      {
       "beat": 81,
-      "length": 0.5,
+      "length": 1,
       "pitch": 52,
       "lyric": "nous"
      },
@@ -3439,14 +3445,14 @@
       "lyric": "san-"
      },
      {
-      "beat": 91.0,
-      "length": 0.5,
+      "beat": 91,
+      "length": 1,
       "pitch": 61,
       "lyric": "te,"
      },
      {
-      "beat": 92.5,
-      "length": 0.5,
+      "beat": 92,
+      "length": 1,
       "pitch": 65,
       "lyric": "que",
       "br": true
@@ -3465,7 +3471,7 @@
      },
      {
       "beat": 97,
-      "length": 0.5,
+      "length": 1,
       "pitch": 60,
       "lyric": "fer,"
      },
@@ -3638,8 +3644,8 @@
       "lyric": "duit"
      },
      {
-      "beat": 130.0,
-      "length": 0.5,
+      "beat": 130,
+      "length": 1,
       "pitch": 63
      },
      {
@@ -3720,8 +3726,8 @@
       "lyric": "duit"
      },
      {
-      "beat": 146.0,
-      "length": 0.5,
+      "beat": 146,
+      "length": 1,
       "pitch": 63
      },
      {
@@ -3804,8 +3810,8 @@
       "lyric": "dè-"
      },
      {
-      "beat": 171.0,
-      "length": 0.5,
+      "beat": 171,
+      "length": 1,
       "pitch": 61,
       "lyric": "le"
      },
@@ -3830,7 +3836,7 @@
      },
      {
       "beat": 177,
-      "length": 1.5,
+      "length": 2,
       "pitch": 61,
       "lyric": "nir"
      },
@@ -3926,8 +3932,8 @@
       "lyric": "tel-"
      },
      {
-      "beat": 203.0,
-      "length": 0.5,
+      "beat": 203,
+      "length": 1,
       "pitch": 60,
       "lyric": "le"
      },
@@ -3967,8 +3973,8 @@
       "lyric": "dons"
      },
      {
-      "beat": 210.0,
-      "length": 0.5,
+      "beat": 210,
+      "length": 1,
       "pitch": 58
      },
      {
@@ -3993,18 +3999,18 @@
      {
       "beat": 215.0,
       "length": 1.5,
-      "pitch": 54,
+      "pitch": 55,
       "lyric": "ne"
      },
      {
       "beat": 216.5,
       "length": 0.5,
-      "pitch": 54,
+      "pitch": 55,
       "lyric": "com-"
      },
      {
       "beat": 217,
-      "length": 1.5,
+      "length": 2,
       "pitch": 56,
       "lyric": "blé,"
      },
@@ -4044,8 +4050,8 @@
       "lyric": "dons"
      },
      {
-      "beat": 226.0,
-      "length": 0.5,
+      "beat": 226,
+      "length": 1,
       "pitch": 60
      },
      {
@@ -4136,7 +4142,7 @@
      },
      {
       "beat": 265,
-      "length": 2.0,
+      "length": 3,
       "pitch": 54,
       "lyric": "ne"
      },
@@ -4149,7 +4155,7 @@
      },
      {
       "beat": 269,
-      "length": 3,
+      "length": 8,
       "pitch": 53,
       "lyric": "blé!"
      }
@@ -4199,9 +4205,9 @@
      },
      {
       "beat": 5,
-      "length": 2.5,
+      "length": 3,
       "pitch": 53,
-      "lyric": "Haut,"
+      "lyric": "Haut"
      },
      {
       "beat": 8.0,
@@ -4246,8 +4252,8 @@
       "pitch": 54
      },
      {
-      "beat": 15.0,
-      "length": 0.5,
+      "beat": 15,
+      "length": 1,
       "pitch": 53,
       "lyric": "ce,"
      },
@@ -4272,7 +4278,7 @@
      },
      {
       "beat": 21,
-      "length": 1.5,
+      "length": 2,
       "pitch": 53,
       "lyric": "nel"
      },
@@ -4314,8 +4320,8 @@
       "lyric": "cieux,"
      },
      {
-      "beat": 32.0,
-      "length": 1.0,
+      "beat": 31,
+      "length": 2,
       "pitch": 48,
       "lyric": "nous",
       "br": true
@@ -4351,8 +4357,8 @@
       "lyric": "len-"
      },
      {
-      "beat": 39.0,
-      "length": 0.5,
+      "beat": 39,
+      "length": 1,
       "pitch": 53,
       "lyric": "ce,"
      },
@@ -4377,7 +4383,7 @@
      },
      {
       "beat": 45,
-      "length": 0.5,
+      "length": 1,
       "pitch": 56,
       "lyric": "veur"
      },
@@ -4419,13 +4425,13 @@
       "lyric": "yeux,"
      },
      {
-      "beat": 55.0,
-      "length": 0.5,
+      "beat": 55,
+      "length": 1,
       "pitch": 53
      },
      {
-      "beat": 56.5,
-      "length": 0.5,
+      "beat": 56,
+      "length": 1,
       "pitch": 56,
       "lyric": "Di-",
       "br": true
@@ -4454,7 +4460,7 @@
      },
      {
       "beat": 61,
-      "length": 0.5,
+      "length": 1,
       "pitch": 55,
       "lyric": "veur"
      },
@@ -4516,7 +4522,7 @@
      },
      {
       "beat": 81,
-      "length": 0.5,
+      "length": 1,
       "pitch": 48,
       "lyric": "nous"
      },
@@ -4570,14 +4576,14 @@
       "lyric": "san-"
      },
      {
-      "beat": 91.0,
-      "length": 0.5,
+      "beat": 91,
+      "length": 1,
       "pitch": 46,
       "lyric": "te,"
      },
      {
-      "beat": 92.5,
-      "length": 0.5,
+      "beat": 92,
+      "length": 1,
       "pitch": 58,
       "lyric": "que",
       "br": true
@@ -4596,7 +4602,7 @@
      },
      {
       "beat": 97,
-      "length": 0.5,
+      "length": 1,
       "pitch": 53,
       "lyric": "fer,"
      },
@@ -4723,8 +4729,8 @@
       "lyric": "san-"
      },
      {
-      "beat": 123.0,
-      "length": 0.5,
+      "beat": 123,
+      "length": 1,
       "pitch": 41,
       "lyric": "te,"
      },
@@ -4749,7 +4755,7 @@
      },
      {
       "beat": 129,
-      "length": 1.5,
+      "length": 2,
       "pitch": 56,
       "lyric": "duit"
      },
@@ -4816,7 +4822,7 @@
      },
      {
       "beat": 145,
-      "length": 1.5,
+      "length": 2,
       "pitch": 54,
       "lyric": "duit"
      },
@@ -4853,7 +4859,7 @@
      },
      {
       "beat": 153,
-      "length": 2.0,
+      "length": 3,
       "pitch": 53,
       "lyric": "lois!"
      },
@@ -4866,7 +4872,7 @@
      },
      {
       "beat": 157,
-      "length": 0.5,
+      "length": 1,
       "pitch": 56,
       "lyric": "Christ"
      },
@@ -4896,23 +4902,17 @@
       "lyric": "ra-"
      },
      {
-      "beat": 163.0,
-      "length": 0.5,
+      "beat": 163,
+      "length": 1,
       "pitch": 53,
-      "lyric": "ble"
+      "lyric": "ble à"
      },
      {
-      "beat": 164.0,
-      "length": 0.5,
+      "beat": 164,
+      "length": 1,
       "pitch": 53,
-      "lyric": "à",
+      "lyric": "ce",
       "br": true
-     },
-     {
-      "beat": 164.5,
-      "length": 0.5,
-      "pitch": 53,
-      "lyric": "ce"
      },
      {
       "beat": 165,
@@ -4944,8 +4944,8 @@
       "pitch": 54
      },
      {
-      "beat": 171.0,
-      "length": 0.5,
+      "beat": 171,
+      "length": 1,
       "pitch": 53,
       "lyric": "le"
      },
@@ -4970,7 +4970,7 @@
      },
      {
       "beat": 177,
-      "length": 1.5,
+      "length": 2,
       "pitch": 53,
       "lyric": "nir"
      },
@@ -5007,7 +5007,7 @@
      },
      {
       "beat": 185,
-      "length": 0.5,
+      "length": 1,
       "pitch": 49,
       "lyric": "blé,"
      },
@@ -5032,7 +5032,7 @@
      },
      {
       "beat": 189,
-      "length": 1.5,
+      "length": 2,
       "pitch": 49,
       "lyric": "chants"
      },
@@ -5059,7 +5059,8 @@
       "beat": 195.0,
       "length": 1.0,
       "pitch": 51,
-      "lyric": "ta"
+      "lyric": "ta",
+      "br": true
      },
      {
       "beat": 196.0,
@@ -5069,16 +5070,9 @@
      },
      {
       "beat": 197,
-      "length": 0.5,
-      "pitch": 49,
-      "lyric": "re"
-     },
-     {
-      "beat": 198.0,
-      "length": 1.0,
-      "pitch": 49,
-      "lyric": "im-",
-      "br": true
+      "length": 2,
+      "pitch": 48,
+      "lyric": "re im-"
      },
      {
       "beat": 199.0,
@@ -5098,8 +5092,8 @@
       "pitch": 48
      },
      {
-      "beat": 203.0,
-      "length": 0.5,
+      "beat": 203,
+      "length": 1,
       "pitch": 53,
       "lyric": "le"
      },
@@ -5139,8 +5133,8 @@
       "lyric": "dons"
      },
      {
-      "beat": 210.0,
-      "length": 0.5,
+      "beat": 210,
+      "length": 1,
       "pitch": 52
      },
      {
@@ -5176,7 +5170,7 @@
      },
      {
       "beat": 217,
-      "length": 1.5,
+      "length": 2,
       "pitch": 48,
       "lyric": "blé,"
      },
@@ -5216,8 +5210,8 @@
       "lyric": "dons"
      },
      {
-      "beat": 226.0,
-      "length": 0.5,
+      "beat": 226,
+      "length": 1,
       "pitch": 54
      },
      {
@@ -5303,7 +5297,7 @@
      },
      {
       "beat": 265,
-      "length": 2.0,
+      "length": 3,
       "pitch": 44,
       "lyric": "ne"
      },
@@ -5316,7 +5310,7 @@
      },
      {
       "beat": 269,
-      "length": 3,
+      "length": 8,
       "pitch": 49,
       "lyric": "blé!"
      }

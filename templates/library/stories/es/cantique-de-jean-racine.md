@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: cantique de jean racine significado | cantique de jean racine traducción | cantique de jean racine letra en español | cantique de jean racine historia | cuándo escribió fauré el cantique de jean racine | cantique de jean racine fauré
-translatedFrom: 7fff0dfc0084
+translatedFrom: 19c7fe30ffd6
 ---
 
 El Cantique de Jean Racine, "el cántico de Jean Racine", es una obra para coro a cuatro voces y órgano de Gabriel Fauré, que la escribió en 1865 siendo estudiante en una escuela de música sacra de París [^koechlin][^nectoux]. Nectoux escribe que lo compuso para el concurso de fin de estudios de la escuela y que con él ganó el primer premio de composición ese verano [^nectoux]. La letra es del dramaturgo y poeta Jean Racine [^bnf-racine]: una versión francesa de Consors paterni luminis, un himno latino atribuido desde hace siglos a san Ambrosio y cantado los martes en el oficio nocturno [^mesnard][^julian]. Empieza "Verbe égal au Très-Haut", "Verbo igual al Altísimo", y también se llama Cantique de Racine, la op. 11 de Fauré [^koechlin][^schoen1876]. Cantamos las cuatro voces del propio Fauré, en francés, a partir de su impresión más antigua conocida.
@@ -86,7 +86,7 @@ El himno latino pertenece a maitines, el oficio nocturno de oración, de los mar
 
 La obra está en re bemol mayor, Andante, a cuatro tiempos por compás. En la partitura de Fauré el órgano toca doce compases solo, y luego los bajos empiezan, en voz baja, "Verbe égal au Très-Haut"; los tenores se les unen en "Notre unique espérance", las contraltos entran en "De la paisible nuit" y las sopranos las últimas, en "nous rompons le silence" [^schoen1876]. Tras la primera estrofa el coro calla mientras el órgano toca solo. Nuestro arreglo deja fuera el órgano. La tercera estrofa empieza con los bajos solos, "Ô Christ, sois favorable", y la obra termina repitiendo "Et de tes dons qu'il retourne comblé!", frenando, poco rall., hasta un largo acorde sostenido [^schoen1876].
 
-Nuestro arreglo se lee de la impresión de 1876: las cuatro voces del propio Fauré, cada nota como está impresa, en re bemol, en francés, solo para cuatro cantantes, porque las voces entran una a una y se cruzan [^schoen1876]. El órgano se deja fuera: empezamos con la entrada de los bajos, su interludio se convierte en un silencio de cinco tiempos y el último acorde se sostiene tres tiempos. Se canta lento, a 60 pulsos por minuto, dura unos cuatro minutos y medio, y lleva respiraciones escritas en las comas de Racine.
+Nuestro arreglo se lee de la impresión de 1876: las cuatro voces del propio Fauré, cada nota como está impresa, en re bemol, en francés, solo para cuatro cantantes, porque las voces entran una a una y se cruzan [^schoen1876]. El órgano se deja fuera: empezamos con la entrada de los bajos, su interludio se convierte en un silencio de cinco tiempos y el último acorde se sostiene sus dos compases completos. Se canta lento, a 60 pulsos por minuto, dura unos cuatro minutos y medio, y lleva marcas de respiración entre palabras, sin acortar ninguna nota.
 
 ## Versiones y otras letras
 

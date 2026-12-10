@@ -85,7 +85,7 @@ The Latin hymn belongs to Matins, the night office of prayer, on Tuesdays [^juli
 
 The piece is in D-flat major, Andante, four beats to the bar. In Fauré's score the organ plays twelve bars alone, then the basses begin, softly, "Verbe égal au Très-Haut"; the tenors join them on "Notre unique espérance", the altos come in on "De la paisible nuit" and the sopranos last, on "nous rompons le silence" [^schoen1876]. After the first verse the choir rests while the organ plays alone. Our arrangement leaves the organ out. The third verse begins with the basses alone, "Ô Christ, sois favorable", and the piece ends repeating "Et de tes dons qu'il retourne comblé!", slowing down, poco rall., onto a long held chord [^schoen1876].
 
-Our arrangement is read from the 1876 printing: Fauré's own four voice parts, every note as printed, in D-flat, in French, for four singers only, because the parts enter one by one and cross [^schoen1876]. The organ is left out: we start on the basses' entry, its interlude becomes a rest of five beats, and the last chord is held three beats. It is sung slowly, 60 beats a minute, and runs about four and a half minutes, with breaths written in at Racine's commas.
+Our arrangement is read from the 1876 printing: Fauré's own four voice parts, every note as printed, in D-flat, in French, for four singers only, because the parts enter one by one and cross [^schoen1876]. The organ is left out: we start on the basses' entry, its interlude becomes a rest of five beats, and the last chord is held its full two bars. It is sung slowly, 60 beats a minute, and runs about four and a half minutes, with breath marks between words and no note shortened.
 
 ## Versions and other words
 
