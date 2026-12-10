@@ -97,6 +97,8 @@ def check(path):
             problems.append(f"{where}: voicing {count} leaves out the melody ({melodies[0]})")
     check_meters(song, where)
     check_bar_numbers(song, where)
+    check_verified(song, where)
+    check_aliases(song, where)
     check_respelling(song, where, parts)
     if "hidden" in song and not isinstance(song["hidden"], bool):
         problems.append(f"{where}: \"hidden\" is true or false")
@@ -168,6 +170,42 @@ def check_meters(song, where):
         if abs(bars - round(bars)) > 1e-6:
             problems.append(f"{where}: meters[{i}] at beat {beat} is not on a bar line of {current}")
         start, current = beat, sig
+
+
+def check_verified(song, where):
+    """verified (optional): {date, source}, the day a song passed a note-by-note check against a named score, and that
+    score. Only songs with it are offered in concert emails. Not music: adding it needs no new version."""
+    v = song.get("verified")
+    if v is None:
+        return
+    import datetime
+    if not isinstance(v, dict) or set(v) != {"date", "source"}:
+        problems.append(f"{where}: verified is {{date, source}}, both and nothing else")
+        return
+    d, src = v.get("date"), v.get("source")
+    try:
+        ok = isinstance(d, str) and len(d) == 10 and datetime.date.fromisoformat(d).isoformat() == d
+    except ValueError:
+        ok = False
+    if not ok:
+        problems.append(f"{where}: verified.date {d!r} is not a real date as YYYY-MM-DD")
+    if not isinstance(src, str) or not 1 <= len(src.strip()) <= 300 or len(src) > 300:
+        problems.append(f"{where}: verified.source is the score checked against, 1 to 300 characters")
+
+
+def check_aliases(song, where):
+    """aliases (optional): other names a programme or a search might use (the original-language title, a well-known
+    translation, first words): 1 to 20 strings of 1 to 200 characters, no repeats. Not music."""
+    al = song.get("aliases")
+    if al is None:
+        return
+    if not isinstance(al, list) or not 1 <= len(al) <= 20:
+        problems.append(f"{where}: aliases is a list of 1 to 20 names")
+        return
+    if any(not isinstance(x, str) or not 1 <= len(x.strip()) <= 200 or len(x) > 200 for x in al):
+        problems.append(f"{where}: each alias is 1 to 200 characters")
+    elif len({x.strip().casefold() for x in al}) != len(al):
+        problems.append(f"{where}: aliases repeat a name")
 
 
 def check_bar_numbers(song, where):
