@@ -249,6 +249,15 @@ def check_rights(song, where):
         return isinstance(value, int) and not isinstance(value, bool) and 1000 <= value <= 2100
 
     makers, printed, made = song.get("makers"), song.get("firstPublished"), song.get("made")
+    # Each part page's title is ":song :Part Part", the tune's ":song :Part Part (Melody)", within 60 characters (the
+    # app's SongPartViewTest; rounds are titled another way): a longer name goes in aliases.
+    names = {"soprano": "Soprano", "alto": "Alto", "tenor": "Tenor", "bass": "Bass", "baritone": "Baritone", "lead": "Lead"}
+    if song.get("reviewed") and not song.get("versionOf") and "round" not in (song.get("genre") or []) and isinstance(song.get("title"), str):
+        for part in song.get("parts") or []:
+            name = names.get(part.get("key"), str(part.get("name") or part.get("key") or ""))
+            line = f"{song['title']} {name} Part" + (" (Melody)" if part.get("melody") else "")
+            if len(line) > 60:
+                problems.append(f"{where}: its part page title \"{line}\" is {len(line)} characters, over 60: put the long name in aliases")
     story = ROOT / "templates" / "library" / "stories" / f"{song.get('id')}.md" if isinstance(song.get("id"), str) else None
     if song.get("reviewed") and not song.get("versionOf") and story is not None and story.exists():
         # A song opens only on top of its reviewed story (ai-voice, 2026-12-10): the song page shows a story only when
