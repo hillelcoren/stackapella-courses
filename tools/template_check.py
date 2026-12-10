@@ -249,6 +249,13 @@ def check_rights(song, where):
         return isinstance(value, int) and not isinstance(value, bool) and 1000 <= value <= 2100
 
     makers, printed, made = song.get("makers"), song.get("firstPublished"), song.get("made")
+    story = ROOT / "templates" / "library" / "stories" / f"{song.get('id')}.md" if isinstance(song.get("id"), str) else None
+    if song.get("reviewed") and not song.get("versionOf") and story is not None and story.exists():
+        # A song opens only on top of its reviewed story (ai-voice, 2026-12-10): the song page shows a story only when
+        # it is reviewed, and an open song without one loses its page's part links (SongPartViewTest).
+        front = story.read_text().split("---")[1] if story.read_text().startswith("---") else ""
+        if not re.search(r"^reviewed:\s*true\s*$", front, re.M):
+            problems.append(f"{where}: an open song's story ({story.name}) must be reviewed: true first")
     if song.get("reviewed") and makers is None:
         problems.append(f"{where}: an open song needs makers (an empty list if all of it is traditional or anonymous)")
     if song.get("reviewed") and printed is None and made is None:
