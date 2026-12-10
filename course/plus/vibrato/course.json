@@ -712,6 +712,24 @@
                                             "en": "It started straight, then the wave came in: a delayed vibrato. You'll sing it in unit 4.",
                                             "es": "Empezó lisa y luego entró la onda: un vibrato tardío. Lo cantarás en la unidad 4."
                                         }
+                                    },
+                                    {
+                                        "prompt": {"en": "Which one is straight?", "es": "¿Cuál es liso?"},
+                                        "clips": [{"clip": "vibrato.straight"}, {"clip": "vibrato.natural"}],
+                                        "answer": 0,
+                                        "why": {"en": "A stays on one line. B moves a little up and down: that's a wave.", "es": "A se queda en una línea. B sube y baja un poco: eso es una onda."}
+                                    },
+                                    {
+                                        "prompt": {"en": "Which one has a wave?", "es": "¿En cuál hay una onda?"},
+                                        "clips": [{"clip": "vibrato.natural-high"}, {"clip": "vibrato.straight-high"}],
+                                        "answer": 0,
+                                        "why": {"en": "Higher up, the same: A waves, B stays on one line.", "es": "Más agudo, lo mismo: A ondula y B se queda en una línea."}
+                                    },
+                                    {
+                                        "prompt": {"en": "Which one is a wobble?", "es": "¿Cuál tiene vaivén?"},
+                                        "clips": [{"clip": "vibrato.natural"}, {"clip": "vibrato.wobble"}],
+                                        "answer": 1,
+                                        "why": {"en": "B is slow and wide: a wobble. A natural vibrato is quicker and smaller.", "es": "B es lento y ancho: un vaivén. Un vibrato natural es más rápido y más pequeño."}
                                     }
                                 ]
                             },
@@ -1357,6 +1375,18 @@
                                             "en": "B swings further either side of the note. Wider isn't better: an easy, even width is the goal.",
                                             "es": "B se aleja más a cada lado de la nota. Más ancho no es mejor: lo que buscas es una amplitud cómoda y regular."
                                         }
+                                    },
+                                    {
+                                        "prompt": {"en": "Which wave is quicker?", "es": "¿Qué onda es más rápida?"},
+                                        "clips": [{"clip": "vibrato.steered"}, {"clip": "vibrato.natural"}],
+                                        "answer": 1,
+                                        "why": {"en": "B waves about five or six times a second; A, about three.", "es": "B ondula unas cinco o seis veces por segundo; A, unas tres."}
+                                    },
+                                    {
+                                        "prompt": {"en": "Which vibrato is wider?", "es": "¿Qué vibrato es más ancho?"},
+                                        "clips": [{"clip": "vibrato.natural"}, {"clip": "vibrato.wide"}],
+                                        "answer": 1,
+                                        "why": {"en": "B swings further either side of the note. Wider isn't better: an easy, even width is the goal.", "es": "B se aleja más a cada lado de la nota. Más ancho no es mejor: lo que buscas es una amplitud cómoda y regular."}
                                     }
                                 ]
                             }

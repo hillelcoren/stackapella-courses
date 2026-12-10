@@ -749,7 +749,7 @@
         {
             "id": "vibrato.straight",
             "course": "vibrato",
-            "used": [],
+            "used": ["vib-1-hear"],
             "sing": {
                 "en": "Hold \"ah\" for three seconds, with no vibrato. Light and calm.",
                 "es": "Sostén \"a\" tres segundos, sin vibrato. Con ligereza y calma."
@@ -784,7 +784,7 @@
         {
             "id": "vibrato.natural",
             "course": "vibrato",
-            "used": [],
+            "used": ["vib-1-hear", "vib-2-echo"],
             "sing": {
                 "en": "Hold \"ah\" for three seconds, with your natural vibrato.",
                 "es": "Sostén \"a\" tres segundos, con tu vibrato natural."
@@ -822,7 +822,7 @@
         {
             "id": "vibrato.wide",
             "course": "vibrato",
-            "used": [],
+            "used": ["vib-2-echo"],
             "sing": {
                 "en": "Hold \"ah\" for three seconds, with a wider vibrato than your natural one.",
                 "es": "Sostén \"a\" tres segundos, con un vibrato más amplio que el tuyo."
@@ -860,7 +860,7 @@
         {
             "id": "vibrato.wobble",
             "course": "vibrato",
-            "used": [],
+            "used": ["vib-1-hear"],
             "sing": {
                 "en": "Hold \"ah\" for three seconds, with a slow, wide wobble: about three waves a second.",
                 "es": "Sostén \"a\" tres segundos, con una ondulación lenta y amplia: unas tres ondas por segundo."
@@ -938,7 +938,7 @@
         {
             "id": "vibrato.straight-high",
             "course": "vibrato",
-            "used": [],
+            "used": ["vib-1-hear"],
             "sing": {
                 "en": "Hold \"ah\" on this higher note, with no vibrato.",
                 "es": "Sostén \"a\" en esta nota más aguda, sin vibrato."
@@ -973,7 +973,7 @@
         {
             "id": "vibrato.natural-high",
             "course": "vibrato",
-            "used": [],
+            "used": ["vib-1-hear"],
             "sing": {
                 "en": "Hold \"ah\" on this higher note, with your natural vibrato.",
                 "es": "Sostén \"a\" en esta nota más aguda, con tu vibrato natural."
@@ -1011,7 +1011,7 @@
         {
             "id": "vibrato.steered",
             "course": "vibrato",
-            "used": [],
+            "used": ["vib-2-echo"],
             "sing": {
                 "en": "Rock evenly between two close notes on \"ah\", about three times a second.",
                 "es": "Con \"a\", oscila con regularidad entre dos notas cercanas, unas tres veces por segundo."
@@ -1125,7 +1125,7 @@
         {
             "id": "pop.styled",
             "course": "pop",
-            "used": [],
+            "used": ["pop-2-hear"],
             "sing": {
                 "en": "Only if you're comfortable with a country sound; skip any you're not. Sing \"Down in the valley, the valley so low\". Slide up into \"val-\", and let \"low\" fall away. Start on the note we play.",
                 "es": "Solo si te sientes a gusto con un sonido country; salta los que no. Canta \"Down in the valley, the valley so low\". Sube deslizándote a \"val-\" y deja caer \"low\". Empieza en la nota que tocamos."
@@ -1169,7 +1169,7 @@
         {
             "id": "pop.breathy",
             "course": "pop",
-            "used": [],
+            "used": ["pop-3-colours"],
             "sing": {
                 "en": "Only if you're comfortable with a country sound; skip any you're not. Sing \"Down in the valley, the valley so low\". Breathy and quiet. Start on the note we play.",
                 "es": "Solo si te sientes a gusto con un sonido country; salta los que no. Canta \"Down in the valley, the valley so low\". Con aire en la voz y bajito. Empieza en la nota que tocamos."
@@ -1192,7 +1192,7 @@
         {
             "id": "pop.bright",
             "course": "pop",
-            "used": [],
+            "used": ["pop-3-colours"],
             "sing": {
                 "en": "Only if you're comfortable with a country sound; skip any you're not. Sing \"Down in the valley, the valley so low\". Clear and bright. Start on the note we play.",
                 "es": "Solo si te sientes a gusto con un sonido country; salta los que no. Canta \"Down in the valley, the valley so low\". Con un sonido claro y brillante. Empieza en la nota que tocamos."
@@ -1215,7 +1215,7 @@
         {
             "id": "pop.twang",
             "course": "pop",
-            "used": [],
+            "used": ["pop-3-colours"],
             "sing": {
                 "en": "Only if you're comfortable with a country sound; skip any you're not. Sing \"Down in the valley, the valley so low\". With a little country twang. Start on the note we play.",
                 "es": "Solo si te sientes a gusto con un sonido country; salta los que no. Canta \"Down in the valley, the valley so low\". Con un poco de twang, al estilo country. Empieza en la nota que tocamos."
@@ -1498,7 +1498,7 @@
         {
             "id": "breath.end-steady",
             "course": "breath",
-            "used": [],
+            "used": ["br-2-end"],
             "sing": {
                 "en": "Hold \"oo\" for six seconds, steady to the end.",
                 "es": "Sostén \"u\" seis segundos, estable hasta el final."
@@ -1530,7 +1530,7 @@
         {
             "id": "breath.end-ranout",
             "course": "breath",
-            "used": [],
+            "used": ["br-2-end"],
             "sing": {
                 "en": "Hold \"oo\" for six seconds, and let the last second sag, as if you were running out of air. Only pretend.",
                 "es": "Sostén \"u\" seis segundos y deja que el último decaiga, como si se te acabara el aire. Solo fíngelo."

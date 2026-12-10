@@ -1500,6 +1500,12 @@
                                             "en": "A: steady to its very end.",
                                             "es": "A: estable hasta el final."
                                         }
+                                    },
+                                    {
+                                        "prompt": {"en": "Which one ran out of air?", "es": "¿Cuál se quedó sin aire?"},
+                                        "clips": [{"clip": "breath.end-steady"}, {"clip": "breath.end-ranout"}],
+                                        "answer": 1,
+                                        "why": {"en": "B sags at its end: the air ran out. A stops on purpose, still steady.", "es": "B se cae al final: se acabó el aire. A termina a propósito, todavía estable."}
                                     }
                                 ]
                             },

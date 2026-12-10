@@ -781,6 +781,17 @@
                                         ],
                                         "answer": 1,
                                         "why": { "en": "B put a move on nearly every note. A saved two for the long notes, and they meant more.", "es": "B puso un recurso en casi cada nota. A guardó dos para las notas largas, y lucieron más." }
+                                    },
+                                    {
+                                        "prompt": {"en": "Which moves did you hear?", "es": "¿Qué recursos oíste?"},
+                                        "clips": [{"label": {"en": "The line", "es": "La frase"}, "clip": "pop.styled"}],
+                                        "options": [
+                                            {"en": "A scoop and a fall-off", "es": "Un arrastre y una caída"},
+                                            {"en": "A slide and a cry", "es": "Un portamento y un quiebro"},
+                                            {"en": "None: it's plain", "es": "Ninguno: está tal cual"}
+                                        ],
+                                        "answer": 0,
+                                        "why": {"en": "A scoop up into \"val-\", and a fall-off on \"low\": two moves, each used once.", "es": "Un arrastre hasta \"val-\" y una caída en \"low\": dos recursos, cada uno una vez."}
                                     }
                                 ]
                             },
@@ -965,6 +976,7 @@
                                 "tempo": 96,
                                 "lead": 3,
                                 "model": {
+                                    "clip": "pop.breathy",
                                     "notes": [
                                         { "beat": 0, "length": 1, "step": -5, "lyric": "Down" },
                                         { "beat": 1, "length": 1, "step": 0, "lyric": "in" },
@@ -997,6 +1009,7 @@
                                 "tempo": 96,
                                 "lead": 3,
                                 "model": {
+                                    "clip": "pop.bright",
                                     "notes": [
                                         { "beat": 0, "length": 1, "step": -5, "lyric": "Down" },
                                         { "beat": 1, "length": 1, "step": 0, "lyric": "in" },
@@ -1029,6 +1042,7 @@
                                 "tempo": 96,
                                 "lead": 3,
                                 "model": {
+                                    "clip": "pop.twang",
                                     "notes": [
                                         { "beat": 0, "length": 1, "step": -5, "lyric": "Down" },
                                         { "beat": 1, "length": 1, "step": 0, "lyric": "in" },
