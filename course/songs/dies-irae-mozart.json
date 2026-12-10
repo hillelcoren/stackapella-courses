@@ -547,7 +547,7 @@
                 },
                 {
                     "id": "song-dies-irae-mozart-soprano-12",
-                    "title": {"en": "Lines 26 to 28"},
+                    "title": {"en": "Lines 26 and 27", "es": "Frases 26 y 27"},
                     "strictness": "relaxed",
                     "steps": [
                         {
@@ -578,6 +578,26 @@
                         },
                         {
                             "kind": "play",
+                            "text": {"en": "Now lines 26 and 27 joined: hear them, then sing them back.", "es": "Ahora las frases 26 y 27 seguidas: escúchalas y repítelas."},
+                            "exercise": {
+                                "song": {
+                                    "template": "dies-irae-mozart",
+                                    "part": "soprano",
+                                    "phrases": [25, 26]
+                                },
+                                "turn": true
+                            },
+                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
+                        }
+                    ]
+                },
+                {
+                    "id": "song-dies-irae-mozart-soprano-13",
+                    "title": {"en": "Lines 28 to 30", "es": "Frases 28 a 30"},
+                    "strictness": "relaxed",
+                    "steps": [
+                        {
+                            "kind": "play",
                             "text": {"en": "Hear line 28, then sing it back.", "es": "Escucha la frase 28 y repítela."},
                             "exercise": {
                                 "song": {
@@ -589,26 +609,6 @@
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         },
-                        {
-                            "kind": "play",
-                            "text": {"en": "Now lines 26 to 28 joined, with the guide."},
-                            "exercise": {
-                                "song": {
-                                    "template": "dies-irae-mozart",
-                                    "part": "soprano",
-                                    "phrases": [25, 26, 27]
-                                },
-                                "turn": false
-                            },
-                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
-                        }
-                    ]
-                },
-                {
-                    "id": "song-dies-irae-mozart-soprano-13",
-                    "title": {"en": "Lines 29 and 30", "es": "Frases 29 y 30"},
-                    "strictness": "relaxed",
-                    "steps": [
                         {
                             "kind": "play",
                             "text": {"en": "Line 29 is line 27 again. Sing it with the guide."},
@@ -624,27 +624,27 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Line 30 is the tune of line 28 again, with new words. Sing it with the guide."},
+                            "text": {"en": "Hear line 30, then sing it back.", "es": "Escucha la frase 30 y repítela."},
                             "exercise": {
                                 "song": {
                                     "template": "dies-irae-mozart",
                                     "part": "soprano",
                                     "phrases": [29]
                                 },
-                                "turn": false
+                                "turn": true
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Now lines 29 and 30 joined: hear them, then sing them back.", "es": "Ahora las frases 29 y 30 seguidas: escúchalas y repítelas."},
+                            "text": {"en": "Now lines 28 to 30 joined, with the guide."},
                             "exercise": {
                                 "song": {
                                     "template": "dies-irae-mozart",
                                     "part": "soprano",
-                                    "phrases": [28, 29]
+                                    "phrases": [27, 28, 29]
                                 },
-                                "turn": true
+                                "turn": false
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         }
@@ -1325,7 +1325,7 @@
                 },
                 {
                     "id": "song-dies-irae-mozart-alto-11",
-                    "title": {"en": "Lines 27 to 30", "es": "Frases 27 a 30"},
+                    "title": {"en": "Lines 27 and 28", "es": "Frases 27 y 28"},
                     "strictness": "relaxed",
                     "steps": [
                         {
@@ -1356,6 +1356,26 @@
                         },
                         {
                             "kind": "play",
+                            "text": {"en": "Now lines 27 and 28 joined: hear them, then sing them back.", "es": "Ahora las frases 27 y 28 seguidas: escúchalas y repítelas."},
+                            "exercise": {
+                                "song": {
+                                    "template": "dies-irae-mozart",
+                                    "part": "alto",
+                                    "phrases": [26, 27]
+                                },
+                                "turn": true
+                            },
+                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
+                        }
+                    ]
+                },
+                {
+                    "id": "song-dies-irae-mozart-alto-12",
+                    "title": {"en": "Lines 29 and 30", "es": "Frases 29 y 30"},
+                    "strictness": "relaxed",
+                    "steps": [
+                        {
+                            "kind": "play",
                             "text": {"en": "Hear line 29, then sing it back.", "es": "Escucha la frase 29 y repítela."},
                             "exercise": {
                                 "song": {
@@ -1369,34 +1389,34 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Line 30 is the tune of line 28 again, with new words. Sing it with the guide."},
+                            "text": {"en": "Hear line 30, then sing it back.", "es": "Escucha la frase 30 y repítela."},
                             "exercise": {
                                 "song": {
                                     "template": "dies-irae-mozart",
                                     "part": "alto",
                                     "phrases": [29]
                                 },
-                                "turn": false
+                                "turn": true
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Now lines 27 to 30 joined, with the guide.", "es": "Ahora las frases 27 a 30 seguidas, con la guía."},
+                            "text": {"en": "Now lines 29 and 30 joined: hear them, then sing them back.", "es": "Ahora las frases 29 y 30 seguidas: escúchalas y repítelas."},
                             "exercise": {
                                 "song": {
                                     "template": "dies-irae-mozart",
                                     "part": "alto",
-                                    "phrases": [26, 27, 28, 29]
+                                    "phrases": [28, 29]
                                 },
-                                "turn": false
+                                "turn": true
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         }
                     ]
                 },
                 {
-                    "id": "song-dies-irae-mozart-alto-12",
+                    "id": "song-dies-irae-mozart-alto-13",
                     "title": {"en": "The whole song", "es": "La canción entera"},
                     "steps": [
                         {
@@ -1467,7 +1487,7 @@
                     ]
                 },
                 {
-                    "id": "song-dies-irae-mozart-alto-13",
+                    "id": "song-dies-irae-mozart-alto-14",
                     "title": {"en": "With the others", "es": "Con los demás"},
                     "steps": [
                         {
@@ -1487,7 +1507,7 @@
                     ]
                 },
                 {
-                    "id": "song-dies-irae-mozart-alto-14",
+                    "id": "song-dies-irae-mozart-alto-15",
                     "title": {"en": "On your own", "es": "Sin guía"},
                     "steps": [
                         {
@@ -1525,7 +1545,7 @@
                     ]
                 },
                 {
-                    "id": "song-dies-irae-mozart-alto-15",
+                    "id": "song-dies-irae-mozart-alto-16",
                     "title": {"en": "Record it", "es": "Grabar"},
                     "steps": [
                         {"kind": "record", "text": {"en": "Record the alto part of Dies irae in Sing, with the other parts playing."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "dies-irae-mozart", "singers": 4, "part": "alto"}
