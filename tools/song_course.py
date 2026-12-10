@@ -180,6 +180,8 @@ SONGS = {
     "when-i-survey-the-wondrous-cross": "with the song",
     # Easter, for choirs picking spring music (2026-12-10).
     "christ-the-lord-is-risen-today": "with the song",
+    # Palm Sunday, for choirs picking spring music (2026-12-10).
+    "all-glory-laud-and-honour": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
