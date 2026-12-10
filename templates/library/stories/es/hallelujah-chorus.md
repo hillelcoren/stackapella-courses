@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: aleluya de handel historia | quién escribió el aleluya de handel | coro aleluya el mesías | por qué se ponen de pie en el aleluya | aleluya de handel letra en español | aleluya de handel significado | aleluya de handel versículo de la biblia | cuándo se escribió el aleluya de handel
-translatedFrom: 92e5664866b5
+translatedFrom: 2a9d5bb4c972
 listen: Internet Archive, grabación de 1909 | https://archive.org/details/loc-jukebox-128280-hallelujah-chorus || Internet Archive, grabación de 1916 | https://archive.org/details/loc-jukebox-751572-hallelujah-chorus
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; el Aleluya termina en el folio 106 | https://searcharchives.bl.uk/catalog/040-001948673
 ---
@@ -88,7 +88,7 @@ En tiempos de Handel, El Mesías era una obra de concierto, que se oía en teatr
 
 Handel lo construye con bloques breves [^prout1902]. Las cuatro voces gritan juntas "Hallelujah"; luego todas cantan "For the Lord God Omnipotent reigneth" al unísono, con las mismas notas, cada una en su octava. Después esa frase pasa de una voz a otra mientras las demás responden "Hallelujah". "The kingdom of this world" es suave, en largos acordes a cuatro voces. "And He shall reign for ever and ever" entra voz a voz, el bajo, el tenor, la contralto y por fin la soprano, y bajo las notas largas de "King of Kings, and Lord of Lords" las demás voces responden "for ever and ever, Hallelujah". Prout advierte que la indicación suave en "The kingdom of this world" es tradición y no de Handel: en el autógrafo no hay base para ella, así que la imprimió entre paréntesis [^prout1902].
 
-Nuestro arreglo parte de la partitura completa de Prout de 1902, n.º 44, "Allegro", negra = 72, en Re [^prout1902]. Cantamos el coro entero con las cuatro voces de Handel, en su tonalidad, sin la orquesta: se omiten sus tres compases de introducción, así que la canción empieza en el primer "Hallelujah" del coro. Lo llevamos a 60 pulsos por minuto en lugar de 72, para que los silencios breves de Handel den tiempo a respirar, y hemos añadido algunas respiraciones más para principiantes; dura unos seis minutos. Conservamos las dos correcciones de Prout tomadas del autógrafo: los lugares donde "jah" y el siguiente "Hal-" comparten una nota, y el "and He shall reign, and He shall reign" del tenor cerca del final, que todas las ediciones anteriores traían mal [^prout1902]. Es solo para cuatro cantantes, porque las voces se turnan las melodías.
+Nuestro arreglo parte de la partitura completa de Prout de 1902, n.º 44, "Allegro", negra = 72, en Re [^prout1902]. Cantamos el coro entero con las cuatro voces de Handel, en su tonalidad, sin la orquesta: se omiten sus tres compases de introducción, así que la canción empieza en el primer "Hallelujah" del coro. Lo llevamos a 60 pulsos por minuto en lugar de 72, para que los silencios breves de Handel den tiempo a respirar; cada nota se canta como está impresa, y las marcas de respiración indican a los principiantes dónde respirar; dura unos seis minutos. Conservamos las dos correcciones de Prout tomadas del autógrafo: los lugares donde "jah" y el siguiente "Hal-" comparten una nota, y el "and He shall reign, and He shall reign" del tenor cerca del final, que todas las ediciones anteriores traían mal [^prout1902]. Es solo para cuatro cantantes, porque las voces se turnan las melodías.
 
 ## Versiones y otras letras
 
