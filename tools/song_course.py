@@ -176,6 +176,8 @@ SONGS = {
     "how-can-i-keep-from-singing": "with the song",
     # A singer asked for it (2026-12-08).
     "the-twelve-days-of-christmas": "with the song",
+    # Easter and Lent, for choirs picking spring music (2026-12-10).
+    "when-i-survey-the-wondrous-cross": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")

@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "when-i-survey-the-wondrous-cross",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 64,
+    "high": 70,
+    "semitones": 6
+  },
+  "scale": {
+    "notes": 4,
+    "kind": "other",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa"
+    ],
+    "missing": [
+      "sol",
+      "la",
+      "ti"
+    ]
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 39,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.44,
+  "climaxAt": 0.16,
+  "opening": [
+    "do",
+    "re",
+    "mi",
+    "re"
+  ],
+  "ending": [
+    "mi",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 8,
+    "parts": {
+      "soprano": 8,
+      "alto": 14,
+      "tenor": 10,
+      "bass": 37
+    }
+  },
+  "kin": [
+    {
+      "id": "row-row-row",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "re",
+        "mi",
+        "re"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "if-ye-love-me",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "re",
+        "mi",
+        "re"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}
