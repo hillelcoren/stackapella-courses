@@ -20,7 +20,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: false
 searches: quién escribió all glory laud and honor | all glory laud and honor significado | all glory laud and honor letra | all glory laud and honor domingo de ramos | es all glory laud and honor un himno de pascua | all glory laud and honor himno católico | es all glory laud and honor de dominio público
-translatedFrom: 9c71351e75b2
+translatedFrom: 4ddec0e22790
 ---
 
 All Glory, Laud and Honour, que los himnarios estadounidenses imprimen como All Glory, Laud, and Honor, es un himno para el Domingo de Ramos, el domingo anterior a la Pascua, cuando las iglesias recuerdan la entrada de Jesús en Jerusalén entre los hosannas de la multitud [^ham1861][^umh280][^kjv]. Su letra es la versión inglesa que John Mason Neale hizo de "Gloria, laus et honor", un himno latino de Teodulfo de Orleans, un obispo de la época de Carlomagno que murió en 821 [^neale1851][^julian1907][^cath-theodulf]. Su melodía, ST. THEODULPH, es de Melchior Teschner; la escribió para un himno alemán para los moribundos, y se imprimió en Leipzig en 1614 o 1615 [^zahn][^adb-teschner][^hymnary-tune]. Hymns Ancient and Modern unió esa letra a esa melodía en 1861, a cuatro voces de William Henry Monk [^ham1861][^hymnary-tune]. El latín se cantaba en las procesiones del Domingo de Ramos en la Edad Media, y el inglés todavía las encabeza [^julian1907][^hymnarchive-gloria][^eh1982].
@@ -150,10 +150,10 @@ Nuestro arreglo canta las cuatro voces de Monk tal como las imprimió Hymns Anci
 
 ## Cómo cantarla
 
-- [Soprano](/songs/all-glory-laud-and-honour/soprano): llevas la melodía de Teschner, sobre todo en Do. Tu Do grave abre "All glory" y "To whom" en cada estribillo y cierra cada estrofa; tu nota más aguda, Mi, llega en "To" de "To Thee", en "Made" de "Made sweet" y en "art the" de "Thou art the King", siempre en los mismos lugares.
-- [Contralto](/songs/all-glory-laud-and-honour/alto): cantas por debajo de la melodía, sobre todo en Mi y Do, desde Si, en el final ligado del "com-" de "comest" y en el "-èd" de "Blessèd", hasta La, en el final ligado del "Is-" de "Israel", en los mismos lugares en cada estrofa.
-- [Tenor](/songs/all-glory-laud-and-honour/tenor): cantas en el centro de los acordes, sobre todo en Sol. Te quedas grave, en Mi, en "All" y "-ry" de "All glory", en "To" y "the" de "To whom the" y en la última palabra de cada estrofa, y subes a Re en "Israel" y en el "-al" de "Royal".
-- [Bajo](/songs/all-glory-laud-and-honour/bass): cantas la línea del bajo, sobre todo en Do, desde un Sol grave en "Son", en el final ligado del "com-" de "comest" y en "Blessèd", hasta La, en el "Re-" de "Redeemer", en el "Ho-" de "Hosannas" y en "of" de "King of Israel", siempre en los mismos lugares.
+- [Soprano](/songs/all-glory-laud-and-honour/soprano): llevas la melodía de Teschner, con más frecuencia en Do. Tu Do grave abre "All glory" y "To whom" en cada estribillo y cierra cada estrofa; tu nota más aguda, Mi, llega en "To" de "To Thee", en "Made" de "Made sweet" y en "art the" de "Thou art the King", siempre en los mismos lugares.
+- [Contralto](/songs/all-glory-laud-and-honour/alto): cantas por debajo de la melodía, con más frecuencia en Mi y Do, desde Si, en el final ligado del "com-" de "comest" y en el "-èd" de "Blessèd", hasta La, en el final ligado del "Is-" de "Israel", en los mismos lugares en cada estrofa.
+- [Tenor](/songs/all-glory-laud-and-honour/tenor): cantas en el centro de los acordes, con más frecuencia en Sol. Te quedas grave, en Mi, en "All" y "-ry" de "All glory", en "To" y "the" de "To whom the" y en la última palabra de cada estrofa, y subes a Re en "Israel" y en el "-al" de "Royal".
+- [Bajo](/songs/all-glory-laud-and-honour/bass): cantas la línea del bajo, con más frecuencia en Do, desde un Sol grave en "Son", en el final ligado del "com-" de "comest" y en "Blessèd", hasta La, en el "Re-" de "Redeemer", en el "Ho-" de "Hosannas" y en "of" de "King of Israel", siempre en los mismos lugares.
 
 ## Preguntas
 

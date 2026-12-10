@@ -110,8 +110,8 @@ The reading "Christ, our Lord, is risen to-day" goes back to Thomas Cotterill's 
 
 ## Singing it
 
-- [Soprano](/songs/christ-the-lord-is-risen-today/soprano): you carry the tune, mostly around D, from the D it starts on to a high F-sharp on "high" in "Raise your joys and triumphs high", the same place in every verse. Every Alleluia is a quick run: sing it lightly on "Al-" and let the notes roll.
-- [Alto](/songs/christ-the-lord-is-risen-today/alto): you sing close under the tune, mostly on D, holding through the first three Alleluias while the others run, and running with them in the last. You move up to A for the third line and its Alleluia, and again in the last Alleluia.
+- [Soprano](/songs/christ-the-lord-is-risen-today/soprano): you carry the tune, most often around D, from the D it starts on to a high F-sharp on "high" in "Raise your joys and triumphs high", the same place in every verse. Every Alleluia is a quick run: sing it lightly on "Al-" and let the notes roll.
+- [Alto](/songs/christ-the-lord-is-risen-today/alto): you sing close under the tune, most often on D, holding through the first three Alleluias while the others run, and running with them in the last. You move up to A for the third line and its Alleluia, and again in the last Alleluia.
 - [Tenor](/songs/christ-the-lord-is-risen-today/tenor): you sing in the middle of the chords, mostly on D and A, from F-sharp up to E on "Raise" and the third line's Alleluia, and once more in the last Alleluia. The jump into the third line is the hard moment: from the F-sharp that ends the second Alleluia straight up a seventh to E on "Raise", then E held for six beats at the start of that line's Alleluia.
 - [Bass](/songs/christ-the-lord-is-risen-today/bass): you sing the bass line, mostly on D and A, from a low G on the "to-" of "today" and the "re-" of "reply" up to C-sharp in the run of the third line's Alleluia, at the same places in every verse.
 

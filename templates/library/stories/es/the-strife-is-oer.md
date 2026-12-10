@@ -19,7 +19,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: false
 searches: the strife is o'er the battle done | the strife is o'er himno | the strife is o er the battle done significado | quién escribió the strife is o'er | melodía de the strife is o'er | the strife is o'er the battle done letra
-translatedFrom: 0af20e064f78
+translatedFrom: d79717472243
 ---
 
 The Strife Is O'er, the Battle Done es un himno de Pascua sobre la victoria de Cristo sobre la muerte. Su letra es la versión inglesa de Francis Pott, hecha hacia 1859 y publicada en 1861 [^julian1907v1][^hymnal1894], de un himno latino anónimo, Finita iam sunt proelia (también escrito Finita jam sunt praelia), "las batallas han terminado" [^canterbury-finita][^julian1907v1]. Su melodía, VICTORY, la adaptó de Palestrina William Henry Monk, el editor musical de Hymns Ancient and Modern, que la imprimió en 1861 [^ham1861][^hymnal1916]. Cada estrofa termina con un Aleluya, y el himno empieza con tres más. El diccionario de Julian señaló en 1907 que el himno estaba en "numerous hymnals" (numerosos himnarios) de Gran Bretaña y Estados Unidos [^julian1907v1], y los himnarios episcopales estadounidenses de 1894 y 1916 lo colocaron en Pascua [^hymnal1894][^hymnal1916].
@@ -140,8 +140,8 @@ La reescritura de Hymns Ancient and Modern de 1861 siguió viva en ese libro. Su
 
 ## Cómo cantarla
 
-- [Soprano](/songs/the-strife-is-oer/soprano): llevas la melodía, sobre todo en Si. Tu nota más grave es Mi, en el "is" de "life is won"; la más aguda, el Mi una octava más arriba, en el "-le-" y el "-ia" del Alleluia que cierra cada estrofa, y del tercer Alleluia del comienzo.
-- [Contralto](/songs/the-strife-is-oer/alto): cantas la letra por debajo de la melodía, sobre todo en Sol sostenido, y subes a La en "o'er" y en el "tri-" de "triumph", en los mismos lugares en cada estrofa.
+- [Soprano](/songs/the-strife-is-oer/soprano): llevas la melodía, con más frecuencia en Si. Tu nota más grave es Mi, en el "is" de "life is won"; la más aguda, el Mi una octava más arriba, en el "-le-" y el "-ia" del Alleluia que cierra cada estrofa, y del tercer Alleluia del comienzo.
+- [Contralto](/songs/the-strife-is-oer/alto): cantas la letra por debajo de la melodía, con más frecuencia en Sol sostenido, y subes a La en "o'er" y en el "tri-" de "triumph", en los mismos lugares en cada estrofa.
 - [Tenor](/songs/the-strife-is-oer/tenor): cantas en el centro de los acordes, sobre todo en Si y Mi. Llegas a Fa sostenido solo en el final ligado de "bat-" en "battle" y de "has" en "has begun", y bajas a Sol sostenido en el segundo Alleluia del comienzo y en el "is" de "life is won", en los mismos lugares en cada estrofa.
 - [Bajo](/songs/the-strife-is-oer/bass): cantas la línea del bajo, sobre todo en Mi y Si, casi siempre en la fundamental del acorde. Tu La grave llega solo en el "-lu-" de los dos primeros Alleluias del comienzo, y tu Do sostenido agudo, en el "-tle" de "battle" y el "be-" de "begun", en los mismos lugares en cada estrofa.
 

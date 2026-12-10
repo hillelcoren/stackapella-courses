@@ -20,7 +20,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: false
 searches: christ the lord is risen today historia | quién escribió christ the lord is risen today | christ the lord is risen today charles wesley | christ the lord is risen today significado | christ the lord is risen today o jesus christ is risen today | es christ the lord is risen today de dominio público | christ the lord is risen today letra
-translatedFrom: 00a94da3a5ef
+translatedFrom: 61c929cc2b40
 ---
 
 Christ the Lord Is Risen Today es el himno de Charles Wesley para el Domingo de Resurrección. Lo imprimió en Londres en 1739, en el libro de Hymns and Sacred Poems que publicó con su hermano John, en once estrofas breves y sin ningún aleluya [^hsp1739][^julian]. Los aleluyas que hoy responden a cada verso llegaron con su melodía, EASTER HYMN, que ya estaba impresa en Londres en 1708 con otro himno de Pascua, "Jesus Christ is risen today" (Jesucristo ha resucitado hoy) [^lyra1708][^hymnary]. La primera impresión conocida de la letra de Wesley con esa melodía es el propio libro de melodías de los Wesley, de 1742, que ya responde a cada uno de sus versos con un "Hallelujah" [^hymnarchive][^clapp]. Cantamos cuatro estrofas, a las cuatro voces que William Henry Monk dio a la melodía en Hymns Ancient and Modern en 1861 [^ham1861][^hutchins1870].
@@ -127,8 +127,8 @@ La lectura "Christ, our Lord, is risen to-day" (Cristo, nuestro Señor, ha resuc
 
 ## Cómo cantarla
 
-- [Soprano](/songs/christ-the-lord-is-risen-today/soprano): llevas la melodía, sobre todo alrededor de Re, desde el Re con que empieza hasta un Fa sostenido agudo en "high", en "Raise your joys and triumphs high", en el mismo lugar en cada estrofa. Cada aleluya es un pasaje rápido: cántalo ligero en "Al-" y deja que las notas rueden.
-- [Contralto](/songs/christ-the-lord-is-risen-today/alto): cantas muy cerca de la melodía, por debajo, sobre todo en Re; mantienes la nota durante los tres primeros aleluyas mientras las demás voces corren, y corres con ellas en el último. Subes a La en el tercer verso y su aleluya, y otra vez en el último aleluya.
+- [Soprano](/songs/christ-the-lord-is-risen-today/soprano): llevas la melodía, con más frecuencia alrededor de Re, desde el Re con que empieza hasta un Fa sostenido agudo en "high", en "Raise your joys and triumphs high", en el mismo lugar en cada estrofa. Cada aleluya es un pasaje rápido: cántalo ligero en "Al-" y deja que las notas rueden.
+- [Contralto](/songs/christ-the-lord-is-risen-today/alto): cantas muy cerca de la melodía, por debajo, con más frecuencia en Re; mantienes la nota durante los tres primeros aleluyas mientras las demás voces corren, y corres con ellas en el último. Subes a La en el tercer verso y su aleluya, y otra vez en el último aleluya.
 - [Tenor](/songs/christ-the-lord-is-risen-today/tenor): cantas en el centro de los acordes, sobre todo en Re y La, desde Fa sostenido hasta Mi en "Raise" y en el aleluya del tercer verso, y una vez más en el último aleluya. El salto al tercer verso es el momento difícil: del Fa sostenido que cierra el segundo aleluya subes directamente una séptima hasta el Mi de "Raise", y luego mantienes ese Mi seis tiempos al comienzo del aleluya de ese verso.
 - [Bajo](/songs/christ-the-lord-is-risen-today/bass): cantas la línea del bajo, sobre todo en Re y La, desde un Sol grave en el "to-" de "today" y en el "re-" de "reply" hasta Do sostenido en el pasaje rápido del aleluya del tercer verso, en los mismos lugares en cada estrofa.
 

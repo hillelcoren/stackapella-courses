@@ -125,10 +125,10 @@ Our arrangement sings Monk's four parts as Hymns Ancient and Modern printed them
 
 ## Singing it
 
-- [Soprano](/songs/all-glory-laud-and-honour/soprano): you carry Teschner's tune, mostly on C. Your low C opens "All glory" and "To whom" in every refrain and ends each verse; your top note, E, comes on "To" in "To Thee", "Made" in "Made sweet" and the "art the" of "Thou art the King", at the same places every time.
-- [Alto](/songs/all-glory-laud-and-honour/alto): you sing under the tune, mostly on E and C, from B on the slurred end of "com-" in "comest" and the "-èd" of "Blessèd" up to A on the slurred end of "Is-" in "Israel", at the same places in every verse.
-- [Tenor](/songs/all-glory-laud-and-honour/tenor): you sing in the middle of the chords, mostly on G. You sit low, on E, for "All" and "-ry" in "All glory", "To" and "the" in "To whom the", and each verse's last word, and rise to D on "Israel" and the "-al" of "Royal".
-- [Bass](/songs/all-glory-laud-and-honour/bass): you sing the bass line, mostly on C, from a low G on "Son", the slurred end of "com-" in "comest", and "Blessèd" up to A on the "Re-" of "Redeemer", the "Ho-" of "Hosannas" and "of" in "King of Israel", at the same places every time.
+- [Soprano](/songs/all-glory-laud-and-honour/soprano): you carry Teschner's tune, most often on C. Your low C opens "All glory" and "To whom" in every refrain and ends each verse; your top note, E, comes on "To" in "To Thee", "Made" in "Made sweet" and the "art the" of "Thou art the King", at the same places every time.
+- [Alto](/songs/all-glory-laud-and-honour/alto): you sing under the tune, most often on E and C, from B on the slurred end of "com-" in "comest" and the "-èd" of "Blessèd" up to A on the slurred end of "Is-" in "Israel", at the same places in every verse.
+- [Tenor](/songs/all-glory-laud-and-honour/tenor): you sing in the middle of the chords, most often on G. You sit low, on E, for "All" and "-ry" in "All glory", "To" and "the" in "To whom the", and each verse's last word, and rise to D on "Israel" and the "-al" of "Royal".
+- [Bass](/songs/all-glory-laud-and-honour/bass): you sing the bass line, most often on C, from a low G on "Son", the slurred end of "com-" in "comest", and "Blessèd" up to A on the "Re-" of "Redeemer", the "Ho-" of "Hosannas" and "of" in "King of Israel", at the same places every time.
 
 ## Questions
 

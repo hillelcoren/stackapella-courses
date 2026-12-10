@@ -20,7 +20,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: false
 searches: quién escribió thine be the glory | quién compuso la música de thine be the glory | thine be the glory historia | thine be the glory historia del himno | melodía de thine be the glory | thine be the glory handel | es thine be the glory un himno de pascua | es thine be the glory un himno de funeral | thine is the glory himno
-translatedFrom: d8db644950a7
+translatedFrom: 141a52239cac
 ---
 
 Thine Be the Glory, que muchos himnarios llaman Thine Is the Glory, es un himno de Pascua que se canta con la melodía del coro de Handel "See, the conqu'ring hero comes" [^hymnary-text][^hymntime-thine][^stf313]. Nació en francés como "À toi la gloire, ô Ressuscité!", escrito en 1884 por el pastor suizo Edmond Budry [^cantate1925][^hymntime-thine]. Su primera impresión conocida fue en Lausana en 1885 [^canterbury-atoi][^hymntime-thine]. Richard Birch Hoyle, un pastor bautista inglés [^canterbury-hoyle][^hymntime-hoyle], hizo la versión inglesa en 1923 para Cantate Domino, el himnario de la World's Student Christian Federation, la federación mundial de estudiantes cristianos [^cantate1925][^canterbury-atoi]. Allí empieza "Thine is the glory" (tuya es la gloria) [^cantate1925][^canterbury-thine]. Sigue siendo un himno de Pascua: Singing the Faith, el himnario metodista británico, lo coloca en Pascua, y la cuarta edición del Church Hymnary, en Pascua y en funerales [^stf313][^hymnary-ch4].
@@ -131,7 +131,7 @@ La misma melodía lleva un himno alemán de Adviento, "Tochter Zion, freue dich"
 
 ## Cómo cantarla
 
-- [Soprano](/songs/thine-be-the-glory/soprano): llevas la melodía de Handel, sobre todo en Si y Mi. Tu Mi agudo llega en el "vict'-" de "victory" en cada estribillo, en "greets" en la estrofa 2 y en el "-out" de "without" en la estrofa 3; bajas a Re sostenido en "away" y en el final ligado de "Kept" en la estrofa 1, y en los mismos lugares más adelante.
+- [Soprano](/songs/thine-be-the-glory/soprano): llevas la melodía de Handel, con más frecuencia en Si y Mi. Tu Mi agudo llega en el "vict'-" de "victory" en cada estribillo, en "greets" en la estrofa 2 y en el "-out" de "without" en la estrofa 3; bajas a Re sostenido en "away" y en el final ligado de "Kept" en la estrofa 1, y en los mismos lugares más adelante.
 - [Contralto](/songs/thine-be-the-glory/alto): cantas por debajo de la melodía, sobre todo en Mi; bajas a Si sostenido donde la melodía baja a Re sostenido, y subes a Sol sostenido en la ligadura de "Risen" en cada estribillo, y en el mismo lugar en "Risen from the tomb" y en "Glorious Prince of Life".
 - [Tenor](/songs/thine-be-the-glory/tenor): cantas en el centro de los acordes, sobre todo en Si y Sol sostenido, desde Fa sostenido en "body lay", "lost its sting" y "home above" hasta Do sostenido en el "the" de "Rolled the stone" y en "clothes", y en los mismos lugares en las estrofas siguientes.
 - [Bajo](/songs/thine-be-the-glory/bass): cantas la línea del bajo, sobre todo en Mi, Sol sostenido y Si, desde un Fa sostenido grave en el "-dy" de "body", en "its" y en el "a-" de "above" hasta Si en el "Ris-" de "Risen" y en "death" en cada estribillo, y en los mismos lugares en las estrofas 2 y 3. En "Risen" bajas una octava entera, de Si a Si, cada vez que vuelve el estribillo.

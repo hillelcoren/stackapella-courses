@@ -118,8 +118,8 @@ Hymns Ancient and Modern's own rewrite of 1861 lived on in that book. Its revise
 
 ## Singing it
 
-- [Soprano](/songs/the-strife-is-oer/soprano): you carry the tune, mostly on B. Your lowest note is E, on "is" in "life is won"; your highest is the E an octave above, on the "-le-" and "-ia" of the Alleluia that ends every verse, and of the third Alleluia at the start.
-- [Alto](/songs/the-strife-is-oer/alto): you sing the words under the tune, mostly on G-sharp, up to A on "o'er" and the "tri-" of "triumph", at the same places in every verse.
+- [Soprano](/songs/the-strife-is-oer/soprano): you carry the tune, most often on B. Your lowest note is E, on "is" in "life is won"; your highest is the E an octave above, on the "-le-" and "-ia" of the Alleluia that ends every verse, and of the third Alleluia at the start.
+- [Alto](/songs/the-strife-is-oer/alto): you sing the words under the tune, most often on G-sharp, up to A on "o'er" and the "tri-" of "triumph", at the same places in every verse.
 - [Tenor](/songs/the-strife-is-oer/tenor): you sing in the middle of the chords, mostly on B and E. You reach F-sharp only on the slurred end of "bat-" in "battle" and of "has" in "has begun", and dip to G-sharp on the second Alleluia at the start and on "is" in "life is won", at the same places in every verse.
 - [Bass](/songs/the-strife-is-oer/bass): you sing the bass line, mostly on E and B, on the root of the chord almost all the time. Your low A comes only on the "-lu-" of the first two Alleluias at the start; and your top C-sharp on the "-tle" of "battle" and the "be-" of "begun", at the same places in every verse.
 

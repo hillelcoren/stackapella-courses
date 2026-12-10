@@ -112,7 +112,7 @@ The same tune carries a German Advent hymn, "Tochter Zion, freue dich" (Daughter
 
 ## Singing it
 
-- [Soprano](/songs/thine-be-the-glory/soprano): you carry Handel's tune, mostly on B and E. Your top E comes on the "vict'-" of "victory" in every refrain, on "greets" in verse 2 and on the "-out" of "without" in verse 3; you dip to D-sharp on "away" and the slurred end of "Kept" in verse 1, and at the same places later.
+- [Soprano](/songs/thine-be-the-glory/soprano): you carry Handel's tune, most often on B and E. Your top E comes on the "vict'-" of "victory" in every refrain, on "greets" in verse 2 and on the "-out" of "without" in verse 3; you dip to D-sharp on "away" and the slurred end of "Kept" in verse 1, and at the same places later.
 - [Alto](/songs/thine-be-the-glory/alto): you sing under the tune, mostly on E, going down to B-sharp where the tune dips to D-sharp, and up to G-sharp on the slur of "Risen" in every refrain, and at the same place in "Risen from the tomb" and "Glorious Prince of Life".
 - [Tenor](/songs/thine-be-the-glory/tenor): you sing in the middle of the chords, mostly on B and G-sharp, from F-sharp on "body lay", "lost its sting" and "home above" up to C-sharp on "the" in "Rolled the stone" and on "clothes", and at the same places in the later verses.
 - [Bass](/songs/thine-be-the-glory/bass): you sing the bass line, mostly on E, G-sharp and B, from a low F-sharp on the "-dy" of "body", on "its" and on the "a-" of "above" up to B on the "Ris-" of "Risen" and on "death" in every refrain, and at the same places in verses 2 and 3. On "Risen" you drop a full octave, B to B, every time the refrain comes round.

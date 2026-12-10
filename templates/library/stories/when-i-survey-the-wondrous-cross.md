@@ -122,7 +122,7 @@ Our arrangement is Mason's own four parts for HAMBURG, as the Sabbath Hymn and T
 
 ## Singing it
 
-- [Soprano](/songs/when-i-survey-the-wondrous-cross/soprano): you carry Mason's tune on just five notes, mostly A. You dip to E on the "-ry" of "Glory" and reach your top note, B-flat, three times a verse: on the "won-" of "wondrous", on "Prince" and on "count". Every verse has the same notes.
+- [Soprano](/songs/when-i-survey-the-wondrous-cross/soprano): you carry Mason's tune on just five notes, most often A. You dip to E on the "-ry" of "Glory" and reach your top note, B-flat, three times a verse: on the "won-" of "wondrous", on "Prince" and on "count". Every verse has the same notes.
 - [Alto](/songs/when-i-survey-the-wondrous-cross/alto): you sing the words close under the tune, mostly on F. Your one sharp is the F-sharp at the slurred end of "the" before "wondrous" and of "I" before "count": rise from D to it, then step up to G.
 - [Tenor](/songs/when-i-survey-the-wondrous-cross/tenor): you sing in the middle of the chords, mostly on C, never lower than A or higher than D. You reach D on "the won-" of "the wondrous", on "I count" and on "all" in "on all my pride".
 - [Bass](/songs/when-i-survey-the-wondrous-cross/bass): you sing the bass line, mostly on F and C, on the root of the chord most of the time. From "Prince" you walk down the scale, D, C, B-flat, A, G, to a low F as "Glory" ends.

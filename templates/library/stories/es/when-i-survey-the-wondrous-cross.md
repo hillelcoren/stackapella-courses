@@ -19,7 +19,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: false
 searches: quién escribió when i survey the wondrous cross | quién compuso la música de when i survey the wondrous cross | when i survey the wondrous cross significado | melodía original de when i survey the wondrous cross | when i survey the wondrous cross melodía hamburg | when i survey the wondrous cross melodía rockingham | when i survey the wondrous cross con o waly waly | es when i survey the wondrous cross de dominio público
-translatedFrom: 2e67e2e5ead3
+translatedFrom: e6fe0e24ac48
 listen: Great 78 Project, grabación de un coro de iglesia de 1931, con ROCKINGHAM | https://archive.org/details/78_when-i-survey-the-wondrous-cross_choir-of-st-margarets-westminster-miller-herber_gbia0438074b
 ---
 
@@ -143,7 +143,7 @@ Nuestro arreglo son las cuatro voces del propio Mason para HAMBURG, tal como las
 
 ## Cómo cantarla
 
-- [Soprano](/songs/when-i-survey-the-wondrous-cross/soprano): llevas la melodía de Mason con solo cinco notas, sobre todo La. Bajas a Mi en el "-ry" de "Glory" y llegas a tu nota más aguda, Si bemol, tres veces en cada estrofa: en el "won-" de "wondrous", en "Prince" y en "count". Todas las estrofas tienen las mismas notas.
+- [Soprano](/songs/when-i-survey-the-wondrous-cross/soprano): llevas la melodía de Mason con solo cinco notas, con más frecuencia La. Bajas a Mi en el "-ry" de "Glory" y llegas a tu nota más aguda, Si bemol, tres veces en cada estrofa: en el "won-" de "wondrous", en "Prince" y en "count". Todas las estrofas tienen las mismas notas.
 - [Contralto](/songs/when-i-survey-the-wondrous-cross/alto): cantas la letra muy cerca de la melodía, por debajo, sobre todo en Fa. Tu único sostenido es el Fa sostenido al final ligado del "the" antes de "wondrous" y del "I" antes de "count": sube a él desde Re y luego pasa por grado conjunto a Sol.
 - [Tenor](/songs/when-i-survey-the-wondrous-cross/tenor): cantas en el centro de los acordes, sobre todo en Do, nunca más grave que La ni más agudo que Re. Llegas a Re en "the won-" de "the wondrous", en "I count" y en "all", en "on all my pride".
 - [Bajo](/songs/when-i-survey-the-wondrous-cross/bass): cantas la línea del bajo, sobre todo en Fa y Do, casi siempre en la fundamental del acorde. Desde "Prince" bajas por la escala, Re, Do, Si bemol, La, Sol, hasta un Fa grave al terminar "Glory".
