@@ -64,7 +64,7 @@ A gradual is sung at Mass between the readings. This one belongs to the Mass for
 
 The piece is in three parts, with the first coming back at the end [^raettig1886]. All four voices begin together, softly, "Locus iste", and grow loud on the second "a Deo". In the middle the basses fall silent for nine bars, the tenors begin "irreprehensibilis est" alone, very softly, and the upper voices answer them over chromatic chords. Then "Locus iste" returns, with one long run of notes on "Deo", a whole bar of silence for every voice, and a quiet close on "a Deo factus est" [^raettig1886].
 
-Our arrangement is read from the 1886 printing: all 48 bars, Bruckner's own four parts, every pitch and rhythm as printed, in C, in Latin, for four singers only, because the parts take turns and the chords need all four voices [^raettig1886]. The tenor, printed in the treble clef an octave higher, is written at the pitch it sounds. The print gives no metronome mark; we sing it at 60 beats a minute, about three minutes, with breaths written in, one of them in the middle of the long "Deo", where everyone sings the vowel again.
+Our arrangement is read from the 1886 printing: all 48 bars, Bruckner's own four parts, every pitch and rhythm as printed, in C, in Latin, for four singers only, because the parts take turns and the chords need all four voices [^raettig1886]. The tenor, printed in the treble clef an octave higher, is written at the pitch it sounds. The print gives no metronome mark; we sing it at 60 beats a minute, about three minutes, with every note as printed: breath marks show where to breathe, and where Bruckner gives no rest, as in the long "Deo", choirs take the breath from the note before or stagger it.
 
 ## Did you know?
 
@@ -76,7 +76,7 @@ Our arrangement is read from the 1886 printing: all 48 bars, Bruckner's own four
 - [Soprano](/songs/locus-iste/soprano): you carry Bruckner's tune, mostly on E and D, then F. Your top G comes only on the "o" of the "a Deo" after the second "locus iste", at the start and again when it comes back, and your low B only on the "est" of the first section's last "factus est", so let the line fall gently.
 - [Alto](/songs/locus-iste/alto): you sing the Latin under the tune, mostly on C, E and G. Your top B comes once, on "men-" of the second "sacramentum", and your low G on "tus" and "est" of the first section's last "factus est".
 - [Tenor](/songs/locus-iste/tenor): you sing the middle of the chords, mostly on G and D, and you start the quiet middle section alone, on "irreprehensibilis est". Each time you sing it, it falls a semitone, C to B, B-flat to A, A-flat to G, so tune each step. Your top E comes in the second "inaestimabile sacramentum".
-- [Bass](/songs/locus-iste/bass): you sing Bruckner's bass line, mostly on C, G and D, with hardly a printed rest in the first twenty bars, so take the written breaths. Then you rest through the nine bars of the middle. Your top C comes on "sacramen-" in the second "sacramentum", and your low F once, on "De-" of the last "Deo" before "factus est".
+- [Bass](/songs/locus-iste/bass): you sing Bruckner's bass line, mostly on C, G and D, with hardly a printed rest in the first twenty bars, so breathe at the marks, taking the time from the note before. Then you rest through the nine bars of the middle. Your top C comes on "sacramen-" in the second "sacramentum", and your low F once, on "De-" of the last "Deo" before "factus est".
 
 ## Questions
 

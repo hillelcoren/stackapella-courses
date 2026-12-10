@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: locus iste significado | locus iste traducción | locus iste letra en español | locus iste bruckner historia | cuándo se escribió locus iste | qué es un gradual
-translatedFrom: 5010b773051a
+translatedFrom: 62a569c58010
 ---
 
 Locus iste, "este lugar", es un breve motete latino para cuatro voces sin acompañamiento del compositor austriaco Anton Bruckner, que lo terminó el 11 de agosto de 1869 para la dedicación de la primera parte acabada de la nueva catedral de Linz [^howie][^imslp][^dioezese2017]. Su letra es el gradual, el canto entre las lecturas, de la misa de la dedicación de una iglesia: "Locus iste a Deo factus est", este lugar lo hizo Dios [^graduale1908][^dioezese2017]. Tiene 48 compases, unos tres minutos. Cantamos las cuatro voces del propio Bruckner, en latín, a partir de la impresión más antigua que se conoce (1886), hecha en Viena.
@@ -65,7 +65,7 @@ El gradual se canta en la misa entre las lecturas. Este pertenece a la misa de l
 
 La obra tiene tres partes, y la primera vuelve al final [^raettig1886]. Las cuatro voces empiezan juntas, en voz baja, "Locus iste", y crecen hasta un forte en el segundo "a Deo". En el centro los bajos callan durante nueve compases, los tenores empiezan solos "irreprehensibilis est", muy suave, y las voces agudas les responden sobre acordes cromáticos. Luego vuelve "Locus iste", con una larga serie de notas sobre "Deo", un compás entero de silencio para todas las voces y un final tranquilo en "a Deo factus est" [^raettig1886].
 
-Nuestro arreglo se lee de la impresión de 1886: los 48 compases, las cuatro voces del propio Bruckner, cada altura y cada ritmo como están impresos, en do, en latín, solo para cuatro cantantes, porque las voces se turnan y los acordes necesitan las cuatro [^raettig1886]. El tenor, impreso en clave de sol una octava más alto, se escribe a la altura a la que suena. La partitura no da indicación de metrónomo; lo cantamos a 60 pulsos por minuto, unos tres minutos, con respiraciones escritas, una de ellas en medio del largo "Deo", donde todos vuelven a cantar la vocal.
+Nuestro arreglo se lee de la impresión de 1886: los 48 compases, las cuatro voces del propio Bruckner, cada altura y cada ritmo como están impresos, en do, en latín, solo para cuatro cantantes, porque las voces se turnan y los acordes necesitan las cuatro [^raettig1886]. El tenor, impreso en clave de sol una octava más alto, se escribe a la altura a la que suena. La partitura no da indicación de metrónomo; lo cantamos a 60 pulsos por minuto, unos tres minutos, con cada nota como está impresa: las marcas de respiración indican dónde respirar, y donde Bruckner no da silencio, como en el largo "Deo", los coros toman el aire de la nota anterior o lo escalonan.
 
 ## ¿Sabías que...?
 
@@ -77,7 +77,7 @@ Nuestro arreglo se lee de la impresión de 1886: los 48 compases, las cuatro voc
 - [Soprano](/songs/locus-iste/soprano): llevas la melodía de Bruckner, sobre todo en Mi y Re, y luego en Fa. Tu Sol agudo llega solo en la "o" del "a Deo" que sigue al segundo "locus iste", al principio y otra vez cuando vuelve, y tu Si grave solo en el "est" del último "factus est" de la primera sección, así que deja caer la línea con suavidad.
 - [Contralto](/songs/locus-iste/alto): cantas el latín por debajo de la melodía, sobre todo en Do, Mi y Sol. Tu Si agudo llega una sola vez, en "men-" del segundo "sacramentum", y tu Sol grave en "tus" y "est" del último "factus est" de la primera sección.
 - [Tenor](/songs/locus-iste/tenor): cantas en el centro de los acordes, sobre todo en Sol y Re, y empiezas solo la sección central tranquila, con "irreprehensibilis est". Cada vez que lo cantas baja un semitono, de Do a Si, de Si bemol a La, de La bemol a Sol, así que afina cada paso. Tu Mi agudo llega en el segundo "inaestimabile sacramentum".
-- [Bajo](/songs/locus-iste/bass): cantas la línea del bajo de Bruckner, sobre todo en Do, Sol y Re, casi sin silencios impresos en los primeros veinte compases, así que toma las respiraciones escritas. Luego descansas durante los nueve compases del centro. Tu Do agudo llega en "sacramen-" del segundo "sacramentum", y tu Fa grave una sola vez, en "De-" del último "Deo" antes de "factus est".
+- [Bajo](/songs/locus-iste/bass): cantas la línea del bajo de Bruckner, sobre todo en Do, Sol y Re, casi sin silencios impresos en los primeros veinte compases, así que respira en las marcas, tomando el tiempo de la nota anterior. Luego descansas durante los nueve compases del centro. Tu Do agudo llega en "sacramen-" del segundo "sacramentum", y tu Fa grave una sola vez, en "De-" del último "Deo" antes de "factus est".
 
 ## Preguntas
 
