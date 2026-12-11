@@ -1,5 +1,5 @@
 ---
-title: Abide with Me: historia, significado y la letra explicada
+title: Abide with Me: letra, significado e historia
 description: Henry Francis Lyte lo escribió en Brixham en 1847, el año en que murió en Niza. Su melodía, EVENTIDE, llegó con Hymns Ancient and Modern en 1861.
 lead: Oración de Henry Francis Lyte por la compañía de Dios al final de la vida, escrita en Brixham (Devon) en 1847, con EVENTIDE, de William Henry Monk (1861). Cantamos la estrofa 1 a las cuatro voces de Monk.
 words: Henry Francis Lyte (1793 a 1847), escrito en 1847
@@ -20,7 +20,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: abide with me historia | quién escribió abide with me y por qué | quién compuso la música de abide with me | abide with me final de la fa cup | señor jesús la luz del sol se fue himno | abide with me significado versículo bíblico
-translatedFrom: aed98bcff242
+translatedFrom: 8e535fcff91a
 listen: National Jukebox, grabación de 1904 | https://archive.org/details/loc-jukebox-119028-abide-with-me || National Jukebox, grabación de 1914 | https://archive.org/details/loc-jukebox-11743-abide-with-me
 ---
 

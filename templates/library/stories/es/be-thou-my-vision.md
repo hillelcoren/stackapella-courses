@@ -1,5 +1,5 @@
 ---
-title: Be Thou My Vision: historia, significado y la letra explicada
+title: Be Thou My Vision: letra, significado e historia
 description: Oración irlandesa medieval anónima, que Mary Byrne pasó al inglés en 1905 y Eleanor Hull puso en verso en 1912, cantada con la melodía popular irlandesa SLANE.
 lead: Be Thou My Vision es una oración irlandesa medieval anónima, traducida al inglés en prosa por Mary Byrne (1905) y versificada por Eleanor Hull (1912), y cantada con la melodía irlandesa SLANE. Cantamos su primera estrofa.
 words: irlandés, anónimo, hacia 900 a 1100; traducción de Mary Byrne (1880 a 1931), 1905; versificación de Eleanor Hull (1860 a 1935), 1912
@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: quién escribió be thou my vision | quién compuso la música de be thou my vision | be thou my vision letra original | be thou my vision himno irlandés historia | be thou my vision significado | be thou my vision versículo bíblico
-translatedFrom: 3937b6acf233
+translatedFrom: 485a686a634c
 original: The Poem-Book of the Gael (Londres, 1912), Internet Archive | https://archive.org/details/poembookofgaeltr00hulluoft
 ---
 

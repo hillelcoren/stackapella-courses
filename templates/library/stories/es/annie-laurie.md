@@ -1,5 +1,5 @@
 ---
-title: Annie Laurie: historia, significado y la letra explicada
+title: Annie Laurie: letra, significado e historia
 description: Lady John Scott hizo Annie Laurie con una canción más antigua en 1834 o 1835; se imprimió en Edimburgo en 1838 sin su nombre. Su historia y sus tres estrofas.
 lead: Annie Laurie es una canción de amor escocesa para la hija de un laird de Maxwelton. Su letra nació de dos estrofas impresas en 1823; Lady John Scott las rehízo con melodía propia, impresa sin su nombre en 1838.
 words: según se dice, de un tal señor Douglas de Fingland (las estrofas antiguas, impresas en 1823), rehecha por Lady John Scott (1810 a 1900)
@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: quién escribió annie laurie | quién era annie laurie | annie laurie significado | annie laurie historia | annie laurie letra traducción | maxwelton braes are bonnie significado
-translatedFrom: 7ca57b45d3b6
+translatedFrom: 25e6dbf4d487
 original: Annie Laurie (Nueva York: William Hall & Son, hacia 1850), Internet Archive | https://archive.org/details/b10258073
 listen: National Jukebox, grabación de 1912 | https://archive.org/details/loc-jukebox-131511-annie-laurie || National Jukebox, grabación de 1914 | https://archive.org/details/loc-jukebox-649596-annie-laurie
 ---

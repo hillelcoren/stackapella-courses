@@ -1,5 +1,5 @@
 ---
-title: The Water Is Wide: historia, significado y la letra explicada
+title: The Water Is Wide: letra, significado e historia
 description: Cecil Sharp anotó The Water Is Wide de la señora Cox, de High Ham (Somerset), y la imprimió en 1906 como O Waly, Waly. Sus raíces escocesas y sus seis estrofas.
 lead: The Water Is Wide es una canción popular inglesa de un amor que se enfría. Cecil Sharp la imprimió en 1906 como O Waly, Waly; algunos versos están también en un lamento escocés impreso en la década de 1720.
 words: tradicional, tal como la cantaba la señora Cox, de High Ham (Somerset); recogida y editada por Cecil Sharp (1859 a 1924) y Charles Marson (fallecido en 1914)
@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: the water is wide significado | the water is wide historia | quién escribió the water is wide | the water is wide letra traducida | o waly waly significado | the water is wide letra en español
-translatedFrom: 7a0621cad7b8
+translatedFrom: 59b66e3300c1
 original: Folk Songs from Somerset, tercera serie (1906), p. 32, Internet Archive | https://archive.org/details/imslp-songs-from-somerset-sharp-cecil/SIBLEY1802.5603.14257.9a16-39087013594496thirdseries/page/n43/mode/1up
 ---
 

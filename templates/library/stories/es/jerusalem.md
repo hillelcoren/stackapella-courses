@@ -1,5 +1,5 @@
 ---
-title: Jerusalem: historia, significado y la letra explicada
+title: Jerusalem: letra, significado e historia
 description: El "And did those feet" de Blake, hacia 1804, con música de Parry del 10 de marzo de 1916 para un acto en plena guerra, cedida luego al sufragio femenino.
 lead: El poema de Blake pregunta si Jesús caminó por Inglaterra. Viene del prefacio de su Milton; Parry le puso música en marzo de 1916 para una reunión en Londres en plena guerra. Cantamos la estrofa 1 a cuatro voces.
 words: William Blake (1757 a 1827), hacia 1804
@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: jerusalem himno | jerusalem himno significado | quién compuso la música de jerusalem | dark satanic mills significado | es jerusalem el himno nacional de inglaterra | jerusalem william blake poema completo
-translatedFrom: 16b27b34b6ba
+translatedFrom: 0e4fc6adac16
 original: The Old Country (1917), Internet Archive | https://archive.org/details/oldcountrybookof0000erne
 ---
 
