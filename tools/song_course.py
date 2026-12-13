@@ -231,7 +231,8 @@ def tune(notes, start, end):
 
 
 def words(notes, start, end):
-    return [n.get("lyric") for n in notes if start - 1e-6 <= n["beat"] < end - 1e-6]
+    """A line's syllables, without the print's punctuation: lines that differ only by a comma are the same words."""
+    return [(n.get("lyric") or "").rstrip(",.;:!?") or None for n in notes if start - 1e-6 <= n["beat"] < end - 1e-6]
 
 
 def round_entries(template):
