@@ -1,6 +1,6 @@
 {
  "id": "deep-river",
- "version": 1,
+ "version": 2,
  "reviewed": true,
  "title": "Deep River",
  "description": "Harry T. Burleigh's setting of the spiritual for mixed chorus, as G. Schirmer printed it in 1914, for 4 singers, in his own four parts. The alto sings the tune, twice: the soprano waits eight bars, then floats the refrain above it, mostly on long notes. In the verse, \"Oh, don't you want to go\", the soprano takes the top line up to a loud high note before the soft, slow ending. Very slow and smooth.",
@@ -16,6 +16,12 @@
  "key": "Eb",
  "timeSignature": "4/4",
  "pickupBeats": 0,
+ "barNumbers": [
+  {
+   "beat": 0,
+   "bar": 1
+  }
+ ],
  "credits": {
   "words": "traditional spiritual, as H. T. Burleigh set them (1914)",
   "tune": "traditional spiritual, as arranged by H. T. Burleigh (1914)",
@@ -24,10 +30,14 @@
  "licence": {
   "words": "public domain: traditional; Burleigh's setting published 1914",
   "tune": "public domain: traditional, in the form Burleigh published in 1914; he died in 1949",
-  "arrangement": "Harry T. Burleigh's own four voice parts as G. Schirmer published them in 1914 (public domain: published 1914; Burleigh died 1949), sung a cappella without the rehearsal piano: where the tenors or basses divide, one printed line is sung (the one with the chord's root or third); every pitch as printed but two cadence notes, Bass II's low E-flat in bars 8 and 27, sung an octave up; breaths written in for beginners (the alto's \"Jordan\" in bars 4 and 12 shortened by half a beat for one); \"promis'd\" spelled \"promised\"; the final fermata sung four beats. Accepted exceptions (singable.py): Harry T. Burleigh's own four parts as G. Schirmer printed them in 1914, the parallels checked against the scan (IMSLP #999165, pp. 2 and 3); the tune is in the alto, so the soprano counts as a harmony part. The verse's soprano and alto in unison, as printed, through \"Oh, don't you want to go to that gos-pel feast,\", which singable.py reads as 12 parallel octaves and as a doubled leading tone on the D of \"you\" and of \"pel\" (where the tenor also has D); Burleigh's fifths between soprano and alto from \"Deep, deep\" into \"riv-\" (both times), and between the soprano and alto and the tenor into \"to\" in \"want to go\"; the tenor and Bass II falling an octave apart from C to B flat on \"Oh,\" while Bass I holds G; the last line, \"Oh, deep riv- er.\", 14 seconds under one slur, pp, rit. e dim.; the ranges as printed: the soprano's F on \"er,\" and \"land\", its G on \"o-\" and \"prom-\" with five seconds at the top there and its F in \"prom-\", and its five seconds low on E flat and D through \"riv- er.\"; the alto's high E flat on \"o-\" (twice) and in \"gos-\", its D on \"you\" and \"pel\", and five seconds at the top from \"to that gos-pel\"; the tenor's G on \"all\" and 6.5 seconds at the top on \"prom-ised land where\"; Burleigh's slurs in the soprano (\"deep\", \"want\", \"go\", \"gos-\", \"pel\", \"feast,\", \"prom-\", \"land\", \"all\" and the last \"deep\" and \"riv-\"), the tenor (\"deep\", \"er,\", \"Deep\", \"Want\", \"to\", \"gos-\", \"pel\", \"all\", \"is\", \"Oh,\", \"deep\" and \"riv-\") and the bass (\"home\", \"Deep\", \"Want\", \"to\", \"land\" and \"Oh,\"); the soprano's 36 of 57 easy moves and its printed leaps (B flat, E flat, B flat on \"Deep, deep\" twice; F on \"er,\" down to B flat on \"home\" and up a sixth to G on \"o-\", then down to E flat on \"ver\"; up a sixth to G on \"prom-\"; E flat down to B flat and on to A flat in \"all is\"); the tenor's printed leaps (B flat, E flat, B flat on the first \"Deep, deep\"; G up a minor sixth from \"ground.\" to \"Deep,\", then B flat and D flat; E flat on \"Want\" down to C); and the bass's octaves, G up in \"home\" and B flat down from \"all\" to \"is\", where the basses divide and Bass II's line is sung.",
+  "arrangement": "Harry T. Burleigh's own four voice parts as G. Schirmer published them in 1914 (public domain: published 1914; Burleigh died 1949), sung a cappella without the rehearsal piano: our own four-part reduction: Burleigh divides the tenors and basses, and where they divide one printed line is sung (the one with the chord's root or third), so those bars are not all of Burleigh's chord; every pitch as printed but two cadence notes, Bass II's low E-flat in bars 8 and 27, sung an octave up; breath marks only, never a shortened note (where the print has no rest, take the breath from the end of the note before); \"promis'd\" spelled \"promised\"; the final fermata sung four beats. Accepted exceptions (singable.py): Harry T. Burleigh's own four parts as G. Schirmer printed them in 1914, the parallels checked against the scan (IMSLP #999165, pp. 2 and 3); the tune is in the alto, so the soprano counts as a harmony part. The verse's soprano and alto in unison, as printed, through \"Oh, don't you want to go to that gos-pel feast,\", which singable.py reads as 12 parallel octaves and as a doubled leading tone on the D of \"you\" and of \"pel\" (where the tenor also has D); Burleigh's fifths between soprano and alto from \"Deep, deep\" into \"riv-\" (both times), and between the soprano and alto and the tenor into \"to\" in \"want to go\"; the tenor and Bass II falling an octave apart from C to B flat on \"Oh,\" while Bass I holds G; the last line, \"Oh, deep riv- er.\", 14 seconds under one slur, pp, rit. e dim.; the ranges as printed: the soprano's F on \"er,\" and \"land\", its G on \"o-\" and \"prom-\" with five seconds at the top there and its F in \"prom-\", and its five seconds low on E flat and D through \"riv- er.\"; the alto's high E flat on \"o-\" (twice) and in \"gos-\", its D on \"you\" and \"pel\", and five seconds at the top from \"to that gos-pel\"; the tenor's G on \"all\" and 6.5 seconds at the top on \"prom-ised land where\"; Burleigh's slurs in the soprano (\"deep\", \"want\", \"go\", \"gos-\", \"pel\", \"feast,\", \"prom-\", \"land\", \"all\" and the last \"deep\" and \"riv-\"), the tenor (\"deep\", \"er,\", \"Deep\", \"Want\", \"to\", \"gos-\", \"pel\", \"all\", \"is\", \"Oh,\", \"deep\" and \"riv-\") and the bass (\"home\", \"Deep\", \"Want\", \"to\", \"land\" and \"Oh,\"); the soprano's 36 of 57 easy moves and its printed leaps (B flat, E flat, B flat on \"Deep, deep\" twice; F on \"er,\" down to B flat on \"home\" and up a sixth to G on \"o-\", then down to E flat on \"ver\"; up a sixth to G on \"prom-\"; E flat down to B flat and on to A flat in \"all is\"); the tenor's printed leaps (B flat, E flat, B flat on the first \"Deep, deep\"; G up a minor sixth from \"ground.\" to \"Deep,\", then B flat and D flat; E flat on \"Want\" down to C); and the bass's octaves, G up in \"home\" and B flat down from \"all\" to \"is\", where the basses divide and Bass II's line is sung.",
   "recordings": "synthesized guides",
   "checked": null,
   "source": "H. T. Burleigh, Deep River, from \"Jubilee Songs\" of the United States of America, arranged for mixed voices with piano for rehearsal only (New York: G. Schirmer, 8vo Choruses No. 5815, plate 24603, \"Copyright, 1914, by G. Schirmer\"), dedicated \"To the Chorus of the Schola Cantorum, New York, Kurt Schindler, Conductor\", pp. 1 to 3, in E-flat, Lento; read from the scan at IMSLP #999165 (Deep River/Dig My Grave, imslp.org/wiki/Special:ReverseLookup/999165), whose pp. 4 to 7 are another piece"
+ },
+ "verified": {
+  "date": "2026-12-13",
+  "source": "H. T. Burleigh, Deep River (New York: G. Schirmer, 1914, 8vo No. 5815, plate 24603), pp. 1 to 3"
  },
  "makers": [
   {
@@ -565,7 +575,7 @@
      },
      {
       "beat": 38,
-      "length": 1.5,
+      "length": 2,
       "pitch": 77,
       "lyric": "er,"
      },
@@ -596,7 +606,7 @@
      },
      {
       "beat": 46,
-      "length": 1.5,
+      "length": 2,
       "pitch": 72,
       "lyric": "dan,"
      },
@@ -626,7 +636,7 @@
      },
      {
       "beat": 54,
-      "length": 1.5,
+      "length": 2,
       "pitch": 70,
       "lyric": "er,"
      },
@@ -681,7 +691,7 @@
      },
      {
       "beat": 61,
-      "length": 2.5,
+      "length": 3,
       "pitch": 67,
       "lyric": "ground."
      },
@@ -729,7 +739,7 @@
      },
      {
       "beat": 69,
-      "length": 1.5,
+      "length": 2,
       "pitch": 67
      },
      {
@@ -775,7 +785,7 @@
      },
      {
       "beat": 77,
-      "length": 1.5,
+      "length": 2,
       "pitch": 67
      },
      {
@@ -810,7 +820,7 @@
      },
      {
       "beat": 85,
-      "length": 1.5,
+      "length": 2,
       "pitch": 72
      },
      {
@@ -839,7 +849,7 @@
      },
      {
       "beat": 92,
-      "length": 1.5,
+      "length": 2,
       "pitch": 67,
       "lyric": "peace?"
      },
@@ -922,7 +932,7 @@
      },
      {
       "beat": 5,
-      "length": 1.5,
+      "length": 2,
       "pitch": 60,
       "lyric": "er,"
      },
@@ -965,13 +975,13 @@
      },
      {
       "beat": 13,
-      "length": 1.5,
+      "length": 2,
       "pitch": 67,
       "lyric": "dan,"
      },
      {
-      "beat": 14.5,
-      "length": 0.5,
+      "beat": 15,
+      "length": 1,
       "pitch": 65
      },
      {
@@ -1005,7 +1015,7 @@
      },
      {
       "beat": 22,
-      "length": 1,
+      "length": 1.5,
       "pitch": 63,
       "lyric": "Lord,"
      },
@@ -1066,7 +1076,7 @@
      },
      {
       "beat": 29,
-      "length": 2.25,
+      "length": 3,
       "pitch": 63,
       "lyric": "ground."
      },
@@ -1095,7 +1105,7 @@
      },
      {
       "beat": 37,
-      "length": 1.5,
+      "length": 2,
       "pitch": 60,
       "lyric": "er,"
      },
@@ -1138,13 +1148,13 @@
      },
      {
       "beat": 45,
-      "length": 1.5,
+      "length": 2,
       "pitch": 67,
       "lyric": "dan,"
      },
      {
-      "beat": 46.5,
-      "length": 0.5,
+      "beat": 47,
+      "length": 1,
       "pitch": 65
      },
      {
@@ -1178,7 +1188,7 @@
      },
      {
       "beat": 54,
-      "length": 1,
+      "length": 1.5,
       "pitch": 60,
       "lyric": "Lord,"
      },
@@ -1239,7 +1249,7 @@
      },
      {
       "beat": 61,
-      "length": 2.25,
+      "length": 3,
       "pitch": 63,
       "lyric": "ground."
      },
@@ -1287,7 +1297,7 @@
      },
      {
       "beat": 69,
-      "length": 1.5,
+      "length": 2,
       "pitch": 67
      },
      {
@@ -1333,7 +1343,7 @@
      },
      {
       "beat": 77,
-      "length": 1.5,
+      "length": 2,
       "pitch": 67
      },
      {
@@ -1363,7 +1373,7 @@
      },
      {
       "beat": 85,
-      "length": 1.5,
+      "length": 2,
       "pitch": 69
      },
      {
@@ -1392,7 +1402,7 @@
      },
      {
       "beat": 92,
-      "length": 1.5,
+      "length": 2,
       "pitch": 65,
       "lyric": "peace?"
      },
@@ -1476,7 +1486,7 @@
      },
      {
       "beat": 7,
-      "length": 0.5,
+      "length": 1,
       "pitch": 60
      },
      {
@@ -1506,7 +1516,7 @@
      },
      {
       "beat": 14,
-      "length": 1.5,
+      "length": 2,
       "pitch": 62,
       "lyric": "dan,"
      },
@@ -1531,7 +1541,7 @@
      },
      {
       "beat": 22,
-      "length": 1.5,
+      "length": 2,
       "pitch": 60,
       "lyric": "er,"
      },
@@ -1586,7 +1596,7 @@
      },
      {
       "beat": 29,
-      "length": 2.5,
+      "length": 3,
       "pitch": 55,
       "lyric": "ground."
      },
@@ -1616,7 +1626,7 @@
      },
      {
       "beat": 39,
-      "length": 0.5,
+      "length": 1,
       "pitch": 59,
       "lyric": "er,"
      },
@@ -1647,7 +1657,7 @@
      },
      {
       "beat": 46,
-      "length": 1.5,
+      "length": 2,
       "pitch": 60,
       "lyric": "dan,"
      },
@@ -1671,7 +1681,7 @@
      },
      {
       "beat": 54,
-      "length": 1.5,
+      "length": 2,
       "pitch": 60,
       "lyric": "er,"
      },
@@ -1726,7 +1736,7 @@
      },
      {
       "beat": 61,
-      "length": 2.5,
+      "length": 3,
       "pitch": 58,
       "lyric": "ground."
      },
@@ -1755,7 +1765,7 @@
      },
      {
       "beat": 68,
-      "length": 2.5,
+      "length": 3,
       "pitch": 62,
       "lyric": "go"
      },
@@ -1796,7 +1806,7 @@
      },
      {
       "beat": 76,
-      "length": 2.5,
+      "length": 3,
       "pitch": 62,
       "lyric": "feast,"
      },
@@ -1821,7 +1831,7 @@
      },
      {
       "beat": 84,
-      "length": 2.5,
+      "length": 3,
       "pitch": 63,
       "lyric": "land"
      },
@@ -1861,7 +1871,7 @@
      },
      {
       "beat": 92,
-      "length": 1.5,
+      "length": 2,
       "pitch": 62,
       "lyric": "peace?"
      },
@@ -1939,7 +1949,7 @@
      },
      {
       "beat": 6,
-      "length": 1.5,
+      "length": 2,
       "pitch": 56,
       "lyric": "er,"
      },
@@ -1970,7 +1980,7 @@
      },
      {
       "beat": 14,
-      "length": 1.5,
+      "length": 2,
       "pitch": 46,
       "lyric": "dan,"
      },
@@ -1995,7 +2005,7 @@
      },
      {
       "beat": 22,
-      "length": 1.5,
+      "length": 2,
       "pitch": 44,
       "lyric": "er,"
      },
@@ -2050,7 +2060,7 @@
      },
      {
       "beat": 29,
-      "length": 2.5,
+      "length": 3,
       "pitch": 51,
       "lyric": "ground."
      },
@@ -2075,7 +2085,7 @@
      },
      {
       "beat": 38,
-      "length": 1.5,
+      "length": 2,
       "pitch": 44,
       "lyric": "er,"
      },
@@ -2111,7 +2121,7 @@
      },
      {
       "beat": 46,
-      "length": 1.5,
+      "length": 2,
       "pitch": 56,
       "lyric": "dan,"
      },
@@ -2135,7 +2145,7 @@
      },
      {
       "beat": 54,
-      "length": 1.5,
+      "length": 2,
       "pitch": 43,
       "lyric": "er,"
      },
@@ -2190,7 +2200,7 @@
      },
      {
       "beat": 61,
-      "length": 2.5,
+      "length": 3,
       "pitch": 51,
       "lyric": "ground."
      },
@@ -2219,7 +2229,7 @@
      },
      {
       "beat": 68,
-      "length": 2.5,
+      "length": 3,
       "pitch": 55,
       "lyric": "go"
      },
@@ -2250,7 +2260,7 @@
      },
      {
       "beat": 76,
-      "length": 2.5,
+      "length": 3,
       "pitch": 55,
       "lyric": "feast,"
      },
@@ -2281,7 +2291,7 @@
      },
      {
       "beat": 85,
-      "length": 1.5,
+      "length": 2,
       "pitch": 53
      },
      {
@@ -2305,7 +2315,7 @@
      },
      {
       "beat": 92,
-      "length": 1.5,
+      "length": 2,
       "pitch": 47,
       "lyric": "peace?"
      },
