@@ -336,7 +336,7 @@
                 },
                 {
                     "id": "song-sicut-cervus-soprano-8",
-                    "title": {"en": "Lines 13 to 15", "es": "Frases 13 a 15"},
+                    "title": {"en": "Lines 13 and 14", "es": "Frases 13 y 14"},
                     "strictness": "relaxed",
                     "steps": [
                         {
@@ -367,25 +367,12 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Hear line 15, then sing it back.", "es": "Escucha la frase 15 y repítela."},
+                            "text": {"en": "Now lines 13 and 14 joined, with the guide.", "es": "Ahora las frases 13 y 14 seguidas, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "sicut-cervus",
                                     "part": "soprano",
-                                    "phrases": [14]
-                                },
-                                "turn": true
-                            },
-                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
-                        },
-                        {
-                            "kind": "play",
-                            "text": {"en": "Now lines 13 to 15 joined, with the guide."},
-                            "exercise": {
-                                "song": {
-                                    "template": "sicut-cervus",
-                                    "part": "soprano",
-                                    "phrases": [12, 13, 14]
+                                    "phrases": [12, 13]
                                 },
                                 "turn": false
                             },
@@ -430,7 +417,7 @@
                                 "song": {
                                     "template": "sicut-cervus",
                                     "part": "soprano",
-                                    "phrases": [10, 11, 12, 13, 14]
+                                    "phrases": [10, 11, 12, 13]
                                 },
                                 "turn": false
                             },
@@ -443,7 +430,7 @@
                                 "song": {
                                     "template": "sicut-cervus",
                                     "part": "soprano",
-                                    "phrases": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+                                    "phrases": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
                                 },
                                 "turn": false
                             },
@@ -462,7 +449,7 @@
                                 "song": {
                                     "template": "sicut-cervus",
                                     "part": "soprano",
-                                    "phrases": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+                                    "phrases": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
                                     "with": "others"
                                 },
                                 "turn": false
@@ -482,7 +469,7 @@
                                 "song": {
                                     "template": "sicut-cervus",
                                     "part": "soprano",
-                                    "phrases": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+                                    "phrases": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
                                     "with": "others"
                                 },
                                 "turn": false,
@@ -498,7 +485,7 @@
                                 "song": {
                                     "template": "sicut-cervus",
                                     "part": "soprano",
-                                    "phrases": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+                                    "phrases": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
                                     "with": "others"
                                 },
                                 "turn": false,

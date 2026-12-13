@@ -1,6 +1,6 @@
 {
     "id": "sicut-cervus",
-    "version": 1,
+    "version": 2,
     "reviewed": true,
     "title": "Sicut cervus",
     "description": "Palestrina's motet on the opening of Psalm 42, \"As the deer longs for the springs of water\", in Latin, for 4 singers in his own four voice parts as Carl Proske printed them in 1855. The voices come in one after another on the same rising line and weave together, calm and smooth, to a quiet ending; this is the first part, the one choirs usually sing on its own (the second part, \"Sitivit anima mea\", is left out).",
@@ -16,6 +16,12 @@
     "key": "F",
     "timeSignature": "4/4",
     "pickupBeats": 0,
+    "barNumbers": [
+        {
+            "beat": 0,
+            "bar": 1
+        }
+    ],
     "credits": {
         "words": "the opening of Psalm 42 (Psalm 41 in the Latin psalter)",
         "tune": "Giovanni Pierluigi da Palestrina (the earliest surviving edition: Milan, 1587; Baini dates a first edition to Venice, 1581)",
@@ -24,10 +30,14 @@
     "licence": {
         "words": "public domain: the Latin psalm, \"Sicut cervus desiderat ad fontes aquarum, ita desiderat anima mea ad te, Deus\" (Psalm 42, Psalmus XLI in the Latin psalter), sung as Proske's 1855 edition prints it under the notes",
         "tune": "public domain: Palestrina died 2 February 1594",
-        "arrangement": "Palestrina's own four voice parts as Carl Proske's edition prints them (Palestrina died 1594, Proske 1861; public domain): the prima pars, all 58 of Proske's breve bars, every pitch, rhythm and rest as printed, in F as printed (Proske keeps the original pitch and clefs; the transpositions in his volume's appendix are suggestions, not used), each breve bar written as one bar of 4/4 with a minim to a beat. Proske's editorial natural over the tenor's B in bar 27 is sung (B natural). Ours: tied notes sung as one, and a dot printed after a bar line read as lengthening the note before it; the final long note held for one bar; no tempo or dynamics are printed, so the tempo, 60 to a minim, is ours; and breaths written in for beginners, each taking half a beat (a whole beat after a line of eight seconds or more) from the note before: at the commas and between words where the parts have no rest, and, where a long melisma or held note needs one, inside it, the vowel sung again in brackets (\"(a)-\", \"(i)-\", \"(at)\", \"(e)-\"), the soprano's last held F twice as \"(us)\". The second part of the motet, \"Sitivit anima mea\" (p. 536 on), is left out, as choirs usually sing the first part on its own. For 4 singers only, as Palestrina wrote it: the voices enter one by one and the chords need all four. Accepted exceptions (singable.py), all Palestrina's own writing: rule 4, the soprano's C4 on \"de-\" (bars 6 and 17), in the melisma of \"si-\" (bar 30) and on \"rat,\" (bar 31), with 8 seconds at the bottom of the range there, and the alto's F3 on \"de-\" (bar 13), \"qua-\" (bar 16) and in the melisma before \"rum,\" and on it (bars 24 and 25, with 7 seconds at the bottom), under the beginner ranges; rule 5, the melismas he writes in the alto (\"a-qua-rum\" in bars 7 to 9 and 20 to 25, \"ad\" in bars 14, 44, 49 and 52, \"de-si-de-rat\" in bars 29 to 32 and 37 to 40, and each \"De-us\" from bar 45), the tenor (\"a-qua-rum\" in bars 5 to 7 and 13 to 17, \"fon-tes\" in bar 20, \"de-si-de-rat\" in bars 25 to 28, 35 and 36, and 39 to 41, \"me-a\" in bars 44 and 45, and each \"De-us\" from bar 46) and the bass (\"de-si-de-rat\" in bars 18 and 19, 25 to 29, 33 to 36 and 40 to 43, \"a-qua-rum\" in bars 21 and 22, \"te,\" in bar 52 and each \"De-us\" from bar 48); the alto's octave drop from F4 to F3 on \"vus de-\" (bar 13) and its climb on after it; the tenor's leaps followed by another leap or a move on the same way (bars 3, 11, 35 and 46), its two leaps in the lines of bars 32 to 35 and 44 to 47, and its octave drop from C4 to C3 in bar 47; the bass's lines with two or more leaps over a fourth (in bars 13 to 16, 17 to 20, 40 to 43, 48 to 51 and 52 to 55); rule C, the doubled E (the soprano's and tenor's passing E in bar 39, the tenor's passing E under the alto's held E in bar 47), and the crossings: the alto over the soprano's C4 in bar 6, the tenor over the alto's F3 in bars 13 and 16 and over its passing B flat and C in bar 56, and the bass over the tenor's C3 in bars 35 and 45.",
+        "arrangement": "Palestrina's own four voice parts as Carl Proske's edition prints them (Palestrina died 1594, Proske 1861; public domain): the prima pars, all 58 of Proske's breve bars, every pitch, rhythm and rest as printed, in F as printed (Proske keeps the original pitch and clefs; the transpositions in his volume's appendix are suggestions, not used), each breve bar written as one bar of 4/4 with a minim to a beat. Proske's editorial natural over the tenor's B in bar 27 is sung (B natural). Ours: tied notes sung as one, and a dot printed after a bar line read as lengthening the note before it; the final long note held for one bar; no tempo or dynamics are printed, so the tempo, 60 to a minim, is ours; and breath marks, which show where to breathe and never shorten a note (the app forgives the last half beat before one), on the first word after a comma or between words, never inside a word or a melisma: where Proske prints no rest before a mark, take the breath from the end of the note before, and in the long melismas and the soprano's last F, held four bars as printed, stagger it with the singers beside you. The second part of the motet, \"Sitivit anima mea\" (p. 536 on), is left out, as choirs usually sing the first part on its own. For 4 singers only, as Palestrina wrote it: the voices enter one by one and the chords need all four. Accepted exceptions (singable.py), all Palestrina's own writing: rule 4, the soprano's C4 on \"de-\" (bars 6 and 17), in the melisma of \"si-\" (bar 30) and on \"rat,\" (bar 31), with 8 seconds at the bottom of the range there, and the alto's F3 on \"de-\" (bar 13), \"qua-\" (bar 16) and in the melisma before \"rum,\" and on it (bars 24 and 25, with 7 seconds at the bottom), under the beginner ranges; rule 5, the melismas he writes in the alto (\"a-qua-rum\" in bars 7 to 9 and 20 to 25, \"ad\" in bars 14, 44, 49 and 52, \"de-si-de-rat\" in bars 29 to 32 and 37 to 40, and each \"De-us\" from bar 45), the tenor (\"a-qua-rum\" in bars 5 to 7 and 13 to 17, \"fon-tes\" in bar 20, \"de-si-de-rat\" in bars 25 to 28, 35 and 36, and 39 to 41, \"me-a\" in bars 44 and 45, and each \"De-us\" from bar 46) and the bass (\"de-si-de-rat\" in bars 18 and 19, 25 to 29, 33 to 36 and 40 to 43, \"a-qua-rum\" in bars 21 and 22, \"te,\" in bar 52 and each \"De-us\" from bar 48); the alto's octave drop from F4 to F3 on \"vus de-\" (bar 13) and its climb on after it; the tenor's leaps followed by another leap or a move on the same way (bars 3, 11, 35 and 46), its two leaps in the lines of bars 32 to 35 and 44 to 47, and its octave drop from C4 to C3 in bar 47; the bass's lines with two or more leaps over a fourth (in bars 13 to 16, 17 to 20, 40 to 43, 48 to 51 and 52 to 55); rule C, the doubled E (the soprano's and tenor's passing E in bar 39, the tenor's passing E under the alto's held E in bar 47), and the crossings: the alto over the soprano's C4 in bar 6, the tenor over the alto's F3 in bars 13 and 16 and over its passing B flat and C in bar 56, and the bass over the tenor's C3 in bars 35 and 45.",
         "recordings": "synthesized guides",
         "source": "Musica Divina sive Thesaurus concentuum selectissimorum, Annus I, Tomus II (Liber Motettorum), No. CLXIII, \"Sicut cervus\", Prima Pars, pp. 533 to 536, edited by Carl Proske (Ratisbonae [Regensburg]: Friedrich Pustet, 1855; no plate number), the Harvard College Library copy digitized by Google; Proske names his source on p. XLIV as Palestrina's Motectorum quatuor vocibus partim plena voce et partim paribus vocibus, Liber secundus (Venice: Angelo Gardano, 1596); printed at its original pitch in the original clefs (soprano, alto, tenor and bass C and F clefs, as p. XXV shows; the motet is not in the list of changed clefs on pp. LV and LVI), one flat, final F, cut time with a bar line every breve; in F as printed, written here with a minim to a beat, each printed breve bar a bar of 4/4; read from the scan at archive.org/details/MusicaDivinaSiveThesaurusConcentuum (leaves 635 to 638 for pp. 533 to 536; leaf 50 for p. XLIV; leaf 89 for p. XXV)",
         "checked": null
+    },
+    "verified": {
+        "date": "2026-12-13",
+        "source": "Proske, Musica Divina, Annus I, Tomus II (Regensburg: Pustet, 1855), No. CLXIII, Sicut cervus, Prima Pars, pp. 533 to 536"
     },
     "makers": [
         {
@@ -1387,7 +1397,7 @@
                     },
                     {
                         "beat": 18,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 65,
                         "lyric": "cut"
                     },
@@ -1424,7 +1434,7 @@
                     },
                     {
                         "beat": 26,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 69,
                         "lyric": "rat"
                     },
@@ -1443,7 +1453,7 @@
                     },
                     {
                         "beat": 30,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 69,
                         "lyric": "tes"
                     },
@@ -1482,7 +1492,7 @@
                     },
                     {
                         "beat": 38,
-                        "length": 1,
+                        "length": 2,
                         "pitch": 69,
                         "lyric": "rum,"
                     },
@@ -1510,15 +1520,13 @@
                     },
                     {
                         "beat": 43,
-                        "length": 1,
+                        "length": 1.5,
                         "pitch": 69
                     },
                     {
                         "beat": 44.5,
                         "length": 0.5,
-                        "pitch": 67,
-                        "lyric": "(a)-",
-                        "br": true
+                        "pitch": 67
                     },
                     {
                         "beat": 45,
@@ -1546,7 +1554,7 @@
                     },
                     {
                         "beat": 62,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 65,
                         "lyric": "cut"
                     },
@@ -1583,7 +1591,7 @@
                     },
                     {
                         "beat": 70,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 69,
                         "lyric": "rat"
                     },
@@ -1602,7 +1610,7 @@
                     },
                     {
                         "beat": 74,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 69,
                         "lyric": "tes"
                     },
@@ -1640,15 +1648,13 @@
                     },
                     {
                         "beat": 78,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 70
                     },
                     {
                         "beat": 80,
                         "length": 1,
-                        "pitch": 69,
-                        "lyric": "(a)-",
-                        "br": true
+                        "pitch": 69
                     },
                     {
                         "beat": 81,
@@ -1678,15 +1684,14 @@
                     },
                     {
                         "beat": 86,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 64
                     },
                     {
                         "beat": 88,
                         "length": 4,
                         "pitch": 65,
-                        "lyric": "rum,",
-                        "br": true
+                        "lyric": "rum,"
                     },
                     {
                         "beat": 102,
@@ -1697,7 +1702,7 @@
                     },
                     {
                         "beat": 106,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 64,
                         "lyric": "ta"
                     },
@@ -1731,15 +1736,13 @@
                     },
                     {
                         "beat": 113,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 65
                     },
                     {
                         "beat": 115,
                         "length": 1,
-                        "pitch": 64,
-                        "lyric": "(i)-",
-                        "br": true
+                        "pitch": 64
                     },
                     {
                         "beat": 116,
@@ -1777,7 +1780,7 @@
                     },
                     {
                         "beat": 138,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 65,
                         "lyric": "ta"
                     },
@@ -1812,16 +1815,14 @@
                     },
                     {
                         "beat": 146,
-                        "length": 2,
+                        "length": 3,
                         "pitch": 69,
                         "lyric": "rat"
                     },
                     {
                         "beat": 149,
                         "length": 0.5,
-                        "pitch": 67,
-                        "lyric": "(at)",
-                        "br": true
+                        "pitch": 67
                     },
                     {
                         "beat": 149.5,
@@ -1863,7 +1864,7 @@
                     },
                     {
                         "beat": 162,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 69,
                         "lyric": "ma"
                     },
@@ -1906,15 +1907,8 @@
                     },
                     {
                         "beat": 178,
-                        "length": 1.5,
+                        "length": 4,
                         "pitch": 67
-                    },
-                    {
-                        "beat": 180,
-                        "length": 2,
-                        "pitch": 67,
-                        "lyric": "(e)-",
-                        "br": true
                     },
                     {
                         "beat": 182,
@@ -1962,7 +1956,7 @@
                     },
                     {
                         "beat": 196,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 69,
                         "lyric": "ma"
                     },
@@ -2000,15 +1994,13 @@
                     },
                     {
                         "beat": 209,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 69
                     },
                     {
                         "beat": 210,
                         "length": 1.5,
-                        "pitch": 67,
-                        "lyric": "(e)-",
-                        "br": true
+                        "pitch": 67
                     },
                     {
                         "beat": 211.5,
@@ -2032,29 +2024,14 @@
                     },
                     {
                         "beat": 215,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 64
                     },
                     {
                         "beat": 216,
-                        "length": 5.5,
+                        "length": 16,
                         "pitch": 65,
-                        "lyric": "us",
-                        "br": true
-                    },
-                    {
-                        "beat": 222,
-                        "length": 5.5,
-                        "pitch": 65,
-                        "lyric": "(us)",
-                        "br": true
-                    },
-                    {
-                        "beat": 228,
-                        "length": 4,
-                        "pitch": 65,
-                        "lyric": "(us).",
-                        "br": true
+                        "lyric": "us."
                     }
                 ]
             }
@@ -2078,7 +2055,7 @@
                     },
                     {
                         "beat": 12,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 60,
                         "lyric": "cut"
                     },
@@ -2115,7 +2092,7 @@
                     },
                     {
                         "beat": 20,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 62,
                         "lyric": "rat"
                     },
@@ -2134,7 +2111,7 @@
                     },
                     {
                         "beat": 24,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 60,
                         "lyric": "tes"
                     },
@@ -2196,7 +2173,7 @@
                     },
                     {
                         "beat": 44,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 65,
                         "lyric": "cut"
                     },
@@ -2233,7 +2210,7 @@
                     },
                     {
                         "beat": 52,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 60,
                         "lyric": "rat"
                     },
@@ -2272,7 +2249,7 @@
                     },
                     {
                         "beat": 60,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 60,
                         "lyric": "tes"
                     },
@@ -2291,7 +2268,7 @@
                     },
                     {
                         "beat": 64,
-                        "length": 2.5,
+                        "length": 3,
                         "pitch": 60,
                         "lyric": "rum,"
                     },
@@ -2334,7 +2311,7 @@
                     },
                     {
                         "beat": 74,
-                        "length": 1,
+                        "length": 2,
                         "pitch": 60,
                         "lyric": "tes"
                     },
@@ -2358,15 +2335,13 @@
                     },
                     {
                         "beat": 82,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 62
                     },
                     {
                         "beat": 84,
                         "length": 4,
-                        "pitch": 60,
-                        "lyric": "(a)-",
-                        "br": true
+                        "pitch": 60
                     },
                     {
                         "beat": 88,
@@ -2390,15 +2365,13 @@
                     },
                     {
                         "beat": 91,
-                        "length": 1,
+                        "length": 2,
                         "pitch": 57
                     },
                     {
                         "beat": 93,
                         "length": 0.5,
-                        "pitch": 55,
-                        "lyric": "(a)-",
-                        "br": true
+                        "pitch": 55
                     },
                     {
                         "beat": 93.5,
@@ -2425,7 +2398,7 @@
                     },
                     {
                         "beat": 112,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 57,
                         "lyric": "ta"
                     },
@@ -2459,15 +2432,13 @@
                     },
                     {
                         "beat": 119,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 58
                     },
                     {
                         "beat": 121,
                         "length": 0.5,
-                        "pitch": 57,
-                        "lyric": "(i)-",
-                        "br": true
+                        "pitch": 57
                     },
                     {
                         "beat": 121.5,
@@ -2487,7 +2458,7 @@
                     },
                     {
                         "beat": 126,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 55,
                         "lyric": "rat,"
                     },
@@ -2513,7 +2484,7 @@
                     },
                     {
                         "beat": 144,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 58,
                         "lyric": "ta"
                     },
@@ -2548,16 +2519,14 @@
                     },
                     {
                         "beat": 152,
-                        "length": 2,
+                        "length": 3,
                         "pitch": 62,
                         "lyric": "rat"
                     },
                     {
                         "beat": 155,
                         "length": 0.5,
-                        "pitch": 60,
-                        "lyric": "(at)",
-                        "br": true
+                        "pitch": 60
                     },
                     {
                         "beat": 155.5,
@@ -2589,7 +2558,7 @@
                     },
                     {
                         "beat": 166,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 64,
                         "lyric": "ma"
                     },
@@ -2602,7 +2571,7 @@
                     },
                     {
                         "beat": 170,
-                        "length": 3.5,
+                        "length": 4,
                         "pitch": 60,
                         "lyric": "a"
                     },
@@ -2621,19 +2590,19 @@
                     {
                         "beat": 176,
                         "length": 1,
-                        "pitch": 62,
-                        "lyric": "te,"
+                        "pitch": 62
                     },
                     {
                         "beat": 177,
                         "length": 1,
                         "pitch": 60,
-                        "lyric": "De-"
+                        "lyric": "te,"
                     },
                     {
                         "beat": 178,
                         "length": 2,
-                        "pitch": 60
+                        "pitch": 60,
+                        "lyric": "De-"
                     },
                     {
                         "beat": 180,
@@ -2656,7 +2625,7 @@
                     },
                     {
                         "beat": 186,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 64,
                         "lyric": "ma"
                     },
@@ -2669,7 +2638,7 @@
                     },
                     {
                         "beat": 190,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 60,
                         "lyric": "a"
                     },
@@ -2692,7 +2661,7 @@
                     },
                     {
                         "beat": 195,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 60,
                         "lyric": "te,"
                     },
@@ -2710,7 +2679,7 @@
                     },
                     {
                         "beat": 200,
-                        "length": 5,
+                        "length": 6,
                         "pitch": 62,
                         "lyric": "us,"
                     },
@@ -2733,7 +2702,7 @@
                     },
                     {
                         "beat": 210,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 58,
                         "lyric": "te,"
                     },
@@ -2764,7 +2733,7 @@
                     },
                     {
                         "beat": 218,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 62,
                         "lyric": "te,"
                     },
@@ -2797,15 +2766,13 @@
                     },
                     {
                         "beat": 223,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 60
                     },
                     {
                         "beat": 224,
                         "length": 4,
-                        "pitch": 62,
-                        "lyric": "(e)-",
-                        "br": true
+                        "pitch": 62
                     },
                     {
                         "beat": 228,
@@ -2835,7 +2802,7 @@
                     },
                     {
                         "beat": 4,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 53,
                         "lyric": "cut"
                     },
@@ -2872,7 +2839,7 @@
                     },
                     {
                         "beat": 12,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 57,
                         "lyric": "rat"
                     },
@@ -2891,7 +2858,7 @@
                     },
                     {
                         "beat": 16,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 57,
                         "lyric": "tes"
                     },
@@ -2938,7 +2905,7 @@
                     },
                     {
                         "beat": 34,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 60,
                         "lyric": "cut"
                     },
@@ -2975,7 +2942,7 @@
                     },
                     {
                         "beat": 42,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 60,
                         "lyric": "rat"
                     },
@@ -2994,7 +2961,7 @@
                     },
                     {
                         "beat": 46,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 60,
                         "lyric": "tes"
                     },
@@ -3017,15 +2984,14 @@
                     },
                     {
                         "beat": 51,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 53
                     },
                     {
                         "beat": 52,
                         "length": 2,
                         "pitch": 57,
-                        "lyric": "qua-",
-                        "br": true
+                        "lyric": "qua-"
                     },
                     {
                         "beat": 54,
@@ -3054,15 +3020,13 @@
                     },
                     {
                         "beat": 59,
-                        "length": 1,
+                        "length": 2,
                         "pitch": 58
                     },
                     {
                         "beat": 61,
                         "length": 0.5,
-                        "pitch": 57,
-                        "lyric": "(a)-",
-                        "br": true
+                        "pitch": 57
                     },
                     {
                         "beat": 61.5,
@@ -3111,7 +3075,7 @@
                     },
                     {
                         "beat": 76,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 60,
                         "lyric": "rat"
                     },
@@ -3141,7 +3105,7 @@
                     },
                     {
                         "beat": 82,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 57
                     },
                     {
@@ -3172,7 +3136,7 @@
                     },
                     {
                         "beat": 96,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 58,
                         "lyric": "ta"
                     },
@@ -3206,15 +3170,14 @@
                     },
                     {
                         "beat": 103,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 60
                     },
                     {
                         "beat": 105,
                         "length": 1,
                         "pitch": 59,
-                        "lyric": "de-",
-                        "br": true
+                        "lyric": "de-"
                     },
                     {
                         "beat": 106,
@@ -3273,7 +3236,7 @@
                     },
                     {
                         "beat": 128,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 58,
                         "lyric": "ta"
                     },
@@ -3298,7 +3261,7 @@
                     },
                     {
                         "beat": 133,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 57,
                         "lyric": "rat,"
                     },
@@ -3353,7 +3316,7 @@
                     },
                     {
                         "beat": 150,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 52,
                         "lyric": "ta"
                     },
@@ -3387,15 +3350,14 @@
                     },
                     {
                         "beat": 157,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 53
                     },
                     {
                         "beat": 159,
                         "length": 1,
                         "pitch": 52,
-                        "lyric": "de-",
-                        "br": true
+                        "lyric": "de-"
                     },
                     {
                         "beat": 160,
@@ -3438,7 +3400,7 @@
                     },
                     {
                         "beat": 172,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 57,
                         "lyric": "ma"
                     },
@@ -3456,7 +3418,7 @@
                     },
                     {
                         "beat": 178,
-                        "length": 2.5,
+                        "length": 3,
                         "pitch": 48,
                         "lyric": "a"
                     },
@@ -3516,15 +3478,13 @@
                     },
                     {
                         "beat": 188,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 53
                     },
                     {
                         "beat": 189,
                         "length": 1.5,
-                        "pitch": 55,
-                        "lyric": "(e)-",
-                        "br": true
+                        "pitch": 55
                     },
                     {
                         "beat": 190.5,
@@ -3562,7 +3522,7 @@
                     },
                     {
                         "beat": 204,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 57,
                         "lyric": "ma"
                     },
@@ -3587,7 +3547,7 @@
                     },
                     {
                         "beat": 210,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 55,
                         "lyric": "te,"
                     },
@@ -3623,7 +3583,7 @@
                     },
                     {
                         "beat": 220,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 58,
                         "lyric": "te,"
                     },
@@ -3641,15 +3601,14 @@
                     },
                     {
                         "beat": 224,
-                        "length": 3.5,
+                        "length": 4,
                         "pitch": 58
                     },
                     {
                         "beat": 228,
                         "length": 4,
                         "pitch": 57,
-                        "lyric": "us.",
-                        "br": true
+                        "lyric": "us."
                     }
                 ]
             }
@@ -3673,7 +3632,7 @@
                     },
                     {
                         "beat": 26,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 53,
                         "lyric": "cut"
                     },
@@ -3710,7 +3669,7 @@
                     },
                     {
                         "beat": 34,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 57,
                         "lyric": "rat"
                     },
@@ -3729,7 +3688,7 @@
                     },
                     {
                         "beat": 38,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 57,
                         "lyric": "tes"
                     },
@@ -3761,7 +3720,7 @@
                     },
                     {
                         "beat": 52,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 53,
                         "lyric": "cut"
                     },
@@ -3774,7 +3733,7 @@
                     },
                     {
                         "beat": 56,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 53,
                         "lyric": "vus"
                     },
@@ -3799,7 +3758,7 @@
                     },
                     {
                         "beat": 62,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 50,
                         "lyric": "rat"
                     },
@@ -3864,7 +3823,7 @@
                     },
                     {
                         "beat": 74,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 53
                     },
                     {
@@ -3882,7 +3841,7 @@
                     },
                     {
                         "beat": 80,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 48,
                         "lyric": "tes"
                     },
@@ -3919,7 +3878,7 @@
                     },
                     {
                         "beat": 94,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 52,
                         "lyric": "ta"
                     },
@@ -3947,15 +3906,14 @@
                     },
                     {
                         "beat": 100,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 52
                     },
                     {
                         "beat": 101,
                         "length": 1.5,
                         "pitch": 53,
-                        "lyric": "si-",
-                        "br": true
+                        "lyric": "si-"
                     },
                     {
                         "beat": 102.5,
@@ -3979,15 +3937,13 @@
                     },
                     {
                         "beat": 106,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 48
                     },
                     {
                         "beat": 108,
                         "length": 1.5,
-                        "pitch": 46,
-                        "lyric": "(i)-",
-                        "br": true
+                        "pitch": 46
                     },
                     {
                         "beat": 109.5,
@@ -4025,7 +3981,7 @@
                     },
                     {
                         "beat": 126,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 52,
                         "lyric": "ta"
                     },
@@ -4074,15 +4030,14 @@
                     },
                     {
                         "beat": 136,
-                        "length": 1,
+                        "length": 2,
                         "pitch": 52
                     },
                     {
                         "beat": 138,
                         "length": 2,
                         "pitch": 53,
-                        "lyric": "de-",
-                        "br": true
+                        "lyric": "de-"
                     },
                     {
                         "beat": 140,
@@ -4099,7 +4054,7 @@
                     },
                     {
                         "beat": 156,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 45,
                         "lyric": "ta"
                     },
@@ -4134,7 +4089,7 @@
                     },
                     {
                         "beat": 164,
-                        "length": 2,
+                        "length": 3,
                         "pitch": 48,
                         "lyric": "rat,"
                     },
@@ -4178,7 +4133,7 @@
                     },
                     {
                         "beat": 180,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 52,
                         "lyric": "ma"
                     },
@@ -4191,7 +4146,7 @@
                     },
                     {
                         "beat": 184,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 48,
                         "lyric": "a"
                     },
@@ -4226,7 +4181,7 @@
                     },
                     {
                         "beat": 194,
-                        "length": 1,
+                        "length": 2,
                         "pitch": 41,
                         "lyric": "us,"
                     },
@@ -4245,7 +4200,7 @@
                     },
                     {
                         "beat": 199,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 48,
                         "lyric": "ma"
                     },
@@ -4258,7 +4213,7 @@
                     },
                     {
                         "beat": 202,
-                        "length": 1.5,
+                        "length": 2,
                         "pitch": 50,
                         "lyric": "a"
                     },
@@ -4292,7 +4247,7 @@
                     },
                     {
                         "beat": 209,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 50
                     },
                     {
@@ -4319,7 +4274,7 @@
                     },
                     {
                         "beat": 214,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 48,
                         "lyric": "us,"
                     },
@@ -4332,7 +4287,7 @@
                     },
                     {
                         "beat": 216,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 50,
                         "lyric": "te,"
                     },
@@ -4365,15 +4320,13 @@
                     },
                     {
                         "beat": 223,
-                        "length": 0.5,
+                        "length": 1,
                         "pitch": 45
                     },
                     {
                         "beat": 224,
                         "length": 4,
-                        "pitch": 46,
-                        "lyric": "(e)-",
-                        "br": true
+                        "pitch": 46
                     },
                     {
                         "beat": 228,
