@@ -1,6 +1,6 @@
 ---
-title: O Sacred Head, Now Wounded: Bach's Passion Chorale, its history and the words explained
-description: Gerhardt's German of 1656, Hassler's love-song tune of 1601, Bach's St Matthew Passion, and James W. Alexander's English, in print by 1830.
+title: O Sacred Head, Now Wounded for Choir: SATB Parts and History
+description: O Sacred Head, Now Wounded for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: The Passion Chorale, "O Haupt voll Blut und Wunden", in Bach's four parts from the St Matthew Passion: Paul Gerhardt's hymn of 1656 on Hans Leo Hassler's tune of 1601, sung in James W. Alexander's English.
 words: James Waddell Alexander (1804 to 1859), English 1830 and 1849, after Paul Gerhardt's "O Haupt voll Blut und Wunden" (1656), from the Latin "Salve caput cruentatum"
 tune: Hans Leo Hassler (1564 to 1612), printed 1601; set by Johann Sebastian Bach (1685 to 1750), St Matthew Passion, BWV 244, No. 54

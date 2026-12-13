@@ -1,6 +1,6 @@
 ---
-title: El Aleluya de Handel (Hallelujah Chorus): historia, significado y la letra explicada
-description: Handel fechó su Aleluya el 6 de septiembre de 1741, y El Mesías se estrenó en Dublín en 1742. Su historia, su letra y por qué se escucha de pie.
+title: Hallelujah Chorus: voces SATB para coro, letra e historia
+description: Hallelujah Chorus para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: El coro del Aleluya cierra la segunda parte de El Mesías de Handel, escrito en Londres en 1741 y estrenado en Dublín en 1742. Su letra viene del Apocalipsis. Cantamos las cuatro voces del propio Handel.
 words: Charles Jennens (1700 a 1773), de Apocalipsis 19:6, 11:15 y 19:16 en la versión King James
 tune: George Frideric Handel (1685 a 1759), El Mesías (Messiah), final de la segunda parte, fechado el 6 de septiembre de 1741
@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: aleluya de handel historia | quién escribió el aleluya de handel | coro aleluya el mesías | por qué se ponen de pie en el aleluya | aleluya de handel letra en español | aleluya de handel significado | aleluya de handel versículo de la biblia | cuándo se escribió el aleluya de handel
-translatedFrom: 2a9d5bb4c972
+translatedFrom: f0248ce69505
 listen: Internet Archive, grabación de 1909 | https://archive.org/details/loc-jukebox-128280-hallelujah-chorus || Internet Archive, grabación de 1916 | https://archive.org/details/loc-jukebox-751572-hallelujah-chorus
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; el Aleluya termina en el folio 106 | https://searcharchives.bl.uk/catalog/040-001948673
 ---

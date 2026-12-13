@@ -1,6 +1,6 @@
 ---
-title: God So Loved the World (Stainer): el coro de The Crucifixion, su historia y la letra explicada
-description: El coro sin acompañamiento de The Crucifixion de Stainer, estrenado en St Marylebone, Londres, el 24 de febrero de 1887. Historia, Juan 3:16 y 17, y las voces.
+title: God So Loved the World (Stainer): voces SATB para coro
+description: God So Loved the World (Stainer) para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: El coro sin acompañamiento de The Crucifixion, la música de Pasión de John Stainer para iglesias parroquiales, estrenada en Londres en la Cuaresma de 1887. Su letra es Juan 3:16 y 17. Cantamos sus cuatro voces, en Re.
 words: Juan 3:16 y 17, versión King James, elegidos por el reverendo J. Sparrow-Simpson, libretista de The Crucifixion
 tune: John Stainer (1840 a 1901), The Crucifixion, n.º 9, 1887
@@ -16,7 +16,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: god so loved the world stainer | god so loved the world stainer letra | god so loved the world stainer letra en español | stainer la crucifixión god so loved the world | qué versículo es de tal manera amó dios al mundo | en qué tonalidad está god so loved the world | quién escribió god so loved the world | qué es the crucifixion de stainer | god so loved the world stainer voz de contralto | god so loved the world stainer voz de tenor | god so loved the world stainer voz de bajo | god so loved the world stainer soprano
-translatedFrom: abc2cf2ae112
+translatedFrom: a21763897fbf
 listen: Internet Archive, disco de 78 rpm catalogado como de 1928 | https://archive.org/details/78_god-so-loved-the-world_choir-of-city-temple-london-stainer-allan-brown_gbia3016194b
 original: Stainer, The Crucifixion (Novello, plancha 8002), n.º 9, p. 30, Internet Archive | https://archive.org/details/crucifixionmedit00stai_0/page/n37/mode/1up
 ---

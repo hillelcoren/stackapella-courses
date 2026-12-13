@@ -1,6 +1,6 @@
 ---
-title: The Strife Is O'er: history, meaning and the words explained
-description: An anonymous Latin Easter hymn, found in print by 1695, in Francis Pott's English of 1861, sung to VICTORY, Monk's tune adapted from Palestrina.
+title: The Strife Is O'er for Choir: SATB Parts, Words and History
+description: The Strife Is O'er for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: The Strife Is O'er is an Easter hymn: Francis Pott's English, of 1861, of an anonymous Latin hymn, sung to VICTORY, William Henry Monk's tune adapted from Palestrina. We sing all five verses in Monk's four parts.
 words: Latin, anonymous, earliest known source 1695; English, Francis Pott (1832 to 1909), 1861, altered
 tune: adapted by William Henry Monk (1823 to 1889) from Giovanni Pierluigi da Palestrina (died 1594)

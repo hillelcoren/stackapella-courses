@@ -1,6 +1,6 @@
 ---
-title: Cantique de Jean Racine: la obra maestra de estudiante de Fauré, su historia y la letra francesa explicada
-description: Fauré lo escribió en 1865, de estudiante de música sacra en París, sobre la versión francesa de Racine de un himno latino. Historia y letra.
+title: Cantique de Jean Racine (Fauré): voces SATB para coro
+description: Cantique de Jean Racine (Fauré) para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: El Cantique de Jean Racine de Gabriel Fauré, escrito en 1865 cuando era estudiante, pone música a la versión francesa que hizo Jean Racine de un antiguo himno latino del oficio nocturno. Cantamos sus cuatro voces.
 words: Jean Racine (1639 a 1699), a partir del himno latino Consors paterni luminis; la segunda estrofa como la imprimió Louis Racine en 1747
 tune: Gabriel Fauré (1845 a 1924), op. 11, 1865
@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: cantique de jean racine significado | cantique de jean racine traducción | cantique de jean racine letra en español | cantique de jean racine historia | cuándo escribió fauré el cantique de jean racine | cantique de jean racine fauré
-translatedFrom: 19c7fe30ffd6
+translatedFrom: 1b903d5cb2e4
 ---
 
 El Cantique de Jean Racine, "el cántico de Jean Racine", es una obra para coro a cuatro voces y órgano de Gabriel Fauré, que la escribió en 1865 siendo estudiante en una escuela de música sacra de París [^koechlin][^nectoux]. Nectoux escribe que lo compuso para el concurso de fin de estudios de la escuela y que con él ganó el primer premio de composición ese verano [^nectoux]. La letra es del dramaturgo y poeta Jean Racine [^bnf-racine]: una versión francesa de Consors paterni luminis, un himno latino atribuido desde hace siglos a san Ambrosio y cantado los martes en el oficio nocturno [^mesnard][^julian]. Empieza "Verbe égal au Très-Haut", "Verbo igual al Altísimo", y también se llama Cantique de Racine, la op. 11 de Fauré [^koechlin][^schoen1876]. Cantamos las cuatro voces del propio Fauré, en francés, a partir de su impresión más antigua conocida.

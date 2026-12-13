@@ -1,6 +1,6 @@
 ---
-title: Befiehl du deine Wege: el coral de confianza de Bach en la Pasión según san Mateo, su historia y el alemán explicado
-description: El himno de Paul Gerhardt sobre el Salmo 37:5, impreso en Berlín en 1653, que Bach puso con la melodía de Hassler en el n.º 44 de la Pasión según san Mateo.
+title: Befiehl du deine Wege (Bach): voces SATB para coro
+description: Befiehl du deine Wege (Bach) para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: "Befiehl du deine Wege", encomienda tus caminos, es el himno de confianza de Gerhardt (1653). Bach pone su primera estrofa en el n.º 44 de la Pasión según san Mateo, con la melodía de Hassler; cantamos sus cuatro voces.
 words: Paul Gerhardt (1607 a 1676), estrofa 1 de "Befiehl du deine Wege", impreso en Berlín en 1653
 tune: Hans Leo Hassler (1564 a 1612), impresa en 1601; armonizada por Johann Sebastian Bach (1685 a 1750), Pasión según san Mateo, BWV 244, n.º 44
@@ -19,7 +19,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: befiehl du deine wege | befiehl du deine wege letra | befiehl du deine wege texto | befiehl du deine wege bach | befiehl du deine wege traducción | befiehl du deine wege letra en español | befiehl du deine wege en español | coral de bach befiehl du deine wege | befiehl du deine wege significado
-translatedFrom: 0e338027c425
+translatedFrom: ac8ea0dac091
 ---
 
 "Befiehl du deine Wege", encomienda tus caminos, es un himno alemán de confianza del pastor y poeta luterano Paul Gerhardt, impreso en Berlín en 1653 [^ppm1653][^canterbury-befiehl][^ft1906]. En inglés se ha cantado como "Commit thou all thy griefs" (encomienda todas tus penas), la versión de John Wesley de 1739, y como "Commit thy way to God" (encomienda tu camino a Dios) [^julian][^wesley1739][^charles1858]. Sus doce estrofas deletrean un versículo de los Salmos en el alemán de Lutero, una o dos palabras al comienzo de cada estrofa [^julian][^canterbury-befiehl]. Johann Sebastian Bach puso música a su primera estrofa en la Pasión según san Mateo, como n.º 44, con la melodía que conocemos por "O Sacred Head, Now Wounded" [^bachdigital-44][^bga1854][^ha-ohaupt]. Aquí cantas las cuatro voces de Bach para el n.º 44, en alemán, en su tonalidad de Re mayor [^bga1854].

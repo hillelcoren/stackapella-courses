@@ -1,6 +1,6 @@
 ---
-title: Ave Verum Corpus de Mozart: historia, significado y la letra latina explicada
-description: Mozart fechó su Ave verum corpus en Baden el 17 de junio de 1791; su oración latina ya estaba copiada en 1293. Historia, significado y cada palabra en español.
+title: Ave verum corpus (Mozart): voces SATB para coro
+description: Ave verum corpus (Mozart) para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: El Ave verum corpus de Mozart, K. 618, un motete de 1791 para cuatro voces, cuerdas y órgano, pone música a una oración latina medieval al cuerpo de Cristo en la hostia. Cantamos sus cuatro voces.
 words: oración latina medieval anónima, copiada a más tardar en 1293
 tune: Wolfgang Amadeus Mozart (1756 a 1791), K. 618, Baden, junio de 1791
@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: ave verum corpus significado | ave verum corpus traducción | ave verum corpus letra en español | ave verum corpus historia | quién escribió el ave verum corpus | ave verum corpus mozart
-translatedFrom: 0e6f939ed52f
+translatedFrom: 1857ffcb268c
 original: Partitura autógrafa de Mozart (1791), Biblioteca Nacional de Austria | https://data.onb.ac.at/rep/1321BF0C
 listen: Internet Archive, grabación de 1923 | https://archive.org/details/AveVerum746Az || Internet Archive, grabación de 1914 | https://archive.org/details/aveverumgoldora
 ---

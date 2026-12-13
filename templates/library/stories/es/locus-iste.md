@@ -1,6 +1,6 @@
 ---
-title: Locus iste: el motete de Bruckner para la dedicación de una iglesia, su historia y el latín explicado
-description: Bruckner terminó Locus iste el 11 de agosto de 1869 para la nueva capilla votiva de la catedral de Linz. Historia, el gradual latino y cada verso.
+title: Locus iste (Bruckner): voces SATB para coro
+description: Locus iste (Bruckner) para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: Locus iste de Anton Bruckner, breve motete latino a cuatro voces sin acompañamiento, escrito en 1869 para dedicar una capilla de la nueva catedral de Linz. Cantamos sus cuatro voces según la impresión más antigua que se conoce (1886).
 words: el gradual latino de la misa de la dedicación de una iglesia, anónimo
 tune: Anton Bruckner (1824 a 1896), WAB 23, terminado el 11 de agosto de 1869
@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: locus iste significado | locus iste traducción | locus iste letra en español | locus iste bruckner historia | cuándo se escribió locus iste | qué es un gradual
-translatedFrom: 62a569c58010
+translatedFrom: 1630aa9ba4b6
 ---
 
 Locus iste, "este lugar", es un breve motete latino para cuatro voces sin acompañamiento del compositor austriaco Anton Bruckner, que lo terminó el 11 de agosto de 1869 para la dedicación de la primera parte acabada de la nueva catedral de Linz [^howie][^imslp][^dioezese2017]. Su letra es el gradual, el canto entre las lecturas, de la misa de la dedicación de una iglesia: "Locus iste a Deo factus est", este lugar lo hizo Dios [^graduale1908][^dioezese2017]. Tiene 48 compases, unos tres minutos. Cantamos las cuatro voces del propio Bruckner, en latín, a partir de la impresión más antigua que se conoce (1886), hecha en Viena.

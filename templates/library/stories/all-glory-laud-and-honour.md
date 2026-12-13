@@ -1,6 +1,6 @@
 ---
-title: All Glory, Laud and Honour: history, meaning and the words explained
-description: Theodulf of Orléans wrote the Latin for Palm Sunday in the 800s; Hymns Ancient and Modern set Neale's English to Teschner's tune in 1861.
+title: All Glory, Laud and Honour for Choir: SATB Parts and History
+description: All Glory, Laud and Honour for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: All Glory, Laud and Honour is John Mason Neale's English of "Gloria, laus et honor", Theodulf of Orléans's Latin hymn for Palm Sunday, sung to Melchior Teschner's tune ST. THEODULPH in William Henry Monk's four parts.
 words: Theodulf of Orléans (about 760 to 821), Latin; English by John Mason Neale (1818 to 1866), 1851 and 1854 to 1856, altered for Hymns Ancient and Modern, 1859 and 1861
 tune: Melchior Teschner (1584 to 1635), printed at Leipzig in 1614 or 1615; harmony by William Henry Monk (1823 to 1889), 1861

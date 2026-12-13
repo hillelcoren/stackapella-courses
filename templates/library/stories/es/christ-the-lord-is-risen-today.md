@@ -1,6 +1,6 @@
 ---
-title: Christ the Lord Is Risen Today: historia, significado y la letra explicada
-description: Charles Wesley lo imprimió en 1739 en once estrofas, sin aleluyas; su melodía se imprimió en Londres en 1708. Su historia, su letra y cómo cantarlo.
+title: Christ the Lord Is Risen Today: voces SATB para coro
+description: Christ the Lord Is Risen Today para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: Himno de Charles Wesley para el Domingo de Resurrección (1739), con EASTER HYMN, melodía anónima impresa en Londres en 1708, a las cuatro voces de William Henry Monk. Cantamos cuatro estrofas, y un aleluya responde a cada verso.
 words: Charles Wesley (1707 a 1788), 1739; estrofa 2 alterada por una mano desconocida
 tune: Anónima, Lyra Davidica (Londres, 1708); cuatro voces de William Henry Monk (1823 a 1889), 1861
@@ -20,7 +20,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: christ the lord is risen today historia | quién escribió christ the lord is risen today | christ the lord is risen today charles wesley | christ the lord is risen today significado | christ the lord is risen today o jesus christ is risen today | es christ the lord is risen today de dominio público | christ the lord is risen today letra
-translatedFrom: 5283269a107d
+translatedFrom: 6181243199dc
 ---
 
 Christ the Lord Is Risen Today es el himno de Charles Wesley para el Domingo de Resurrección. Lo imprimió en Londres en 1739, en el libro de Hymns and Sacred Poems que publicó con su hermano John, en once estrofas breves y sin ningún aleluya [^hsp1739][^julian]. Los aleluyas que hoy responden a cada verso llegaron con su melodía, EASTER HYMN, que ya estaba impresa en Londres en 1708 con otro himno de Pascua, "Jesus Christ is risen today" (Jesucristo ha resucitado hoy) [^lyra1708][^hymnary]. La primera impresión conocida de la letra de Wesley con esa melodía es el propio libro de melodías de los Wesley, de 1742, que ya responde a cada uno de sus versos con un "Hallelujah" [^hymnarchive][^clapp]. Cantamos cuatro estrofas, a las cuatro voces que William Henry Monk dio a la melodía en Hymns Ancient and Modern en 1861 [^ham1861][^hutchins1870].

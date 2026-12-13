@@ -1,6 +1,6 @@
 ---
-title: How Lovely Is Thy Dwelling Place: "Wie lieblich sind deine Wohnungen" de Brahms, su historia y el alemán explicado
-description: El cuarto movimiento de Ein deutsches Requiem de Brahms, enviado a Clara Schumann como "n.º 4" en abril de 1865: su historia y el Salmo 84 en alemán, explicado.
+title: Wie lieblich de Brahms: voces SATB para coro
+description: Wie lieblich de Brahms para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: "Wie lieblich sind deine Wohnungen", How lovely is thy dwelling place, es el cuarto de los siete movimientos de Ein deutsches Requiem, sobre el Salmo 84 en el alemán de Lutero. Cantamos sus cuatro voces corales en su tonalidad.
 words: Salmo 84, versículos 2, 3 y 5, en la Biblia alemana de Martín Lutero (versículos 1, 2 y 4 en las Biblias inglesas y en la Reina-Valera), elegidos por Brahms; Lutero 1483 a 1546
 tune: Johannes Brahms (1833 a 1897), Ein deutsches Requiem, Op. 45, n.º 4; enviado a Clara Schumann como "Nr. 4" en abril de 1865, la partitura de seis movimientos terminada en 1866
@@ -17,7 +17,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: wie lieblich sind deine wohnungen traducción | wie lieblich sind deine wohnungen letra en español | wie lieblich sind deine wohnungen significado | wie lieblich sind deine wohnungen salmo | qué amables son tus moradas brahms | réquiem alemán de brahms cuarto movimiento | réquiem alemán de brahms traducción | how lovely is thy dwelling place brahms
-translatedFrom: 55a2b2cad822
+translatedFrom: 97ec59a3f63c
 ---
 
 "Wie lieblich sind deine Wohnungen", que los coros de habla inglesa conocen como "How lovely is thy dwelling place" ("Qué amables son tus moradas"), es el cuarto de los siete movimientos de Ein deutsches Requiem, Un réquiem alemán, de Johannes Brahms [^firsted][^imslp][^rnz]. Su letra son tres versículos del Salmo 84 en la Biblia alemana de Martín Lutero: qué amables son tus moradas, Señor de los ejércitos; mi alma anhela los atrios del Señor; dichosos los que habitan en tu casa [^luther1866][^imslp]. Es uno de los tres primeros movimientos que Brahms nombró: se lo envió a Clara Schumann en abril de 1865 como "n.º 4" [^litzmann][^henle]. Ocupa el centro de la obra terminada, en Mi bemol y a tres tiempos por compás, con la indicación de moverse a un paso moderado [^firsted][^imslp]. Cantamos las cuatro voces corales del propio Brahms, en alemán, en su tonalidad.

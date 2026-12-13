@@ -1,6 +1,6 @@
 ---
-title: How Lovely Is Thy Dwelling Place: Brahms's "Wie lieblich sind deine Wohnungen", its history and the German explained
-description: The fourth movement of Brahms's German Requiem, sent to Clara Schumann as "No. 4" in April 1865: its history, Psalm 84 in German and every line in English.
+title: How Lovely Is Thy Dwelling Place: Brahms SATB for Choir
+description: How Lovely Is Thy Dwelling Place (Brahms) for choir (SATB): hear each part, practice yours for rehearsal, and read the words and their story. Free.
 lead: "Wie lieblich sind deine Wohnungen", How lovely is thy dwelling place, is the fourth of the seven movements of Brahms's Ein deutsches Requiem, on Psalm 84 in Luther's German. We sing Brahms's four choir parts in his key.
 words: Psalm 84, verses 2, 3 and 5, in Martin Luther's German Bible (verses 1, 2 and 4 in English Bibles), chosen by Brahms; Luther 1483 to 1546
 tune: Johannes Brahms (1833 to 1897), Ein deutsches Requiem, Op. 45, No. 4; sent to Clara Schumann as "Nr. 4" in April 1865, the six-movement score finished in 1866

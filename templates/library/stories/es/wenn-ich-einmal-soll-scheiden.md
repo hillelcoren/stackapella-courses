@@ -1,6 +1,6 @@
 ---
-title: Wenn ich einmal soll scheiden: el coral tras la muerte de Jesús en la Pasión según san Mateo de Bach, su historia y el alemán explicado
-description: La novena estrofa de "O Haupt voll Blut und Wunden" (1656), de Gerhardt, que Bach pone justo tras la muerte de Jesús en la Pasión según san Mateo, n.º 62.
+title: Wenn ich einmal soll scheiden (Bach): voces SATB para coro
+description: Wenn ich einmal soll scheiden (Bach) para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: "Wenn ich einmal soll scheiden", cuando un día haya de partir, es el coral que Bach pone justo tras la muerte de Jesús en la Pasión según san Mateo: una estrofa de Gerhardt, con la melodía de Hassler.
 words: Paul Gerhardt (1607 a 1676), estrofa 9 de "O Haupt voll Blut und Wunden", impreso en 1656
 tune: Hans Leo Hassler (1564 a 1612), impresa en 1601; armonizada por Johann Sebastian Bach (1685 a 1750), Pasión según san Mateo, BWV 244, n.º 62
@@ -19,7 +19,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: wenn ich einmal soll scheiden | wenn ich einmal soll scheiden letra | wenn ich einmal soll scheiden texto | wenn ich einmal soll scheiden traducción | wenn ich einmal soll scheiden significado | wenn ich einmal soll scheiden en español | wenn ich einmal soll scheiden pasión según san mateo | wenn ich einmal soll scheiden bach | bach pasión según san mateo wenn ich einmal soll scheiden
-translatedFrom: 5001fd1f06d8
+translatedFrom: b3b9cc5feaea
 ---
 
 "Wenn ich einmal soll scheiden", cuando un día haya de partir, es el coral que Johann Sebastian Bach pone justo después de la muerte de Jesús en su Pasión según san Mateo, el n.º 62 [^bga1854][^bachdigital-62][^ha-ohaupt]. Su letra es la novena estrofa del himno de la Pasión de Paul Gerhardt "O Haupt voll Blut und Wunden", impreso en 1656, el himno que en inglés se canta como "O Sacred Head, Now Wounded" [^julian][^bachdigital-62][^ha-ohaupt]. Se canta con la melodía de Hans Leo Hassler de 1601, en la quinta y última de sus apariciones en la Pasión [^zelle1887][^ha-ohaupt][^bga1854]. Quien canta pide a Cristo que no lo deje cuando muera. Aquí cantas las cuatro voces de Bach para el n.º 62, en alemán, en su tonalidad [^bga1854].

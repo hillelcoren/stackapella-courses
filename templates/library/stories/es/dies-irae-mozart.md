@@ -1,6 +1,6 @@
 ---
-title: Dies irae del Requiem de Mozart: el coro que esbozó entero y la letra latina explicada
-description: Mozart dejó el Dies irae de su Requiem con cada voz y su bajo de su puño y letra al morir en 1791. Su historia, el latín en español y cómo se canta.
+title: Dies irae de Mozart: voces SATB para coro, letra e historia
+description: Dies irae de Mozart para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: El Dies irae, "día de ira", es el coro tempestuoso que abre la Secuencia del Requiem de Mozart, K. 626. Mozart escribió las cuatro voces y el bajo antes de morir en 1791. Cantamos esas cuatro voces.
 words: las dos primeras estrofas de la secuencia latina Dies irae, de la misa de difuntos; autor desconocido, atribuido a menudo a Tomás de Celano (siglo XIII)
 tune: Wolfgang Amadeus Mozart (1756 a 1791), Viena, 1791; orquesta completada por Franz Xaver Süssmayr (1766 a 1803)
@@ -16,7 +16,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: dies irae mozart | dies irae requiem de mozart | dies irae mozart letra | dies irae mozart letra en español | dies irae mozart traducción | dies irae letra en latín y español | dies irae significado | dies irae significado en español | qué es el dies irae | quién escribió el dies irae | mozart escribió el dies irae | es el dies irae un canto gregoriano | es el dies irae de dominio público
-translatedFrom: f692af08ce15
+translatedFrom: 512854f126d8
 original: El borrador autógrafo de Mozart del Dies irae, fol. 65r, Biblioteca Nacional de Austria | https://data.onb.ac.at/rep/10040BE4
 ---
 

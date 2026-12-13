@@ -1,6 +1,6 @@
 ---
-title: Lacrimosa del Requiem de Mozart: los ocho compases que dejó y la letra latina explicada
-description: Mozart escribió ocho compases del Lacrimosa antes de morir el 5 de diciembre de 1791, y Süssmayr lo terminó. Su historia, el latín en español y cómo se canta.
+title: Lacrimosa de Mozart: voces SATB para coro, letra e historia
+description: Lacrimosa de Mozart para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: El Lacrimosa es la última parte del Dies irae del Requiem de Mozart, K. 626. Mozart murió en 1791 tras escribir sus ocho primeros compases, y su alumno Süssmayr lo terminó. Cantamos sus cuatro voces.
 words: los últimos versos de la secuencia latina Dies irae, de la misa de difuntos; autor desconocido, atribuido a menudo a Tomás de Celano (siglo XIII)
 tune: Wolfgang Amadeus Mozart (1756 a 1791), compases 1 a 8, Viena, 1791; completado por Franz Xaver Süssmayr (1766 a 1803)
@@ -16,7 +16,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: lacrimosa mozart | lacrimosa significado | lacrimosa significado en español | lacrimosa letra en latín y español | lacrimosa traducción | lacrimosa requiem de mozart | quién terminó el lacrimosa de mozart | cuánto del lacrimosa escribió mozart | mozart terminó el lacrimosa | es el lacrimosa de dominio público
-translatedFrom: 285c731214df
+translatedFrom: e98de83d281d
 original: La primera edición de la partitura, Breitkopf & Härtel (Leipzig, 1800), p. 89, Internet Archive | https://archive.org/details/missaprodefuncti00moza/page/n98/mode/1up
 listen: Internet Archive, grabación de 1928 | https://archive.org/details/78_requiem-lacrymosa_st-williams-strasbourg-choir-of
 ---

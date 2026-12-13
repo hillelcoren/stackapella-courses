@@ -1,6 +1,6 @@
 ---
-title: Lacrimosa: Mozart's Requiem, the eight bars he left and the Latin words explained
-description: Mozart wrote eight bars of the Lacrimosa before he died on 5 December 1791, and Süssmayr finished it. Its history, the Latin in English and how it is sung.
+title: Mozart's Lacrimosa for Choir: SATB Parts, Words and History
+description: Mozart's Lacrimosa for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: The Lacrimosa is the last part of the Dies irae in Mozart's Requiem, K. 626. Mozart died in 1791 after writing its first eight bars, and his pupil Süssmayr finished it. We sing its four voice parts.
 words: the last lines of the Latin sequence Dies irae, from the Mass for the dead; author unknown, often credited to Thomas of Celano (13th century)
 tune: Wolfgang Amadeus Mozart (1756 to 1791), bars 1 to 8, Vienna, 1791; completed by Franz Xaver Süssmayr (1766 to 1803)

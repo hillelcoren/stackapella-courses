@@ -1,6 +1,6 @@
 ---
-title: When I Survey the Wondrous Cross: history, meaning and the words explained
-description: Isaac Watts printed it in 1707 for the Lord's Supper. We sing it to HAMBURG, Lowell Mason's tune from a Gregorian chant, in his four parts of 1859.
+title: When I Survey the Wondrous Cross: SATB Parts for Choir
+description: When I Survey the Wondrous Cross for choir (SATB): hear each part, practice yours for rehearsal, and read the words and their story. Free.
 lead: Isaac Watts's hymn on the cross, printed in London in 1707 for the Lord's Supper and sung today in Lent and Holy Week. We sing all four verses to HAMBURG, in Lowell Mason's own four parts of 1859.
 words: Isaac Watts (1674 to 1748), 1707
 tune: Lowell Mason (1792 to 1872), arranged from a Gregorian chant, 1825

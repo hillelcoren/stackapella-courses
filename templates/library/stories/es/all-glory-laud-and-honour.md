@@ -1,6 +1,6 @@
 ---
-title: All Glory, Laud and Honour: historia, significado y la letra explicada
-description: Teodulfo de Orleans escribió el latín para el Domingo de Ramos hacia 820; Hymns Ancient and Modern unió en 1861 el inglés de Neale y la melodía de Teschner.
+title: All Glory, Laud and Honour: voces SATB para coro
+description: All Glory, Laud and Honour para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: El inglés de John Mason Neale para "Gloria, laus et honor", el himno latino de Teodulfo de Orleans para el Domingo de Ramos, con ST. THEODULPH, la melodía de Melchior Teschner, a las cuatro voces de William Henry Monk.
 words: Teodulfo de Orleans (hacia 760 a 821), en latín; en inglés, de John Mason Neale (1818 a 1866), 1851 y 1854 a 1856, retocada para Hymns Ancient and Modern, 1859 y 1861
 tune: Melchior Teschner (1584 a 1635), impresa en Leipzig en 1614 o 1615; armonía de William Henry Monk (1823 a 1889), 1861
@@ -20,7 +20,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: quién escribió all glory laud and honor | all glory laud and honor significado | all glory laud and honor letra | all glory laud and honor domingo de ramos | es all glory laud and honor un himno de pascua | all glory laud and honor himno católico | es all glory laud and honor de dominio público
-translatedFrom: ebab17d290ca
+translatedFrom: d8afd4f69ffc
 ---
 
 All Glory, Laud and Honour, que los himnarios estadounidenses imprimen como All Glory, Laud, and Honor, es un himno para el Domingo de Ramos, el domingo anterior a la Pascua, cuando las iglesias recuerdan la entrada de Jesús en Jerusalén entre los hosannas de la multitud [^ham1861][^umh280][^kjv]. Su letra es la versión inglesa que John Mason Neale hizo de "Gloria, laus et honor", un himno latino de Teodulfo de Orleans, un obispo de la época de Carlomagno que murió en 821 [^neale1851][^julian1907][^cath-theodulf]. Su melodía, ST. THEODULPH, es de Melchior Teschner; la escribió para un himno alemán para los moribundos, y se imprimió en Leipzig en 1614 o 1615 [^zahn][^adb-teschner][^hymnary-tune]. Hymns Ancient and Modern unió esa letra a esa melodía en 1861, a cuatro voces de William Henry Monk [^ham1861][^hymnary-tune]. El latín se cantaba en las procesiones del Domingo de Ramos en la Edad Media, y el inglés todavía las encabeza [^julian1907][^hymnarchive-gloria][^eh1982].

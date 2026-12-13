@@ -1,6 +1,6 @@
 ---
-title: Christ the Lord Is Risen Today: history, meaning and the words explained
-description: Charles Wesley printed it in 1739 as eleven verses with no Alleluias; its tune was printed in London in 1708. Its history, its words and how to sing it.
+title: Christ the Lord Is Risen Today: SATB Parts for Choir
+description: Christ the Lord Is Risen Today for choir (SATB): hear each part, practice yours for rehearsal, and read the words and their story. Free.
 lead: Charles Wesley's hymn for Easter Day, printed in 1739, sung to EASTER HYMN, an anonymous tune printed in London in 1708, in William Henry Monk's four parts. We sing four verses, every line answered by Alleluia.
 words: Charles Wesley (1707 to 1788), 1739; verse 2 altered by an unknown hand
 tune: Anonymous, Lyra Davidica (London, 1708); four parts by William Henry Monk (1823 to 1889), 1861

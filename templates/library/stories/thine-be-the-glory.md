@@ -1,6 +1,6 @@
 ---
-title: Thine Be the Glory: history, meaning and the words explained
-description: Swiss pastor Edmond Budry wrote it in French in 1884. Richard Birch Hoyle's English of 1923 is sung to Handel's "See, the conqu'ring hero comes".
+title: Thine Be the Glory for Choir: SATB Parts, Words and History
+description: Thine Be the Glory for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: Edmond Budry's French Easter hymn of 1884 in Richard Birch Hoyle's English of 1923, sung to Handel's "See, the conqu'ring hero comes". We sing all three verses in the four parts of Cantate Domino (Geneva, 1925).
 words: Edmond Louis Budry (1854 to 1932), in French, 1884; English by Richard Birch Hoyle (1875 to 1939), 1923
 tune: George Frideric Handel (1685 to 1759), from the chorus "See, the conqu'ring hero comes" (1747)

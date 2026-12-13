@@ -1,6 +1,6 @@
 ---
-title: For Unto Us a Child Is Born: Handel's Messiah chorus, its history and meaning
-description: Handel's chorus on Isaiah 9:6, written in London in August 1741 from an Italian duet he had dated 3 July. Its history, meaning and the four parts.
+title: For Unto Us a Child Is Born: SATB Parts for Choir
+description: For Unto Us a Child Is Born for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: The Christmas chorus of Handel's Messiah, on the prophet Isaiah's words "For unto us a child is born", written in London in August 1741 and first heard in Dublin in 1742. We sing Handel's own four voice parts.
 words: Isaiah 9:6 in the King James Version, chosen by Charles Jennens (1700 to 1773) for Messiah
 tune: George Frideric Handel (1685 to 1759), Messiah, Part One, August 1741, reworking his Italian duet No, di voi non vo' fidarmi of July 1741

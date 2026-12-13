@@ -1,6 +1,6 @@
 ---
-title: Wer hat dich so geschlagen: el coral de Bach de la Pasión según san Juan, su historia y el alemán explicado
-description: Dos estrofas de "O Welt, sieh hier dein Leben" (Berlín, 1647), de Gerhardt, con la melodía de Innsbruck, tras la bofetada a Jesús en la Pasión según san Juan.
+title: Wer hat dich so geschlagen (Bach): voces SATB para coro
+description: Wer hat dich so geschlagen (Bach) para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: "Wer hat dich so geschlagen", ¿quién te ha golpeado así?, es el coral que Bach pone tras la bofetada a Jesús en la Pasión según san Juan: dos estrofas de Gerhardt, con la melodía "Innsbruck, ich muss dich lassen".
 words: Paul Gerhardt (1607 a 1676), estrofas 3 y 4 de "O Welt, sieh hier dein Leben", impreso en Berlín en 1647
 tune: "Innsbruck, ich muss dich lassen", en la versión de Heinrich Isaac impresa en 1539 (Isaac murió en 1517); cantada como "O Welt, ich muss dich lassen"; armonizada por Johann Sebastian Bach (1685 a 1750), Pasión según san Juan, BWV 245, n.º 11
@@ -19,7 +19,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: wer hat dich so geschlagen | wer hat dich so geschlagen traducción | wer hat dich so geschlagen significado | wer hat dich so geschlagen letra | wer hat dich so geschlagen texto | wer hat dich so geschlagen bach | wer hat dich so geschlagen pasión según san juan | bach pasión según san juan wer hat dich so geschlagen | wer hat dich so geschlagen en español
-translatedFrom: a5241facd6a8
+translatedFrom: 3b518964a99d
 ---
 
 "Wer hat dich so geschlagen", ¿quién te ha golpeado así?, es un coral de la Pasión según san Juan de Johann Sebastian Bach, el n.º 11, que se canta después de que uno de los criados que estaban allí da una bofetada a Jesús [^bga1863][^nbs245][^bachdigital-245-11]. Su letra son las estrofas 3 y 4 del himno de la Pasión de Paul Gerhardt "O Welt, sieh hier dein Leben", oh mundo, mira aquí tu vida, impreso en Berlín en 1647 [^ft1906][^bachdigital-245-11]. La primera estrofa pregunta quién ha hecho esto; la segunda responde "Ich, ich und meine Sünden", yo, yo y mis pecados [^bga1863]. La melodía es aún más antigua: "Innsbruck, ich muss dich lassen", una canción de despedida impresa en la versión de Heinrich Isaac en 1539 [^forster1539][^julian]. Aquí cantas las cuatro voces de Bach, las dos estrofas, en alemán, en su tonalidad de La mayor [^bga1863].

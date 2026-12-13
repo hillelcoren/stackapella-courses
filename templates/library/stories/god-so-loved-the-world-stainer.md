@@ -1,6 +1,6 @@
 ---
-title: God So Loved the World (Stainer): the chorus from The Crucifixion, its history and the words explained
-description: Stainer's unaccompanied chorus from The Crucifixion, first sung at St Marylebone, London, on 24 February 1887. Its history, John 3:16 and 17, and the parts.
+title: God So Loved the World (Stainer): SATB Parts for Choir
+description: God So Loved the World (Stainer) for choir (SATB): hear each part, practice yours for rehearsal, and read the words and their story. Free.
 lead: John Stainer's unaccompanied chorus from The Crucifixion, his Passion music for parish churches, first sung in London in Lent 1887. Its words are John 3:16 and 17. We sing his own four parts, in his key, D.
 words: John 3:16 and 17, King James Version, chosen by the Rev. J. Sparrow-Simpson, librettist of The Crucifixion
 tune: John Stainer (1840 to 1901), The Crucifixion, No. 9, 1887

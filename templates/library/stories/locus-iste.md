@@ -1,6 +1,6 @@
 ---
-title: Locus iste: Bruckner's motet for a church's dedication, its history and the Latin explained
-description: Bruckner finished Locus iste on 11 August 1869 for the new votive chapel of Linz's cathedral. Its history, the Latin gradual and every line in English.
+title: Locus iste (Bruckner) for Choir: SATB Parts and History
+description: Locus iste (Bruckner) for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: Anton Bruckner's Locus iste, a short Latin motet for four voices without accompaniment, written in 1869 for the dedication of a chapel in Linz's new cathedral. We sing his four parts from the earliest known printing (1886).
 words: the Latin gradual of the Mass for the dedication of a church, anonymous
 tune: Anton Bruckner (1824 to 1896), WAB 23, finished 11 August 1869

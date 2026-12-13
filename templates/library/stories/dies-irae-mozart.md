@@ -1,6 +1,6 @@
 ---
-title: Dies irae: Mozart's Requiem, the chorus he drafted in full and the Latin words explained
-description: Mozart left the Dies irae of his Requiem with every voice and its bass in his own hand when he died in 1791. Its history, the Latin in English, how it is sung.
+title: Mozart's Dies irae for Choir: SATB Parts, Words and History
+description: Mozart's Dies irae for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: The Dies irae, "day of wrath", is the stormy chorus that opens the Sequence of Mozart's Requiem, K. 626. Mozart wrote all four voice parts and the bass before he died in 1791. We sing those four parts.
 words: the first two stanzas of the Latin sequence Dies irae, from the Mass for the dead; author unknown, often credited to Thomas of Celano (13th century)
 tune: Wolfgang Amadeus Mozart (1756 to 1791), Vienna, 1791; orchestra completed by Franz Xaver Süssmayr (1766 to 1803)

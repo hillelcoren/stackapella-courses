@@ -1,6 +1,6 @@
 ---
-title: For Unto Us a Child Is Born: el coro de El Mesías de Handel, su historia y su significado
-description: El coro de Handel sobre Isaías 9:6, escrito en Londres en agosto de 1741 a partir de un dúo italiano fechado el 3 de julio. Su historia y su significado.
+title: For Unto Us a Child Is Born: voces SATB para coro
+description: For Unto Us a Child Is Born para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: El coro de Navidad de El Mesías de Handel, sobre las palabras de Isaías "Porque un niño nos es nacido", escrito en Londres en 1741 y estrenado en Dublín en 1742. Cantamos las voces de Handel.
 words: Isaías 9:6 en la versión King James, elegido por Charles Jennens (1700 a 1773) para El Mesías
 tune: George Frideric Handel (1685 a 1759), El Mesías (Messiah), primera parte, agosto de 1741, a partir de su dúo italiano No, di voi non vo' fidarmi, de julio de 1741
@@ -16,7 +16,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: for unto us a child is born handel | for unto us a child is born letra en español | porque un niño nos es nacido handel | for unto us a child is born significado | for unto us a child is born el mesías | for unto us a child is born versículo | admirable consejero handel
-translatedFrom: 1e494f484dd9
+translatedFrom: 8ed5a810def0
 listen: Internet Archive, grabación antigua del Sheffield Choir | https://archive.org/details/78_messiah-for-unto-us-a-child-is-born_sheffield-choir-the || Internet Archive, grabación de banda de 1912 | https://archive.org/details/78_for-unto-us-a-child-is-born_the-black-diamonds-band-handel_gbia3036765a
 original: La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 12, p. 93, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n118/mode/1up
 ---

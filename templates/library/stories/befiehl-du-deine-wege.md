@@ -1,6 +1,6 @@
 ---
-title: Befiehl du deine Wege: Bach's chorale of trust from the St Matthew Passion, its history and the German explained
-description: Paul Gerhardt's hymn on Psalm 37:5, printed in Berlin in 1653, which Bach set to Hassler's Passion tune at No. 44 of the St Matthew Passion.
+title: Befiehl du deine Wege (Bach): SATB Parts for Choir
+description: Befiehl du deine Wege (Bach) for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: "Befiehl du deine Wege", commit your ways, is Paul Gerhardt's hymn of trust of 1653. Bach sets its first stanza at No. 44 of the St Matthew Passion, on Hassler's tune; we sing his four parts in German.
 words: Paul Gerhardt (1607 to 1676), stanza 1 of "Befiehl du deine Wege", printed in Berlin in 1653
 tune: Hans Leo Hassler (1564 to 1612), printed 1601; set by Johann Sebastian Bach (1685 to 1750), St Matthew Passion, BWV 244, No. 44

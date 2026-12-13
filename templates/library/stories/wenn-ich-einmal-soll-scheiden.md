@@ -1,6 +1,6 @@
 ---
-title: Wenn ich einmal soll scheiden: the chorale after Jesus dies in Bach's St Matthew Passion, its history and the German explained
-description: The ninth stanza of Gerhardt's "O Haupt voll Blut und Wunden" (1656), which Bach sets straight after Jesus dies in the St Matthew Passion, No. 62.
+title: Wenn ich einmal soll scheiden (Bach): SATB Parts for Choir
+description: Wenn ich einmal soll scheiden (Bach) for choir (SATB): hear each part, practice yours for rehearsal, and read the words and their story. Free.
 lead: "Wenn ich einmal soll scheiden", when one day I must depart, is the chorale Bach places straight after Jesus dies in the St Matthew Passion, a stanza of Paul Gerhardt's Passion hymn on Hassler's tune, in Bach's four parts.
 words: Paul Gerhardt (1607 to 1676), stanza 9 of "O Haupt voll Blut und Wunden", printed 1656
 tune: Hans Leo Hassler (1564 to 1612), printed 1601; set by Johann Sebastian Bach (1685 to 1750), St Matthew Passion, BWV 244, No. 62

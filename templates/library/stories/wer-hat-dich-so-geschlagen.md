@@ -1,6 +1,6 @@
 ---
-title: Wer hat dich so geschlagen: Bach's chorale from the St John Passion, its history and the German explained
-description: Two stanzas of Gerhardt's "O Welt, sieh hier dein Leben" (Berlin, 1647), sung to the Innsbruck tune after Jesus is struck in Bach's St John Passion.
+title: Wer hat dich so geschlagen (Bach): SATB Parts for Choir
+description: Wer hat dich so geschlagen (Bach) for choir (SATB): hear each part, practice yours for rehearsal, and read the words and their story. Free.
 lead: "Wer hat dich so geschlagen", who has struck you so, is the chorale Bach sets after Jesus is struck in the St John Passion: two stanzas of Gerhardt's Passion hymn, on the tune "Innsbruck, ich muss dich lassen".
 words: Paul Gerhardt (1607 to 1676), stanzas 3 and 4 of "O Welt, sieh hier dein Leben", printed in Berlin in 1647
 tune: "Innsbruck, ich muss dich lassen", in Heinrich Isaac's setting printed 1539 (Isaac died 1517); sung as "O Welt, ich muss dich lassen"; set by Johann Sebastian Bach (1685 to 1750), St John Passion, BWV 245, No. 11

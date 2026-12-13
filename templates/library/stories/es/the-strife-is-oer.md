@@ -1,6 +1,6 @@
 ---
-title: The Strife Is O'er: historia, significado y la letra explicada
-description: Un himno latino anónimo de Pascua, impreso ya en 1695, en el inglés de Francis Pott de 1861, con VICTORY, la melodía de Monk adaptada de Palestrina.
+title: The Strife Is O'er: voces SATB para coro, letra e historia
+description: The Strife Is O'er para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: Himno de Pascua: la versión inglesa de Francis Pott, de 1861, de un himno latino anónimo, con VICTORY, melodía de William Henry Monk adaptada de Palestrina. Cantamos las cinco estrofas a las cuatro voces de Monk.
 words: latín, anónimo, fuente más antigua conocida de 1695; inglés, Francis Pott (1832 a 1909), 1861, con cambios
 tune: adaptada por William Henry Monk (1823 a 1889) a partir de Giovanni Pierluigi da Palestrina (muerto en 1594)
@@ -19,7 +19,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: the strife is o'er the battle done | the strife is o'er himno | the strife is o er the battle done significado | quién escribió the strife is o'er | melodía de the strife is o'er | the strife is o'er the battle done letra
-translatedFrom: 27f256ff4b2e
+translatedFrom: c50206f4edbf
 ---
 
 The Strife Is O'er, the Battle Done es un himno de Pascua sobre la victoria de Cristo sobre la muerte. Su letra es la versión inglesa de Francis Pott, hecha hacia 1859 y publicada en 1861 [^julian1907v1][^hymnal1894], de un himno latino anónimo, Finita iam sunt proelia (también escrito Finita jam sunt praelia), "las batallas han terminado" [^canterbury-finita][^julian1907v1]. Su melodía, VICTORY, la adaptó de Palestrina William Henry Monk, el editor musical de Hymns Ancient and Modern, que la imprimió en 1861 [^ham1861][^hymnal1916]. Cada estrofa termina con un Aleluya, y el himno empieza con tres más. El diccionario de Julian señaló en 1907 que el himno estaba en "numerous hymnals" (numerosos himnarios) de Gran Bretaña y Estados Unidos [^julian1907v1], y los himnarios episcopales estadounidenses de 1894 y 1916 lo colocaron en Pascua [^hymnal1894][^hymnal1916].

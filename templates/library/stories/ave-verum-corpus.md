@@ -1,6 +1,6 @@
 ---
-title: Ave Verum Corpus: Mozart's motet, its history and the Latin words explained
-description: Mozart dated his Ave verum corpus at Baden on 17 June 1791; its Latin prayer was copied by 1293. Its history, meaning and every word in English.
+title: Ave verum corpus (Mozart) for Choir: SATB Parts and History
+description: Ave verum corpus (Mozart) for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: Mozart's Ave verum corpus, K. 618, a motet of 1791 for four voices, strings and organ, sets a medieval Latin prayer to Christ's body in the host. We sing his four voice parts.
 words: anonymous medieval Latin prayer, copied by 1293
 tune: Wolfgang Amadeus Mozart (1756 to 1791), K. 618, Baden, June 1791

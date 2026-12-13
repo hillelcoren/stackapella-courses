@@ -1,6 +1,6 @@
 ---
-title: When I Survey the Wondrous Cross: historia, significado y la letra explicada
-description: Isaac Watts lo imprimió en 1707 para la Cena del Señor. Lo cantamos con HAMBURG, de Lowell Mason, sacada de un canto gregoriano, a sus cuatro voces de 1859.
+title: When I Survey the Wondrous Cross: voces SATB para coro
+description: When I Survey the Wondrous Cross para coro a cuatro voces (SATB): escucha cada voz sola, ensaya la tuya y lee la letra y su historia. Gratis.
 lead: Himno de Isaac Watts sobre la cruz, impreso en Londres en 1707 para la Cena del Señor y cantado hoy en Cuaresma y Semana Santa. Cantamos las cuatro estrofas con HAMBURG, a las cuatro voces del propio Lowell Mason de 1859.
 words: Isaac Watts (1674 a 1748), 1707
 tune: Lowell Mason (1792 a 1872), arreglada a partir de un canto gregoriano, 1825
@@ -19,7 +19,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: quién escribió when i survey the wondrous cross | quién compuso la música de when i survey the wondrous cross | when i survey the wondrous cross significado | melodía original de when i survey the wondrous cross | when i survey the wondrous cross melodía hamburg | when i survey the wondrous cross melodía rockingham | when i survey the wondrous cross con o waly waly | es when i survey the wondrous cross de dominio público
-translatedFrom: 587f8fa2aefb
+translatedFrom: a28e4639da2a
 listen: Great 78 Project, grabación de un coro de iglesia de 1931, con ROCKINGHAM | https://archive.org/details/78_when-i-survey-the-wondrous-cross_choir-of-st-margarets-westminster-miller-herber_gbia0438074b
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: Hallelujah Chorus: Handel's Messiah, its history and the words explained
-description: Handel dated the last page of his Hallelujah chorus 6 September 1741, and Messiah was first heard in Dublin in 1742. Its history, words and the standing.
+title: Hallelujah Chorus for Choir: SATB Parts, Words and History
+description: Hallelujah Chorus for choir in four parts (SATB): hear each part on its own, practice yours for rehearsal, and read the words and their story. Free.
 lead: The Hallelujah chorus ends Part Two of Handel's Messiah, written in London in 1741 and first performed in Dublin in 1742. Its words are from the Book of Revelation. We sing Handel's own four voice parts.
 words: Charles Jennens (1700 to 1773), from Revelation 19:6, 11:15 and 19:16 in the King James Version
 tune: George Frideric Handel (1685 to 1759), Messiah, the end of Part Two, dated 6 September 1741

@@ -1,6 +1,6 @@
 ---
-title: Cantique de Jean Racine: Fauré's student masterpiece, its history and the French words explained
-description: Fauré wrote it in 1865 as a church-music student in Paris, on Racine's French version of a Latin hymn. Its history, meaning and every line in English.
+title: Cantique de Jean Racine (Fauré): SATB Parts for Choir
+description: Cantique de Jean Racine (Fauré) for choir (SATB): hear each part, practice yours for rehearsal, and read the words and their story. Free.
 lead: Gabriel Fauré's Cantique de Jean Racine, written in 1865 while he was a student, sets Jean Racine's French version of an old Latin hymn for the night office. We sing Fauré's four voice parts from its earliest known printing.
 words: Jean Racine (1639 to 1699), after the Latin hymn Consors paterni luminis; the second verse as Louis Racine printed it in 1747
 tune: Gabriel Fauré (1845 to 1924), Op. 11, 1865
