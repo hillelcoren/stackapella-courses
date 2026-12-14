@@ -2308,6 +2308,100 @@
                     ]
                 }
             }
+        },
+        {
+            "id": "blues-singing.unit-1",
+            "course": "blues-singing",
+            "lesson": "bl-1-say",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Blues singing. Easy, unhurried, teasing on the last part.",
+                "es": "Quien aprende empieza Canto blues. Tranquila, sin prisa, en broma en la última parte."
+            },
+            "say": "A blues says a line, says it again, then answers it. A bit like me asking you to warm up: twice, and then you finally do.",
+            "language": "en",
+            "later": {
+                "es": "Un blues dice un verso, lo repite y luego le responde. Un poco como cuando te pido que calientes la voz: dos veces, y a la tercera lo haces."
+            },
+            "seconds": 11,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "blues-singing.blue-note",
+            "course": "blues-singing",
+            "lesson": "bl-2-blue",
+            "used": [
+                "bl-2-blue"
+            ],
+            "sing": {
+                "en": "On \"oh\": start on the note we play, go up to the minor third (three half steps above it), and lean up onto the major third, the bright one. Then come back to the note. Easy and unhurried, no pushing on the lean.",
+                "es": "En \"oh\" (suena \"ou\"): empieza en la nota que tocamos, sube a la tercera menor (tres semitonos por encima) y apóyate hasta la tercera mayor, la brillante. Luego vuelve a la nota. Tranquila y sin prisa, sin empujar."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 4
+            },
+            "seconds": 4,
+            "style": "blue-note",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "blues-singing.fall",
+            "course": "blues-singing",
+            "lesson": "bl-3-fall",
+            "used": [
+                "bl-3-fall"
+            ],
+            "sing": {
+                "en": "Two notes on \"oh\": the note we play, short, then up a minor third (three half steps), held about two seconds. At the very end, let that note fall away, like a sigh. The note lands first, then lets go.",
+                "es": "Dos notas en \"oh\" (suena \"ou\"): la nota que tocamos, corta, y luego una tercera menor más arriba (tres semitonos), sostenida unos dos segundos. Justo al final, deja caer esa nota, como un suspiro. Primero llega a la nota y luego la suelta."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 3
+            },
+            "seconds": 4,
+            "style": "fall",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "blues-singing.no-fall",
+            "course": "blues-singing",
+            "lesson": "bl-3-fall",
+            "used": [
+                "bl-3-fall"
+            ],
+            "sing": {
+                "en": "The same two notes on \"oh\", held just as long, but with no fall: stop the last note cleanly, right on its pitch.",
+                "es": "Las mismas dos notas en \"oh\" (suena \"ou\"), igual de largas, pero sin caída: corta la última nota limpia, justo en su altura."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 3
+            },
+            "seconds": 4,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "skip": true
+            }
         }
     ]
 }

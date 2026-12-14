@@ -192,10 +192,14 @@ def card(title, detail):
     return {"title": EN(title), "detail": EN(detail)}
 
 
-def learn(headline, cards, visual="phrase"):
+def learn(headline, cards, visual="phrase", voice=None):
+    """voice: our host's clips (course/plus/clips.json), each an extra the step is whole without."""
     assert len(cards) <= 3, headline
     assert any(SAFE in d for _, d in cards), f"every learn step carries the safety line: {headline}"
-    return {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+    step = {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+    if voice:
+        step["voice"] = voice
+    return step
 
 
 def find(text, notes, tempo):
@@ -226,6 +230,11 @@ def selfcheck(text, tempo, notes, questions):
 
 def clip(notes):
     return {"notes": notes}
+
+
+def recorded(slot):
+    """A real singer's clip (course/plus/clips.json) with no notes: its round plays once every clip in it is recorded."""
+    return {"clip": slot}
 
 
 def style(notes, at, how):
@@ -377,7 +386,7 @@ UNIT1 = [
         learn("A blues says a line, says it again, then answers it. It's African American music, from the Deep South, sung for years before anyone printed it.", [
             ("Three lines", "Say it, say it again, then answer it"),
             TELL,
-        ]),
+        ], voice=["blues-singing.unit-1"]),
         find("The first line of a blues printed in Chicago in 1924. Find its notes: each waits until you're on it.", V1_A, SG_TEMPO),
         choose("Two short tunes. In one, the second half repeats the first: listen to both, then choose.", SG_TEMPO, [
             ("Which one says it again?", [clip(on(SAME, "oh")), clip(on(DIFF, "oh"))], 0, "The first sang the same tune twice. The second changed it."),
@@ -427,7 +436,7 @@ UNIT2 = [
         learn("This tune leans on a blue note, sung between two piano keys, just under the bright one, then on it. Scat singing has more of it; here it's in the tune as printed.", [
             ("Lean, then land", "The lower note first, then the bright one"),
             ("Sung as written", f"No sliding needed; {SAFE}"),
-        ]),
+        ], voice=["blues-singing.blue-note"]),
         find("Find the notes: each waits until you're on it.", V2_AB[:8], SG_TEMPO),
         play("So many days: the line, said twice, its blue notes as written.", V2_AB, SG_TEMPO, PITCH, chords=V2_AB_CHORDS),
     ]),
@@ -489,6 +498,7 @@ UNIT3 = [
         choose("Listen to both, then choose.", FIVES_TEMPO, [
             ("Which one let the last note fall?", [clip(style(FALL_A, 1, "fall")), clip(FALL_A)], 0, "The first held its note, then let it fall away. The second just stopped."),
             ("Which one let the last note fall?", [clip(FALL_A), clip(style(FALL_A, 1, "fall"))], 1, "The second sighed down at the end; the first held still."),
+            ("Which one let the last note fall?", [recorded("blues-singing.fall"), recorded("blues-singing.no-fall")], 0, "The first held its note, then let it fall away. The second just stopped."),
         ]),
         play("The first line on \"oh\", its last note falling away at the end.", FALL_LINE, FIVES_TEMPO,
              "Scored on the fall asked for, and every note on pitch.", score="styled"),

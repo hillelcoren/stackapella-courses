@@ -22,7 +22,8 @@
                                 {"title": {"en": "Tell it, in your own clear voice", "es": "Cuéntalo, con tu voz clara"}, "detail": {"en": "At a speaking volume; stop if anything tightens or hurts", "es": "A volumen de conversación. Si algo se tensa o duele, para"}}
                             ],
                             "visual": "phrase",
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["blues-singing.unit-1"]
                         },
                         {
                             "kind": "try",
@@ -450,7 +451,8 @@
                                 {"title": {"en": "Sung as written", "es": "Como está escrita"}, "detail": {"en": "No sliding needed; stop if anything tightens or hurts", "es": "No hace falta deslizar. Si algo se tensa o duele, para"}}
                             ],
                             "visual": "phrase",
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["blues-singing.blue-note"]
                         },
                         {
                             "kind": "try",
@@ -1150,6 +1152,12 @@
                                         ],
                                         "answer": 1,
                                         "why": {"en": "The second sighed down at the end; the first held still.", "es": "La segunda cayó al final, como un suspiro; la primera se mantuvo fija."}
+                                    },
+                                    {
+                                        "prompt": {"en": "Which one let the last note fall?", "es": "¿Cuál dejó caer la última nota?"},
+                                        "clips": [{"clip": "blues-singing.fall"}, {"clip": "blues-singing.no-fall"}],
+                                        "answer": 0,
+                                        "why": {"en": "The first held its note, then let it fall away. The second just stopped.", "es": "La primera sostuvo su nota y luego la dejó caer. La segunda simplemente se cortó."}
                                     }
                                 ]
                             },
