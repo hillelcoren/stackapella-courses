@@ -35,8 +35,12 @@ def card(title, detail):
     return {"title": EN(title), "detail": EN(detail)}
 
 
-def learn(headline, cards, visual="phrase"):
-    return {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+def learn(headline, cards, visual="phrase", voice=None):
+    """voice: our host's clips (course/plus/clips.json), each an extra the step is whole without."""
+    step = {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+    if voice:
+        step["voice"] = voice
+    return step
 
 
 def fact(fid, text, source, url):
@@ -50,8 +54,10 @@ def play(text, exercise, measures=None, kind="play"):
     return step
 
 
-def selfcheck(text, model, questions, tempo=TEMPO):
-    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": tempo, "model": {"notes": model}, "questions": [EN(q) for q in questions]}}
+def selfcheck(text, model, questions, tempo=TEMPO, clip=None):
+    """clip: a real singer's model (course/plus/clips.json), heard once it's recorded; until then, the notes."""
+    model = {"notes": model, "clip": clip} if clip else {"notes": model}
+    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": tempo, "model": model, "questions": [EN(q) for q in questions]}}
 
 
 def choose(text, rounds, tempo=60):
@@ -112,12 +118,12 @@ def di_1_heard():
         "fact": fact("trent-words-understood", "In 1562 a draft canon at the Council of Trent asked that church singing be made \"not to give empty pleasure to the ear, but in such a way that the words be clearly understood by all\".", "University of Richmond, Palestrina: texts from Lockwood's Pope Marcellus Mass (1975)", "https://facultystaff.richmond.edu/~jriehl/local/Choral_Music_Creed/palestrina.html"),
         "steps": [
             learn("Diction is being understood. The note lives on the vowel, the sound you hold. First, sing Amazing Grace's first line as you normally would.",
-                  [("Just sing it", "As you normally would"), ("Then again", "With one change"), ("Hear both", "Side by side, at this unit's end")]),
+                  [("Just sing it", "As you normally would"), ("Then again", "With one change"), ("Hear both", "Side by side, at this unit's end")], voice=["diction.unit-1"]),
             play("\"Amazing grace, how sweet the sound\", as you'd normally sing it. Nothing plays under you: follow the notes, and your voice shows as a dot.", first_line(keep="di.first-line", generous=True), PITCH),
             learn("Now sing it so the words carry: the stressed vowels full and pure, a-MA-zing, the small words light: \"the\" is just \"thuh\". Start \"Amazing\" easily: no click in your throat, no breathy h.",
                   [("Stressed vowels full", "a-MA-zing, SOUND"), ("Small words light", "\"the\" as \"thuh\""), ("An easy start", "No click, no h")]),
             play("The same line again, stressed vowels full, small words light.", first_line(), PITCH),
-            selfcheck("Hear \"Amazing\" sung, sing it once, then play yours back.", model, ["Did \"Amazing\" start cleanly, without a click?", "Was \"MA\" full and pure?"]),
+            selfcheck("Hear \"Amazing\" sung, sing it once, then play yours back.", model, ["Did \"Amazing\" start cleanly, without a click?", "Was \"MA\" full and pure?"], clip="diction.amazing"),
         ],
     }
 
@@ -146,7 +152,7 @@ def di_1_two():
             learn("Night, day, how and boy each glide between two vowels. Hold the first and give the second only at the very end.",
                   [("Night", "Ah, then a touch of ee"), ("Day", "Eh, then a touch of ee"), ("How", "Ah, then a touch of oo")]),
             play("Each word held two beats, its first vowel all the way.", ex, LOCKED),
-            selfcheck("\"Night\" once more, then hear yours.", held_words(["night"], beats=2, rest=0), ["Did \"night\" stay on \"ah\" until the end?", "Did your jaw stay loose?"]),
+            selfcheck("\"Night\" once more, then hear yours.", held_words(["night"], beats=2, rest=0), ["Did \"night\" stay on \"ah\" until the end?", "Did your jaw stay loose?"], clip="diction.night"),
         ],
     }
 
@@ -187,7 +193,7 @@ def di_2_finals():
         "fact": fact("garcia-consonants-beat-time", "The great singing teacher Manuel Garcia gave consonants a second job beyond making the words clear: \"To beat time and mark the rhythm by their percussions.\"", "Garcia, Hints on Singing, trans. Beata Garcia (new revised edition, 1894)", "https://archive.org/details/hintsonsinging00garc"),
         "steps": [
             learn("A word's last consonant goes exactly where the note ends. A final t, k, p or s is quick and light; a final d is light too, never \"found-uh\".",
-                  [("Hold the vowel", "To the end of the note"), ("Then the consonant", "Right on the beat"), ("Light", "A short s, a soft d")]),
+                  [("Hold the vowel", "To the end of the note"), ("Then the consonant", "Right on the beat"), ("Light", "A short s, a soft d")], voice=["diction.finals"]),
             play("Six held words, each consonant exactly on the note's end.", ex, RELEASED),
         ],
     }
@@ -272,7 +278,7 @@ def di_3_buzz():
             learn("v and z can buzz on the note, or hiss without it. Buzz them.",
                   [("Very", "A buzzing v"), ("Zoo", "A buzzing z"), ("Love", "A light v at the end")]),
             play("Three held words, the v and z buzzing on the note.", {"tempo": TEMPO, "notes": words, "turn": False, "drone": {"step": 0}}, "Scored on the vowels' pitch."),
-            selfcheck("\"Zoo\" once more, then hear yours.", held_words(["zoo"], rest=0), ["Did the z buzz, or hiss?", "Did your jaw stay still?"]),
+            selfcheck("\"Zoo\" once more, then hear yours.", held_words(["zoo"], rest=0), ["Did the z buzz, or hiss?", "Did your jaw stay still?"], clip="diction.zoo"),
         ],
     }
 

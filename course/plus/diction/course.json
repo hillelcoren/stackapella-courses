@@ -24,7 +24,8 @@
                                 {"title": {"en": "Hear both", "es": "Escúchalas"}, "detail": {"en": "Side by side, at this unit's end", "es": "Una junto a la otra, al final de esta unidad"}}
                             ],
                             "visual": "phrase",
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["diction.unit-1"]
                         },
                         {
                             "kind": "play",
@@ -89,7 +90,8 @@
                                         {"beat": 0, "length": 1, "step": 0, "lyric": "A-"},
                                         {"beat": 1, "length": 2, "step": 5, "lyric": "maz-"},
                                         {"beat": 3, "length": 1, "step": 9, "lyric": "ing"}
-                                    ]
+                                    ],
+                                    "clip": "diction.amazing"
                                 },
                                 "questions": [{"en": "Did \"Amazing\" start cleanly, without a click?", "es": "¿\"Amazing\" empezó limpio, sin golpe?"}, {"en": "Was \"MA\" full and pure?", "es": "¿El \"MA\" sonó pleno y puro?"}]
                             }
@@ -171,7 +173,8 @@
                             "exercise": {
                                 "tempo": 72,
                                 "model": {
-                                    "notes": [{"beat": 0, "length": 2, "step": 0, "lyric": "night"}]
+                                    "notes": [{"beat": 0, "length": 2, "step": 0, "lyric": "night"}],
+                                    "clip": "diction.night"
                                 },
                                 "questions": [{"en": "Did \"night\" stay on \"ah\" until the end?", "es": "¿\"Night\" se quedó en \"ah\" hasta el final?"}, {"en": "Did your jaw stay loose?", "es": "¿Tu mandíbula se mantuvo suelta?"}]
                             }
@@ -305,7 +308,8 @@
                                 {"title": {"en": "Light", "es": "Ligera"}, "detail": {"en": "A short s, a soft d", "es": "Una s corta, una d ligera"}}
                             ],
                             "visual": "phrase",
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["diction.finals"]
                         },
                         {
                             "kind": "play",
@@ -637,7 +641,8 @@
                             "exercise": {
                                 "tempo": 72,
                                 "model": {
-                                    "notes": [{"beat": 0, "length": 2, "step": 0, "lyric": "zoo"}]
+                                    "notes": [{"beat": 0, "length": 2, "step": 0, "lyric": "zoo"}],
+                                    "clip": "diction.zoo"
                                 },
                                 "questions": [{"en": "Did the z buzz, or hiss?", "es": "¿La z zumbó o silbó?"}, {"en": "Did your jaw stay still?", "es": "¿Tu mandíbula se quedó quieta?"}]
                             }

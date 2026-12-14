@@ -2402,6 +2402,185 @@
             "fallback": {
                 "skip": true
             }
+        },
+        {
+            "id": "diction.unit-1",
+            "course": "diction",
+            "lesson": "di-1-heard",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Diction for singers. Crisp and clear, then confiding on the last part.",
+                "es": "Quien aprende empieza Dicción para cantantes. Clara y nítida, y en confianza en la última parte."
+            },
+            "say": "Diction means people can tell what you're singing about. Otherwise it's just very nice noise, and believe me, I've sung plenty of that.",
+            "language": "en",
+            "later": {
+                "es": "Dicción significa que se entienda de qué estás cantando. Si no, es solo un ruido muy bonito, y créeme, yo de eso he cantado mucho."
+            },
+            "seconds": 10,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "diction.amazing",
+            "course": "diction",
+            "lesson": "di-1-heard",
+            "used": [
+                "di-1-heard"
+            ],
+            "sing": {
+                "en": "Sing \"Amazing\" as it opens Amazing Grace, starting on the note we play: \"A-\" short, \"MA\" full, pure and held, \"zing\" light. An easy start on the \"A\", with no click and no breathy \"h\".",
+                "es": "Canta \"Amazing\" como empieza Amazing Grace, desde la nota que tocamos: \"A-\" corta, \"MA\" plena, pura y sostenida, \"zing\" ligera. Empieza la \"A\" con suavidad, sin golpe de glotis y sin \"h\" de aire."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 9
+            },
+            "seconds": 4,
+            "style": "diction",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 72,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 1,
+                            "step": 0,
+                            "lyric": "A-"
+                        },
+                        {
+                            "beat": 1,
+                            "length": 2,
+                            "step": 5,
+                            "lyric": "maz-"
+                        },
+                        {
+                            "beat": 3,
+                            "length": 1,
+                            "step": 9,
+                            "lyric": "ing"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "diction.night",
+            "course": "diction",
+            "lesson": "di-1-two",
+            "used": [
+                "di-1-two"
+            ],
+            "sing": {
+                "en": "Sing \"night\" on the note we play, held about two seconds: stay on \"ah\" the whole time, and give the \"ee\" and the \"t\" only at the very end.",
+                "es": "Canta \"night\" (\"nait\") en la nota que tocamos, sostenida unos dos segundos: quédate en la \"a\" todo el tiempo y da la \"i\" y la \"t\" solo al final."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 3,
+            "style": "diction",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "guide": {
+                    "tempo": 72,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "night"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "diction.finals",
+            "course": "diction",
+            "lesson": "di-2-finals",
+            "used": [
+                "di-2-finals"
+            ],
+            "sing": {
+                "en": "On the note we play, three words, each held about two seconds with a short rest between: \"night\", \"cold\", \"found\". Hold the vowel right to the end of the note, then put the last consonant exactly there: a quick, light \"t\"; a soft \"d\", never \"found-uh\".",
+                "es": "En la nota que tocamos, tres palabras, cada una sostenida unos dos segundos, con un breve silencio entre ellas: \"night\", \"cold\", \"found\". Sostén la vocal hasta el final de la nota y pon justo ahí la última consonante: una \"t\" rápida y ligera; una \"d\" suave, nunca \"found-a\"."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 8,
+            "style": "diction",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "guide": {
+                    "tempo": 72,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "night"
+                        },
+                        {
+                            "beat": 3,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "cold"
+                        },
+                        {
+                            "beat": 6,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "found"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "diction.zoo",
+            "course": "diction",
+            "lesson": "di-3-buzz",
+            "used": [
+                "di-3-buzz"
+            ],
+            "sing": {
+                "en": "Sing \"zoo\" on the note we play, held about two seconds. Let the \"z\" buzz on the note before the \"oo\", like a bee, never a hiss.",
+                "es": "Canta \"zoo\" (\"zu\", con una z que zumba como la s de \"mismo\") en la nota que tocamos, sostenida unos dos segundos. Que la \"z\" zumbe en la nota antes de la \"u\", como una abeja, nunca un siseo."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 3,
+            "style": "diction",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "guide": {
+                    "tempo": 72,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "zoo"
+                        }
+                    ]
+                }
+            }
         }
     ]
 }
