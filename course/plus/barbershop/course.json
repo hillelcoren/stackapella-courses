@@ -25,6 +25,7 @@
                     "steps": [
                         {
                             "kind": "learn",
+                            "voice": ["barbershop.unit-1"],
                             "headline": {
                                 "en": "A barbershop chord rings when every voice is tuned to the others, so closely it hums. Here, one note is yours.",
                                 "es": "Un acorde de barbershop resuena (el \"ring\") cuando todas las voces se afinan entre sí con tanta precisión que el acorde se funde. Aquí, una nota es tuya. Usamos do móvil: \"do\" no es una nota fija, es la nota base, esté donde esté."
@@ -779,6 +780,7 @@
                                 "tempo": 60,
                                 "lead": 2,
                                 "model": {
+                                    "clip": "barbershop.straight",
                                     "notes": [
                                         {
                                             "beat": 0,
@@ -2982,6 +2984,7 @@
                     "steps": [
                         {
                             "kind": "learn",
+                            "voice": ["barbershop.lead-line"],
                             "headline": {
                                 "en": "The hole: the quartet without your part, then with it. The lead sings the tune, the second voice from the top; the others tune to you. On \"stream\" your note is the chord's seventh: tune it low.",
                                 "es": "El hueco: el cuarteto sin tu parte y luego con ella. El lead, la voz que lleva la melodía, es la segunda desde arriba; los demás se afinan contigo. En \"stream\" tu nota es la séptima del acorde: afínala baja."

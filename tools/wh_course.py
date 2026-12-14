@@ -16,6 +16,7 @@ lesson that first shows it, or the wave as any lesson's last; a missing fact; th
     python3 -I tools/wh_course.py && python3 -I tools/coursefmt.py course/plus/whistling/course.json
 """
 import json
+import sys
 import re
 from pathlib import Path
 
@@ -442,6 +443,10 @@ course = {
 missing = [l["id"] for u in course["units"] for l in u["lessons"] if not l.get("challenge") and "fact" not in l]
 if missing:
     print("facts still to come:", ", ".join(missing))
+# Our host's recorded clips (course/plus/clips.json): a word to start the course (tools/voices.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from voices import place_voices  # noqa: E402
+place_voices(course, {"wh-1-find": {0: ["whistling.unit-1"]}})
 if WRITE:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     json.dump(course, open(OUT, "w"), ensure_ascii=False)

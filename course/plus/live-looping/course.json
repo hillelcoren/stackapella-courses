@@ -17,6 +17,7 @@
                     "steps": [
                         {
                             "kind": "learn",
+                            "voice": ["live-looping.unit-1"],
                             "headline": {"en": "A looper sings a short part, lets it repeat, and sings over it: a band made of one voice. Hear one: a bass four times round, and a second part over it.", "es": "Quien hace bucles canta una parte corta, deja que se repita y canta encima: una banda hecha con una sola voz. Escucha un ejemplo: un bajo que da cuatro vueltas y una segunda voz encima."},
                             "steps": [
                                 {"title": {"en": "The app sets the loop's length", "es": "La app fija la duración del bucle"}, "detail": {"en": "Your job is to fit your notes inside it", "es": "Tu trabajo es encajar tus notas dentro"}},
@@ -64,6 +65,7 @@
                         },
                         {
                             "kind": "play",
+                            "voice": ["live-looping.doom-bass"],
                             "text": {"en": "Sing the bass on \"doom\", twice round: do, do, then low so, low so, a rest after each. Do is your home note, and low so sits below it. Easy volume, light, never pressed; stop if anything tightens or hurts.", "es": "Canta el bajo en \"doom\" (dum), dos vueltas: \"do\", \"do\", luego \"so\" (sol) grave, \"so\" grave, con un silencio después de cada una. \"Do\" es tu nota base (do móvil: no es una nota fija) y el \"so\" grave queda por debajo. Volumen cómodo, ligero, sin apretar nunca. Si algo se tensa o duele, para."},
                             "exercise": {
                                 "tempo": 80,

@@ -138,6 +138,43 @@
                 "folk.unit-1",
                 "sea-shanties.unit-1"
             ]
+        },
+        {
+            "id": "skills",
+            "name": {
+                "en": "Skills courses: a word to start each, and demos",
+                "es": "Cursos de técnica: unas palabras al empezar cada uno, y demostraciones"
+            },
+            "minutes": 50,
+            "clips": [
+                "pitch.scoop",
+                "pitch.clean",
+                "ear.song-starts",
+                "ear.solfa",
+                "sight-singing.do-re-mi",
+                "barbershop.straight",
+                "barbershop.lead-line",
+                "choir-part.blend",
+                "backing-vocals.pad",
+                "backing-vocals.doo-wah",
+                "backing-vocals.shoo-bop",
+                "other-languages.five-vowels",
+                "other-languages.no",
+                "other-languages.ave",
+                "live-looping.doom-bass",
+                "pitch.unit-1",
+                "ear.unit-1",
+                "sight-singing.unit-1",
+                "barbershop.unit-1",
+                "choir-part.unit-1",
+                "backing-vocals.unit-1",
+                "improvising-harmony.unit-1",
+                "counterpoint.unit-1",
+                "other-languages.unit-1",
+                "live-looping.unit-1",
+                "a-cappella-bass.unit-1",
+                "whistling.unit-1"
+            ]
         }
     ],
     "clips": [
@@ -3091,6 +3128,766 @@
             },
             "seconds": 4,
             "style": "shanty",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "pitch.unit-1",
+            "course": "pitch",
+            "lesson": "pp-1-bullseye",
+            "step": 0,
+            "used": [
+                "pp-1-bullseye"
+            ],
+            "sing": {
+                "en": "They're starting Perfect your pitch. Friendly, and own up to the scoop with a smile.",
+                "es": "Quien aprende empieza Perfecciona tu afinación. Con cercanía, y confiesa lo del arrastre con una sonrisa."
+            },
+            "say": "Good pitch is mostly listening: hear the note in your head first, then land right on it. I still scoop when I'm nervous, so you're in good company.",
+            "language": "en",
+            "later": {
+                "es": "Afinar bien es sobre todo escuchar: oye la nota en tu cabeza primero, y luego cae justo en ella. Yo todavía me arrastro hasta la nota cuando estoy nerviosa, así que estás en buena compañía."
+            },
+            "seconds": 8,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "pitch.scoop",
+            "course": "pitch",
+            "lesson": "pp-1-scoop",
+            "used": [
+                "pp-1-scoop"
+            ],
+            "sing": {
+                "en": "A scoop, on purpose. Sing \"dah\" for two seconds: start about a whole step below the note we play and slide up into it, so the slide is easy to hear, then hold the note steady. Easy, medium volume.",
+                "es": "Un arrastre, a propósito. Canta \"da\" dos segundos: empieza más o menos un tono por debajo de la nota que tocamos y sube deslizándote hasta ella, que el deslizamiento se oiga bien, y luego mantén la nota estable. Sin esfuerzo, a volumen medio."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 2,
+            "style": "scoop",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 72,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": 0,
+                            "bend": [
+                                [
+                                    0,
+                                    -200
+                                ],
+                                [
+                                    0.25,
+                                    0
+                                ]
+                            ],
+                            "vibrato": {
+                                "cents": 0
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "pitch.clean",
+            "course": "pitch",
+            "lesson": "pp-1-scoop",
+            "used": [
+                "pp-1-scoop"
+            ],
+            "sing": {
+                "en": "A clean start. Sing \"dah\" for two seconds, starting right on the note we play: no slide and no bump, then hold it steady. Easy, medium volume, the same as your scoop.",
+                "es": "Un ataque limpio. Canta \"da\" dos segundos, empezando justo en la nota que tocamos: sin deslizarte ni dar un golpe, y luego mantenla estable. Sin esfuerzo, a volumen medio, igual que el arrastre."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 2,
+            "style": "clean",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 72,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": 0,
+                            "vibrato": {
+                                "cents": 0
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "ear.unit-1",
+            "course": "ear",
+            "lesson": "ear-1-songs",
+            "step": 0,
+            "used": [
+                "ear-1-songs"
+            ],
+            "sing": {
+                "en": "They're starting Ear training. Warm, letting them in on a little secret.",
+                "es": "Quien aprende empieza Entrenamiento auditivo. Con calidez, como quien cuenta un pequeño secreto."
+            },
+            "say": "You know more music than you think: every tune you can hum is full of leaps. Here we just learn their names, like neighbors you've been waving at for years.",
+            "language": "en",
+            "later": {
+                "es": "Sabes más música de lo que crees: cada melodía que tarareas está llena de saltos. Aquí solo aprendemos sus nombres, como los de esos vecinos a los que llevas años saludando."
+            },
+            "seconds": 9,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "ear.song-starts",
+            "course": "ear",
+            "lesson": "ear-1-songs",
+            "step": 0,
+            "used": [
+                "ear-1-songs"
+            ],
+            "sing": {
+                "en": "The first words of three songs, plainly, with a short gap between: \"Oh when the saints\", \"Amazing grace\", \"Twinkle, twinkle\". The note we play is home: Oh When the Saints and Twinkle start on it, and Amazing Grace starts on the so below it and leaps up to home on \"-ma-\". An easy walking pace, like singing to yourself.",
+                "es": "Las primeras palabras de tres canciones, tal cual, con una pausa corta entre ellas: \"Oh when the saints\", \"Amazing grace\", \"Twinkle, twinkle\". La nota que tocamos es la base: Oh When the Saints y Twinkle empiezan en ella, y Amazing Grace empieza en el \"so\" (sol) de debajo y salta hasta la base en \"-ma-\". A paso tranquilo, como si cantaras para ti."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 8,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "ear.solfa",
+            "course": "ear",
+            "lesson": "ear-1-updown",
+            "step": 0,
+            "used": [
+                "ear-1-updown"
+            ],
+            "sing": {
+                "en": "The scale on its names: \"do, re, mi, fa, so\" up, then \"so, fa, mi, re, do\" back down, about one a second. Do is the note we play. Say each name clearly as you sing it.",
+                "es": "La escala con sus nombres: \"do, re, mi, fa, so\" (sol) hacia arriba y \"so, fa, mi, re, do\" de vuelta, más o menos una por segundo. \"Do\" es la nota que tocamos. Pronuncia cada nombre con claridad mientras cantas."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 8,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "sight-singing.unit-1",
+            "course": "sight-singing",
+            "lesson": "ss-1-do",
+            "step": 0,
+            "used": [
+                "ss-1-do"
+            ],
+            "sing": {
+                "en": "They're starting Sight-singing. Relaxed, like it's no big deal, because it isn't.",
+                "es": "Quien aprende empieza Lectura a primera vista. Con calma, como si no fuera para tanto, porque no lo es."
+            },
+            "say": "Reading music is mostly following dots: higher on the page means higher in your voice. If you get lost, find do and start again, which I do all the time.",
+            "language": "en",
+            "later": {
+                "es": "Leer música es sobre todo seguir puntos: más arriba en el pentagrama, más aguda tu voz. Si te pierdes, busca el \"do\" y vuelve a empezar, que es lo que hago yo todo el rato."
+            },
+            "seconds": 8,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "sight-singing.do-re-mi",
+            "course": "sight-singing",
+            "lesson": "ss-1-do",
+            "step": 1,
+            "used": [
+                "ss-1-do"
+            ],
+            "sing": {
+                "en": "Sing \"do, re, mi, re, do\" on the names, one a second, each name clear. Do is the note we play.",
+                "es": "Canta \"do, re, mi, re, do\" con sus nombres, una por segundo, cada nombre claro. \"Do\" es la nota que tocamos."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "barbershop.unit-1",
+            "course": "barbershop",
+            "lesson": "bb-1-ring",
+            "step": 0,
+            "used": [
+                "bb-1-ring"
+            ],
+            "sing": {
+                "en": "They're starting Barbershop and tags. Let them hear you love that sound.",
+                "es": "Quien aprende empieza Barbershop y tags. Que se note cuánto te gusta ese sonido."
+            },
+            "say": "Barbershop is chasing one thing: a chord so in tune it seems to hum all by itself. Keep it straight and soft, the first time one rings, you'll grin, I promise.",
+            "language": "en",
+            "later": {
+                "es": "El barbershop persigue una sola cosa: un acorde tan afinado que parece zumbar solo. Canta sin vibrato y suave, y la primera vez que uno resuene, vas a sonreír, te lo prometo."
+            },
+            "seconds": 9,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "barbershop.straight",
+            "course": "barbershop",
+            "lesson": "bb-1-straight",
+            "used": [
+                "bb-1-straight"
+            ],
+            "sing": {
+                "en": "A straight tone, as barbershop sings it. On the note we play, hold \"oo\" for three seconds, then \"ah\" for three seconds, joined. No vibrato at all, medium-soft, never squeezed: if your throat tightens, sing softer.",
+                "es": "Un sonido liso, como en el barbershop. En la nota que tocamos, sostén \"u\" tres segundos y luego \"a\" tres segundos, sin cortar. Nada de vibrato, a media voz, sin apretar: si se te tensa la garganta, canta más suave."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "straight",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 60,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 3,
+                            "step": 0,
+                            "lyric": "oo",
+                            "vibrato": {
+                                "cents": 0
+                            }
+                        },
+                        {
+                            "beat": 3,
+                            "length": 3,
+                            "step": 0,
+                            "lyric": "ah",
+                            "vibrato": {
+                                "cents": 0
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "barbershop.lead-line",
+            "course": "barbershop",
+            "lesson": "bb-3-lead",
+            "step": 0,
+            "used": [
+                "bb-3-lead"
+            ],
+            "sing": {
+                "en": "A barbershop lead: \"Down by the old mill stream\" (Tell Taylor, 1910). Start on the note we play: \"Down by the\" climbs quickly up to \"old\", the high note, then \"mill\" and \"stream\" step down. Bright and forward, a straight tone, every word clear, never loud. Hold \"stream\" about two seconds. It's in the lesson if you'd like to hear it first.",
+                "es": "Un lead de barbershop: \"Down by the old mill stream\" (Tell Taylor, 1910). Empieza en la nota que tocamos: \"Down by the\" sube rápido hasta \"old\", la nota aguda, y luego \"mill\" y \"stream\" bajan por grados. Brillante y hacia delante, sin vibrato, cada palabra clara, nunca fuerte. Sostén \"stream\" unos dos segundos. Está en la lección, por si quieres oírlo antes."
+            },
+            "language": "any",
+            "pitch": {
+                "low": -7,
+                "high": 5
+            },
+            "seconds": 8,
+            "style": "lead",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "choir-part.unit-1",
+            "course": "choir-part",
+            "lesson": "chp-1-hear",
+            "step": 0,
+            "used": [
+                "chp-1-hear"
+            ],
+            "sing": {
+                "en": "They're starting Learn your part for rehearsal. One choir singer to another.",
+                "es": "Quien aprende empieza Aprende tu voz para el ensayo. De corista a corista."
+            },
+            "say": "This is how I learn a part before rehearsal: a line at a time, until it sticks. You'll walk in knowing your notes, and the director will think you're a genius.",
+            "language": "en",
+            "later": {
+                "es": "Así aprendo yo una voz antes del ensayo: frase a frase, hasta que se queda. Llegarás sabiéndote tus notas, y quien dirige pensará que eres un genio."
+            },
+            "seconds": 8,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "choir-part.blend",
+            "course": "choir-part",
+            "lesson": "chp-1-hear",
+            "step": 0,
+            "used": [
+                "chp-1-hear"
+            ],
+            "sing": {
+                "en": "Showing the difference between a soloist and a choir singer. Each \"ah\" on the note we play, about two seconds. The first full, bright and with your vibrato, as a soloist. The second the same note, softer, rounder and nearly straight, as you'd sing it in a choir.",
+                "es": "Muestra la diferencia entre solista y corista. Cada \"ah\" en la nota que tocamos, unos dos segundos. El primero, lleno, brillante y con tu vibrato, como solista. El segundo, la misma nota, más suave, más redondo y casi sin vibrato, como lo cantarías en un coro."
+            },
+            "say": "On my own, I sing like this: ah. In a choir, like this: ah. Same note, just softer, rounder and straighter.",
+            "language": "en",
+            "later": {
+                "es": "Yo sola, canto así: ah. En un coro, así: ah. La misma nota, solo que más suave, más redonda y más lisa."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 9,
+            "style": "plain",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "backing-vocals.unit-1",
+            "course": "backing-vocals",
+            "lesson": "bv-1-pad",
+            "step": 0,
+            "used": [
+                "bv-1-pad"
+            ],
+            "sing": {
+                "en": "They're starting Backing vocals. Cheerful, a little conspiratorial.",
+                "es": "Quien aprende empieza Coros. Con alegría, un poco cómplice."
+            },
+            "say": "Backing vocals are the best seat in the band: all of the fun, none of the pressure. We'll start with an oo, soft enough that the tune hardly knows you're there.",
+            "language": "en",
+            "later": {
+                "es": "Los coros son el mejor sitio de la banda: toda la diversión y nada de presión. Empezamos con una u, tan suave que la melodía casi ni se entera de que estás ahí."
+            },
+            "seconds": 8,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "backing-vocals.pad",
+            "course": "backing-vocals",
+            "lesson": "bv-1-pad",
+            "step": 0,
+            "used": [
+                "bv-1-pad"
+            ],
+            "sing": {
+                "en": "A backing pad. A soft, steady \"oo\" on the note we play for three seconds, then step down a half step to the note just below and hold it three seconds more, joined. Quiet and smooth, nearly straight, as if a tune were singing over you.",
+                "es": "Un colchón de coros. Una \"u\" suave y estable en la nota que tocamos durante tres segundos, luego baja un semitono a la nota de justo debajo y sostenla tres segundos más, sin cortar. Suave y uniforme, casi sin vibrato, como si una melodía cantara por encima de ti."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "pad",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "backing-vocals.doo-wah",
+            "course": "backing-vocals",
+            "lesson": "bv-2-doo-wah",
+            "step": 0,
+            "used": [
+                "bv-2-doo-wah"
+            ],
+            "sing": {
+                "en": "Doo-wah, four times, on the note we play, in a steady beat (about 90 a minute): \"doo\" on the beat, then the mouth opens to \"wah\" on the same note. The note never moves; only the vowel opens.",
+                "es": "\"Du-ua\" cuatro veces, en la nota que tocamos, con un pulso estable (unos 90 por minuto): \"du\" en el pulso, y luego la boca se abre a \"ua\" en la misma nota. La nota no se mueve; solo se abre la vocal."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "doo-wah",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "backing-vocals.shoo-bop",
+            "course": "backing-vocals",
+            "lesson": "bv-2-shoo-bop",
+            "step": 0,
+            "used": [
+                "bv-2-shoo-bop"
+            ],
+            "sing": {
+                "en": "Shoo-bop, four times, on the note we play, in a steady beat (about 100 a minute): the \"sh\" is only breath, and the note lands on \"bop\", short and light, right on the beat.",
+                "es": "\"Shu-bop\" cuatro veces, en la nota que tocamos, con un pulso estable (unos 100 por minuto): la \"sh\" es solo aire, y la nota cae en \"bop\", corta y ligera, justo en el pulso."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "shoo-bop",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "improvising-harmony.unit-1",
+            "course": "improvising-harmony",
+            "lesson": "imp-1-third",
+            "step": 0,
+            "used": [
+                "imp-1-third"
+            ],
+            "sing": {
+                "en": "They're starting Improvising a harmony. Easygoing, and the last bit like a secret.",
+                "es": "Quien aprende empieza Improvisar una armonía. Con soltura, y lo último como un secreto."
+            },
+            "say": "Making up a harmony sounds hard, but it starts with one rule: a little above the tune, and stay with it. If you land on a funny note, just step to the next one; nobody has to know.",
+            "language": "en",
+            "later": {
+                "es": "Inventar una armonía parece difícil, pero empieza con una sola regla: un poco por encima de la melodía, y no te separes de ella. Si caes en una nota rara, pasa a la siguiente; nadie tiene por qué enterarse."
+            },
+            "seconds": 9,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "counterpoint.unit-1",
+            "course": "counterpoint",
+            "lesson": "cp-1-round",
+            "step": 0,
+            "used": [
+                "cp-1-round"
+            ],
+            "sing": {
+                "en": "They're starting Counterpoint. Playful, as if warning them about a friendly rival.",
+                "es": "Quien aprende empieza Contrapunto. Con picardía, como quien avisa de un rival simpático."
+            },
+            "say": "Counterpoint is two tunes at once, each minding its own business. The trick is to keep singing yours while someone else's tries to steal it.",
+            "language": "en",
+            "later": {
+                "es": "El contrapunto son dos melodías a la vez, cada una a lo suyo. El truco es seguir cantando la tuya mientras la otra intenta robártela."
+            },
+            "seconds": 7,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "other-languages.unit-1",
+            "course": "other-languages",
+            "lesson": "ol-1-sakura",
+            "step": 0,
+            "used": [
+                "ol-1-sakura"
+            ],
+            "sing": {
+                "en": "They're starting Singing in another language. Encouraging, a little playful on \"tourist\".",
+                "es": "Quien aprende empieza Cantar en otro idioma. Animando, con un toque de humor en lo de \"turista\"."
+            },
+            "say": "Singing in another language is easier than speaking it: the tune tells you how long every sound lasts. Keep each vowel pure and simple, and you'll sound less like a tourist with every line.",
+            "language": "en",
+            "later": {
+                "es": "Cantar en otro idioma es más fácil que hablarlo: la melodía te dice cuánto dura cada sonido. Mantén cada vocal pura y sencilla, y sonarás menos a turista con cada frase."
+            },
+            "seconds": 9,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "other-languages.five-vowels",
+            "course": "other-languages",
+            "lesson": "ol-1-vowels",
+            "step": 0,
+            "used": [
+                "ol-1-vowels"
+            ],
+            "sing": {
+                "en": "The five pure vowels, about a second each, joined, on the note we play: \"ah, eh, ee, o, oo\". Each stays exactly itself to its end: \"eh\" never turns into \"ay\", and \"o\" never turns into \"oh-oo\". An easy jaw, the middle of your voice.",
+                "es": "Las cinco vocales puras, más o menos un segundo cada una, unidas, en la nota que tocamos: \"a, e, i, o, u\". Cada una igual hasta el final, como en español: la \"e\" nunca se vuelve \"ei\", ni la \"o\" se vuelve \"ou\". Mandíbula suelta, en la zona media de tu voz."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "vowels",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "other-languages.no",
+            "course": "other-languages",
+            "lesson": "ol-1-vowels",
+            "used": [
+                "ol-1-vowels"
+            ],
+            "sing": {
+                "en": "Tourist, then local. On the note we play, sing \"no\" the English way, sliding to \"noh-oo\", for two seconds. A short gap, then \"no\" the Japanese way, a pure \"o\" to the very end, two seconds.",
+                "es": "Primero como turista, luego como en Japón. En la nota que tocamos, canta \"no\" a la inglesa, deslizándote a \"nou\", dos segundos. Una pausa corta y luego \"no\" a la japonesa, una o pura hasta el final, dos segundos."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "vowels",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 72,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "noh-oo"
+                        },
+                        {
+                            "beat": 3,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "no"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "other-languages.ave",
+            "course": "other-languages",
+            "lesson": "ol-3-latin",
+            "used": [
+                "ol-3-latin"
+            ],
+            "sing": {
+                "en": "Tourist, then church Latin. On the note we play, sing \"Ay-vee\" the English way, about a second a syllable. A short gap, then \"Ah-veh\", the church Latin way: an open \"ah\", and an \"eh\" that never turns into \"ay\".",
+                "es": "Primero como turista, luego en latín de iglesia. En la nota que tocamos, canta \"éi-vi\" a la inglesa, más o menos un segundo por sílaba. Una pausa corta y luego \"a-ve\", como en latín de iglesia: una \"a\" abierta y una \"e\" que nunca se vuelve \"ei\"."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "vowels",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 66,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "A-"
+                        },
+                        {
+                            "beat": 2,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "ve"
+                        },
+                        {
+                            "beat": 5,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "A-"
+                        },
+                        {
+                            "beat": 7,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "ve"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "live-looping.unit-1",
+            "course": "live-looping",
+            "lesson": "ll-1-loop",
+            "step": 0,
+            "used": [
+                "ll-1-loop"
+            ],
+            "sing": {
+                "en": "They're starting Live looping. Fun first, then a real tip.",
+                "es": "Quien aprende empieza Bucles en directo. Primero con humor, luego un consejo de verdad."
+            },
+            "say": "Live looping is a band made of one person, so you never have to share the snacks. Start small and keep it in time: the loop plays back exactly what you give it.",
+            "language": "en",
+            "later": {
+                "es": "Hacer bucles en directo es tener una banda de una sola persona, así que nunca tienes que compartir la merienda. Empieza con poco y a tiempo: el bucle repite exactamente lo que le das."
+            },
+            "seconds": 8,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "live-looping.doom-bass",
+            "course": "live-looping",
+            "lesson": "ll-1-loop",
+            "step": 1,
+            "used": [
+                "ll-1-loop"
+            ],
+            "sing": {
+                "en": "A looper's bass on \"doom\", in a steady beat (80 a minute), once round: \"doom\" on the note we play, a rest, \"doom\" again, a rest, then the same twice on the so below it (a fourth lower), each with its rest. Each \"doom\" short and light, closing to a hum. Never pressed.",
+                "es": "Un bajo de looper en \"dum\", con un pulso estable (80 por minuto), una vuelta: \"dum\" en la nota que tocamos, un silencio, \"dum\" otra vez, un silencio, y luego lo mismo dos veces en el \"so\" (sol) de debajo (una cuarta más grave), cada uno con su silencio. Cada \"dum\" corto y ligero, cerrando en un zumbido. Sin apretar nunca."
+            },
+            "language": "any",
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "bass",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "a-cappella-bass.unit-1",
+            "course": "a-cappella-bass",
+            "lesson": "acb-1-root",
+            "step": 0,
+            "used": [
+                "acb-1-root"
+            ],
+            "sing": {
+                "en": "They're starting A cappella bass. Honest and admiring, a soprano tipping her hat.",
+                "es": "Quien aprende empieza Bajo a cappella. Sincera y con admiración, una soprano quitándose el sombrero."
+            },
+            "say": "I'm a soprano, so I'll be honest: the bass is the part we all secretly lean on. Sing low and easy, never pushed, and the whole group will stand on you.",
+            "language": "en",
+            "later": {
+                "es": "Soy soprano, así que seré sincera: el bajo es la voz en la que todos nos apoyamos en secreto. Canta grave y cómodo, sin empujar nunca, y todo el grupo se apoyará en ti."
+            },
+            "seconds": 8,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "whistling.unit-1",
+            "course": "whistling",
+            "lesson": "wh-1-find",
+            "step": 0,
+            "used": [
+                "wh-1-find"
+            ],
+            "sing": {
+                "en": "They're starting Whistling. Light and cheerful.",
+                "es": "Quien aprende empieza Silbar. Ligera y alegre."
+            },
+            "say": "Whistling is the one instrument you can't leave at home. Keep it soft, and don't worry if your first few are mostly air: mine were too.",
+            "language": "en",
+            "later": {
+                "es": "Silbar es el único instrumento que no te puedes dejar en casa. Hazlo suave, y no te preocupes si los primeros silbidos son casi todo aire: los míos también."
+            },
+            "seconds": 7,
+            "style": "spoken",
             "voices": "any",
             "skill": "any",
             "fallback": {

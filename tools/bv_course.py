@@ -15,6 +15,7 @@ your own earlier take, a figure that doesn't fill whole bars, a `release` note w
     python3 -I tools/bv_course.py && python3 -I tools/coursefmt.py course/plus/backing-vocals/course.json
 """
 import json
+import sys
 import re
 from pathlib import Path
 
@@ -705,4 +706,8 @@ course = {
 }
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Our host's recorded clips (course/plus/clips.json): a word to start the course, and demonstrations (tools/voices.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from voices import place_voices  # noqa: E402
+place_voices(course, {"bv-1-pad": {0: ["backing-vocals.unit-1", "backing-vocals.pad"]}, "bv-2-doo-wah": {0: ["backing-vocals.doo-wah"]}, "bv-2-shoo-bop": {0: ["backing-vocals.shoo-bop"]}})
 json.dump(strip(course), open(OUT, "w"), ensure_ascii=False)

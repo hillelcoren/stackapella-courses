@@ -13,6 +13,7 @@ same moment; only the songs' own tunes meet their bass, as those songs do.
     python3 -I tools/ll_course.py && python3 -I tools/coursefmt.py course/plus/live-looping/course.json
 """
 import json
+import sys
 import re
 from pathlib import Path
 
@@ -541,4 +542,8 @@ course = {
 }
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Our host's recorded clips (course/plus/clips.json): a word to start the course, and demonstrations (tools/voices.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from voices import place_voices  # noqa: E402
+place_voices(course, {"ll-1-loop": {0: ["live-looping.unit-1"], 1: ["live-looping.doom-bass"]}})
 json.dump(strip(course), open(OUT, "w"), ensure_ascii=False)

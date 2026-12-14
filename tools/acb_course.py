@@ -423,5 +423,8 @@ course = {
 }
 for where in add_breaths(course):
     print("no room to breathe:", where)
+# Our host's recorded clips (course/plus/clips.json): a word to start the course (tools/voices.py).
+from voices import place_voices  # noqa: E402
+place_voices(course, {"acb-1-root": {0: ["a-cappella-bass.unit-1"]}})
 OUT.parent.mkdir(parents=True, exist_ok=True)
 json.dump(course, open(OUT, "w"))

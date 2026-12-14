@@ -7,6 +7,7 @@ song and are placed in the singer's own key and octave, as in the song courses.
     python3 -I tools/chp_course.py && python3 -I tools/coursefmt.py course/plus/choir-part/course.json
 """
 import json
+import sys
 import os
 import re
 from pathlib import Path
@@ -429,4 +430,8 @@ course = {
 }
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Our host's recorded clips (course/plus/clips.json): a word to start the course, and demonstrations (tools/voices.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from voices import place_voices  # noqa: E402
+place_voices(course, {"chp-1-hear": {0: ["choir-part.unit-1", "choir-part.blend"]}})
 json.dump(course, open(OUT, "w"), ensure_ascii=False)

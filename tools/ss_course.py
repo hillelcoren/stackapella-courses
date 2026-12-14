@@ -6,6 +6,7 @@ and a Then and now from the first cold read to the finale. Every reading line is
     python3 -I tools/ss_course.py && python3 -I tools/coursefmt.py course/plus/sight-singing/course.json
 """
 import json
+import sys
 import re
 from pathlib import Path
 
@@ -398,4 +399,8 @@ course = {
 }
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Our host's recorded clips (course/plus/clips.json): a word to start the course, and demonstrations (tools/voices.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from voices import place_voices  # noqa: E402
+place_voices(course, {"ss-1-do": {0: ["sight-singing.unit-1"], 1: ["sight-singing.do-re-mi"]}})
 json.dump(course, open(OUT, "w"), ensure_ascii=False)

@@ -533,4 +533,7 @@ def set_notes(lesson_id, notes, tempo):
 set_notes("ol-3-line", natum_breath(), 80)
 set_notes("ol-3-letters", breath_after([4], 7, 0.5, 0.25), 80)  # after "cruce", before "pro"
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Our host's recorded clips (course/plus/clips.json): a word to start the course, and demonstrations (tools/voices.py).
+from voices import place_voices  # noqa: E402
+place_voices(course, {"ol-1-sakura": {0: ["other-languages.unit-1"]}, "ol-1-vowels": {0: ["other-languages.five-vowels"]}}, {"ol-1-vowels": {1: "other-languages.no"}, "ol-3-latin": {2: "other-languages.ave"}})
 json.dump(course, open(OUT, "w"), ensure_ascii=False)

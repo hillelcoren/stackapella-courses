@@ -15,6 +15,7 @@
                     "steps": [
                         {
                             "kind": "learn",
+                            "voice": ["sight-singing.unit-1"],
                             "headline": {"en": "A stave is five lines. Every line and every space is one note, and the higher it sits, the higher the note. You'll read with do, re, mi: the notes' names, counted up from home.", "es": "Un pentagrama tiene cinco líneas. Cada línea y cada espacio es una nota, y cuanto más arriba, más aguda. Leerás con \"do\", \"re\", \"mi\": los nombres de las notas, contados desde la nota base. Es do móvil: \"do\" no es una nota fija, es tu nota base, así que puede caer en cualquier línea o espacio. En minúscula (\"do\", \"mi\") dicen el lugar de la nota en la tonalidad; con mayúscula (Do, Sol), la nota en sí."},
                             "steps": [
                                 {"title": {"en": "Do is home", "es": "\"do\" es la nota base"}, "detail": {"en": "Every line here starts on it", "es": "Aquí todas las frases empiezan en \"do\""}},
@@ -25,6 +26,7 @@
                         },
                         {
                             "kind": "play",
+                            "voice": ["sight-singing.do-re-mi"],
                             "text": {"en": "Watch the stave while it plays, then sing it back: do, re, mi, re, do.", "es": "Mira el pentagrama mientras suena y luego repítelo: \"do\", \"re\", \"mi\", \"re\", \"do\"."},
                             "exercise": {
                                 "tempo": 60,
