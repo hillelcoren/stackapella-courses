@@ -202,6 +202,10 @@ SONGS = {
     "o-sacred-head-now-wounded": "with the song",
     # Spring concerts: Mozart's Requiem for choirs singing it in 2027 (2026-12-11).
     "dies-irae-mozart": "with the song",
+    # Lent and Passiontide: three more Passion chorales by Bach (2026-12-14).
+    "ach-herr-lass-dein-lieb-engelein": "with the song",
+    "herzliebster-jesu": "with the song",
+    "ich-bins-ich-sollte-bussen": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")

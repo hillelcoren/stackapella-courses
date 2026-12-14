@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "ach-herr-lass-dein-lieb-engelein",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 67,
+    "high": 80,
+    "semitones": 13
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 114,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 1.02,
+  "climaxAt": 0.87,
+  "opening": [
+    "do",
+    "ti",
+    "la",
+    "sol"
+  ],
+  "ending": [
+    "do",
+    "ti",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 26,
+    "parts": {
+      "soprano": 26,
+      "alto": 18,
+      "tenor": 37,
+      "bass": 61
+    }
+  },
+  "kin": [
+    {
+      "id": "god-so-loved-the-world-stainer",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "la",
+        "sol",
+        "do",
+        "ti",
+        "la",
+        "sol",
+        "fa",
+        "mi",
+        "la"
+      ],
+      "beat": 5.0,
+      "theirBeat": 22.0
+    },
+    {
+      "id": "white-coral-bells",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "ti",
+        "la",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "joy-to-the-world",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "ti",
+        "la",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

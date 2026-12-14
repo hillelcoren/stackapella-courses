@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "ich-bins-ich-sollte-bussen",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 63,
+    "high": 75,
+    "semitones": 12
+  },
+  "scale": {
+    "notes": 6,
+    "kind": "hexatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "ti"
+    ],
+    "missing": [
+      "la"
+    ]
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 46,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 0.96,
+  "climaxAt": 0.11,
+  "opening": [
+    "mi",
+    "do",
+    "re",
+    "mi"
+  ],
+  "ending": [
+    "mi",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 21,
+    "parts": {
+      "soprano": 21,
+      "alto": 24,
+      "tenor": 34,
+      "bass": 46
+    }
+  },
+  "kin": [
+    {
+      "id": "wer-hat-dich-so-geschlagen",
+      "kind": "sharedRun",
+      "notes": 21,
+      "solfa": [
+        "mi",
+        "re",
+        "mi",
+        "do",
+        "re",
+        "mi",
+        "fa",
+        "sol",
+        "fa",
+        "mi",
+        "fa",
+        "sol",
+        "re",
+        "mi",
+        "do",
+        "ti",
+        "sol",
+        "do",
+        "re",
+        "mi",
+        "fa"
+      ],
+      "beat": 19.0,
+      "theirBeat": 20.5
+    },
+    {
+      "id": "shema-yisrael",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "mi",
+        "do",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}
