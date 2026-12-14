@@ -2910,6 +2910,73 @@
             "fallback": {
                 "skip": true
             }
+        },
+        {
+            "id": "folk.unit-1",
+            "course": "folk",
+            "lesson": "folk-1-crew",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Folk and early music. Warm, then dry on \"no pressure\".",
+                "es": "Quien aprende empieza Folk y música antigua. Cálida, y seca en \"sin presión\"."
+            },
+            "say": "Folk songs have been passed from voice to voice for hundreds of years. Now it's our turn, so no pressure.",
+            "language": "en",
+            "later": {
+                "es": "Las canciones folk han pasado de voz en voz durante cientos de años. Ahora nos toca a nosotros, así que sin presión."
+            },
+            "seconds": 9,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "folk.flick",
+            "course": "folk",
+            "lesson": "folk-3-flick",
+            "used": [
+                "folk-3-flick"
+            ],
+            "sing": {
+                "en": "Barbara Allen's first line, \"In Scarlet Town where I was born\", to the tune in the lesson (hear it there first), starting on the note we play. Plain and steady, with two small flicks: on \"Town\" and on \"born\", a quick touch of the note above, then the note itself.",
+                "es": "La primera frase de Barbara Allen, \"In Scarlet Town where I was born\", con la melodía de la lección (escúchala allí primero), empezando en la nota que tocamos. Sencilla y estable, con dos pequeños adornos: en \"Town\" y en \"born\", un toque rápido de la nota de arriba y luego la nota misma."
+            },
+            "pitch": {
+                "step": -5
+            },
+            "seconds": 6,
+            "style": "ornament",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "folk.turn",
+            "course": "folk",
+            "lesson": "folk-3-turn",
+            "used": [
+                "folk-3-turn"
+            ],
+            "sing": {
+                "en": "\"Made every youth cry well-a-day\", from Barbara Allen, to the tune in the lesson (hear it there first), starting on the note we play. Plain, with one turn on \"youth\": the note above, the note, the note below, and back to the note, quick and light.",
+                "es": "\"Made every youth cry well-a-day\", de Barbara Allen, con la melodía de la lección (escúchala allí primero), empezando en la nota que tocamos. Sencilla, con un grupeto en \"youth\": la nota de arriba, la nota, la de abajo y de vuelta a la nota, rápido y ligero."
+            },
+            "pitch": {
+                "step": 5
+            },
+            "seconds": 6,
+            "style": "ornament",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
         }
     ]
 }
