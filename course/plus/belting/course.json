@@ -24,7 +24,8 @@
                                 {"title": {"en": "Stop if it hurts", "es": "Si duele, para"}, "detail": {"en": "Rest if anything tightens, scratches, tickles or hurts. Skip today if you're hoarse or tired.", "es": "Si notas tensión, carraspera, picor o dolor, para y descansa la voz. Si tienes la voz ronca o te sientes sin energía, hoy no practiques."}}
                             ],
                             "visual": "echo",
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["belting.unit-1"]
                         },
                         {
                             "kind": "play",
@@ -49,7 +50,8 @@
                             "exercise": {
                                 "tempo": 80,
                                 "model": {
-                                    "notes": [{"beat": 0, "length": 1, "step": 2, "lyric": "hey!"}, {"beat": 1, "length": 1, "step": -1}]
+                                    "notes": [{"beat": 0, "length": 1, "step": 2, "lyric": "hey!"}, {"beat": 1, "length": 1, "step": -1}],
+                                    "clip": "belting.call"
                                 },
                                 "questions": [
                                     {"en": "Did the sung one sound like your spoken one?", "es": "¿La cantada sonó como la hablada?"},
@@ -546,7 +548,8 @@
                                         {"beat": 0, "length": 0.5, "step": 2, "lyric": "No"},
                                         {"beat": 0.5, "length": 0.5, "step": 1, "lyric": "you"},
                                         {"beat": 1, "length": 1.5, "step": -2, "lyric": "don't!"}
-                                    ]
+                                    ],
+                                    "clip": "belting.no-you-dont"
                                 },
                                 "questions": [{"en": "Did the sung one keep your speaking voice?", "es": "¿La cantada mantuvo tu voz hablada?"}]
                             }
@@ -975,7 +978,8 @@
                                     "notes": [
                                         {"beat": 0, "length": 1, "step": 0, "lyric": "hey"},
                                         {"beat": 2, "length": 1, "step": 0, "lyric": "hoo"}
-                                    ]
+                                    ],
+                                    "clip": "belting.bright-light"
                                 },
                                 "questions": [{"en": "Did the \"hoo\" stay light?", "es": "¿El \"hoo\" se mantuvo ligero?"}]
                             }

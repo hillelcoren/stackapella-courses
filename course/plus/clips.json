@@ -1656,6 +1656,153 @@
             "fallback": {
                 "skip": true
             }
+        },
+        {
+            "id": "belting.unit-1",
+            "course": "belting",
+            "lesson": "belting-1-call",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting First steps to belting, a little unsure. Warm and easy, with a smile on the neighbors.",
+                "es": "Quien aprende empieza Primeros pasos de belting, con algo de duda. Cálida y tranquila, con una sonrisa al hablar de los vecinos."
+            },
+            "say": "Belting starts as a call to a friend across a room: bright and easy, never a shout. If anything tightens, go lighter, and your neighbors will thank you.",
+            "language": "en",
+            "later": {
+                "es": "El belting empieza como una llamada a alguien al otro lado de una sala: brillante y fácil, nunca un grito. Si algo se tensa, aligera, y tus vecinos te lo agradecerán."
+            },
+            "seconds": 12,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "belting.call",
+            "course": "belting",
+            "lesson": "belting-1-call",
+            "used": [
+                "belting-1-call"
+            ],
+            "sing": {
+                "en": "Say \"Hey!\" once, as if calling a friend across a room. Then sing it the same way on two short notes, falling: the first a little above the note we play (three half steps), the second on it. Bright and easy, never a shout.",
+                "es": "Di \"Hey!\" una vez, como si llamaras a alguien al otro lado de una sala. Luego cántalo igual en dos notas cortas que bajan: la primera un poco por encima de la nota que tocamos (tres semitonos) y la segunda en ella. Brillante y fácil, nunca un grito."
+            },
+            "pitch": {
+                "low": -1,
+                "high": 2
+            },
+            "seconds": 4,
+            "style": "call",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "guide": {
+                    "tempo": 80,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 1,
+                            "step": 2,
+                            "lyric": "hey!"
+                        },
+                        {
+                            "beat": 1,
+                            "length": 1,
+                            "step": -1
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "belting.no-you-dont",
+            "course": "belting",
+            "lesson": "belting-2-phrase",
+            "used": [
+                "belting-2-phrase"
+            ],
+            "sing": {
+                "en": "Say \"No you don't!\", teasing a friend across a room. Then sing it the same way: quick on \"No you\", a little above the note we play, falling to it on \"don't!\". Bright and easy, at talking volume.",
+                "es": "Di \"No you don't!\" (\"¡ni se te ocurra!\"), en broma, a alguien al otro lado de una sala. Luego cántalo igual: rápido en \"No you\", un poco por encima de la nota que tocamos, y bajando a ella en \"don't!\". Brillante y fácil, a volumen de conversación."
+            },
+            "pitch": {
+                "low": -2,
+                "high": 2
+            },
+            "seconds": 5,
+            "style": "call",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "guide": {
+                    "tempo": 80,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 0.5,
+                            "step": 2,
+                            "lyric": "No"
+                        },
+                        {
+                            "beat": 0.5,
+                            "length": 0.5,
+                            "step": 1,
+                            "lyric": "you"
+                        },
+                        {
+                            "beat": 1,
+                            "length": 1.5,
+                            "step": -2,
+                            "lyric": "don't!"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "belting.bright-light",
+            "course": "belting",
+            "lesson": "belting-3-colours",
+            "used": [
+                "belting-3-colours"
+            ],
+            "sing": {
+                "en": "On the note we play: \"hey\", bright and easy like a call, one short beat. A short gap, then \"hoo\" on the same note, light and soft like an owl.",
+                "es": "En la nota que tocamos: \"hey\", brillante y fácil, como una llamada, un tiempo corto. Una pausa breve y luego \"hoo\" (una u con aire, una j muy suave) en la misma nota, ligero y suave, como un búho."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 4,
+            "style": "bright-light",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "guide": {
+                    "tempo": 80,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 1,
+                            "step": 0,
+                            "lyric": "hey"
+                        },
+                        {
+                            "beat": 2,
+                            "length": 1,
+                            "step": 0,
+                            "lyric": "hoo"
+                        }
+                    ]
+                }
+            }
         }
     ]
 }

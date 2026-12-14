@@ -54,8 +54,11 @@ def learn(headline, cards, visual="phrase"):
     return {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
 
 
-def first(headline, cards, visual="phrase"):
-    return learn(headline, list(cards)[:2] + [("Stop if it hurts", STOP)], visual)
+def first(headline, cards, visual="phrase", voice=None):
+    step = learn(headline, list(cards)[:2] + [("Stop if it hurts", STOP)], visual)
+    if voice:  # our host's clips (course/plus/clips.json), each an extra the step is whole without
+        step["voice"] = voice
+    return step
 
 
 def fact(fid, text, source, url):
@@ -69,8 +72,10 @@ def play(text, exercise, measures=None):
     return step
 
 
-def selfcheck(text, model, questions, tempo=TEMPO):
-    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": tempo, "model": {"notes": model}, "questions": [EN(q) for q in questions]}}
+def selfcheck(text, model, questions, tempo=TEMPO, clip=None):
+    """clip: a real singer's model (course/plus/clips.json), heard once it's recorded; until then, the notes."""
+    model = {"notes": model, "clip": clip} if clip else {"notes": model}
+    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": tempo, "model": model, "questions": [EN(q) for q in questions]}}
 
 
 def choose(rounds, tempo=TEMPO):
@@ -191,10 +196,10 @@ def b_1_call():
                      "Roll, The Evolution of the Female Broadway Belt Voice, Journal of Voice (2016)", "https://www.nats.org/_Library/Science_Informed_Voice_Pedagogy_Resource/Article_Evolution_of_the_Female_Broadway_Belt_Voice-_Implications_for_Teachers_and_Singers.pdf"),
         "steps": [
             first("Belting is the bright, speech-like sound of musical theatre and pop. It starts as a call: the way you'd call a friend across a room. Bright and easy, never a shout.",
-                  [("Speak it first", "\"Hey!\", across a room"), ("Then sing it", "Two notes, falling, short")], visual="echo"),
+                  [("Speak it first", "\"Hey!\", across a room"), ("Then sing it", "Two notes, falling, short")], visual="echo", voice=["belting.unit-1"]),
             warmup("mm"),
             selfcheck("Say \"Hey!\" first, as if calling a friend across a room. Then record it sung on the two notes, and listen back.", model,
-                      ["Did the sung one sound like your spoken one?", "Louder than talking? Then call it softer next time."]),
+                      ["Did the sung one sound like your spoken one?", "Louder than talking? Then call it softer next time."], clip="belting.call"),
             play("\"Hey!\" sung, three times, each followed by a light \"oo\" stepping down.",
                  ex(calls([[("hey!", 2), ("", -1)]] * 3, "oo"), keep="belting.first-call", generous=True), CALLS),
             play("Now a round from 1609, \"Hey, ho, nobody home\": where the tune reaches \"nobody\", another voice starts it again.",
@@ -283,7 +288,7 @@ def b_2_phrase():
                   [("Speech shape", "Quick, then falling"), ("Same voice", "The sung one sounds like the spoken one")]),
             warmup("mm"),
             choose(rounds),
-            selfcheck("Say \"No you don't!\", then sing it. Hear both.", model, ["Did the sung one keep your speaking voice?"]),
+            selfcheck("Say \"No you don't!\", then sing it. Hear both.", model, ["Did the sung one keep your speaking voice?"], clip="belting.no-you-dont"),
             play("\"No you don't!\" sung, three times, each followed by a hum.",
                  ex(calls([[("No", 2, 0.5), ("you", 1, 0.5), ("don't!", -2, 1.5)]] * 3, "mm")), CALLS),
         ],
@@ -373,7 +378,7 @@ def b_3_colours():
             first("The same note two ways: \"hey\" bright, then \"hoo\" light. Singers who belt well always keep the light voice beside it.",
                   [("Bright", "\"hey\", like a call"), ("Light", "\"hoo\", like an owl")]),
             warmup("brr"),
-            selfcheck("\"Hey\", then \"hoo\" on the same note: hear them.", model, ["Did the \"hoo\" stay light?"]),
+            selfcheck("\"Hey\", then \"hoo\" on the same note: hear them.", model, ["Did the \"hoo\" stay light?"], clip="belting.bright-light"),
             play("Bright, then light, on three notes.", ex(notes), CALLS),
         ],
     }
