@@ -22,7 +22,8 @@
                                 {"title": {"en": "Easy breath", "es": "Aire suave"}, "detail": {"en": "Never forced, just a steady flow", "es": "Nunca forzado, solo un flujo constante"}},
                                 {"title": {"en": "Stop if it strains", "es": "Si fuerzas la voz, para"}, "detail": {"en": "Tightens, tickles or hurts: rest. Don't sing when hoarse or ill", "es": "Si notas tensión, carraspera o dolor, descansa la voz. No cantes si tienes la voz ronca o no te encuentras bien"}}
                             ],
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["humming-and-lip-trills.unit-1"]
                         },
                         {
                             "kind": "wave",
@@ -65,7 +66,8 @@
                                         {"beat": 0, "length": 2, "step": 0, "lyric": "brr"},
                                         {"beat": 2, "length": 2, "step": 5, "lyric": "brr"},
                                         {"beat": 4, "length": 2, "step": 0, "lyric": "brr"}
-                                    ]
+                                    ],
+                                    "clip": "humming-and-lip-trills.trill"
                                 },
                                 "questions": [
                                     {"en": "Did the bubble keep going?", "es": "¿La vibración siguió sin cortarse?"},
@@ -361,7 +363,8 @@
                                     "notes": [
                                         {"beat": 0, "length": 2, "step": 0, "lyric": "ng"},
                                         {"beat": 2, "length": 2, "step": 0, "lyric": "ah"}
-                                    ]
+                                    ],
+                                    "clip": "humming-and-lip-trills.ng-ah"
                                 },
                                 "questions": [{"en": "Did the \"ah\" keep the buzz of the \"ng\"?", "es": "¿La \"ah\" conservó el zumbido del \"ng\"?"}]
                             }
@@ -450,7 +453,8 @@
                                 "tempo": 60,
                                 "lead": 2,
                                 "model": {
-                                    "notes": [{"beat": 0, "length": 4, "step": 0, "lyric": "mm"}]
+                                    "notes": [{"beat": 0, "length": 4, "step": 0, "lyric": "mm"}],
+                                    "clip": "humming-and-lip-trills.hum"
                                 },
                                 "questions": [{"en": "Did you feel a buzz on your lips?", "es": "¿Notaste un cosquilleo en los labios?"}]
                             }

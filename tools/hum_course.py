@@ -46,8 +46,12 @@ def card(title, detail):
     return {"title": EN(title), "detail": EN(detail)}
 
 
-def learn(headline, cards):
-    return {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "reviewed": False}
+def learn(headline, cards, voice=None):
+    """voice: our host's clips (course/plus/clips.json), each an extra the step is whole without."""
+    step = {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "reviewed": False}
+    if voice:
+        step["voice"] = voice
+    return step
 
 
 def path(points, band=150):
@@ -108,8 +112,10 @@ def pair(text, pairs):
     return {"kind": "play", "text": EN(text), "exercise": {"tempo": 76, "turn": True, "notes": out}, "measures": EN(NOTES)}
 
 
-def selfcheck(text, model, questions):
-    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": 60, "lead": 2, "model": {"notes": model}, "questions": [EN(q) for q in questions]}}
+def selfcheck(text, model, questions, clip=None):
+    """clip: a real singer's model (course/plus/clips.json), heard once it's recorded; until then, the notes."""
+    model = {"notes": model, "clip": clip} if clip else {"notes": model}
+    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": 60, "lead": 2, "model": model, "questions": [EN(q) for q in questions]}}
 
 
 # ---- The facts: each lesson page's "Did you know?", read in its source and checked twice ----
@@ -168,10 +174,10 @@ UNIT1 = [
             ("Loose lips", "A fingertip at each corner of your mouth helps"),
             ("Easy breath", "Never forced, just a steady flow"),
             ("Stop if it strains", "Tightens, tickles or hurts: rest. Don't sing when hoarse or ill"),
-        ]),
+        ], voice=["humming-and-lip-trills.unit-1"]),
         trill_ride("Ride the ribbon's roller coaster on one long bubble, without stopping: up, down, up again.", COASTER, band=200, generous=True, keep="humming.first-coaster"),
         selfcheck("One more bubble: hear the model, record yours, then listen back.", notes("0:2 5:2 0:2", "brr"),
-                  ["Did the bubble keep going?", "If it stopped, did you hold your breath or tighten your jaw?"]),
+                  ["Did the bubble keep going?", "If it stopped, did you hold your breath or tighten your jaw?"], clip="humming-and-lip-trills.trill"),
     ]),
     lesson("1-bubble", "Keep it bubbling", [
         trill_ride("A gentler hill on one bubble.", [(0, 0), (2, 4), (4, 0)]),
@@ -207,7 +213,7 @@ UNIT2 = [
     lesson("2-open", "Ng to ah", [
         pair("A held \"ng\" opening into \"ah\" on the same note, heard then sung.", [(0, "ng", "ah", 2), (4, "ng", "ah", 2)]),
         selfcheck("Once more, then listen back.", [{"beat": 0, "length": 2, "step": 0, "lyric": "ng"}, {"beat": 2, "length": 2, "step": 0, "lyric": "ah"}],
-                  ["Did the \"ah\" keep the buzz of the \"ng\"?"]),
+                  ["Did the \"ah\" keep the buzz of the \"ng\"?"], clip="humming-and-lip-trills.ng-ah"),
     ]),
     lesson("2-challenge", "Siren loops", [
         learn("Two loops up and over on \"ng\", easy all the way.", [
@@ -226,7 +232,7 @@ UNIT3 = [
             ("Easy", "Talking volume or quieter; stop if anything tightens or hurts"),
         ]),
         held("Hold an easy hum.", "mm"),
-        selfcheck("Hum once more and listen back.", notes("0:4", "mm"), ["Did you feel a buzz on your lips?"]),
+        selfcheck("Hum once more and listen back.", notes("0:4", "mm"), ["Did you feel a buzz on your lips?"], clip="humming-and-lip-trills.hum"),
     ]),
     lesson("3-tune", "Hum a tune", [
         play("A short tune, hummed, heard then sung.", HUM_TUNE, "mm"),

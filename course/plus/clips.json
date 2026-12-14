@@ -2698,6 +2698,145 @@
                     ]
                 }
             }
+        },
+        {
+            "id": "humming-and-lip-trills.unit-1",
+            "course": "humming-and-lip-trills",
+            "lesson": "hum-1-coaster",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Humming and lip trills. Playful, owning it.",
+                "es": "Quien aprende empieza Tarareo y vibración de labios. Juguetona, sin vergüenza."
+            },
+            "say": "Lip trills feel silly, sound like a motorboat, and wake your voice up gently. I do mine in the car, and I've stopped caring who sees.",
+            "language": "en",
+            "later": {
+                "es": "La vibración de labios se siente un poco ridícula, suena a lancha y despierta la voz con suavidad. Yo la hago en el coche, y ya me da igual quién me vea."
+            },
+            "seconds": 11,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "humming-and-lip-trills.trill",
+            "course": "humming-and-lip-trills",
+            "lesson": "hum-1-coaster",
+            "used": [
+                "hum-1-coaster"
+            ],
+            "sing": {
+                "en": "One lip trill, \"brr\", on one breath: two seconds on the note we play, slide up a fourth for two seconds, then back to the note for two. Loose lips, easy breath.",
+                "es": "Una vibración de labios, \"brr\", en una sola respiración: dos segundos en la nota que tocamos, deslízate una cuarta hacia arriba otros dos y vuelve a la nota otros dos. Labios sueltos, aire tranquilo."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 5
+            },
+            "seconds": 6,
+            "style": "trill",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "guide": {
+                    "tempo": 60,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "brr"
+                        },
+                        {
+                            "beat": 2,
+                            "length": 2,
+                            "step": 5,
+                            "lyric": "brr"
+                        },
+                        {
+                            "beat": 4,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "brr"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "humming-and-lip-trills.ng-ah",
+            "course": "humming-and-lip-trills",
+            "lesson": "hum-2-open",
+            "used": [
+                "hum-2-open"
+            ],
+            "sing": {
+                "en": "On the note we play: an easy \"ng\", the end of \"sing\", for two seconds, then open it into \"ah\" on the same note for two more, keeping the buzz.",
+                "es": "En la nota que tocamos: una \"ng\" cómoda, el final de \"sing\" (como la n de \"tengo\"), dos segundos, y luego ábrela en \"a\" en la misma nota otros dos, sin perder la vibración."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 4,
+            "style": "hum",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 60,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "ng"
+                        },
+                        {
+                            "beat": 2,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "ah"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "humming-and-lip-trills.hum",
+            "course": "humming-and-lip-trills",
+            "lesson": "hum-3-buzz",
+            "used": [
+                "hum-3-buzz"
+            ],
+            "sing": {
+                "en": "Lips together, teeth apart: hum \"mm\" on the note we play for four seconds, at talking volume or quieter, with a buzz on your lips.",
+                "es": "Labios juntos, dientes separados: tararea \"mm\" en la nota que tocamos cuatro segundos, a volumen de conversación o más suave, con un cosquilleo en los labios."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 4,
+            "style": "hum",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 60,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 4,
+                            "step": 0,
+                            "lyric": "mm"
+                        }
+                    ]
+                }
+            }
         }
     ]
 }
