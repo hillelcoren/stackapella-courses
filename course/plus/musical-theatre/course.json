@@ -24,7 +24,8 @@
                                 {"title": {"en": "Easy does it", "es": "Sin forzar"}, "detail": {"en": "Medium volume, the middle of your voice; never push to be heard. Stop if anything tightens, scratches or hurts.", "es": "Volumen medio, en la zona media de tu voz; nunca fuerces para que te oigan. Si notas tensión, carraspera o dolor, para."}}
                             ],
                             "visual": "phrase",
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["musical-theatre.unit-1"]
                         },
                         {
                             "kind": "try",
@@ -47,7 +48,8 @@
                                     {"beat": 12, "length": 1, "step": 0, "lyric": "cup."}
                                 ],
                                 "turn": false
-                            }
+                            },
+                            "voice": ["musical-theatre.say-sing"]
                         },
                         {
                             "kind": "play",
@@ -1112,7 +1114,8 @@
                                         {"beat": 4, "length": 1, "step": 5, "lyric": "er"},
                                         {"beat": 5, "length": 1, "step": 2, "lyric": "tell"},
                                         {"beat": 6, "length": 3, "step": 0, "lyric": "why;"}
-                                    ]
+                                    ],
+                                    "clip": "musical-theatre.bright"
                                 },
                                 "questions": [{"en": "Did your throat feel as easy as when you talk?", "es": "¿Sentiste la garganta tan cómoda como al hablar?"}, {"en": "Did you get louder?", "es": "¿Subiste el volumen?"}]
                             }
@@ -1255,7 +1258,8 @@
                                         {"beat": 4, "length": 1, "step": 5, "lyric": "er"},
                                         {"beat": 5, "length": 1, "step": 2, "lyric": "tell"},
                                         {"beat": 6, "length": 3, "step": 0, "lyric": "why;"}
-                                    ]
+                                    ],
+                                    "clip": "musical-theatre.legit"
                                 },
                                 "questions": [{"en": "Did \"why\" stay on \"ah\" until the end?", "es": "¿El \"why\" se quedó en \"ah\" hasta el final?"}, {"en": "Did your jaw stay easy?", "es": "¿Tu mandíbula siguió relajada?"}]
                             }

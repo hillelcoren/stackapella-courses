@@ -1964,6 +1964,190 @@
             "fallback": {
                 "skip": true
             }
+        },
+        {
+            "id": "musical-theatre.unit-1",
+            "course": "musical-theatre",
+            "lesson": "mt-1-speak",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Musical theatre. A little theatrical yourself, then wry on the last part.",
+                "es": "Quien aprende empieza Teatro musical. Un poco teatral, y con ironía en la última parte."
+            },
+            "say": "In a show, you sing when talking isn't enough anymore. So we'll start with the talking, which I'm told I'm very good at.",
+            "language": "en",
+            "later": {
+                "es": "En un musical, se canta cuando hablar ya no basta. Así que empezaremos hablando, que dicen que se me da muy bien."
+            },
+            "seconds": 10,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "musical-theatre.say-sing",
+            "course": "musical-theatre",
+            "lesson": "mt-1-speak",
+            "used": [
+                "mt-1-speak"
+            ],
+            "sing": {
+                "en": "Say \"I'm called Little Buttercup\" out loud, in rhythm, like a market seller calling to the sailors. Then sing it the same way, to the tune in the lesson (hear it there first): it starts on the note we play, climbs to \"-tle\" and steps back down to the note on \"cup\". Keep it sounding like you talking.",
+                "es": "Di \"I'm called Little Buttercup\" en voz alta, con ritmo, como una vendedora que llama a los marineros. Luego cántalo igual, con la melodía de la lección (escúchala allí primero): empieza en la nota que tocamos, sube hasta \"-tle\" y baja por grados hasta la nota en \"cup\". Que siga sonando como cuando hablas."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 8,
+            "style": "speech-to-song",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "musical-theatre.bright",
+            "course": "musical-theatre",
+            "lesson": "mt-3-bright",
+            "used": [
+                "mt-3-bright"
+            ],
+            "sing": {
+                "en": "Sing \"Though I could never tell why\", Buttercup's third line, to the tune in the lesson (hear it there first), ending on the note we play. Bright, as if calling to a friend across a room at speaking volume: speech vowels, your talking voice, no louder.",
+                "es": "Canta \"Though I could never tell why\", la tercera frase de Buttercup, con la melodía de la lección (escúchala allí primero), terminando en la nota que tocamos. Brillante, como si llamaras a alguien al otro lado de una sala a volumen de conversación: vocales de habla, tu voz de hablar, sin subir el volumen."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 7
+            },
+            "seconds": 6,
+            "style": "bright",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 88,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 1,
+                            "step": 5,
+                            "lyric": "Though"
+                        },
+                        {
+                            "beat": 1,
+                            "length": 1,
+                            "step": 4,
+                            "lyric": "I"
+                        },
+                        {
+                            "beat": 2,
+                            "length": 1,
+                            "step": 5,
+                            "lyric": "could"
+                        },
+                        {
+                            "beat": 3,
+                            "length": 1,
+                            "step": 7,
+                            "lyric": "nev-"
+                        },
+                        {
+                            "beat": 4,
+                            "length": 1,
+                            "step": 5,
+                            "lyric": "er"
+                        },
+                        {
+                            "beat": 5,
+                            "length": 1,
+                            "step": 2,
+                            "lyric": "tell"
+                        },
+                        {
+                            "beat": 6,
+                            "length": 3,
+                            "step": 0,
+                            "lyric": "why;"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "musical-theatre.legit",
+            "course": "musical-theatre",
+            "lesson": "mt-3-legit",
+            "used": [
+                "mt-3-legit"
+            ],
+            "sing": {
+                "en": "The same line, \"Though I could never tell why\", ending on the note we play, now the classic, legit way: tall vowels, a little more space inside, each note held to its full length. On \"why\", stay on \"ah\" and turn to \"ee\" only at the very end.",
+                "es": "La misma frase, \"Though I could never tell why\", terminando en la nota que tocamos, ahora al estilo clásico, legit: vocales con espacio, un poco más de amplitud por dentro, cada nota sostenida todo su valor. En \"why\" (\"uai\"), quédate en la \"a\" y pasa a la \"i\" solo al final."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 7
+            },
+            "seconds": 6,
+            "style": "legit",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 88,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 1,
+                            "step": 5,
+                            "lyric": "Though"
+                        },
+                        {
+                            "beat": 1,
+                            "length": 1,
+                            "step": 4,
+                            "lyric": "I"
+                        },
+                        {
+                            "beat": 2,
+                            "length": 1,
+                            "step": 5,
+                            "lyric": "could"
+                        },
+                        {
+                            "beat": 3,
+                            "length": 1,
+                            "step": 7,
+                            "lyric": "nev-"
+                        },
+                        {
+                            "beat": 4,
+                            "length": 1,
+                            "step": 5,
+                            "lyric": "er"
+                        },
+                        {
+                            "beat": 5,
+                            "length": 1,
+                            "step": 2,
+                            "lyric": "tell"
+                        },
+                        {
+                            "beat": 6,
+                            "length": 3,
+                            "step": 0,
+                            "lyric": "why;"
+                        }
+                    ]
+                }
+            }
         }
     ]
 }

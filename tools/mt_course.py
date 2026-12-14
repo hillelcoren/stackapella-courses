@@ -32,10 +32,13 @@ def card(title, detail):
     return {"title": EN(title), "detail": EN(detail)}
 
 
-def learn(headline, cards, visual="phrase", listen=None):
+def learn(headline, cards, visual="phrase", listen=None, voice=None):
+    """voice: our host's clips (course/plus/clips.json), each an extra the step is whole without."""
     step = {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
     if listen:
         step["listen"] = listen
+    if voice:
+        step["voice"] = voice
     return step
 
 
@@ -43,15 +46,19 @@ def fact(fid, text, source, url):
     return {"id": fid, "text": EN(text), "source": EN(source), "url": url}
 
 
-def play(text, exercise, measures=None, kind="play"):
+def play(text, exercise, measures=None, kind="play", voice=None):
     step = {"kind": kind, "text": EN(text), "exercise": exercise}
     if measures:
         step["measures"] = EN(measures)
+    if voice:
+        step["voice"] = voice
     return step
 
 
-def selfcheck(text, model, questions, tempo):
-    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": tempo, "model": {"notes": model}, "questions": [EN(q) for q in questions]}}
+def selfcheck(text, model, questions, tempo, clip=None):
+    """clip: a real singer's model (course/plus/clips.json), heard once it's recorded; until then, the notes."""
+    model = {"notes": model, "clip": clip} if clip else {"notes": model}
+    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": tempo, "model": model, "questions": [EN(q) for q in questions]}}
 
 
 def choose(text, rounds, tempo):
@@ -167,8 +174,9 @@ def mt_1_speak():
                      "Gay, The Beggar's Opera (the 1765 edition's airs)", "https://www.gutenberg.org/ebooks/25063"),
         "steps": [
             learn("In a show, a song is the moment speaking isn't enough. In H.M.S. Pinafore (1878), Buttercup sells her wares to a ship full of sailors: say her line, then sing it.",
-                  [("Say it", "In rhythm, as you'd tell it"), ("Sing it", "The same words, now on the notes"), ("Easy does it", SAFETY)]),
-            play("Say the line out loud first, in rhythm, as Buttercup would. Then tap to try it on the notes: each one plays and waits until you sing it.", {"tempo": 88, "notes": line, "turn": False}, None, kind="try"),
+                  [("Say it", "In rhythm, as you'd tell it"), ("Sing it", "The same words, now on the notes"), ("Easy does it", SAFETY)], voice=["musical-theatre.unit-1"]),
+            play("Say the line out loud first, in rhythm, as Buttercup would. Then tap to try it on the notes: each one plays and waits until you sing it.", {"tempo": 88, "notes": line, "turn": False}, None, kind="try",
+                 voice=["musical-theatre.say-sing"]),
             play("Now sing it on your own, over the chords. Keep it sounding like you talking.", do,
                  "Scored on your notes on pitch. Listen back: did it still sound like you telling someone?"),
         ],
@@ -339,7 +347,7 @@ def mt_3_bright():
                   [("Call across the room", "Speaking volume, speech vowels"), ("Then sing it", "Near your comfortable note"), ("Stop if", "It scratches or tickles: sing it the legit way")]),
             play("The line, bright and easy, over the chords.", ex, PITCH),
             selfcheck("Once more, then hear yours beside the guide's.", line,
-                      ["Did your throat feel as easy as when you talk?", "Did you get louder?"], 88),
+                      ["Did your throat feel as easy as when you talk?", "Did you get louder?"], 88, clip="musical-theatre.bright"),
         ],
     }
 
@@ -364,7 +372,7 @@ def mt_3_legit():
                   [("Tall vowels", "Space inside, jaw easy"), ("Stay on ah", "Why: ah, then ee at the cutoff"), ("Held to its value", "Then let go on time")]),
             choose("Listen to each, then choose.", rounds, 88),
             play("\"Though I could never tell why\", the \"why\" held tall to its end.", ex, "Scored on holding the long note to its end, steady, and letting go on time."),
-            selfcheck("Once more, then hear yours beside the guide's.", line, ["Did \"why\" stay on \"ah\" until the end?", "Did your jaw stay easy?"], 88),
+            selfcheck("Once more, then hear yours beside the guide's.", line, ["Did \"why\" stay on \"ah\" until the end?", "Did your jaw stay easy?"], 88, clip="musical-theatre.legit"),
         ],
     }
 
