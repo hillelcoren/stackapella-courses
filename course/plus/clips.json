@@ -2581,6 +2581,123 @@
                     ]
                 }
             }
+        },
+        {
+            "id": "range-and-registers.unit-1",
+            "course": "range-and-registers",
+            "lesson": "range-1-span",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Range and registers. Calm and reassuring, like a good guide.",
+                "es": "Quien aprende empieza Extensión y registros. Tranquila y dando confianza, como una buena guía."
+            },
+            "say": "Your range is every note you can sing easily, and we're about to map yours. If a note feels like a stretch, it isn't on the map yet.",
+            "language": "en",
+            "later": {
+                "es": "Tu extensión son todas las notas que cantas con facilidad, y vamos a hacer el mapa de la tuya. Si una nota cuesta, todavía no está en el mapa."
+            },
+            "seconds": 12,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "range-and-registers.chest",
+            "course": "range-and-registers",
+            "lesson": "range-1-chest",
+            "used": [
+                "range-1-chest"
+            ],
+            "sing": {
+                "en": "Say \"Hello, how are you?\" at talking volume, like chatting to a friend. Then sing it the same way, in the same voice, low and easy: \"Hel-lo\" on the note we play, \"how\" a step up, \"are\" back on it, \"you?\" a little lower.",
+                "es": "Di \"Hello, how are you?\" a volumen de conversación, como si charlaras con alguien. Luego cántalo igual, con la misma voz, grave y cómoda: \"Hel-lo\" en la nota que tocamos, \"how\" un tono más arriba, \"are\" de vuelta en ella y \"you?\" un poco más abajo."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 6,
+            "style": "chest",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "range-and-registers.hoo",
+            "course": "range-and-registers",
+            "lesson": "range-3-hoot",
+            "used": [
+                "range-3-hoot"
+            ],
+            "sing": {
+                "en": "Choose your own note, a little above where your voice changes to its lighter sound. Hold a light \"hoo\" there for about four seconds, like an owl: quieter than talking, never louder. Nowhere near your top.",
+                "es": "Elige tu propia nota, un poco por encima del punto donde tu voz pasa a su sonido más ligero. Sostén ahí un \"hoo\" ligero (una u con aire, una j muy suave) unos cuatro segundos, como un búho: más suave que al hablar, nunca más fuerte. Lejos de tu nota más aguda."
+            },
+            "seconds": 4,
+            "style": "head",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 60,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 4,
+                            "step": 2,
+                            "lyric": "hoo",
+                            "voice": "head"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "range-and-registers.slide",
+            "course": "range-and-registers",
+            "lesson": "range-4-slow",
+            "used": [
+                "range-4-slow"
+            ],
+            "sing": {
+                "en": "On \"oo\", slide slowly from a low, easy note up through the place where your voice changes, a little past it, and back down, about six seconds in all. Let the sound get lighter just before the change, so there's no jump. Only as high as is easy.",
+                "es": "En \"u\", desliza la voz despacio desde una nota grave y cómoda, sube atravesando el punto donde tu voz cambia, un poco más allá, y vuelve a bajar, unos seis segundos en total. Aligera el sonido justo antes del cambio, para que no haya salto. Solo hasta donde sea fácil."
+            },
+            "seconds": 6,
+            "style": "slide",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 60,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 2,
+                            "step": -5,
+                            "lyric": "oo"
+                        },
+                        {
+                            "beat": 2,
+                            "length": 2,
+                            "step": 3,
+                            "lyric": "oo"
+                        },
+                        {
+                            "beat": 4,
+                            "length": 2,
+                            "step": -5,
+                            "lyric": "oo"
+                        }
+                    ]
+                }
+            }
         }
     ]
 }

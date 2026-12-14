@@ -36,6 +36,7 @@
                     "steps": [
                         {
                             "kind": "learn",
+                            "voice": ["range-and-registers.unit-1"],
                             "headline": {
                                 "en": "Your range is every note you can sing easily, low to high. Slide down and up, rest where it's easy, and see yours: the app uses it to fit songs to your voice.",
                                 "es": "Tu extensión son todas las notas que cantas con facilidad, de la más grave a la más aguda. Desliza la voz hacia abajo y hacia arriba, quédate un momento donde aún te resulte fácil y descubre la tuya: la app la usa para ajustar las canciones a tu voz."
@@ -175,6 +176,7 @@
                     "steps": [
                         {
                             "kind": "learn",
+                            "voice": ["range-and-registers.chest"],
                             "headline": {
                                 "en": "Chest voice is the voice you speak in: the low and middle notes that buzz a little in your chest. Sing it the way you'd say it.",
                                 "es": "La voz de pecho es la voz con la que hablas: las notas graves y medias que hacen un leve cosquilleo en el pecho. Cántalo como lo dirías."
@@ -1363,6 +1365,7 @@
                                 "tempo": 60,
                                 "lead": 2,
                                 "model": {
+                                    "clip": "range-and-registers.hoo",
                                     "notes": [
                                         {
                                             "beat": 0,
@@ -2115,6 +2118,7 @@
                                 "tempo": 60,
                                 "lead": 2,
                                 "model": {
+                                    "clip": "range-and-registers.slide",
                                     "notes": [
                                         {
                                             "beat": 0,
