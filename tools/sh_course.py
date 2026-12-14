@@ -137,10 +137,14 @@ def card(title, detail):
     return {"title": EN(title), "detail": EN(detail)}
 
 
-def learn(headline, cards, visual):
+def learn(headline, cards, visual, voice=None):
+    """voice: our host's clips (course/plus/clips.json), each an extra the step is whole without."""
     assert len(cards) <= 3, headline
     assert any(SAFE in d for _, d in cards), f"every learn step carries the safety line: {headline}"
-    return {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+    step = {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+    if voice:
+        step["voice"] = voice
+    return step
 
 
 def find(text, notes, tempo):
@@ -408,7 +412,7 @@ UNIT1_LESSONS = [
     lesson("1-answer", 1, "The answer", [
         learn("A shanty is a work song: the shantyman sings, and the crew answers together. In Drunken Sailor the crew's answer is \"Hooray and up she rises\".", [
             BIG, BODY, SPEAKER_OK,
-        ], "phrase"),
+        ], "phrase", voice=["sea-shanties.unit-1", "sea-shanties.answer"]),
         find("Find the answer's notes. Each waits until you're on it.", D_LINE, SAILOR.tempo),
         call_answer("Hear the shantyman's line, then answer: \"Hooray and up she rises\".",
                     D_CALL_LINE, D_LINE, SAILOR.tempo),
@@ -505,7 +509,7 @@ UNIT3_LESSONS = [
             ("You sing alone", f"A big warm voice, never a strain; {SAFE}"),
             ("The crew answers", "In four parts, after your verse"),
             SPEAKER_OK,
-        ], "phrase"),
+        ], "phrase", voice=["sea-shanties.call"]),
         with_crew("Your verse, then the crew's chorus.",
                   D_VERSE_SUNG, SAILOR.tempo, D_CREW, PITCH, chords=SAILOR.chords_at(*D_SONG), giveNote=True),
     ]),

@@ -2977,6 +2977,73 @@
             "fallback": {
                 "skip": true
             }
+        },
+        {
+            "id": "sea-shanties.unit-1",
+            "course": "sea-shanties",
+            "lesson": "sh-1-answer",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Sea shanties and work songs. Hearty and warm, relieved about the rope.",
+                "es": "Quien aprende empieza Canciones marineras y de trabajo. Con brío y calidez, aliviada por lo de la cuerda."
+            },
+            "say": "A shanty is a work song: one person calls, and the crew answers. You're the crew today, and luckily there's no actual rope.",
+            "language": "en",
+            "later": {
+                "es": "Una canción marinera es una canción de trabajo: uno canta y la tripulación responde. Hoy tú eres la tripulación, y por suerte no hay ninguna cuerda de verdad."
+            },
+            "seconds": 10,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "sea-shanties.answer",
+            "course": "sea-shanties",
+            "lesson": "sh-1-answer",
+            "used": [
+                "sh-1-answer"
+            ],
+            "sing": {
+                "en": "\"Hooray and up she rises\", from Drunken Sailor, the way a crew answers while hauling on a rope: strong and warm, not loud. Start on the note we play.",
+                "es": "\"Hooray and up she rises\", de Drunken Sailor, como responde una tripulación mientras tira de un cabo: con cuerpo y calidez, sin gritar. Empieza en la nota que tocamos."
+            },
+            "pitch": {
+                "step": 4
+            },
+            "seconds": 5,
+            "style": "shanty",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "sea-shanties.call",
+            "course": "sea-shanties",
+            "lesson": "sh-3-lead",
+            "used": [
+                "sh-3-lead"
+            ],
+            "sing": {
+                "en": "\"What shall we do with a drunken sailor?\", the first line of Drunken Sailor, as the shantyman: alone, calling the crew in. A big, warm voice, never a strain. Start on the note we play.",
+                "es": "\"What shall we do with a drunken sailor?\", la primera frase de Drunken Sailor, como el solista: a solas, llamando a la tripulación. Una voz amplia y cálida, sin forzar nunca. Empieza en la nota que tocamos."
+            },
+            "pitch": {
+                "step": 4
+            },
+            "seconds": 4,
+            "style": "shanty",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
         }
     ]
 }
