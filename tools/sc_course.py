@@ -37,8 +37,12 @@ def card(title, detail):
     return {"title": EN(title), "detail": EN(detail)}
 
 
-def learn(headline, cards, visual="harmony"):
-    return {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+def learn(headline, cards, visual="harmony", voice=None):
+    """voice: our host's clips (course/plus/clips.json), each an extra the step is whole without."""
+    step = {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+    if voice:
+        step["voice"] = voice
+    return step
 
 
 def fact(fid, text, source, url, distinct=None):
@@ -204,7 +208,8 @@ def sc_1_trade():
         "fact": fact("redman-scat-1924", "Louis Armstrong wasn't the first to scat in Fletcher Henderson's band: Don Redman scatted on its record of \"My Papa Doesn't Two-Time No Time\" in April 1924, before Armstrong joined.", "Discography of American Historical Recordings, UC Santa Barbara Library, Columbia 126-D (with audio)", "https://adp.library.ucsb.edu/index.php/objects/detail/193030/Columbia_126-D", ["lmcys-slow-start"]),
         "steps": [
             learn("Scat is singing like a horn on syllables. The guide sings a call over the band; you sing it back. No wrong notes here: where you choose, any of the stacked notes fits.",
-                  [("The call", "Two bars, sung over the band"), ("Your echo", "The same two bars back"), ("Your last note", "Any of the stacked notes: each sounds at rest")]),
+                  [("The call", "Two bars, sung over the band"), ("Your echo", "The same two bars back"), ("Your last note", "Any of the stacked notes: each sounds at rest")],
+                  voice=["scat.unit-1", "scat.horn"]),
             play("One call, a note at a time, on its syllables: doo, bah, doo, bah, doo, bah, doo. Each note waits until you're on it.", exercise(try_notes, try_names), None, kind="try"),
             play(f"Four trades: hear each call, then sing it back. End each on any of the stacked notes, a different one each time if you like. {SAFETY} Best with headphones.",
                  first_trades(keep="sc.first-trade", generous=True), "Scored on your notes on pitch and in time with the swung beat, and on ending each trade on one of the stacked notes.", rhythm="swing"),
@@ -236,7 +241,7 @@ def sc_1_swing():
                      "Friberg and Sundström, Jazz drummers' swing ratio in relation to tempo, Acoustical Society of America (1999)", "https://acoustics.org/pressroom/httpdocs/137th/friberg.html"),
         "steps": [
             learn("Swing is long, short: \"doo-BAH\". A soft d on the long note, a b and a little accent on the short one, with breath, never the throat.",
-                  [("Doo", "Long, soft"), ("BAH", "Short, leaning"), ("Long, short", "Like a heartbeat")]),
+                  [("Doo", "Long, soft"), ("BAH", "Short, leaning"), ("Long, short", "Like a heartbeat")], voice=["scat.doo-bah"]),
             choose("Listen to each, then choose.", rounds),
             play("\"Doo-bah\" on one note, swung. Just try it.", exercise(one, ["I", "I"]), None, kind="try"),
             play("Now on two notes, swung, twice round, landing on \"doo\".", exercise(two, ["I", "I", "I", "I"]), PITCH_SWING, rhythm="swing"),

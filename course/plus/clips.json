@@ -16,6 +16,10 @@
         "runs": {
             "en": "A singer who can sing a quick run cleanly, every note distinct",
             "es": "Una voz capaz de cantar un melisma rápido y limpio, cada nota clara"
+        },
+        "scat": {
+            "en": "A jazz singer, or one happy to scat a short phrase of their own",
+            "es": "Una voz de jazz, o alguien a quien le guste improvisar una frase corta en scat"
         }
     },
     "sessions": [
@@ -2836,6 +2840,75 @@
                         }
                     ]
                 }
+            }
+        },
+        {
+            "id": "scat.unit-1",
+            "course": "scat",
+            "lesson": "sc-1-trade",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Scat singing. Loose and smiling, a little swing in your voice.",
+                "es": "Quien aprende empieza Scat. Suelta y sonriendo, con un poco de swing en la voz."
+            },
+            "say": "Scat is singing like a horn, on syllables like doo and bah. There are no wrong notes here, which is my favorite kind of rule.",
+            "language": "en",
+            "later": {
+                "es": "El scat es cantar como un saxo o una trompeta, con sílabas como du y ba. Aquí no hay notas equivocadas, que es mi tipo de regla favorita."
+            },
+            "seconds": 11,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "scat.horn",
+            "course": "scat",
+            "lesson": "sc-1-trade",
+            "used": [
+                "sc-1-trade"
+            ],
+            "sing": {
+                "en": "Scat a short phrase of your own, like a horn, about two bars at an easy swing: on \"doo\", \"bah\" and \"dat\", a few easy notes around the note we play, ending cleanly on \"dat\". Nothing borrowed: just yours.",
+                "es": "Improvisa una frase corta tuya, como un saxo o una trompeta, unos dos compases con un swing tranquilo: con \"doo\", \"bah\" y \"dat\" (suenan \"du\", \"ba\" y \"dat\"), unas pocas notas cómodas alrededor de la nota que tocamos, y termina limpio en \"dat\". Nada prestado: solo tuyo."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 5,
+            "style": "scat",
+            "voices": "any",
+            "skill": "scat",
+            "check": "level",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "scat.doo-bah",
+            "course": "scat",
+            "lesson": "sc-1-swing",
+            "used": [
+                "sc-1-swing"
+            ],
+            "sing": {
+                "en": "\"Doo-bah\" four times on the note we play, swung: long, short, like a heartbeat. A soft \"d\" on the long \"doo\", a little lean on the short \"BAH\", from the breath, never the throat.",
+                "es": "\"Doo-bah\" (suena \"du-ba\") cuatro veces en la nota que tocamos, con swing: larga, corta, como un latido. Una \"d\" suave en la \"doo\" larga y un pequeño acento en la \"BAH\" corta, desde el aire, nunca desde la garganta."
+            },
+            "pitch": {
+                "step": 0
+            },
+            "seconds": 4,
+            "style": "scat",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "skip": true
             }
         }
     ]
