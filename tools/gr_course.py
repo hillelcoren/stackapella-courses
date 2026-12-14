@@ -33,18 +33,24 @@ def card(title, detail):
     return {"title": EN(title), "detail": EN(detail)}
 
 
-def learn(headline, cards, visual="phrase"):
-    return {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+def learn(headline, cards, visual="phrase", voice=None):
+    """voice: our host's clips (course/plus/clips.json), each an extra the step is whole without."""
+    step = {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+    if voice:
+        step["voice"] = voice
+    return step
 
 
 def fact(fid, text, source, url):
     return {"id": fid, "text": EN(text), "source": EN(source), "url": url}
 
 
-def play(text, exercise, measures=None, kind="play"):
+def play(text, exercise, measures=None, kind="play", voice=None):
     step = {"kind": kind, "text": EN(text), "exercise": exercise}
     if measures:
         step["measures"] = EN(measures)
+    if voice:
+        step["voice"] = voice
     return step
 
 
@@ -53,8 +59,10 @@ def choose(text, rounds, tempo=TEMPO):
             "measures": EN("Scored on the rounds you got right first time.")}
 
 
-def selfcheck(text, model, questions, tempo=TEMPO):
-    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": tempo, "model": {"notes": model}, "questions": [EN(q) for q in questions]}}
+def selfcheck(text, model, questions, tempo=TEMPO, clip=None):
+    """clip: a real singer's model (course/plus/clips.json), heard once it's recorded; until then, the notes."""
+    model = {"notes": model, "clip": clip} if clip else {"notes": model}
+    return {"kind": "selfcheck", "text": EN(text), "exercise": {"tempo": tempo, "model": model, "questions": [EN(q) for q in questions]}}
 
 
 CLEAN = "Scored on landing each note cleanly, not sliding into it."
@@ -151,9 +159,10 @@ def gr_1_stairs():
         "fact": fact("amen-cadence", "A move from chord IV to home, I, is called the plagal or Amen cadence, after the \"Amen\" so often sung to it in hymns. It has long been a favourite close in church music.", "Baker, A Dictionary of Musical Terms (1907), \"Cadence\"", "https://archive.org/details/dictionaryofmusi1907bake"),
         "steps": [
             learn("A run is a few notes on one syllable, each one clean, like stairs. The spirituals were made by enslaved Black Americans as sacred songs, and gospel grew from them in Black churches: here a run serves the word.",
-                  [("One syllable", "Several clean notes"), ("One run a line", "On a held word; the tune comes first"), ("Light", SAFETY)]),
+                  [("One syllable", "Several clean notes"), ("One run a line", "On a held word; the tune comes first"), ("Light", SAFETY)], voice=["gospel-runs.unit-1"]),
             play("Hum the run slowly: five notes stepping down to do, the home note (la, so, mi, re, do). Each waits until you find it.", {"tempo": TEMPO, "notes": hum, "turn": False, "chords": chords((0, -7, "maj"), (2, -12, "maj"))}, None, kind="try"),
-            play("Now \"A-men\": the run on \"A-\", landing \"men\" on do. Best with headphones: you'll hear the chord come home under it.", five_stairs(keep="gr.first-run", generous=True), CLEAN),
+            play("Now \"A-men\": the run on \"A-\", landing \"men\" on do. Best with headphones: you'll hear the chord come home under it.", five_stairs(keep="gr.first-run", generous=True), CLEAN,
+                 voice=["gospel-runs.amen-slow"]),
         ],
     }
 
@@ -252,6 +261,9 @@ def gr_2_clean():
     order = [("clean", "smeared"), ("choppy", "clean"), ("clean", "choppy"), ("smeared", "clean"), ("clean", "smeared"), ("choppy", "clean")]
     rounds = [{"prompt": EN("Which run kept its notes clean and joined?"), "clips": [clean_clip(a), clean_clip(b)], "answer": 0 if a == "clean" else 1,
                "why": EN("Clean is each note separate but joined. Smeared slides between them; choppy breaks them apart with breath.")} for a, b in order]
+    # Our host's "A-men", clean and smeared: a round that plays once both are recorded.
+    rounds.append({"prompt": EN("Which run kept its notes clean and joined?"), "clips": [{"clip": "gospel-runs.amen-smeared"}, {"clip": "gospel-runs.amen-slow"}], "answer": 1,
+                   "why": EN("Clean is each note separate but joined. Smeared slides between them; choppy breaks them apart with breath.")})
     return {
         "id": "gr-2-clean", "title": EN("Clean, smeared or choppy?"),
         "fact": {**fact("tosi-ha-ha-ha", "In 1723 the singing teacher Pier Francesco Tosi wanted a run's notes \"not too much join'd, nor too much mark'd\". A student who marked them \"with the Tongue, or with the Chin\" was to be corrected.", "Tosi, Observations on the Florid Song, tr. Galliard (1743), Project Gutenberg", "https://www.gutenberg.org/ebooks/26477"), "distinct": ["tosi-seldom-prodigy"]},
@@ -399,7 +411,7 @@ def gr_4_ladder():
         "id": "gr-4-ladder", "title": EN("The ladder"),
         "fact": fact("slow-practice", "Almost every classical musician practices slowly: in a 2022 survey of 256 musicians, 99.45 percent of the classical players did. Science hasn't yet shown exactly how it helps.", "Allingham and Wöllner, Psychology of Music (2022)", "https://doi.org/10.1177/03057356211073481"),
         "steps": steps + [selfcheck("One step further: the guide's run at real speed. Try it, then hear yours beside it. We don't score this speed yet.",
-                                    real, ["Did every note stay clean?", "Did your jaw stay still?"], 240)],
+                                    real, ["Did every note stay clean?", "Did your jaw stay still?"], 240, clip="gospel-runs.amen-fast")],
     }
 
 

@@ -12,6 +12,10 @@
         },
         "yodel": {
             "en": "A yodeler, or a singer who flips cleanly between chest and head voice on purpose"
+        },
+        "runs": {
+            "en": "A singer who can sing a quick run cleanly, every note distinct",
+            "es": "Una voz capaz de cantar un melisma rápido y limpio, cada nota clara"
         }
     },
     "sessions": [
@@ -2144,6 +2148,162 @@
                             "length": 3,
                             "step": 0,
                             "lyric": "why;"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gospel-runs.unit-1",
+            "course": "gospel-runs",
+            "lesson": "gr-1-stairs",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Gospel and soul runs. Easy and encouraging, a little twinkle on \"trips\".",
+                "es": "Quien aprende empieza Melismas de gospel y soul. Tranquila y animando, con un guiño en \"tropiece\"."
+            },
+            "say": "A run is just a few clean notes on one word, like walking down stairs. We'll go slowly first, so nobody trips.",
+            "language": "en",
+            "later": {
+                "es": "Un melisma no es más que unas cuantas notas limpias en una sola palabra, como bajar una escalera. Primero iremos despacio, para que nadie tropiece."
+            },
+            "seconds": 10,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "gospel-runs.amen-slow",
+            "course": "gospel-runs",
+            "lesson": "gr-1-stairs",
+            "used": [
+                "gr-1-stairs",
+                "gr-2-clean"
+            ],
+            "sing": {
+                "en": "Sing \"A-men\": on \"A-\", four clean stairs down from a sixth above the note we play (la, so, mi, re), two notes a second, then \"men\" on the note itself, held two seconds. Each note its own stair, joined, never sliding. A light voice, a medium volume.",
+                "es": "Canta \"A-men\": en \"A-\", cuatro escalones limpios bajando desde una sexta por encima de la nota que tocamos (la, sol, mi, re), dos notas por segundo, y luego \"men\" en la nota misma, sostenida dos segundos. Cada nota su escalón, unidas, sin deslizarte. Voz ligera, volumen medio."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 9
+            },
+            "seconds": 4,
+            "style": "run",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 60,
+                    "notes": [
+                        {
+                            "beat": 0.0,
+                            "length": 0.5,
+                            "step": 9,
+                            "lyric": "A-"
+                        },
+                        {
+                            "beat": 0.5,
+                            "length": 0.5,
+                            "step": 7
+                        },
+                        {
+                            "beat": 1.0,
+                            "length": 0.5,
+                            "step": 4
+                        },
+                        {
+                            "beat": 1.5,
+                            "length": 0.5,
+                            "step": 2
+                        },
+                        {
+                            "beat": 2,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "men."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gospel-runs.amen-smeared",
+            "course": "gospel-runs",
+            "lesson": "gr-2-clean",
+            "used": [
+                "gr-2-clean"
+            ],
+            "sing": {
+                "en": "The same \"A-men\", at the same speed, but smeared: slide from each note into the next, so the stairs melt into a slope. Just as light and easy.",
+                "es": "El mismo \"A-men\", a la misma velocidad, pero arrastrado: deslízate de cada nota a la siguiente, para que los escalones se fundan en una rampa. Igual de ligero y fácil."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 9
+            },
+            "seconds": 4,
+            "style": "smeared",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "gospel-runs.amen-fast",
+            "course": "gospel-runs",
+            "lesson": "gr-4-ladder",
+            "used": [
+                "gr-4-ladder"
+            ],
+            "sing": {
+                "en": "The same \"A-men\" run at real speed: the four notes on \"A-\" as quick as they still sound clean, about half a second in all, then \"men\" held a second. Light, never pushed; if the notes blur, go a little slower.",
+                "es": "El mismo melisma de \"A-men\" a velocidad real: las cuatro notas de \"A-\" tan rápidas como sigan sonando limpias, medio segundo en total, y luego \"men\" sostenido un segundo. Ligero, sin forzar; si las notas se emborronan, ve un poco más despacio."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 9
+            },
+            "seconds": 3,
+            "style": "run",
+            "voices": "any",
+            "skill": "runs",
+            "check": "level",
+            "fallback": {
+                "guide": {
+                    "tempo": 240,
+                    "notes": [
+                        {
+                            "beat": 0.0,
+                            "length": 0.5,
+                            "step": 9,
+                            "lyric": "A-"
+                        },
+                        {
+                            "beat": 0.5,
+                            "length": 0.5,
+                            "step": 7
+                        },
+                        {
+                            "beat": 1.0,
+                            "length": 0.5,
+                            "step": 4
+                        },
+                        {
+                            "beat": 1.5,
+                            "length": 0.5,
+                            "step": 2
+                        },
+                        {
+                            "beat": 2,
+                            "length": 2,
+                            "step": 0,
+                            "lyric": "men."
                         }
                     ]
                 }

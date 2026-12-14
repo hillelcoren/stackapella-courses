@@ -24,7 +24,8 @@
                                 {"title": {"en": "Light", "es": "Ligera"}, "detail": {"en": "Runs need a light voice: a medium volume, the middle of your voice, no pushing. The run happens in the voice, not the jaw. Stop if anything tightens.", "es": "Los melismas piden una voz ligera: volumen medio, en tu zona central, sin empujar. El melisma se hace con la voz, no con la mandíbula. Si algo se tensa, para."}}
                             ],
                             "visual": "phrase",
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["gospel-runs.unit-1"]
                         },
                         {
                             "kind": "try",
@@ -66,7 +67,8 @@
                                 "keep": "gr.first-run",
                                 "generous": true
                             },
-                            "measures": {"en": "Scored on landing each note cleanly, not sliding into it.", "es": "Se puntúa que cada nota caiga limpia, sin deslizarte hasta ella."}
+                            "measures": {"en": "Scored on landing each note cleanly, not sliding into it.", "es": "Se puntúa que cada nota caiga limpia, sin deslizarte hasta ella."},
+                            "voice": ["gospel-runs.amen-slow"]
                         }
                     ]
                 },
@@ -658,6 +660,12 @@
                                                 ]
                                             }
                                         ],
+                                        "answer": 1,
+                                        "why": {"en": "Clean is each note separate but joined. Smeared slides between them; choppy breaks them apart with breath.", "es": "Limpio: cada nota separada pero unida. Borroso: se desliza entre ellas. Cortado: las separa con aire."}
+                                    },
+                                    {
+                                        "prompt": {"en": "Which run kept its notes clean and joined?", "es": "¿Qué melisma mantuvo sus notas limpias y unidas?"},
+                                        "clips": [{"clip": "gospel-runs.amen-smeared"}, {"clip": "gospel-runs.amen-slow"}],
                                         "answer": 1,
                                         "why": {"en": "Clean is each note separate but joined. Smeared slides between them; choppy breaks them apart with breath.", "es": "Limpio: cada nota separada pero unida. Borroso: se desliza entre ellas. Cortado: las separa con aire."}
                                     }
@@ -1374,7 +1382,8 @@
                                         {"beat": 1.0, "length": 0.5, "step": 4},
                                         {"beat": 1.5, "length": 0.5, "step": 2},
                                         {"beat": 2, "length": 2, "step": 0, "lyric": "men."}
-                                    ]
+                                    ],
+                                    "clip": "gospel-runs.amen-fast"
                                 },
                                 "questions": [{"en": "Did every note stay clean?", "es": "¿Cada nota se mantuvo limpia?"}, {"en": "Did your jaw stay still?", "es": "¿Tu mandíbula se quedó quieta?"}]
                             }
