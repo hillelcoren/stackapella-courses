@@ -23,7 +23,8 @@
                                 {"title": {"en": "Tall and easy", "es": "Postura erguida y suelta"}, "detail": {"en": "Jaw loose, shoulders down", "es": "Mandíbula suelta, hombros abajo"}}
                             ],
                             "visual": "phrase",
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["classical-singing.unit-1"]
                         },
                         {
                             "kind": "choose",
@@ -105,6 +106,12 @@
                                         ],
                                         "answer": 1,
                                         "why": {"en": "The first left small gaps; the second kept going through each change.", "es": "La primera dejó pequeños huecos; la segunda siguió sin cortarse en cada cambio."}
+                                    },
+                                    {
+                                        "prompt": {"en": "Which one is joined?", "es": "¿Cuál va ligada?"},
+                                        "clips": [{"clip": "classical-singing.joined"}, {"clip": "classical-singing.separate"}],
+                                        "answer": 0,
+                                        "why": {"en": "The first kept the sound going from note to note. The second stopped between them.", "es": "La primera mantuvo el sonido de nota a nota. La segunda se cortó entre ellas."}
                                     }
                                 ]
                             },
@@ -207,7 +214,8 @@
                                 {"title": {"en": "Joined in pairs", "es": "Ligadas de dos en dos"}, "detail": {"en": "A breath at each rest; stop if anything tightens or hurts", "es": "Respira en cada silencio. Si algo se tensa o duele, para"}}
                             ],
                             "visual": "phrase",
-                            "reviewed": false
+                            "reviewed": false,
+                            "voice": ["classical-singing.tall-ah"]
                         },
                         {
                             "kind": "try",

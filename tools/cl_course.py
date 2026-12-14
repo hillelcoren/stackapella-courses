@@ -186,10 +186,14 @@ def card(title, detail):
     return {"title": EN(title), "detail": EN(detail)}
 
 
-def learn(headline, cards, visual="phrase"):
+def learn(headline, cards, visual="phrase", voice=None):
+    """voice: our host's clips (course/plus/clips.json), each an extra the step is whole without."""
     assert len(cards) <= 3, headline
     assert any(SAFE in d for _, d in cards), f"every learn step carries the safety line: {headline}"
-    return {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+    step = {"kind": "learn", "headline": EN(headline), "steps": [card(*c) for c in cards], "visual": visual, "reviewed": False}
+    if voice:
+        step["voice"] = voice
+    return step
 
 
 def find(text, notes, tempo):
@@ -224,6 +228,11 @@ def bullseye(text, tempo, echoes):
 
 def clip(notes):
     return {"notes": notes}
+
+
+def recorded(slot):
+    """A real singer's clip (course/plus/clips.json) with no notes: its round plays once every clip in it is recorded."""
+    return {"clip": slot}
 
 
 def gapped(notes, keep=0.6):
@@ -347,11 +356,12 @@ UNIT1 = [
         learn("Classical singing starts with one thing: notes joined, with no gap between them. Singers call it legato.", [
             ("No gap between the notes", "The sound keeps going as the note changes"),
             OWN, EASY,
-        ]),
+        ], voice=["classical-singing.unit-1"]),
         choose("The same five notes, sung two ways. Listen to both, then choose.", 72, [
             ("Which one is joined?", [clip(FIVE), clip(gapped(FIVE))], 0, "The first kept the sound going from note to note. The second stopped between them."),
             ("Which one is joined?", [clip(gapped(DOWN)), clip(DOWN)], 1, "The second never stopped: one sound, five notes."),
             ("Which one is joined?", [clip(gapped(FIVE, 0.8)), clip(FIVE)], 1, "The first left small gaps; the second kept going through each change."),
+            ("Which one is joined?", [recorded("classical-singing.joined"), recorded("classical-singing.separate")], 0, "The first kept the sound going from note to note. The second stopped between them."),
         ]),
         find("Find the notes of a famous first phrase, on \"ah\". Each waits until you're on it.", on(caro_first()), CARO.tempo if CARO else 60),
         play("Now the whole phrase on \"ah\", joined: hear it, then sing it back.", on(caro_first()), CARO.tempo if CARO else 60, f"{LANDS} The joins aren't scored yet: listen back for them.",
@@ -369,7 +379,7 @@ UNIT1 = [
         learn("Keep one vowel through the moving notes: your mouth stays the same shape, and only the pitch changes.", [
             ("One shape for \"ah\"", "Never drifting to \"aw\" or \"uh\""),
             ("Joined in pairs", f"A breath at each rest; {SAFE}"),
-        ]),
+        ], voice=["classical-singing.tall-ah"]),
         find("Find the notes: a lesson Concone wrote for the middle of the voice. Each waits until you're on it.", on(CONCONE[:8]), CONCONE_TEMPO),
         play("The whole line on \"ah\", each pair of bars joined.", on(CONCONE), CONCONE_TEMPO, JOINED, score="legato"),
         selfcheck("Sing it once more, then hear yours beside the guide's.", CONCONE_TEMPO, on(CONCONE[:8]),

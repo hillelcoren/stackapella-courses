@@ -1803,6 +1803,167 @@
                     ]
                 }
             }
+        },
+        {
+            "id": "classical-singing.unit-1",
+            "course": "classical-singing",
+            "lesson": "cl-1-joined",
+            "step": 0,
+            "used": [],
+            "sing": {
+                "en": "They're starting Classical singing basics, maybe a bit in awe of it. Light and friendly, the tuxedo with a grin.",
+                "es": "Quien aprende empieza Canto clásico, quizá con un poco de respeto. Ligera y cercana, lo de la etiqueta con una sonrisa."
+            },
+            "say": "Classical singing starts with one simple thing: joining your notes, like pouring honey. No tuxedo required, though I won't stop you.",
+            "language": "en",
+            "later": {
+                "es": "El canto clásico empieza por algo sencillo: unir las notas, como quien vierte miel. No hace falta ir de etiqueta, aunque si te apetece, adelante."
+            },
+            "seconds": 9,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "classical-singing.joined",
+            "course": "classical-singing",
+            "lesson": "cl-1-joined",
+            "used": [
+                "cl-1-joined"
+            ],
+            "sing": {
+                "en": "On \"ah\", five notes up from the note we play (do, re, mi, fa, so), about one a second, joined with no gap: one sound that changes pitch. Tall and easy, at a medium volume.",
+                "es": "En \"a\", cinco notas subiendo desde la nota que tocamos (do, re, mi, fa, sol), más o menos una por segundo, unidas, sin huecos: un solo sonido que cambia de altura. Con espacio y sin esfuerzo, a volumen medio."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 7
+            },
+            "seconds": 5,
+            "style": "legato",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "guide": {
+                    "tempo": 72,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 1,
+                            "step": 0,
+                            "lyric": "ah"
+                        },
+                        {
+                            "beat": 1,
+                            "length": 1,
+                            "step": 2,
+                            "lyric": "ah"
+                        },
+                        {
+                            "beat": 2,
+                            "length": 1,
+                            "step": 4,
+                            "lyric": "ah"
+                        },
+                        {
+                            "beat": 3,
+                            "length": 1,
+                            "step": 5,
+                            "lyric": "ah"
+                        },
+                        {
+                            "beat": 4,
+                            "length": 1,
+                            "step": 7,
+                            "lyric": "ah"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "classical-singing.separate",
+            "course": "classical-singing",
+            "lesson": "cl-1-joined",
+            "used": [
+                "cl-1-joined"
+            ],
+            "sing": {
+                "en": "The same five notes on \"ah\", at the same speed, but stop each one a little early, so there's a small gap before the next. Start each one gently, with no \"h\" and no click.",
+                "es": "Las mismas cinco notas en \"a\", a la misma velocidad, pero corta cada una un poco antes, para que quede un pequeño hueco antes de la siguiente. Empieza cada una con suavidad, sin \"h\" y sin golpe."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 7
+            },
+            "seconds": 5,
+            "style": "detached",
+            "voices": "any",
+            "skill": "any",
+            "check": "level",
+            "fallback": {
+                "guide": {
+                    "tempo": 72,
+                    "notes": [
+                        {
+                            "beat": 0,
+                            "length": 0.6,
+                            "step": 0,
+                            "lyric": "ah"
+                        },
+                        {
+                            "beat": 1,
+                            "length": 0.6,
+                            "step": 2,
+                            "lyric": "ah"
+                        },
+                        {
+                            "beat": 2,
+                            "length": 0.6,
+                            "step": 4,
+                            "lyric": "ah"
+                        },
+                        {
+                            "beat": 3,
+                            "length": 0.6,
+                            "step": 5,
+                            "lyric": "ah"
+                        },
+                        {
+                            "beat": 4,
+                            "length": 0.6,
+                            "step": 7,
+                            "lyric": "ah"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "classical-singing.tall-ah",
+            "course": "classical-singing",
+            "lesson": "cl-1-vowel",
+            "used": [
+                "cl-1-vowel"
+            ],
+            "sing": {
+                "en": "On one tall \"ah\": up five notes from the note we play and back down (do, re, mi, fa, so, fa, mi, re, do), joined, a little quicker than one a second. Keep the same \"ah\" all the way, never drifting to \"aw\" or \"uh\". An easy, free tone.",
+                "es": "En una sola \"a\" con espacio: sube cinco notas desde la nota que tocamos y vuelve a bajar (do, re, mi, fa, sol, fa, mi, re, do), unidas, un poco más rápido que una por segundo. La misma \"a\" todo el tiempo, sin que se cierre ni se apague. Un sonido libre y fácil."
+            },
+            "pitch": {
+                "low": 0,
+                "high": 7
+            },
+            "seconds": 8,
+            "style": "tall-vowel",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
         }
     ]
 }
