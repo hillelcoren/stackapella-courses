@@ -56,7 +56,8 @@
                 "stackapella-course.back-1",
                 "stackapella-course.back-2",
                 "stackapella-course.back-3",
-                "stackapella-course.hello"
+                "stackapella-course.hello",
+                "stackapella-course.lesson1-end"
             ]
         },
         {
@@ -197,6 +198,28 @@
                 "step": 0
             },
             "seconds": 18,
+            "style": "spoken",
+            "voices": "any",
+            "skill": "any",
+            "fallback": {
+                "skip": true
+            }
+        },
+        {
+            "id": "stackapella-course.lesson1-end",
+            "course": "stackapella-course",
+            "lesson": "1-comfortable",
+            "used": [],
+            "sing": {
+                "en": "They've just found their own note. Proud of them, then a light nudge on to the next lesson.",
+                "es": "Quien aprende acaba de encontrar su propia nota. Con orgullo, y luego un pequeño empujón hacia la siguiente lección."
+            },
+            "say": "That's your note. Nobody else has one quite like it. Next, you'll match one with me.",
+            "language": "en",
+            "later": {
+                "es": "Esa es tu nota. Nadie tiene una igual. Ahora vas a igualar una conmigo."
+            },
+            "seconds": 5,
             "style": "spoken",
             "voices": "any",
             "skill": "any",
