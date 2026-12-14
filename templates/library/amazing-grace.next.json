@@ -1,6 +1,6 @@
 {
  "id": "amazing-grace",
- "version": 5,
+ "version": 6,
  "reviewed": false,
  "title": "Amazing Grace",
  "description": "The best-loved hymn, for 2 to 4 singers: the soprano sings the melody, the alto moves beneath it, the bass holds the roots on \"oo\", and the tenor fills the chord. A gentle first harmony.",
@@ -103,14 +103,14 @@
   {
    "beat": 28.0,
    "root": 4,
-   "quality": "min7",
-   "bass": 2
+   "quality": "min",
+   "bass": 11
   },
   {
    "beat": 30.0,
    "root": 7,
    "quality": "maj",
-   "bass": 2
+   "bass": 11
   },
   {
    "beat": 31.0,
@@ -868,7 +868,7 @@
      {
       "beat": 28,
       "length": 3,
-      "pitch": 50
+      "pitch": 47
      },
      {
       "beat": 31,
