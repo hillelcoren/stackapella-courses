@@ -169,7 +169,7 @@ In Germany it became the hymn of national thanksgiving, "used at all national fe
 
 The tune is NUN DANKET, in the meter 6.7.6.7.6.6.6.6 [^hymnary-text][^liftup]. Most modern hymnals print the tune in even notes throughout, the "isorhythmic" form [^hymnary-tune].
 
-Our arrangement, for 2 to 4 singers, takes Hymn 422 of The Hymnal of 1916: Winkworth's verses 1 and 2, in F major, with Mendelssohn's harmony as that book gives it, adapted for beginners [^hymnal1916]. The page is in 4/2, in minims; we write it in 4/4, with a one-beat pickup. The soprano sings Crüger's tune unchanged, every part sings one note to a syllable but for the tune's two notes on "blessed" and "guide", and the two pauses the page marks, on "voices" and "rejoices", are held for four beats [^hymnal1916].
+Our arrangement, for 2 to 4 singers, takes Hymn 422 of The Hymnal of 1916: Winkworth's verses 1 and 2, in F major, with Mendelssohn's harmony as that book gives it, adapted for beginners [^hymnal1916]. The page is in 4/2, in half notes; we write it in 4/4, with a one-beat pickup. The soprano sings Crüger's tune unchanged, every part sings one note to a syllable but for the tune's two notes on "blessed" and "guide", and the two pauses the page marks, on "voices" and "rejoices", are held for four beats [^hymnal1916].
 
 ## Did you know?
 
@@ -235,11 +235,11 @@ It was not written as one: Rinkart wrote it, by most accounts, as a grace at tab
 - [^ham1861]: *Hymns Ancient and Modern, for use in the services of the Church, with accompanying tunes*, musical editor William Henry Monk (London: Novello, 1861), Hymn 238, "Thanksgiving", and Index of Tunes, p. xx; University of Toronto copy, facsimile. https://archive.org/details/hymnsancientmode00unse/page/n329
 - [^hymnal1916]: *The Hymnal, as authorized and approved for use by the General Convention of the Protestant Episcopal Church* (New York: Church Pension Fund, 1916), section "Thanksgiving Day", Hymn 422, "Deo Gratias", p. 523, headed "Johann Crüger, 1647. Harmonized by Felix Mendelssohn, 1809-1847." and "May be sung in unison.", the words credited "Martin Rinkart, c. 1636; Tr. Catherine Winkworth, 1858"; Princeton Theological Seminary Library copy, image n596, facsimile. https://archive.org/details/authoriz00epis/page/n596
 - [^lobgesang1841]: Felix Mendelssohn Bartholdy, *Lobgesang: eine Symphonie-Cantate nach Worten der heiligen Schrift*, Op. 52 (Leipzig: Breitkopf & Härtel, [1841]), plate 6563, text pages ("Choral."); University of Toronto Faculty of Music Library, M2020 .M35 op.52 B7, facsimile. https://archive.org/details/lobgesangeinesym00mend
-- [^todd]: R. Larry Todd, programme note on Mendelssohn's Symphony No. 2, *Lobgesang*, American Symphony Orchestra (1996). https://americansymphony.org/?p=2071
+- [^todd]: R. Larry Todd, program note on Mendelssohn's Symphony No. 2, *Lobgesang*, American Symphony Orchestra (1996). https://americansymphony.org/?p=2071
 - [^scholz]: Horst A. Scholz, note on Mendelssohn's *Lobgesang* (2008), in the booklet of BIS-2761 (BIS Records). https://eclassical.textalk.se/shop/17115/art16/5189116-d21578-BIS-2761_booklet.pdf
 - [^liftup]: *Lift Up Your Hearts* (Faith Alive, 2013), "Now Thank We All Our God", words and music credit lines. https://liftupyourheartshymnal.org/node/1022
 - [^carlyle]: Thomas Carlyle, *History of Friedrich II of Prussia, Called Frederick the Great*, Book XVIII, chapter X, "Battle of Leuthen" (London, 1865), at Project Gutenberg, vol. 18. https://www.gutenberg.org/ebooks/2118
-- [^spsg]: Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg, Wilhelm Camphausen, *Dankchoral von Leuthen* (1864), GK I 511, catalogue record, at museum-digital. https://brandenburg.museum-digital.de/object/47517
+- [^spsg]: Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg, Wilhelm Camphausen, *Dankchoral von Leuthen* (1864), GK I 511, catalog record, at museum-digital. https://brandenburg.museum-digital.de/object/47517
 - [^bachipedia]: J. S. Bach-Stiftung, *BWV 192: Nun danket alle Gott*, Bachipedia. https://bachipedia.org/en/werke/bwv-192-nun-danket-alle-gott-2/
 - [^imslp192]: IMSLP, *Nun danket alle Gott, BWV 192* (Bach), work page with the Bach-Gesellschaft score (1894). https://imslp.org/wiki/Nun_danket_alle_Gott,_BWV_192_(Bach,_Johann_Sebastian)
 - [^emmanuel79]: Pamela Dellal, tr., *BWV 79: Gott der Herr ist Sonn und Schild*, "Cantata for Reformation", with its chorale sources, Emmanuel Music, Bach Translations. https://www.emmanuelmusic.org/bach-translations/bwv-79

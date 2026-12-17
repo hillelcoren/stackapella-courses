@@ -20,7 +20,7 @@ searches: shenandoah song meaning | shenandoah song history | shenandoah song or
 original: The Riverside Magazine for Young People, April 1868, p. 185, Internet Archive | https://archive.org/details/sim_riverside-magazine-for-young-people_1868-04_2_16/page/n40/mode/1up
 ---
 
-Shenandoah, also sung as Oh Shenandoah or The Wide Missouri, is a traditional song of longing. The singer calls to Shenandoah, a river or a person, the chorus answers "Away, you rolling river", and the song sets off "'cross the wide Missouri" [^terry][^colcord]. No one knows who made it [^locsong][^whall]. Its earliest known printing, in a magazine for young people of April 1868, has a sailor called Dave lead it at the capstan as "Shannydore" [^riverside][^schreffler]. Sailors sang it walking the capstan round to raise the anchor, and it became a favourite there [^terry][^colcord][^winick].
+Shenandoah, also sung as Oh Shenandoah or The Wide Missouri, is a traditional song of longing. The singer calls to Shenandoah, a river or a person, the chorus answers "Away, you rolling river", and the song sets off "'cross the wide Missouri" [^terry][^colcord]. No one knows who made it [^locsong][^whall]. Its earliest known printing, in a magazine for young people of April 1868, has a sailor called Dave lead it at the capstan as "Shannydore" [^riverside][^schreffler]. Sailors sang it walking the capstan round to raise the anchor, and it became a favorite there [^terry][^colcord][^winick].
 
 ## Where it comes from
 
@@ -143,7 +143,7 @@ The soprano sings the tune all the way through. With two singers, the soprano an
 ## Sing next
 
 - [Leave Her, Johnny](/songs/leave-her-johnny): another shanty from the days of sail, for the same group.
-- [Red River Valley](/songs/red-river-valley): another American song of a river and a parting, slow and easy to harmonise.
+- [Red River Valley](/songs/red-river-valley): another American song of a river and a parting, slow and easy to harmonize.
 - [The Water Is Wide](/songs/the-water-is-wide): a gentle folk song about crossing water to someone you love.
 
 ## Sources

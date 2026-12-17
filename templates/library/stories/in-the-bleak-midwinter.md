@@ -118,7 +118,7 @@ The English Hymnal and Hymnary.org's text page call its meter irregular, since R
 
 Which verses a church sings depends on its book. The Episcopal Church's Hymnal 1982 (No. 112) and The United Methodist Hymnal (No. 221) print four, leaving out the third, with its "breastful of milk" [^eh1982][^umh1989]. Some books print the last verse alone, as "What Can I Give Him?" [^hymnary-text].
 
-Our arrangement is read from the first edition of The English Hymnal (1906), No. 25, headed "CRANHAM. (Irreg.)": the tune Holst composed and harmonised for the book, in F and in 4/4 time as printed [^eh1906]. The soprano sings Holst's tune, and his alto, tenor and bass are adapted for 2 to 4 beginners. We sing three of Rossetti's five verses, her verses 1, 2 and 5, keeping her numbers, so the third is labelled Verse 5. We leave out her verse 3, the one many hymnals drop, and her verse 4, the angels and his mother's kiss [^eh1906][^hymnary-text].
+Our arrangement is read from the first edition of The English Hymnal (1906), No. 25, headed "CRANHAM. (Irreg.)": the tune Holst composed and harmonized for the book, in F and in 4/4 time as printed [^eh1906]. The soprano sings Holst's tune, and his alto, tenor and bass are adapted for 2 to 4 beginners. We sing three of Rossetti's five verses, her verses 1, 2 and 5, keeping her numbers, so the third is labeled Verse 5. We leave out her verse 3, the one many hymnals drop, and her verse 4, the angels and his mother's kiss [^eh1906][^hymnary-text].
 
 ## Versions and other words
 
@@ -179,7 +179,7 @@ Yes, the words and Holst's tune. Rossetti died in 1894 and Holst in 1934, more t
 - [^ives2022]: Maura Ives, "How an American magazine helped launch one of Britain's favorite Christmas carols", Texas A&M Today (21 December 2022), republished from The Conversation. https://stories.tamu.edu/news/2022/12/21/how-an-american-magazine-helped-launch-one-of-britains-favorite-christmas-carols/
 - [^bbcmm]: Ashutosh Khandekar, "In the Bleak Midwinter: the world's favourite Christmas carol", Classical Music (BBC Music Magazine) (17 December 2024). https://www.classical-music.com/features/works/in-the-bleak-midwinter
 - [^musicanet]: Musica International database, "In the bleak mid-winter", Harold Edwin Darke (1888 to 1976), Stainer and Bell's Carols No. 8 (London: Stainer and Bell, 1911). https://www.musicanet.org/bdd/en/score/82921-in-the-bleak-mid-winter-harold-edwin-darke
-- [^crim-darke]: Christina Rossetti in Music project (University of Ottawa), catalogue item 2503, "In the bleak midwinter" (London: Stainer & Bell, 2009 edition of Darke's setting), composer entry "Darke, Harold; music (English, 1888-1976)". https://omeka.uottawa.ca/christinarossettiinmusic/items/show/2503
+- [^crim-darke]: Christina Rossetti in Music project (University of Ottawa), catalog item 2503, "In the bleak midwinter" (London: Stainer & Bell, 2009 edition of Darke's setting), composer entry "Darke, Harold; music (English, 1888-1976)". https://omeka.uottawa.ca/christinarossettiinmusic/items/show/2503
 - [^geograph]: Geograph Britain and Ireland, photograph 2313177, "Midwinter Cottage, Cranham" (taken 6 March 2011), caption. https://www.geograph.org.uk/photo/2313177
 - [^flutetunes]: Flutetunes.com, "Cranham", tune notes. https://www.flutetunes.com/tunes.php?id=243
 - [^hymnary-text]: Hymnary.org, In the Bleak Midwinter (text page: author, meter, hymnals, tunes and notes). https://hymnary.org/text/in_the_bleak_midwinter

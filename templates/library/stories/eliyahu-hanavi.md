@@ -223,7 +223,7 @@ Because Elijah is the expected guest of the seder night. After the grace after t
 
 ### What does "Eliyahu hanavi zachur latov" mean?
 
-"Elijah the prophet, remembered for good." Zachur latov is an honour added to Elijah's name: the grace after meals asks Hashem to send "Elijah the prophet, remembered for good", with good tidings, and the Edot HaMizrach prayer book ends each stanza of the Saturday-night poem with the same words. Because in Jewish tradition Elijah records people's deeds, as the Jewish Encyclopedia notes, some read it as a pun: mazkir latov, "who records for good".[^birkat][^sinclair][^edot][^jeelijah]
+"Elijah the prophet, remembered for good." Zachur latov is an honor added to Elijah's name: the grace after meals asks Hashem to send "Elijah the prophet, remembered for good", with good tidings, and the Edot HaMizrach prayer book ends each stanza of the Saturday-night poem with the same words. Because in Jewish tradition Elijah records people's deeds, as the Jewish Encyclopedia notes, some read it as a pun: mazkir latov, "who records for good".[^birkat][^sinclair][^edot][^jeelijah]
 
 ### Which part sings the tune?
 
@@ -237,7 +237,7 @@ The soprano sings the tune throughout, as Idelsohn printed it, a minor third hig
 
 ## Sources
 
-- [^idel1929]: A. Z. Idelsohn, *Jewish Music in its Historical Development* (Henry Holt, 1929; read in a Tudor Publishing reprint, catalogued as 1944), title page, pp. 360 to 361, 392, 398 to 399, p. 401, Table XXXII, Nos. 1 and 2, and p. 516, notes to chapter XVII, note 5. https://archive.org/details/jewishmusicinits00idel_0
+- [^idel1929]: A. Z. Idelsohn, *Jewish Music in its Historical Development* (Henry Holt, 1929; read in a Tudor Publishing reprint, cataloged as 1944), title page, pp. 360 to 361, 392, 398 to 399, p. 401, Table XXXII, Nos. 1 and 2, and p. 516, notes to chapter XVII, note 5. https://archive.org/details/jewishmusicinits00idel_0
 - [^milken]: Neil W. Levin, notes to "Variations on Eliahu Hanavi", *Milken Archive of Jewish Music*, Volume 10: Intimate Voices. https://www.milkenarchive.org/music/volumes/view/intimate-voices/work/variations-on-eliahu-hanavi/
 - [^jehab]: Cyrus Adler, Bernard Drachman, Kaufmann Kohler and Joseph Jacobs, "Habdalah", *The Jewish Encyclopedia*, vol. 6 (Funk and Wagnalls, 1904), pp. 118 to 121. https://www.jewishencyclopedia.com/articles/6980-habdalah
 - [^jeelijah]: Emil G. Hirsch, Eduard König, Solomon Schechter, Louis Ginzberg, M. Seligsohn and Kaufmann Kohler, "Elijah", *The Jewish Encyclopedia*, vol. 5 (Funk and Wagnalls, 1903), pp. 121 to 128. https://www.jewishencyclopedia.com/articles/5634-elijah

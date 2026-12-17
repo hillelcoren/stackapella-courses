@@ -111,7 +111,7 @@ The Hampton Institute singers had their own version, printed in Hampton and Its 
 
 ## Singing it
 
-- [Soprano](/songs/swing-low/soprano): you carry the tune, built on just five notes and centred on G. The second "Swing low" of each chorus starts on the high D, and "band" in the verse reaches your top note, a high E; then the line falls back to the low D. Hold the first "home" for its full length on the high D, and let the second one settle onto G.
+- [Soprano](/songs/swing-low/soprano): you carry the tune, built on just five notes and centered on G. The second "Swing low" of each chorus starts on the high D, and "band" in the verse reaches your top note, a high E; then the line falls back to the low D. Hold the first "home" for its full length on the high D, and let the second one settle onto G.
 - [Alto](/songs/swing-low/alto): you sing the words beneath the tune, often a sixth below it. "I looked over Jordan, and" stays on B the whole way, so keep it steady and light. "Coming for to carry me home" brings your two notes outside the tune's five: C on "to", then F sharp near the end of the line. Solo that line in the player until both are sure.
 - [Tenor](/songs/swing-low/tenor): you sing the words mostly on G and B, swapping between them. The first "Swing low, sweet chariot" is all on G. In the second "Swing low, sweet chariot" of each chorus you climb through A and B to C on the first two syllables of "chariot", and you reach C again in the verse on "what did I" and "coming after", and on "me" in the last "carry me home" of each chorus and of the verse. Your very last "home" rises to D, your highest note, to end the song.
 - [Bass](/songs/swing-low/bass): you hold long low notes on "oo" that keep coming back to G. You walk most under "A band of angels": a new note on every beat, G, C, G, B, E, then C. Under the second "Swing low, sweet chariot" of each chorus you also change note on each word, C, G, D, then C. In the last line of the verse and of the song you leap up to your top G under "Coming" and come back down through D to the low G.
@@ -120,7 +120,7 @@ The Hampton Institute singers had their own version, printed in Hampton and Its 
 
 ### Was Swing Low, Sweet Chariot an Underground Railroad song?
 
-There is no evidence that it was. The ideas that it signalled a guide was near, or was Harriet Tubman's song, rest on no record from the time; historians of the Underground Railroad and of Tubman list them as myths [^bordewich][^larson]. Spirituals could carry a second meaning, though, as Frederick Douglass recorded of songs about Canaan [^douglass1855].
+There is no evidence that it was. The ideas that it signaled a guide was near, or was Harriet Tubman's song, rest on no record from the time; historians of the Underground Railroad and of Tubman list them as myths [^bordewich][^larson]. Spirituals could carry a second meaning, though, as Frederick Douglass recorded of songs about Canaan [^douglass1855].
 
 ### Why do England rugby fans sing Swing Low, Sweet Chariot?
 

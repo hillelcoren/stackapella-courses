@@ -46,8 +46,8 @@ def sf(line, time="4/4", hold=False, bars=True):
     """Notes from sol-fa: `do re mi`, `so,` below do, `/2` two beats (one by default), `(rest)` a beat's
     silence, `|` a bar line (checked to fall on one). `hold`: the last note is held to its bar line. A line
     read in time (`bars`) must end on a bar line; a line read on pitch alone (units 1 and 2, and Further from
-    do's lessons) keeps every note a crotchet and may end mid-bar, as the course's lines always have, so the
-    stave shows no note value before Reading time teaches it (the courses lead, 2026-11-08)."""
+    do's lessons) keeps every note a quarter note and may end mid-bar, as the course's lines always have, so the
+    staff shows no note value before Reading time teaches it (the courses lead, 2026-11-08)."""
     notes, beat, bar = [], 0, BAR[time]
     for token in line.split():
         if token == "|":
@@ -87,13 +87,13 @@ def drone(step=0):
 
 
 def watch(text, line, tempo):
-    """Watch it play on the stave, then sing it back."""
+    """Watch it play on the staff, then sing it back."""
     return {"kind": "play", "text": EN(text), "exercise": {
         "tempo": tempo, "turn": True, "notes": sf(line, bars=False), "staff": staff("on"), "drone": drone()}}
 
 
 def read(text, line, names, tempo, *, time=None, home=0, **extra):
-    """A line read from the stave over the fading drone (on do, or la in the minor lessons), cold (no
+    """A line read from the staff over the fading drone (on do, or la in the minor lessons), cold (no
     guide), Hear it first offered. With a time it's read in time, else on pitch alone."""
     ex = {"tempo": tempo, "turn": False, "guide": False, "notes": sf(line, time or "4/4", bars=bool(time)), "staff": staff(names, time),
           "droneAfter": 0, "drone": drone(home), "hearFirst": True, "score": "read", **extra}
@@ -118,7 +118,7 @@ def name_it(text, echoes, measures):
 
 
 def wait_for_me(text, line, tempo):
-    """Off the stave: each note plays and waits until it's found (unscored)."""
+    """Off the staff: each note plays and waits until it's found (unscored)."""
     names = [n.rstrip(",") for n in line.split()]
     notes = [{**n, "beat": n["beat"] + 1, "lyric": name} for n, name in zip(sf(line, bars=False), names)]  # from beat 1, as the lane's tries are
     return {"kind": "try", "text": EN(text), "exercise": {"tempo": tempo, "notes": notes, "drone": {"step": 0}}}
@@ -141,8 +141,8 @@ FACTS = {
     "ss-1-up": {"id": "neumes-showed-only-rise-and-fall", "text": W("Early Western chant notation, from the 800s, had no staff. Its marks showed a tune's general rise and fall, not its exact notes, probably as reminders of melodies singers had already learned by ear."), "source": W("Hanning, Concise History of Western Music, Norton, chapter 2"), "url": "https://nerd.wwnorton.com/ebooks/epub/concisehwm5anth/EPUB/content/1.2.2-chapter02.xhtml"},
     "ss-2-chord": {"id": "taps-home-chord", "text": W("Taps, the US Army's lights-out call, was worked out in July 1862 by a Union general and his bugler. A bugle plays only its harmonic series, so Taps uses just one major chord: so, do and mi."), "source": W("Oliver W. Norton, Army Letters, 1861-1865 (1903)"), "url": "https://archive.org/details/armyletters1861100nort"},
     "ss-2-below": {"id": "ledger-lines-printers-disliked", "text": W("Old vocal music avoided ledger lines where it could. It used many different clefs instead, each set to fit a part's range, to keep the notes on the staff."), "source": W("C. F. Abdy Williams, The Story of Notation (1903)"), "url": "https://archive.org/details/storyofnotation00willuoft"},
-    "ss-3-long": {"id": "minim-was-the-smallest", "text": W("The minim's Latin name, minima, means \"smallest\": it was once the shortest note value. And the breve, now worth two semibreves, was named from the Latin for \"short\", the root of \"brief\"."), "source": W("C. F. Abdy Williams, The Story of Notation (1903)"), "url": "https://archive.org/details/storyofnotation00willuoft"},
-    "ss-3-quick": {"id": "beams-meant-one-syllable", "text": W("Vocal scores traditionally beamed quavers only when they shared one syllable, so each new syllable got its own flag. Today it's more common to beam by the beat and show shared syllables with slurs."), "source": W("Music Publishers' Association, Standard Music Notation Practice (1993)"), "url": "https://web.archive.org/web/20080407014159/http://www.mpa.org/music_notation/standard_practice.pdf"},
+    "ss-3-long": {"id": "minim-was-the-smallest", "text": W("The half note was once called the minima, Latin for \"smallest\": it was the shortest note value. And the breve, now worth two whole notes, was named from the Latin for \"short\", the root of \"brief\"."), "source": W("C. F. Abdy Williams, The Story of Notation (1903)"), "url": "https://archive.org/details/storyofnotation00willuoft"},
+    "ss-3-quick": {"id": "beams-meant-one-syllable", "text": W("Vocal scores traditionally beamed eighth notes only when they shared one syllable, so each new syllable got its own flag. Today it's more common to beam by the beat and show shared syllables with slurs."), "source": W("Music Publishers' Association, Standard Music Notation Practice (1993)"), "url": "https://web.archive.org/web/20080407014159/http://www.mpa.org/music_notation/standard_practice.pdf"},
     "ss-5-la": {"id": "four-syllables-king-lear", "text": W("In the 1600s, English singers named notes with just four syllables, mi, fa, sol and la, singing fa, sol, la twice to fill a scale. In King Lear's 1623 Folio, Edmund adds \"Fa, sol, la, me.\""), "source": W("John Playford, An Introduction to the Skill of Musick (1694 edition)"), "url": "https://archive.org/details/introductiontosk00play"},
     "ss-5-half": {"id": "kodaly-half-steps-later", "text": W("Kodály teachers start children on the five pentatonic notes, do, re, mi, so and la, which hold no half steps. Fa and ti, the notes that make the half steps, come later."), "source": W("Organization of American Kodály Educators, \"The Kodály Concept\""), "url": "https://www.oake.org/the-kodaly-concept/"},
     "ss-5-minor": {"id": "shape-notes-minor-on-la", "text": W("In shape-note singing each syllable has its own note-head shape, and a minor key's first note is always la, as yours is now. Little and Smith printed the shapes in 1801."), "source": W("Sacred Harp Musical Heritage Association (fasola.org), shape-note timeline"), "url": "https://fasola.org/introduction/timeline.html"},
@@ -255,17 +255,17 @@ UNITS["ss-leaps"] = {"id": "ss-leaps", "title": EN("Leaps you can see"), "lesson
 UNITS["ss-reading-time"] = {"id": "ss-reading-time", "title": EN("Reading time"), "lessons": [
     lesson("ss-3-long", "Long and short", [
         learn("Now the notes' shapes tell you how long. A filled note with a stem is one beat; a hollow one with a stem is two. A rest is silence that still counts: this one, a beat.", [
-            ("Crotchet", "Filled, with a stem: one beat"),
-            ("Minim", "Hollow, with a stem: two beats"),
-            ("Semibreve", "Hollow, no stem: four beats"),
+            ("Quarter note", "Filled, with a stem: one beat"),
+            ("Half note", "Hollow, with a stem: two beats"),
+            ("Whole note", "Hollow, no stem: four beats"),
         ]),
         read("Count in with the clicks, then read it: names under the notes.", "do re mi/2 | re (rest) do/2", "on", 72, time="4/4"),
         read("Again, names faint. Hold each long note its full two beats.", "mi/2 re do | re mi do/2", "faint", 72, time="4/4"),
         read("Three bars, no names: long notes, and a rest that counts.", "do mi so/2 | fa mi re (rest) | mi re do/2", "off", 72, time="4/4"),
     ]),
     lesson("ss-3-quick", "Quick notes", [
-        learn("A quaver is half a beat. It has a flag, or it's joined to its neighbor by a beam, and two fit in one beat.", [
-            ("Quaver", "Half a beat"),
+        learn("A eighth note is half a beat. It has a flag, or it's joined to its neighbor by a beam, and two fit in one beat.", [
+            ("Eighth note", "Half a beat"),
             ("In pairs", "Two to a beat"),
             ("Say it", "One-and, two-and"),
         ]),
@@ -274,13 +274,13 @@ UNITS["ss-reading-time"] = {"id": "ss-reading-time", "title": EN("Reading time")
         read("Quick notes up to so, then home. No names.", "do/0.5 re/0.5 mi/0.5 fa/0.5 so mi | re/0.5 mi/0.5 re do/2", "off", 76, time="4/4"),
     ]),
     lesson("ss-3-dotted", "Dotted notes", [
-        learn("A dot makes a note half as long again. A dotted minim is three beats, a whole bar of a waltz.", [
-            ("Dotted minim", "Three beats"),
+        learn("A dot makes a note half as long again. A dotted half note is three beats, a whole bar of a waltz.", [
+            ("Dotted half note", "Three beats"),
             ("In threes", "Count 1, 2, 3"),
             ("A tie", "A curve joining two of the same note: sing it once and hold through"),
         ]),
         read("A waltz in threes: names faint.", "do/2 re | mi/3 | re mi re | do/3", "faint", 72, time="3/4"),
-        read("A dotted crotchet, then a short note: long, short. No names.", "do/1.5 re/0.5 mi fa | so/2 mi/2", "off", 72, time="4/4"),
+        read("A dotted quarter note, then a short note: long, short. No names.", "do/1.5 re/0.5 mi fa | so/2 mi/2", "off", 72, time="4/4"),
         read("Ode to Joy's second line: you know how it goes; read its long-short.", "mi mi fa so | so fa mi re | do do re mi | re/1.5 do/0.5 do/2", "off", 72, time="4/4"),
     ]),
     lesson("ss-3-challenge", "A line in time", [

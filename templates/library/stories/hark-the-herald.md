@@ -23,7 +23,7 @@ listen: National Jukebox, 1919 recording | https://www.loc.gov/item/jukebox-6613
 original: Hymns and Sacred Poems (1739, second edition), Internet Archive | https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_1/page/n219
 ---
 
-Hark! The Herald Angels Sing is an English Christmas hymn. Its words began as Charles Wesley's "Hymn for Christmas-Day", printed in London in 1739 with a different first line: "Hark how all the welkin rings" [^duke-hsp][^julian]. The opening everyone knows was written by the preacher George Whitefield, who printed it in 1753 [^duke-hsp][^julian]. The tune is Felix Mendelssohn's, written in 1840 for a festival in Leipzig honouring Gutenberg and the invention of printing; an English organist, William H. Cummings, fitted it to Wesley's words in the 1850s [^mt1897][^lightwood]. By 1907 the Dictionary of Hymnology called this altered text the most popular form, in common use in all English-speaking countries [^julian].
+Hark! The Herald Angels Sing is an English Christmas hymn. Its words began as Charles Wesley's "Hymn for Christmas-Day", printed in London in 1739 with a different first line: "Hark how all the welkin rings" [^duke-hsp][^julian]. The opening everyone knows was written by the preacher George Whitefield, who printed it in 1753 [^duke-hsp][^julian]. The tune is Felix Mendelssohn's, written in 1840 for a festival in Leipzig honoring Gutenberg and the invention of printing; an English organist, William H. Cummings, fitted it to Wesley's words in the 1850s [^mt1897][^lightwood]. By 1907 the Dictionary of Hymnology called this altered text the most popular form, in common use in all English-speaking countries [^julian].
 
 ## Where it comes from
 
@@ -138,7 +138,7 @@ Form'd in each Believing Heart.
 
 It is printed among the Christmas hymns of Hymns Ancient and Modern, and is sometimes sung without its refrain [^ham1875][^julian]. Its meter is 7.7.7.7 D with refrain: eight lines of seven syllables, then the two-line refrain [^hymnary-text][^ham1875]. In both 1861 and 1875 the hymnal asked for it in unison, everyone on the tune, except the ninth line, the refrain's first [^ham1861][^ham1875].
 
-Our arrangement reads the four parts of the hymnal's 1875 standard edition, in G as printed, its minims written as crotchets in 4/4 [^ham1875]. We sing the first verse and refrain, every line in parts, with some notes of the lower three parts changed so each moves easily and the bass an octave lower where it climbs too high. The hymnal sets the refrain over a held organ pedal, so there we sing its own parts for the same music two lines before. Every line is one breath. The 1875 text reads "With the Angelic host", but the line has seven notes, so we sing "With th'angelic", as Madan printed it [^ham1875][^madan].
+Our arrangement reads the four parts of the hymnal's 1875 standard edition, in G as printed, its half notes written as quarter notes in 4/4 [^ham1875]. We sing the first verse and refrain, every line in parts, with some notes of the lower three parts changed so each moves easily and the bass an octave lower where it climbs too high. The hymnal sets the refrain over a held organ pedal, so there we sing its own parts for the same music two lines before. Every line is one breath. The 1875 text reads "With the Angelic host", but the line has seven notes, so we sing "With th'angelic", as Madan printed it [^ham1875][^madan].
 
 ## Versions and other words
 

@@ -83,7 +83,7 @@ In Bach's Passion it is sung by both choirs together, doubled by the orchestra, 
 
 ![[3]]
 
-Our arrangement is Bach's four voice parts of No. 44 as the 1854 edition prints them, every pitch and rhythm, in D major and common time, for four singers [^bga1854]. The print gives the first half once with a repeat sign and two lines of words; we write it out, so the music of the first two lines is sung twice. Bach's chorale opens and closes on a D major chord, and its second line comes to rest on B minor. On "Wege, Lauf und Bahn", ways, course and path, the bass walks down and back up in quavers to its top B, on "Bahn". The pause signs at the line ends are not written in; there is a breath at the start of each line. The print gives no tempo, so ours is our own choice, 60 beats a minute, about a minute for the stanza.
+Our arrangement is Bach's four voice parts of No. 44 as the 1854 edition prints them, every pitch and rhythm, in D major and common time, for four singers [^bga1854]. The print gives the first half once with a repeat sign and two lines of words; we write it out, so the music of the first two lines is sung twice. Bach's chorale opens and closes on a D major chord, and its second line comes to rest on B minor. On "Wege, Lauf und Bahn", ways, course and path, the bass walks down and back up in eighth notes to its top B, on "Bahn". The pause signs at the line ends are not written in; there is a breath at the start of each line. The print gives no tempo, so ours is our own choice, 60 beats a minute, about a minute for the stanza.
 
 ## Versions and other words
 

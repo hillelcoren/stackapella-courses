@@ -137,7 +137,7 @@ Everyone does. In a round there is no separate harmony part: the harmony comes f
 - [^scottishhistory]: Scottish History, "The Burning of Edinburgh 1544", On This Day (7 May 2022). https://www.scottishhistory.org/on-this-day/the-burning-of-edinburgh-1544/
 - [^goss-cdnenc]: Florence Hayes, "John Goss", *The Canadian Encyclopedia* (2007, last edited 2013). https://www.thecanadianencyclopedia.ca/en/article/john-goss-emc
 - [^mc1928]: "A New Community Song Book", *Musical Courier* 97, no. 23 (6 December 1928); Internet Archive, item sim_music-magazine-and-musical-courier_1928-12-06_97_23. https://archive.org/details/sim_music-magazine-and-musical-courier_1928-12-06_97_23
-- [^goss-rah]: Royal Albert Hall Archive catalogue, "Goss; John (1891-1953); British baritone". https://catalogue.royalalberthall.com/rdf/persons/DS/UK/1862
+- [^goss-rah]: Royal Albert Hall Archive catalog, "Goss; John (1891-1953); British baritone". https://catalogue.royalalberthall.com/rdf/persons/DS/UK/1862
 - [^webster-catch]: *Webster's Revised Unabridged Dictionary* (Springfield, Mass.: G. & C. Merriam, 1913), "Catch", n., sense 8 (Mus.). https://www.websters1913.com/words/Catch
 - [^webster-fire]: *Webster's Revised Unabridged Dictionary* (1913), "Fire", "Fire engine". https://www.websters1913.com/words/Fire
 - [^webster-yonder]: *Webster's Revised Unabridged Dictionary* (1913), "Yonder", adv. https://www.websters1913.com/words/Yonder

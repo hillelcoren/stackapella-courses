@@ -1,4 +1,4 @@
-"""Musical theatre (docs/courses/musical-theatre.md in the app's repo): writes
+"""Musical theater (docs/courses/musical-theatre.md in the app's repo): writes
 course/plus/musical-theatre/course.json from the score transcriptions in tools/mt_scores.json (each
 read twice off a public scan) and the course's own song, songs/hail-poetry.json. Every line counts
 from the singer's comfortable note (0). Under the solos the generator lays plain chords (I, IV, V7
@@ -499,7 +499,7 @@ def mt_4_challenge():
 
 
 course = {
-    "id": "musical-theatre", "version": 1, "reviewed": False, "title": EN("Musical theatre"),
+    "id": "musical-theatre", "version": 1, "reviewed": False, "title": EN("Musical theater"),
     "units": [
         {"id": "mt-speak-then-sing", "title": EN("Speak it, then sing it"), "colour": 1, "lessons": [mt_1_speak(), mt_1_stress(), mt_1_thought(), mt_1_challenge()]},
         {"id": "mt-patter", "title": EN("Words first: patter"), "colour": 1, "lessons": [mt_2_two(), mt_2_consonants(), mt_2_quicker(), mt_2_challenge()]},

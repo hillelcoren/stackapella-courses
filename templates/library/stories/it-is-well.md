@@ -113,7 +113,7 @@ Our arrangement reads Bliss's four parts from that 1876 page, printed in D-flat 
 ## Singing it
 
 - [Soprano](/songs/it-is-well/soprano): you carry Bliss's tune. It climbs to its top D on "taught me" in "Thou hast taught me to say"; take a breath before "Whatever" so you have it. In the chorus you hold "well", then "soul", on G while the others answer beneath you: keep the long notes steady and let them come to you.
-- [Alto](/songs/it-is-well/alto): you sing the words mostly a sixth under the tune, mostly on E. "Thou hast taught me to say" is your colourful moment: a C-sharp on "hast" and an F-sharp on "to". Solo that line in the player until both are sure.
+- [Alto](/songs/it-is-well/alto): you sing the words mostly a sixth under the tune, mostly on E. "Thou hast taught me to say" is your colorful moment: a C-sharp on "hast" and an F-sharp on "to". Solo that line in the player until both are sure.
 - [Tenor](/songs/it-is-well/tenor): you sing the words mostly on G, with A and C. Watch the G-sharp on the "-rows" of "sorrows". In the chorus you answer "It is well" and "with my soul" after the tune, stepping down to your lowest note, E, on that "soul".
 - [Bass](/songs/it-is-well/bass): you sing the low notes of Bliss's chords, mostly C and G, down to a low G under the "-eth" of "attendeth" and "my". In the chorus you join the alto and tenor in the answers, then all four come together for the last line.
 
@@ -158,7 +158,7 @@ The soprano sings Bliss's tune. With two singers you have the tune and the alto,
 - [^whittle]: D. W. Whittle, ed., *Memoirs of Philip P. Bliss* (1877), chapter 24, transcribed by the Philip P. Bliss Gospel Songwriters Museum, Rome, Pennsylvania. https://ppbmuseum.org/bio/mem24.htm
 - [^chi]: Dan Graves, *Water, Wind and Fire: The Tragic End of P. P. Bliss*, Christian History Institute. https://christianhistoryinstitute.org/dailystory/permalink/water-wind-and-fire-the-tragic-end-of-p-p-bliss
 - [^hymnary-bliss]: Hymnary.org, *Philip P. Bliss*, with John Julian, *A Dictionary of Hymnology* (1907). https://hymnary.org/person/Bliss_PP
-- [^vester1950]: Bertha Spafford Vester, *Our Jerusalem: An American Family in the Holy City, 1881-1949* (1950), catalogue record. https://archive.org/details/ourjerusalemamer0000vest
+- [^vester1950]: Bertha Spafford Vester, *Our Jerusalem: An American Family in the Holy City, 1881-1949* (1950), catalog record. https://archive.org/details/ourjerusalemamer0000vest
 - [^canterbury-redeemer]: *The Canterbury Dictionary of Hymnology*, "I will sing of my Redeemer" (Canterbury Press, 2013). https://hymnology.hymnsam.co.uk/i/i-will-sing-of-my-redeemer
 - [^hymnary-psh479]: Hymnary.org, *Psalter Hymnal* (1987), No. 479, "I Will Sing of My Redeemer", with the Psalter Hymnal Handbook notes. https://www.hymnary.org/hymn/PsH/479
 - [^hymnary-es2016]: Hymnary.org, *Praise y Adoración* (2016), No. 353b, "Alcancé salvación", tr. Pedro Grado Valdés. https://hymnary.org/hymn/PyA2016/353b

@@ -19,7 +19,7 @@ reviewed: true
 searches: if ye love me tallis | if ye love me tallis lyrics | if ye love me tallis meaning | who wrote if ye love me | when did tallis write if ye love me | if ye love me keep my commandments kjv | if ye love me tallis satb | if ye love me tallis alto part
 ---
 
-If ye love me, also called If ye love me, keep my commandments, is a short anthem in English for four voices by Thomas Tallis, a singer and composer of the Tudor Chapel Royal, who died in 1585 [^canterbury-tallis][^rimbault1872]. Its words are three verses of St John's Gospel, Jesus promising his disciples a "comforter", and they open the Gospel for Whitsunday in England's first Book of Common Prayer of 1549 [^fpb1549][^cardwell1841]. The oldest copies date from around then, the earliest known printing is John Day's, printed from 1560 and issued in 1565, and choirs went on copying it long after: the catalogues list more than a dozen manuscript copies [^eecm-wanley][^diamm][^eecm-day][^eecm-work]. We sing the four voice parts as The Musical Times printed them on 1 May 1862 [^mt1862].
+If ye love me, also called If ye love me, keep my commandments, is a short anthem in English for four voices by Thomas Tallis, a singer and composer of the Tudor Chapel Royal, who died in 1585 [^canterbury-tallis][^rimbault1872]. Its words are three verses of St John's Gospel, Jesus promising his disciples a "comforter", and they open the Gospel for Whitsunday in England's first Book of Common Prayer of 1549 [^fpb1549][^cardwell1841]. The oldest copies date from around then, the earliest known printing is John Day's, printed from 1560 and issued in 1565, and choirs went on copying it long after: the catalogs list more than a dozen manuscript copies [^eecm-wanley][^diamm][^eecm-day][^eecm-work]. We sing the four voice parts as The Musical Times printed them on 1 May 1862 [^mt1862].
 
 ## Where it comes from
 
@@ -27,7 +27,7 @@ If ye love me, also called If ye love me, keep my commandments, is a short anthe
 
 **Services in English.** In Edward VI's reign the Church of England moved its services from Latin into English, and the first English prayer book, the Book of Common Prayer, was ordered to be used from Whitsunday 1549, which fell that year on 9 June [^fpb1549][^cardwell1841]. That day's Gospel in the new book begins with the same English words that Tallis's anthem sets [^fpb1549][^cardwell1841].
 
-**The oldest copies.** The earliest copies of it are in the Wanley partbooks, a set of books now in the Bodleian Library in Oxford, each holding one singer's part [^diamm][^eecm-work][^eecm-wanley]. Only three books survive, two countertenor parts and the bass; the tenor's book is lost [^diamm][^eecm-work][^eecm-wanley]. The catalogues date the set differently: the Early English Church Music database gives about 1548 to 1549, the DIAMM catalogue about 1549 to 1552 [^eecm-wanley][^diamm]. So Tallis wrote the anthem by the early 1550s at the latest; whether before or after the prayer book of 1549, the record cannot say.
+**The oldest copies.** The earliest copies of it are in the Wanley partbooks, a set of books now in the Bodleian Library in Oxford, each holding one singer's part [^diamm][^eecm-work][^eecm-wanley]. Only three books survive, two countertenor parts and the bass; the tenor's book is lost [^diamm][^eecm-work][^eecm-wanley]. The catalogs date the set differently: the Early English Church Music database gives about 1548 to 1549, the DIAMM catalog about 1549 to 1552 [^eecm-wanley][^diamm]. So Tallis wrote the anthem by the early 1550s at the latest; whether before or after the prayer book of 1549, the record cannot say.
 
 **Into print.** Under Elizabeth, the London printer John Day brought out a set of partbooks of English church music, Certaine notes set forthe in foure and three partes, later issued as Mornyng and Euenyng Prayer and Communion [^canterbury-day][^eecm-day][^ecu-day1565]. If ye love me is one of the Tallis anthems in it [^eecm-day][^imslp]. Day began printing it in 1560 and issued it complete in 1565, so writers date it either year; which year this anthem's pages were printed is not known, and Day's books are its earliest known printing [^rimbault1872][^eecm-day][^canterbury-day][^ecu-day1565].
 
@@ -35,7 +35,7 @@ If ye love me, also called If ye love me, keep my commandments, is a short anthe
 
 ### Timeline
 
-- 1548 to 1552: The anthem is copied into the Wanley partbooks, its earliest known source (the dates are the catalogues' estimates) [^eecm-wanley][^diamm]
+- 1548 to 1552: The anthem is copied into the Wanley partbooks, its earliest known source (the dates are the catalogs' estimates) [^eecm-wanley][^diamm]
 - 1549: The first Book of Common Prayer comes into use on Whitsunday, with these words in the day's Gospel [^fpb1549][^cardwell1841]
 - 1560 to 1565: John Day prints Certaine notes, the anthem's earliest known printing, begun in 1560 and issued complete in 1565 [^eecm-day][^canterbury-day][^ecu-day1565][^rimbault1872]
 - 1585: Tallis dies in November and is buried at Greenwich [^rimbault1872][^canterbury-tallis][^strype1720]
@@ -69,7 +69,7 @@ The oldest copies were for men's voices, two countertenors, tenor and bass [^dia
 
 In the 1862 print all four voices begin together, in chords, on "If ye love me, keep my commandments" [^mt1862]. Then the sopranos begin "and I will pray the Father" alone, the tenors follow, then the altos and basses, and all four meet again on "comforter". The second half belongs to the voices in turn. The tenors begin "that he may abide with you for ever", and the basses, altos and sopranos follow, the sopranos last. Then "Ev'n the spirit of truth" passes from part to part, and near the end the sopranos sink below the altos. The print writes this whole second half out twice, note for note, and ends on a long F major chord [^mt1862].
 
-Our arrangement is read from that 1862 printing: all 39 printed bars, every pitch, rhythm and rest as printed, in F, with the second half sung twice as printed and the accompaniment left out [^mt1862]. The tenor, printed in the treble clef an octave higher, is written at the pitch it sounds. The print gives no speed; we sing it at 66 minims (half notes) a minute, about two minutes and twenty seconds, with breaths written in. It is for four singers only, because the voices enter one after another and the chords need all four.
+Our arrangement is read from that 1862 printing: all 39 printed bars, every pitch, rhythm and rest as printed, in F, with the second half sung twice as printed and the accompaniment left out [^mt1862]. The tenor, printed in the treble clef an octave higher, is written at the pitch it sounds. The print gives no speed; we sing it at 66 half notes (half notes) a minute, about two minutes and twenty seconds, with breaths written in. It is for four singers only, because the voices enter one after another and the chords need all four.
 
 ## Singing it
 
@@ -82,7 +82,7 @@ Our arrangement is read from that 1862 printing: all 39 printed bars, every pitc
 
 ### When did Tallis write If ye love me?
 
-No date survives, but it was written by the early 1550s. Its earliest copies are in the Wanley partbooks, which the Early English Church Music database dates to about 1548 to 1549 and the DIAMM catalogue to about 1549 to 1552 [^eecm-wanley][^diamm]. That places it in the years of England's first Book of Common Prayer (1549), whose Gospel for Whitsunday begins with the same words [^fpb1549][^cardwell1841]. Its earliest known printing is John Day's, printed from 1560 and issued complete in 1565 [^eecm-day][^canterbury-day].
+No date survives, but it was written by the early 1550s. Its earliest copies are in the Wanley partbooks, which the Early English Church Music database dates to about 1548 to 1549 and the DIAMM catalog to about 1549 to 1552 [^eecm-wanley][^diamm]. That places it in the years of England's first Book of Common Prayer (1549), whose Gospel for Whitsunday begins with the same words [^fpb1549][^cardwell1841]. Its earliest known printing is John Day's, printed from 1560 and issued complete in 1565 [^eecm-day][^canterbury-day].
 
 ### What does If ye love me mean?
 
@@ -111,7 +111,7 @@ The soprano sings the top line for most of the anthem, and our player follows it
 - [^diamm]: Digital Image Archive of Medieval Music (DIAMM), "If ye love me keep my commandments" (composition 86735), and GB-Ob MS. Mus. Sch. e. 420, Wanley Partbooks (source 2291). https://www.diamm.ac.uk/compositions/86735/
 - [^eecm-work]: Early English Church Music Primary Source Database (British Academy, Trinity College Dublin), Tallis, "If ye love me", sources. https://eecm.tcd.ie/titles_incipits/3501
 - [^eecm-day]: Early English Church Music Primary Source Database, "John Day, Certaine notes set forthe in foure and three partes, London, 1560; also entitled Mornyng and Evenyng Praier and Communion, 1565", contents. https://eecm.tcd.ie/copies_prints/volumes/994
-- [^ecu-day1565]: East Carolina University Libraries catalogue, *The tenor mornyng and euenyng prayer and communion, set forthe in foure partes* (London: John Day, 1565), STC (2nd ed.) 6419, Early English Books Online reproduction of the British Library copy. https://librarycatalog.ecu.edu/catalog/5355683
+- [^ecu-day1565]: East Carolina University Libraries catalog, *The tenor mornyng and euenyng prayer and communion, set forthe in foure partes* (London: John Day, 1565), STC (2nd ed.) 6419, Early English Books Online reproduction of the British Library copy. https://librarycatalog.ecu.edu/catalog/5355683
 - [^eecm-wanley]: Early English Church Music Primary Source Database, "GB-Ob MS Mus. Sch. e. 420, 1Ct, c. 1548 to 1549, Wanley MS, from the set GB-Ob MSS Mus. Sch. e. 420 to 422", contents, "If ye love me", p. 55. https://eecm.tcd.ie/copies_prints/volumes/305
 - [^imslp]: IMSLP, "If Ye Love Me (Tallis, Thomas)": the Medius, Secundus Contratenor, Tenor and [Bassus] parts from John Day's *Mornyng and Evenyng Prayer* (London, 1565), and *The Musical Times* No. 231 (Novello, 1862). https://imslp.org/wiki/If_Ye_Love_Me_(Tallis,_Thomas)
 - [^strype1720]: John Stow, *A Survey of the Cities of London and Westminster*, corrected and enlarged by John Strype, vol. 2 (London, 1720), "The Circuit Walk", Greenwich, pp. 91 to 92. https://archive.org/details/bim_eighteenth-century_a-survey-of-the-cities-o_stow-john_1720_2

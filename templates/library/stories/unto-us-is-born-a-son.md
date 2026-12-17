@@ -156,7 +156,7 @@ Our arrangement is read from No. 25 of The Cowley Carol Book, in its key of D, i
 ## Versions and other words
 
 - **Unto Us a Boy Is Born.** Percy Dearmer's translation, made for the Oxford Book of Carols in 1928, is sung to the same tune and is the better known of the two English versions, the Canterbury Dictionary says [^obc][^canterbury-boy]. The Oxford book's words follow the Trier form printed by Mone [^obc].
-- **The other PUER NOBIS NASCITUR.** Michael Praetorius set Puer nobis nascitur in 1609, in part VI of his Musae Sioniae [^woodward][^hymnary-praetorius]. The tune hymn books now call PUER NOBIS NASCITUR is a reshaped, long-metre form of the old melody, 8.8.8.8, credited to Praetorius in 1609 and sung to other words, such as That Easter Day with Joy Was Bright and On Jordan's Bank the Baptist's Cry [^hymnary-praetorius]. Woodward knew that form as Geborn ist Gottes Sönelein and thought it "a corrupt following of the older melody"; he set it to No. 21 of the same Cowley book, The Son of God Is Born for All, whose heading calls the tune "a variation of Puer nobis nascitur" [^woodward][^cowley1912].
+- **The other PUER NOBIS NASCITUR.** Michael Praetorius set Puer nobis nascitur in 1609, in part VI of his Musae Sioniae [^woodward][^hymnary-praetorius]. The tune hymn books now call PUER NOBIS NASCITUR is a reshaped, long-meter form of the old melody, 8.8.8.8, credited to Praetorius in 1609 and sung to other words, such as That Easter Day with Joy Was Bright and On Jordan's Bank the Baptist's Cry [^hymnary-praetorius]. Woodward knew that form as Geborn ist Gottes Sönelein and thought it "a corrupt following of the older melody"; he set it to No. 21 of the same Cowley book, The Son of God Is Born for All, whose heading calls the tune "a variation of Puer nobis nascitur" [^woodward][^cowley1912].
 
 ## Did you know?
 
@@ -186,7 +186,7 @@ No. "For unto us a child is born, unto us a son is given" is a verse of the prop
 
 ### Is the Praetorius Puer nobis nascitur the same tune?
 
-They come from the same old melody, but they are not the same tune. Ours, PUER NOBIS, is the form printed in Piae Cantiones in 1582, in 7.6.7.7 with the last line repeated [^hymnary-tune][^woodward]. The tune hymn books call PUER NOBIS NASCITUR, credited to Michael Praetorius in 1609, is a reshaped form in long metre, 8.8.8.8, sung to other words [^hymnary-praetorius][^woodward]. Woodward called that form "a corrupt following of the older melody" [^woodward].
+They come from the same old melody, but they are not the same tune. Ours, PUER NOBIS, is the form printed in Piae Cantiones in 1582, in 7.6.7.7 with the last line repeated [^hymnary-tune][^woodward]. The tune hymn books call PUER NOBIS NASCITUR, credited to Michael Praetorius in 1609, is a reshaped form in long meter, 8.8.8.8, sung to other words [^hymnary-praetorius][^woodward]. Woodward called that form "a corrupt following of the older melody" [^woodward].
 
 ### Which part sings the tune?
 

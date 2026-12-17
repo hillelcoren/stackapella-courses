@@ -153,7 +153,7 @@ Not in Bach's own use: the chorale was first sung on the Feast of the Visitation
 
 ### Is Jesu, Joy of Man's Desiring a hymn?
 
-It is a chorale, a German hymn tune that Bach harmonised in four parts and framed with an orchestra [^bga1884]. The tune, WERDE MUNTER, was printed in 1642 for a hymn, and Bach's words are stanzas of Jahn's hymn [^rist1642][^carus]. Hymnals print the English words, and choirs also sing it as an anthem, as a Philadelphia church did in 1930 [^hymnary-text][^stjames1930].
+It is a chorale, a German hymn tune that Bach harmonized in four parts and framed with an orchestra [^bga1884]. The tune, WERDE MUNTER, was printed in 1642 for a hymn, and Bach's words are stanzas of Jahn's hymn [^rist1642][^carus]. Hymnals print the English words, and choirs also sing it as an anthem, as a Philadelphia church did in 1930 [^hymnary-text][^stjames1930].
 
 ### Which part sings the tune?
 
@@ -174,7 +174,7 @@ The soprano sings the tune, Bach's form of Schop's melody, mostly on B, C and D,
 - [^carus]: Carus-Verlag, "Johann Sebastian Bach: Herz und Mund und Tat und Leben, BWV 147", work description, ed. Karin Wollschläger. https://www.carus-verlag.com/en/all-works/johann-sebastian-bach-herz-und-mund-und-tat-und-leben-3114750.html
 - [^ambrose]: Z. Philip Ambrose, "BWV 147 Herz und Mund und Tat und Leben", texts and translations of Bach's cantatas, University of Vermont. https://www.uvm.edu/~classics/faculty/bach/BWV147.html
 - [^bachvereniging]: Netherlands Bach Society, All of Bach, "Herz und Mund und Tat und Leben, BWV 147", article "Out of the shadows". https://www.bachvereniging.nl/en/bwv/bwv-147
-- [^bach-org]: The Bach Choir of Bethlehem, programme notes, "Cantata BWV 147". https://www.bach.org/bwv147.php
+- [^bach-org]: The Bach Choir of Bethlehem, program notes, "Cantata BWV 147". https://www.bach.org/bwv147.php
 - [^bach-cantatas-cm]: Thomas Braatz and Aryeh Oron, "Werde munter, mein Gemüte", Chorale Melodies used in Bach's Vocal Works, Bach Cantatas Website (2005). https://bach-cantatas.com/CM/Werde-munter.htm
 - [^hymnary-text]: Hymnary.org, "Jesu, joy of man's desiring" (text), with notes on Robert Bridges and Martin Janus. https://hymnary.org/text/jesu_joy_of_mans_desiring
 - [^hymnary-tune]: Hymnary.org, "WERDE MUNTER" (tune), with the Psalter Hymnal Handbook's note on Johann Schop. https://hymnary.org/tune/werde_munter_schop
@@ -186,6 +186,6 @@ The soprano sings the tune, Bach's form of Schop's melody, mostly on B, C and D,
 - [^poets-org]: Academy of American Poets, "Robert Bridges", poets.org. https://poets.org/poet/robert-bridges
 - [^blezzard]: Judith Blezzard, "The Yattendon Hymnal", The Church Music Society. https://church-music.org.uk/article/yattendon-hymnal.php
 - [^bridges1912]: Robert Bridges, *The Poetical Works of Robert Bridges, excluding the eight dramas* (London: Oxford University Press, 1912), full text searched; Internet Archive. https://archive.org/details/poeticalworksofr00brid
-- [^penn-hess]: University of Pennsylvania Libraries catalogue, *Jesu, joy of man's desiring: the chorale from cantata no. 147*, arr. for piano by Myra Hess ([London]; New York: Oxford University Press, [1926]), M33.5.B2 H47 1926. https://find.library.upenn.edu/catalog/999957223503681
-- [^madrid-hess]: Biblioteca Digital de Madrid, catalogue record 460805, *Jesu, joy of man's desiring: chorale from cantata 147*, arranged for piano by Myra Hess (London: Oxford University Press, cop. 1926), Real Academia de Bellas Artes de San Fernando, LQ-198. https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/en/consulta/registro.do?id=460805
+- [^penn-hess]: University of Pennsylvania Libraries catalog, *Jesu, joy of man's desiring: the chorale from cantata no. 147*, arr. for piano by Myra Hess ([London]; New York: Oxford University Press, [1926]), M33.5.B2 H47 1926. https://find.library.upenn.edu/catalog/999957223503681
+- [^madrid-hess]: Biblioteca Digital de Madrid, catalog record 460805, *Jesu, joy of man's desiring: chorale from cantata 147*, arranged for piano by Myra Hess (London: Oxford University Press, cop. 1926), Real Academia de Bellas Artes de San Fernando, LQ-198. https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/en/consulta/registro.do?id=460805
 - [^kjv]: The Holy Bible, King James Version: John 1:1 to 3, Luke 1:39 to 45, Revelation 7:17 (the link opens the first of the three). https://bible-api.com/john+1:1-3?translation=kjv

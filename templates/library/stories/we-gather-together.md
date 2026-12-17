@@ -30,9 +30,9 @@ We Gather Together, sung to the tune KREMSER and once known in America as the Pr
 
 ![[1]]
 
-**The page.** In the Ghent University copy of 1626, the song stands on the page numbered 170, straight after Valerius's account of 1597 [^valerius1626]. Two pages earlier, a note in the margin marks the year and "the battle of Turnhout, and great victory of Prince Maurits": on 24 January his cavalry routed a Spanish force, and its commander, Count Varax, was killed [^valerius1626][^rct][^dbnl1942]. Valerius writes that days of prayer and thanksgiving were held, giving God alone the honour, and medals struck reading "Venit, Vidit, Deus vicit": he came, he saw, God conquered [^valerius1626][^komter1942]. A short poem and quotations, the last from Psalm 33, lead into the song [^valerius1626][^kjv-ps33].
+**The page.** In the Ghent University copy of 1626, the song stands on the page numbered 170, straight after Valerius's account of 1597 [^valerius1626]. Two pages earlier, a note in the margin marks the year and "the battle of Turnhout, and great victory of Prince Maurits": on 24 January his cavalry routed a Spanish force, and its commander, Count Varax, was killed [^valerius1626][^rct][^dbnl1942]. Valerius writes that days of prayer and thanksgiving were held, giving God alone the honor, and medals struck reading "Venit, Vidit, Deus vicit": he came, he saw, God conquered [^valerius1626][^komter1942]. A short poem and quotations, the last from Psalm 33, lead into the song [^valerius1626][^kjv-ps33].
 
-The song has no title, only "Stem: Hey wilder dan wild", the tune to sing it to [^valerius1626]. The melody stands in diamond-headed notes with the first verse under it, opening on a large decorated letter; the other three verses follow, two side by side and the last centred under them, and lute tablature runs along the foot [^valerius1626].
+The song has no title, only "Stem: Hey wilder dan wild", the tune to sing it to [^valerius1626]. The melody stands in diamond-headed notes with the first verse under it, opening on a large decorated letter; the other three verses follow, two side by side and the last centered under them, and lute tablature runs along the foot [^valerius1626].
 
 ![[2]]
 
@@ -177,7 +177,7 @@ Hundreds: Hymnary.org lists it as published in 257 hymnals [^hymnary-text]. Amon
 
 ## Sing next
 
-- [Shall We Gather at the River](/songs/shall-we-gather): another American church favourite about gathering, in Robert Lowry's four parts of 1869.
+- [Shall We Gather at the River](/songs/shall-we-gather): another American church favorite about gathering, in Robert Lowry's four parts of 1869.
 - [Come, Thou Fount of Every Blessing](/songs/come-thou-fount): another hymn of praise in four parts, ours from The Methodist Hymnal of 1905.
 - [Holy, Holy, Holy](/songs/holy-holy-holy): another nineteenth-century hymn of praise in four parts, to John Bacchus Dykes's tune of 1861.
 

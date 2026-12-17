@@ -100,7 +100,7 @@ Our arrangement is read from Sharp's page, a tone higher, in D, on the harmony o
 
 ## Did you know?
 
-- In a medieval poem about seasick pilgrims sailing to the shrine of St James, the orders shouted on deck include "Hale the bowelyne!" Its Victorian editors dated the Cambridge manuscript to Henry VI's reign; a later catalogue dates it to the late 1400s or early 1500s [^wright][^furnivall][^arlima].
+- In a medieval poem about seasick pilgrims sailing to the shrine of St James, the orders shouted on deck include "Hale the bowelyne!" Its Victorian editors dated the Cambridge manuscript to Henry VI's reign; a later catalog dates it to the late 1400s or early 1500s [^wright][^furnivall][^arlima].
 - Terry heard from Sir Walter Runciman of about thirty apprentices, gathered on one ship while their crews were ashore, who hoisted a topsail for fun, sang "Haul the Bowlin'" to sweat it up, and kept on until the topsail yard broke in two [^terry].
 
 ## Singing it
@@ -151,7 +151,7 @@ The soprano sings the tune. In our arrangement the soprano is the shantyman, sin
 - [^clowes]: William Laird Clowes, *The Royal Navy: A History from the Earliest Times to the Present*, vol. 1 (London: Sampson Low, Marston & Co., 1897), pp. 343 and 344, and 415 to 417; University of California Libraries copy, Internet Archive item royalnavyhistory01clow, scan. https://archive.org/details/royalnavyhistory01clow
 - [^wright]: Thomas Wright and James Orchard Halliwell, eds., *Reliquiae Antiquae*, vol. 1 (London: John Russell Smith, 1845), pp. 2 and 3, from Trinity College, Cambridge, MS R.3.19 (p. 2 at scan page n15); University of Toronto copy, Internet Archive item reliquiaeantiqua01wriguoft, scan. https://archive.org/details/reliquiaeantiqua01wriguoft/page/n15
 - [^furnivall]: Frederick J. Furnivall, ed., *The Stacions of Rome and The Pilgrims Sea-Voyage* (London: Early English Text Society, N. Trübner & Co., 1867), "The Pilgrims Sea-Voyage and Sea-Sickness", pp. 37 and 38, from Trinity College, Cambridge, MS R.3.19; University of Toronto, PIMS copy, Internet Archive item stacionsofromepi00furnuoft, scan. https://archive.org/details/stacionsofromepi00furnuoft
-- [^arlima]: ARLIMA, Archives de littérature du Moyen Âge, "Cambridge, Trinity College, R.3.19", citing M. R. James's catalogue of the college's manuscripts. https://arlima.net/mss/united_kingdom/cambridge/trinity_college/R_3_19.html
+- [^arlima]: ARLIMA, Archives de littérature du Moyen Âge, "Cambridge, Trinity College, R.3.19", citing M. R. James's catalog of the college's manuscripts. https://arlima.net/mss/united_kingdom/cambridge/trinity_college/R_3_19.html
 - [^balladindex]: Robert B. Waltz and David G. Engle, *The Traditional Ballad Index*, "Haul on the Bowline" (California State University, Fresno), Roud 652, with its references and alternate titles. https://balladindex.org/Ballads/Doe009b.html
 - [^winick]: Stephen Winick, "A Deep Dive Into Sea Shanties", *Folklife Today*, American Folklife Center, Library of Congress (29 January 2021). https://blogs.loc.gov/folklife/2021/01/a-deep-dive-into-sea-shanties/
 - [^csp]: David Sutcliffe, *Cecil Sharp's People*, "Short, John" (2019), citing the Vaughan Williams Memorial Library and parish and census records. https://cecilsharpspeople.org.uk/john-short.html

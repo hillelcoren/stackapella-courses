@@ -67,7 +67,7 @@ Praise to the Lord, the Almighty, the King of Creation is the English form of Lo
 
 **Two psalms.** Neander built the hymn on Psalm 103 and Psalm 150 [^julian][^neander1680]. Psalm 103 begins: "Bless the Lord, O my soul: and all that is within me, bless his holy name", then "forget not all his benefits" [^kjv]. Psalm 150, the last psalm, calls for praise on every instrument and ends "Let every thing that hath breath praise the Lord" [^kjv]. Neander's last stanza borrows from both almost word for word [^neander1680][^kjv].
 
-**The English we sing.** Winkworth made four stanzas from Neander's five. Hymnology Archive and the Psalter Hymnal Handbook say she left out his third, about God's gift of health and his care in trouble; Julian says the fourth [^hymnarchive][^hymnary-text][^julian]. Set side by side, the texts favour the third: her third stanza's "Ponder anew What the Almighty can do" is his fourth's "Dencke daran, Was der Allmächtige kan", and of his third only its wings spread over you may echo, in her second stanza's "Shelters thee under His wings" [^cbe1863][^neander1680].
+**The English we sing.** Winkworth made four stanzas from Neander's five. Hymnology Archive and the Psalter Hymnal Handbook say she left out his third, about God's gift of health and his care in trouble; Julian says the fourth [^hymnarchive][^hymnary-text][^julian]. Set side by side, the texts favor the third: her third stanza's "Ponder anew What the Almighty can do" is his fourth's "Dencke daran, Was der Allmächtige kan", and of his third only its wings spread over you may echo, in her second stanza's "Shelters thee under His wings" [^cbe1863][^neander1680].
 
 **Verse 1.** "Praise to the Lord! the Almighty, the King of creation!" Neander's König der Ehren is the King of glory [^neander1680]. "O my soul, praise Him, for He is thy health and salvation" speaks to the singer's own soul, as Psalm 103 does [^cbe1863][^kjv]. "All ye who hear, Now to His temple draw near" calls everyone to God's house. Neander instead wakes the "Psalter und Harffe", psaltery and harp, as in Psalm 108 [^neander1680][^kjv]. A psaltery is a plucked string instrument [^dli].
 
@@ -222,7 +222,7 @@ Its old words and tune are. Neander's German was printed in 1680, the tune in 16
 
 ## Sources
 
-- [^neander1680]: Joachim Neander, *A & Ω. Joachimi Neandri Glaub- und Liebes-übung: Auffgemuntert durch Einfältige Bundes-Lieder und Danck-Psalmen* (Herman Brauer, Bremen, 1680), pp. 46 to 49, Staats- und Universitätsbibliothek Bremen, r the 971.1 x nea/575, the only known copy of the first edition, digitised by the library; pages read in the reproduction at Hymnology Archive, Fig. 1. https://nbn-resolving.org/urn:nbn:de:gbv:46:1-115194
+- [^neander1680]: Joachim Neander, *A & Ω. Joachimi Neandri Glaub- und Liebes-übung: Auffgemuntert durch Einfältige Bundes-Lieder und Danck-Psalmen* (Herman Brauer, Bremen, 1680), pp. 46 to 49, Staats- und Universitätsbibliothek Bremen, r the 971.1 x nea/575, the only known copy of the first edition, digitized by the library; pages read in the reproduction at Hymnology Archive, Fig. 1. https://nbn-resolving.org/urn:nbn:de:gbv:46:1-115194
 - [^suub]: Staats- und Universitätsbibliothek Bremen, *Aktuelles Sammlungsstück: Joachim Neander, Glaub- und Liebesübung, Bremen 1680* (2021). https://www.suub.uni-bremen.de/uploads/cms/files/SuUB_Sammlungsstueck_2021_Neander.pdf
 - [^julian]: John Julian (ed.), *A Dictionary of Hymnology*, 2nd ed. (John Murray, 1907), vol. 1, p. 683, "Lobe den Herren den mächtigen König der Ehren" (signed J. M.). https://archive.org/details/dictionaryofhymn01lond/page/n706
 - [^julian-neander]: John Julian (ed.), *A Dictionary of Hymnology* (1907), "Neander, Joachim", as reproduced at Hymnary.org. https://hymnary.org/person/Neander_Joachim
@@ -237,7 +237,7 @@ Its old words and tune are. Neander's German was printed in 1680, the tune in 16
 - [^bachvereniging]: Netherlands Bach Society, *Lobe den Herren, den mächtigen König der Ehren, BWV 137*. https://bachvereniging.nl/en/bwv/bwv-137
 - [^durr]: Alfred Dürr, notes on BWV 137, quoted in the Bach Cantatas Website's guide to the cantata. https://bach-cantatas.com/Guide/BWV137-Guide.htm
 - [^psalter1744]: *Das Kleine Davidische Psalterspiel der Kinder Zions* (Christoph Saur, Germantown, Pennsylvania, 1744), No. 286, p. 277, page scan at Hymnary.org. https://hymnary.org/hymn/DDPK1744/page/277
-- [^upenn]: Penn Libraries catalogue, *Das Kleine Davidische Psalterspiel der Kinder Zions* (Germantown: Christoph Saur, 1744), Historical Society of Pennsylvania copy. https://find.library.upenn.edu/catalog/9979891295403681
+- [^upenn]: Penn Libraries catalog, *Das Kleine Davidische Psalterspiel der Kinder Zions* (Germantown: Christoph Saur, 1744), Historical Society of Pennsylvania copy. https://find.library.upenn.edu/catalog/9979891295403681
 - [^eh1906]: *The English Hymnal* (Oxford University Press, 1906), No. 536, page scan at Wikisource. https://en.wikisource.org/wiki/Page:The_English_hymnal_(1906).djvu/722
 - [^hoos1926]: *The Hymnal and Order of Service* (Augustana Book Concern, Rock Island, Illinois, 1926), No. 324, topical index at Hymnary.org. https://hymnary.org/hymn/HOoS1926/324
 - [^lw1982]: *Lutheran Worship* (1982), No. 444, at Hymnary.org. https://hymnary.org/hymn/LW1982/444

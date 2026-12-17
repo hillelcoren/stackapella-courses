@@ -129,7 +129,7 @@ Which now the angels sing.
 
 ## How it is sung
 
-It is sung at Christmas. Its meter is common meter doubled, 8.6.8.6 D, which British books call D.C.M., double common metre [^hymnary-text][^chwt1874][^methodist].
+It is sung at Christmas. Its meter is common meter doubled, 8.6.8.6 D, which British books call D.C.M., double common meter [^hymnary-text][^chwt1874][^methodist].
 
 American books use Willis's CAROL: The United Methodist Hymnal has it at No. 218, in B-flat [^umh218]. British books use Sullivan's NOEL: the Church of Scotland's Church Hymnary (fourth edition) at No. 303, in F, and the British Methodists' Singing the Faith at No. 205 [^ch4-303][^methodist]. The Episcopal Church's Hymnal 1982 prints both, No. 89 to CAROL and No. 90 to NOEL [^eh1982-89][^eh1982-90].
 

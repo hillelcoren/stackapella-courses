@@ -265,7 +265,7 @@ By her own account she sang a song close to it, as a warning. In Sarah H. Bradfo
 ## Sources
 
 - [^contrabands1861]: Thomas Baker, arr., *The Song of the "Contrabands": "O Let My People Go"*, words and music obtained through the Rev. L. C. Lockwood (New York: Horace Waters, 1861), cover and pp. 2 to 5; The Filson Historical Society, Sheet Music Collection, 781.62 B168s (call number written on p. 3), images 1 to 5. https://filsonhistorical.omeka.net/items/show/6797
-- [^uva]: University of Virginia Library, *Voices of Civil War Virginia*, "The song of the 'contrabands': O let my people go. New York: Horace Waters, 1861", catalogue record. https://explore.lib.virginia.edu/items/show/5859
+- [^uva]: University of Virginia Library, *Voices of Civil War Virginia*, "The song of the 'contrabands': O let my people go. New York: Horace Waters, 1861", catalog record. https://explore.lib.virginia.edu/items/show/5859
 - [^canterbury]: J. R. Watson and Emma Hornby, eds., *The Canterbury Dictionary of Hymnology*, "Go down, Moses" (Canterbury Press, 2013). https://hymnology.hymnsam.co.uk/g/go-down,-moses
 - [^zoellner]: Tom Zoellner, *The Road Was Full of Thorns: Running Toward Freedom in the American Civil War* (The New Press, 2025), excerpt "Singing for Freedom", Literary Hub. https://lithub.com/singing-for-freedom-how-those-fleeing-slavery-found-new-lives-in-the-north
 - [^pitt]: University of Pittsburgh, *Voices Across Time*, teacher's guide, "Go Down Moses". https://voices.pitt.edu/TeachersGuide/Unit%203/GoDownMoses.htm

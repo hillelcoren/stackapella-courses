@@ -125,7 +125,7 @@ Our arrangement reads the tune and verses 1 to 3 of the six, each with the refra
 ## Versions and other words
 
 - **Bramley and Stainer.** Their Christmas Carols New and Old printed the words in 1871 to a different tune, with "Now both are full well grown" in the first verse [^hymnary-bs][^sutcliffe-clayton]. Sharp names their version, and Chope's, as variants [^sharp1911].
-- **The Sans Day Carol.** A Cornish carol, "The Holly Bears a Berry", is named after the village of St Day, where it was taken down. It sings of holly berries of several colours, and the Roud Folk Song Index files it with The Holly and the Ivy as number 514 [^balladindex-sans][^mainlynorfolk-sans][^glostrad-song].
+- **The Sans Day Carol.** A Cornish carol, "The Holly Bears a Berry", is named after the village of St Day, where it was taken down. It sings of holly berries of several colors, and the Roud Folk Song Index files it with The Holly and the Ivy as number 514 [^balladindex-sans][^mainlynorfolk-sans][^glostrad-song].
 
 ## Singing it
 

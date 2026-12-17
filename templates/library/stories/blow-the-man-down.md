@@ -168,7 +168,7 @@ The soprano. In our arrangement the soprano is the shantyman, singing every call
 
 ## Sing next
 
-- [Blow, Boys, Blow](/songs/blow-boys-blow): its neighbour in Terry's book, No. 15, another halyard shanty that calls on the "bully boys".
+- [Blow, Boys, Blow](/songs/blow-boys-blow): its neighbor in Terry's book, No. 15, another halyard shanty that calls on the "bully boys".
 - [Haul Away, Joe](/songs/haul-away-joe): another pulling shanty where the soprano sings each call alone and everyone answers.
 - [Drunken Sailor](/songs/drunken-sailor): a quick shanty from the same books, Whall's and Terry's, with a chorus for everyone.
 

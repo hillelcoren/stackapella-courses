@@ -127,7 +127,7 @@ In life, in death, O Lord, abide with me.
 
 Hymns Ancient and Modern placed it among its evening hymns in 1861 [^ham1861][^ham1875], but it is above all a funeral hymn [^canterbury][^julian]. EVENTIDE is in 10.10.10.10 meter: four lines of ten syllables [^ham1861][^ham1875].
 
-Our arrangement is Monk's own four parts in E-flat, read from the 1861 book and checked note for note against the 1875 one. We sing verse 1 slowly, a breath before each line, in crotchets where Monk wrote minims. Each syllable gets one note, so five notes the hymnal slips in under held syllables are left out; one tenor note is changed to avoid a leap of a minor sixth, and the Amen is left out.
+Our arrangement is Monk's own four parts in E-flat, read from the 1861 book and checked note for note against the 1875 one. We sing verse 1 slowly, a breath before each line, in quarter notes where Monk wrote half notes. Each syllable gets one note, so five notes the hymnal slips in under held syllables are left out; one tenor note is changed to avoid a leap of a minor sixth, and the Amen is left out.
 
 ## Versions and other words
 
@@ -135,7 +135,7 @@ Julian compared four early texts: Lyte's manuscript, the 1847 leaflet, the Remai
 
 ## Did you know?
 
-- The Massed Bands of India's armed forces played it at the Beating Retreat ceremony, which closes the Republic Day celebrations, every year from 1950. It was dropped from the programme in 2022, and the reports called it a favourite of Mahatma Gandhi [^dawn2020][^scroll2022].
+- The Massed Bands of India's armed forces played it at the Beating Retreat ceremony, which closes the Republic Day celebrations, every year from 1950. It was dropped from the program in 2022, and the reports called it a favorite of Mahatma Gandhi [^dawn2020][^scroll2022].
 
 ## Singing it
 

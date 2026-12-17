@@ -89,7 +89,7 @@ Our arrangement, read from the same copy, is in 3/4, written in A, a step above 
 
 ## Versions and other words
 
-The old mill stream was a common setting for songs of the day: the same 1910 copyright catalogue lists Waiting by the Old Mill Stream, by B. R. Hardy and Alfred Olaff, entered on 23 June 1910 [^cce1910b]. Taylor came back to the scene himself: Down Where the Old Mill Stream Flows, with music by Earl K. Smith, came out under his firm's name in 1914 [^wisc], and On the Banks of the Old Mill Stream, words and music by Taylor, was entered for copyright by Forster on 27 December 1937, a month after his death [^cce1938].
+The old mill stream was a common setting for songs of the day: the same 1910 copyright catalog lists Waiting by the Old Mill Stream, by B. R. Hardy and Alfred Olaff, entered on 23 June 1910 [^cce1910b]. Taylor came back to the scene himself: Down Where the Old Mill Stream Flows, with music by Earl K. Smith, came out under his firm's name in 1914 [^wisc], and On the Banks of the Old Mill Stream, words and music by Taylor, was entered for copyright by Forster on 27 December 1937, a month after his death [^cce1938].
 
 ## Did you know?
 
@@ -123,7 +123,7 @@ The lead. In our barbershop arrangement the lead carries Taylor's melody, with t
 ## Sing next
 
 - [Let Me Call You Sweetheart](/songs/let-me-call-you-sweetheart): another 1910 waltz-time love song in barbershop chords.
-- [Sweet Adeline](/songs/sweet-adeline): the barbershop favourite of 1903, a good next quartet song.
+- [Sweet Adeline](/songs/sweet-adeline): the barbershop favorite of 1903, a good next quartet song.
 - [Daisy Bell](/songs/daisy-bell): an older waltz song, from 1892, with a chorus everyone joins.
 
 ## Sources

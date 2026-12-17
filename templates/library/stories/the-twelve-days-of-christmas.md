@@ -26,7 +26,7 @@ The Twelve Days of Christmas, often written The 12 Days of Christmas, is an Engl
 
 **A threepenny book.** Mirth without Mischief was made for children out of school hours. Its title page promises a game about a frog, the art of talking with the fingers, an alphabet, and The Twelve Days of Christmas [^mirth]. The song fills pages 5 to 16, headed "Sung at King Pepin's Ball", a day to a page, with a woodcut of each new gift [^mirth]. There is no music [^mirth].
 
-The book has no date. It is often put at about 1780, but the copy we read is catalogued as 1800, and Princeton's Index of Medieval Art hedges between the two [^cotsen][^mirth][^princeton]. The title page leans later. It names the printer as J. Davenport of George's Court, and a directory of the London book trades has a printer, Joshua Davenport, at George Court, Clerkenwell, only from 1800 to 1802 [^mirth][^maxted]. If he is the same man, the book is about twenty years younger than most people say.
+The book has no date. It is often put at about 1780, but the copy we read is cataloged as 1800, and Princeton's Index of Medieval Art hedges between the two [^cotsen][^mirth][^princeton]. The title page leans later. It names the printer as J. Davenport of George's Court, and a directory of the London book trades has a printer, Joshua Davenport, at George Court, Clerkenwell, only from 1800 to 1802 [^mirth][^maxted]. If he is the same man, the book is about twenty years younger than most people say.
 
 **Newcastle.** William Henry Husk, who put the song in his carol book of 1868, said it was "found on broadsides printed at Newcastle at various periods during the last hundred and fifty years" [^husk1868][^dnb-husk]. No sheet that old has turned up in our reading. One by the printer Angus, now at Harvard, was judged in 1917 to be from "about 1800 or perhaps earlier" [^kittredge1917]. In 1855 a Newcastle man remembered the song as "extremely popular as a schoolboy's Christmas chant" [^nq1855].
 
@@ -44,7 +44,7 @@ The article's list also fits the wrong song. It has calling birds, eleven pipers
 
 ### Timeline
 
-- About 1800: Mirth without Mischief prints the words in London; some catalogues say about 1780 [^mirth][^princeton]
+- About 1800: Mirth without Mischief prints the words in London; some catalogs say about 1780 [^mirth][^princeton]
 - 1843: Halliwell's Nursery Rhymes of England, which already had it in 1842, gives it among the games in its second edition, with canary birds [^halliwell1843][^kittredge1917]
 - 1868: Husk's Songs of the Nativity calls it a forfeits game and counts 364 gifts [^husk1868][^dnb-husk]
 - 1905: Cecil Sharp prints two Somerset tunes; an American journal prints three more [^sharp1905][^barry1905]
@@ -199,7 +199,7 @@ and a Partridge in a Pear Tree.
 
 For a long time it was something you played. A London chapbook that Princeton's Cotsen library dates to 1825 or before prints rules for its forfeits [^cotsen]. Halliwell explained it in a line: "Each child in succession repeats the gifts of the day, and forfeits for each mistake" [^halliwell1843]. Alice Gomme described a house where it was played every Twelfth Night, before the mince pies. The company sat round the room. The leader said the first day, everyone repeated it in turn, then the leader added the second, and so on to twelve. Each slip cost a small belonging, which had to be won back by doing a penance [^gomme1898].
 
-It was sung, too, and loudly. The painter William Bell Scott, remembering Newcastle parties, says an elderly lady would begin "in a high clear voice", with her neighbours taking it up one by one, until the whole room was roaring. When he wrote the words down he put the rings in capitals: "FIVE GOLD RINGS!!!" [^scott1892]. In Somerset Sharp heard it sung backwards, from the twelfth day down to the first and then up again, twenty-three verses in all. Country singers, he wrote, valued such songs as "tests of memory and endurance" [^sharp1905].
+It was sung, too, and loudly. The painter William Bell Scott, remembering Newcastle parties, says an elderly lady would begin "in a high clear voice", with her neighbors taking it up one by one, until the whole room was roaring. When he wrote the words down he put the rings in capitals: "FIVE GOLD RINGS!!!" [^scott1892]. In Somerset Sharp heard it sung backwards, from the twelfth day down to the first and then up again, twenty-three verses in all. Country singers, he wrote, valued such songs as "tests of memory and endurance" [^sharp1905].
 
 Austin's setting keeps that spirit. Most gifts go by in quick bars of three beats, then everything broadens into four for "Five Gold Rings", and in the last verse the singer gets a flourish on "Gold" [^austin1909].
 
@@ -232,7 +232,7 @@ Half of it is. Six of the twelve gifts are birds: the partridge, the turtle dove
 
 ### What do the five golden rings mean?
 
-They are most likely just rings. The earliest known printing has a picture, and it shows five pieces of jewellery [^mirth]. Because the gifts around them are birds, some people think the rings were birds too. Anne Gilchrist suggested goldfinches in 1916, and the Horniman Museum mentions the rings on a pheasant's neck [^jfss1916][^horniman]. No early copy we have read says so.
+They are most likely just rings. The earliest known printing has a picture, and it shows five pieces of jewelry [^mirth]. Because the gifts around them are birds, some people think the rings were birds too. Anne Gilchrist suggested goldfinches in 1916, and the Horniman Museum mentions the rings on a pheasant's neck [^jfss1916][^horniman]. No early copy we have read says so.
 
 ### Is it four calling birds or colly birds?
 
@@ -254,14 +254,14 @@ Only by its calendar. The twelve days themselves are a church season, from Chris
 
 ## Sources
 
-- [^mirth]: *Mirth without Mischief* (London: printed by J. Davenport for C. Sheppard, undated; catalogued as 1800), title page, introduction, and pp. 5 to 20; British Museum copy on microfilm, facsimile. https://archive.org/details/bim_eighteenth-century_mirth-without-mischief-_1800
+- [^mirth]: *Mirth without Mischief* (London: printed by J. Davenport for C. Sheppard, undated; cataloged as 1800), title page, introduction, and pp. 5 to 20; British Museum copy on microfilm, facsimile. https://archive.org/details/bim_eighteenth-century_mirth-without-mischief-_1800
 - [^princeton]: Index of Medieval Art, Princeton University, "Five Gold Rings" (December 20, 2021), fig. 1 and caption. https://ima.princeton.edu/2021/12/20/five-gold-rings/
 - [^cotsen]: Cotsen Children's Library, Princeton University, "A 'Twelve Days of Christmas' Chapbook Where the Lords Leap on Poles" (January 2013). https://cotsen.blogs.princeton.edu/2013/01/for-the-twelfth-day-of-christmas/
 - [^maxted]: Ian Maxted, *The London Book Trades 1775 to 1800* (Exeter Working Papers in Book History), letter D, "Davenport, Joshua". http://bookhistory.blogspot.com/2007/01/london-1775-1800-d.html
 - [^halliwell1843]: James Orchard Halliwell, *The Nursery Rhymes of England*, 2nd ed. (London, 1843), No. CCLXXII, pp. 155 and 156; facsimile. https://archive.org/details/nurseryrhymesofe00halluoft
 - [^nq1855]: Robert S. Salmon, "Christmas Jingle", *Notes and Queries*, 1st series, vol. 12 (December 29, 1855), pp. 506 and 507, with the editor's note; facsimile. https://archive.org/details/notesqueriesmedi12lond
 - [^coussemaker1856]: Edmond de Coussemaker, *Chants populaires des Flamands de France* (Ghent: Gyselynck, 1856), pp. 133 to 135; facsimile. https://archive.org/details/bub_gb_Ck0_AAAAcAAJ
-- [^husk1868]: William Henry Husk, *Songs of the Nativity* (London: John Camden Hotten, 1868; the copy read is catalogued 1884), pp. 181 to 185, "The Twelve Days of Christmas"; facsimile. https://archive.org/details/songsofnativityb00husk
+- [^husk1868]: William Henry Husk, *Songs of the Nativity* (London: John Camden Hotten, 1868; the copy read is cataloged 1884), pp. 181 to 185, "The Twelve Days of Christmas"; facsimile. https://archive.org/details/songsofnativityb00husk
 - [^dnb-husk]: Louisa M. Middleton, "Husk, William Henry", *Dictionary of National Biography*, vol. 28 (London: Smith, Elder, 1891), at Wikisource. https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Husk,_William_Henry
 - [^cliftonian1869]: "An Antiquarian", "Christmas Carols", *The Cliftonian*, No. V (Clifton: J. Baker, March 1869), pp. 145 and 146; facsimile. https://archive.org/details/cliftonianamaga00englgoog/page/n170
 - [^chambers1870]: Robert Chambers, *Popular Rhymes of Scotland* (London and Edinburgh: W. & R. Chambers, 1870), pp. 42 and 43, "The Yule Days"; facsimile. https://archive.org/details/popularrhymesofs00chamuoft

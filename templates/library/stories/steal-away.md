@@ -40,7 +40,7 @@ Steal Away, also sung as Steal Away to Jesus, is an African American spiritual, 
 
 ![[4]]
 
-**Myth and record.** Often told: Nat Turner, who led a revolt of enslaved people in Southampton County, Virginia, in August 1831, used Steal Away to call secret meetings; or the song signalled an escape on the Underground Railroad [^yale1992][^carnegiefolk][^bordewich]. Also told: Queen Victoria asked for it [^okhist][^natarchives]. What the record shows: Turner's confession, taken down by Thomas R. Gray and printed in 1831, mentions no song [^turner1831][^encva]. The early accounts present a religious song, and the Willis tradition ties it to Wallace Willis and the Choctaw Nation, far from Turner's Virginia [^seward1872][^flickinger1914][^okhist]. A historian of the Underground Railroad names Steal Away among songs said to have signalled escape and finds no evidence that any song was used that way [^bordewich]. Pike, who was in the room, wrote that the Duke asked for it, not the Queen [^pike1875]. A second meaning in spirituals is documented, though: Frederick Douglass wrote in 1855 that when he and his friends sang of Canaan, "the north was our Canaan" [^douglass1855]. A singer could hear freedom in this song too; that it was a code has no evidence behind it.
+**Myth and record.** Often told: Nat Turner, who led a revolt of enslaved people in Southampton County, Virginia, in August 1831, used Steal Away to call secret meetings; or the song signaled an escape on the Underground Railroad [^yale1992][^carnegiefolk][^bordewich]. Also told: Queen Victoria asked for it [^okhist][^natarchives]. What the record shows: Turner's confession, taken down by Thomas R. Gray and printed in 1831, mentions no song [^turner1831][^encva]. The early accounts present a religious song, and the Willis tradition ties it to Wallace Willis and the Choctaw Nation, far from Turner's Virginia [^seward1872][^flickinger1914][^okhist]. A historian of the Underground Railroad names Steal Away among songs said to have signaled escape and finds no evidence that any song was used that way [^bordewich]. Pike, who was in the room, wrote that the Duke asked for it, not the Queen [^pike1875]. A second meaning in spirituals is documented, though: Frederick Douglass wrote in 1855 that when he and his friends sang of Canaan, "the north was our Canaan" [^douglass1855]. A singer could hear freedom in this song too; that it was a code has no evidence behind it.
 
 ### Timeline
 
@@ -121,7 +121,7 @@ To steal away is to slip off quietly. The song asks the singer to slip away "to 
 
 ### Was Steal Away a code song for escape, or Nat Turner's signal?
 
-There is no evidence that it was. Turner's 1831 confession mentions no song, and a historian of the Underground Railroad finds no evidence that Steal Away or any other song signalled escape [^turner1831][^bordewich]. The earliest account of its origin ties it to Wallace Willis in the Choctaw Nation, far from Turner's Virginia [^flickinger1914][^okhist].
+There is no evidence that it was. Turner's 1831 confession mentions no song, and a historian of the Underground Railroad finds no evidence that Steal Away or any other song signaled escape [^turner1831][^bordewich]. The earliest account of its origin ties it to Wallace Willis in the Choctaw Nation, far from Turner's Virginia [^flickinger1914][^okhist].
 
 ### Who wrote Steal Away?
 

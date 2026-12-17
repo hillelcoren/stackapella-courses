@@ -27,7 +27,7 @@ Haul Away, Joe, also printed as "Haul Away, Jo" and "Way, Haul Away", is a sea s
 
 ![[1]]
 
-**Two old sailors in England.** On 24 October 1908 Cecil Sharp noted the shanty from Charles Robbins, aged 65, at the Marylebone Workhouse in London; it was printed in January 1914 [^fssj][^sharp]. In April 1914 he began visiting John Short at Watchet, a Somerset harbour town [^sharppeople][^halsway]. Short, born in 1839, had spent more than fifty years in sailing ships, mostly as a chanteyman, the solo singer who led the shanties, and was now the town crier [^sharp][^sharppeople][^halsway]. Of the 60 shanties in Sharp's *English Folk-Chanteys*, published that year, 46 are his; Haul Away, Joe is No. XXVII, on page 32 [^sharp][^halsway][^sharpscan].
+**Two old sailors in England.** On 24 October 1908 Cecil Sharp noted the shanty from Charles Robbins, aged 65, at the Marylebone Workhouse in London; it was printed in January 1914 [^fssj][^sharp]. In April 1914 he began visiting John Short at Watchet, a Somerset harbor town [^sharppeople][^halsway]. Short, born in 1839, had spent more than fifty years in sailing ships, mostly as a chanteyman, the solo singer who led the shanties, and was now the town crier [^sharp][^sharppeople][^halsway]. Of the 60 shanties in Sharp's *English Folk-Chanteys*, published that year, 46 are his; Haul Away, Joe is No. XXVII, on page 32 [^sharp][^halsway][^sharpscan].
 
 ![[2]]
 

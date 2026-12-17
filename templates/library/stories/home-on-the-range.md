@@ -19,7 +19,7 @@ searches: who wrote home on the range | who wrote the music for home on the rang
 original: Lomax, Cowboy Songs and Other Frontier Ballads (1910), Internet Archive | https://archive.org/details/cowboysongsother00lomauoft/page/n70/mode/1up
 ---
 
-Home on the Range, also sung as "Oh, Give Me a Home Where the Buffalo Roam", is the American song of the open plains and the state song of Kansas [^kansapedia][^kpr][^mechem]. Its words began as My Western Home, a poem by Brewster Higley, a doctor who had homesteaded in Smith County, Kansas, in 1871; the tune is credited to his neighbour Daniel E. Kelley [^mechem][^kansapedia][^kpr]. Cowboys carried it along the cattle trails, and John Lomax printed it as A Home on the Range in 1910, with no author named [^lomax1910][^mechem]. Twenty-four years later an Arizona couple sued for half a million dollars, saying it was theirs. The search that followed led back to Higley's poem [^mechem][^kansapedia][^cooper].
+Home on the Range, also sung as "Oh, Give Me a Home Where the Buffalo Roam", is the American song of the open plains and the state song of Kansas [^kansapedia][^kpr][^mechem]. Its words began as My Western Home, a poem by Brewster Higley, a doctor who had homesteaded in Smith County, Kansas, in 1871; the tune is credited to his neighbor Daniel E. Kelley [^mechem][^kansapedia][^kpr]. Cowboys carried it along the cattle trails, and John Lomax printed it as A Home on the Range in 1910, with no author named [^lomax1910][^mechem]. Twenty-four years later an Arizona couple sued for half a million dollars, saying it was theirs. The search that followed led back to Higley's poem [^mechem][^kansapedia][^cooper].
 
 ![[1]]
 
@@ -29,7 +29,7 @@ Home on the Range, also sung as "Oh, Give Me a Home Where the Buffalo Roam", is 
 
 ![[2]]
 
-**The tune.** Daniel E. Kelley, a Civil War veteran, had settled at Gaylord, in Smith County, in 1872 [^mechem][^kansapedia][^iagenweb]. He is credited with setting Higley's words to music [^kansapedia][^kpr][^mechem]. Kelley played in the Harlan orchestra with his wife and her brothers, and the song became a favourite at their dances [^kansapedia][^kpr][^mechem]. Nobody is known to have written the tune down: as Kirke Mechem of the Kansas Historical Society put it in 1949, there is no reason to think Kelley ever did [^mechem].
+**The tune.** Daniel E. Kelley, a Civil War veteran, had settled at Gaylord, in Smith County, in 1872 [^mechem][^kansapedia][^iagenweb]. He is credited with setting Higley's words to music [^kansapedia][^kpr][^mechem]. Kelley played in the Harlan orchestra with his wife and her brothers, and the song became a favorite at their dances [^kansapedia][^kpr][^mechem]. Nobody is known to have written the tune down: as Kirke Mechem of the Kansas Historical Society put it in 1949, there is no reason to think Kelley ever did [^mechem].
 
 **In the papers.** The Kirwin Chief, of Kirwin in Phillips County, printed the poem on 21 March 1874 [^kansapedia][^kansapedia-higley][^mechem]. On 26 February 1876 it ran the poem again on its front page [^kansapedia][^mechem]. The heading was "PLAGIARISM": another paper had printed the poem under someone else's name, and the Chief set the record straight, crediting "Dr. B. Higley, of Beaver creek, Smith county, Kansas" [^mechem]. That 1876 page is the earliest copy Mechem could find, titled simply Western Home [^mechem]. In it the line we know as "Where seldom is heard a discouraging word" reads "never is heard", as in the Pioneer's 1914 reprint [^mechem].
 
@@ -39,7 +39,7 @@ Home on the Range, also sung as "Oh, Give Me a Home Where the Buffalo Roam", is 
 
 ![[4]]
 
-**A radio hit and a lawsuit.** Sheet music followed: one edition from San Antonio in 1925, and in 1930 a new arrangement by David Guion of Dallas [^mechem][^kansapedia]. By the early 1930s it was a radio favourite, said to be President Franklin D. Roosevelt's too [^mechem][^kansapedia]. Then, in 1934, William and Mary Goodwin of Tempe, Arizona, sued for $500,000, against the National Broadcasting Company and many publishers [^mechem][^ljworld]. They said it copied a song of theirs registered for copyright in 1905, which Mechem calls An Arizona Home and the Historical Society calls My Arizona Home [^mechem][^kansapedia][^cooper].
+**A radio hit and a lawsuit.** Sheet music followed: one edition from San Antonio in 1925, and in 1930 a new arrangement by David Guion of Dallas [^mechem][^kansapedia]. By the early 1930s it was a radio favorite, said to be President Franklin D. Roosevelt's too [^mechem][^kansapedia]. Then, in 1934, William and Mary Goodwin of Tempe, Arizona, sued for $500,000, against the National Broadcasting Company and many publishers [^mechem][^ljworld]. They said it copied a song of theirs registered for copyright in 1905, which Mechem calls An Arizona Home and the Historical Society calls My Arizona Home [^mechem][^kansapedia][^cooper].
 
 **The lawyer's search.** The publishers' trade body, the Music Publishers Protective Association, sent a New York lawyer, Samuel Moanfeldt, to find out where the song came from [^mechem][^kansapedia][^kpr]. His own report says he began on or about 15 February 1935; a later scholar places his journey in the spring of 1934 [^moanfeldt][^cooper]. In Smith County, Clarence Harlan, then 86, sang the song for him from memory, as he had sung it with the Harlan orchestra some sixty years before [^mechem][^kansapedia]. Moanfeldt traced it to Higley and Kelley in Kansas, and the Goodwins' suit never came to trial [^mechem][^kpr][^ljworld].
 
@@ -130,7 +130,7 @@ And the skies are not cloudy all day.
 
 ## How it is sung
 
-Home on the Range has been many things: a dance tune in Smith County in the 1870s, a cowboy song on the trail, a radio favourite in the 1930s, and since 1947 the state song of Kansas [^kansapedia][^mechem][^kpr].
+Home on the Range has been many things: a dance tune in Smith County in the 1870s, a cowboy song on the trail, a radio favorite in the 1930s, and since 1947 the state song of Kansas [^kansapedia][^mechem][^kpr].
 
 Our arrangement is read from Lomax's 1910 printing, which sets it in E-flat in 6/8; we sing it in G in 3/4, as a gentle waltz [^lomax1910]. We sing the first verse and the refrain, for 2 to 4 singers: soprano and alto, then the bass, then the tenor. The soprano carries the tune, the alto sings the words a third or a sixth under it, the tenor fills the middle of the chord, and the bass holds long notes on "oo", singing words only for "Home, home on the range".
 

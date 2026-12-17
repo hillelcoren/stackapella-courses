@@ -184,7 +184,7 @@ def chord_choices(mel, chords, do, lo=-9, hi=5, above=None, below=False, tune=No
 
 
 def place_do(lines, lo=-9, hi=5):
-    """The do that puts every line within the learner's window, as centred as it goes."""
+    """The do that puts every line within the learner's window, as centered as it goes."""
     steps = [n["step"] for line in lines for n in line]
     low, high = min(steps), max(steps)
     best = (lo + hi) // 2 - (low + high) // 2

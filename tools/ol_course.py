@@ -6,7 +6,7 @@ steps with the library's other parts. Breaths a beginner can take are written in
 
 The tracker hears pitch and voiced sound, not which vowel or consonant it is: steady notes (`lock`),
 every syllable on its note and beat, a phrase on one breath (`line`) and the key held through a
-repeated figure (`keyDrift`) are scored; vowel colour, the tap, the h and the joins are self-checks.
+repeated figure (`keyDrift`) are scored; vowel color, the tap, the h and the joins are self-checks.
 Pronunciation is taught on the cards, checked against the sources in the outline's "Sources".
 
     python3 -I tools/ol_course.py && python3 -I tools/coursefmt.py course/plus/other-languages/course.json

@@ -33,7 +33,7 @@ His Shirei Tefilah (Sinagogen-Gesänge), songs for the synagogue, was printed in
 
 ![[2]]
 
-**Myth and record.** Often told: the tune is Gerovitsch's own, and Zemereshet, the Israeli song archive, notes that it is sometimes credited to him. What the record shows: his own book marks the setting "A. W.", an old tune, so he harmonised a melody already sung. Who first sang it is not known.[^zemer] Zemereshet adds that the form most people sing today is simpler than the one he wrote down.[^zemer]
+**Myth and record.** Often told: the tune is Gerovitsch's own, and Zemereshet, the Israeli song archive, notes that it is sometimes credited to him. What the record shows: his own book marks the setting "A. W.", an old tune, so he harmonized a melody already sung. Who first sang it is not known.[^zemer] Zemereshet adds that the form most people sing today is simpler than the one he wrote down.[^zemer]
 
 ### Timeline
 
@@ -159,7 +159,7 @@ Our arrangement is read from Gerovitsch's page, in D minor as printed, in 4/4. W
 
 ## Versions and other words
 
-**Other tunes.** Adon Olam has a great number of melodies, some written for it and some borrowed, Jewish and not; its simple, regular metre fits them, and American congregations often sing it to popular tunes, "Rock Around the Clock" among them.[^ej][^posen] Yet in 1901 the Jewish Encyclopedia found the traditional tunes few, only four or five, the oldest seeming to be a short melody of Spanish origin.[^je]
+**Other tunes.** Adon Olam has a great number of melodies, some written for it and some borrowed, Jewish and not; its simple, regular meter fits them, and American congregations often sing it to popular tunes, "Rock Around the Clock" among them.[^ej][^posen] Yet in 1901 the Jewish Encyclopedia found the traditional tunes few, only four or five, the oldest seeming to be a short melody of Spanish origin.[^je]
 
 ![[4]]
 

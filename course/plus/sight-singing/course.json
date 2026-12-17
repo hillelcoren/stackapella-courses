@@ -724,15 +724,15 @@
                 {
                     "id": "ss-3-long",
                     "title": {"en": "Long and short", "es": "Largas y cortas"},
-                    "fact": {"id": "minim-was-the-smallest", "text": {"en": "The minim's Latin name, minima, means \"smallest\": it was once the shortest note value. And the breve, now worth two semibreves, was named from the Latin for \"short\", the root of \"brief\".", "es": "En latín, la blanca se llamaba minima, \"la más pequeña\": fue la figura más corta. Y la breve, que hoy vale dos redondas, debe su nombre al latín brevis, \"corto\"."}, "source": {"en": "C. F. Abdy Williams, The Story of Notation (1903)", "es": "C. F. Abdy Williams, The Story of Notation (1903)"}, "url": "https://archive.org/details/storyofnotation00willuoft"},
+                    "fact": {"id": "minim-was-the-smallest", "text": {"en": "The half note was once called the minima, Latin for \"smallest\": it was the shortest note value. And the breve, now worth two whole notes, was named from the Latin for \"short\", the root of \"brief\".", "es": "En latín, la blanca se llamaba minima, \"la más pequeña\": fue la figura más corta. Y la breve, que hoy vale dos redondas, debe su nombre al latín brevis, \"corto\"."}, "source": {"en": "C. F. Abdy Williams, The Story of Notation (1903)", "es": "C. F. Abdy Williams, The Story of Notation (1903)"}, "url": "https://archive.org/details/storyofnotation00willuoft"},
                     "steps": [
                         {
                             "kind": "learn",
                             "headline": {"en": "Now the notes' shapes tell you how long. A filled note with a stem is one beat; a hollow one with a stem is two. A rest is silence that still counts: this one, a beat.", "es": "Ahora la forma de cada nota te dice cuánto dura. Una nota de cabeza rellena con plica dura un tiempo; una de cabeza hueca con plica, dos. Un silencio también se cuenta: este dura un tiempo."},
                             "steps": [
-                                {"title": {"en": "Crotchet", "es": "Negra"}, "detail": {"en": "Filled, with a stem: one beat", "es": "Rellena, con plica: un tiempo"}},
-                                {"title": {"en": "Minim", "es": "Blanca"}, "detail": {"en": "Hollow, with a stem: two beats", "es": "Hueca, con plica: dos tiempos"}},
-                                {"title": {"en": "Semibreve", "es": "Redonda"}, "detail": {"en": "Hollow, no stem: four beats", "es": "Hueca, sin plica: cuatro tiempos"}}
+                                {"title": {"en": "Quarter note", "es": "Negra"}, "detail": {"en": "Filled, with a stem: one beat", "es": "Rellena, con plica: un tiempo"}},
+                                {"title": {"en": "Half note", "es": "Blanca"}, "detail": {"en": "Hollow, with a stem: two beats", "es": "Hueca, con plica: dos tiempos"}},
+                                {"title": {"en": "Whole note", "es": "Redonda"}, "detail": {"en": "Hollow, no stem: four beats", "es": "Hueca, sin plica: cuatro tiempos"}}
                             ],
                             "reviewed": false
                         },
@@ -812,13 +812,13 @@
                 {
                     "id": "ss-3-quick",
                     "title": {"en": "Quick notes", "es": "Notas rápidas"},
-                    "fact": {"id": "beams-meant-one-syllable", "text": {"en": "Vocal scores traditionally beamed quavers only when they shared one syllable, so each new syllable got its own flag. Today it's more common to beam by the beat and show shared syllables with slurs.", "es": "En las partituras vocales, por tradición, las corcheas solo se unían con barra cuando compartían una sílaba, así que cada sílaba nueva llevaba su propio corchete. Hoy es más habitual agruparlas por tiempos y marcar las sílabas compartidas con ligaduras de expresión."}, "source": {"en": "Music Publishers' Association, Standard Music Notation Practice (1993)", "es": "Music Publishers' Association, Standard Music Notation Practice (1993)"}, "url": "https://web.archive.org/web/20080407014159/http://www.mpa.org/music_notation/standard_practice.pdf"},
+                    "fact": {"id": "beams-meant-one-syllable", "text": {"en": "Vocal scores traditionally beamed eighth notes only when they shared one syllable, so each new syllable got its own flag. Today it's more common to beam by the beat and show shared syllables with slurs.", "es": "En las partituras vocales, por tradición, las corcheas solo se unían con barra cuando compartían una sílaba, así que cada sílaba nueva llevaba su propio corchete. Hoy es más habitual agruparlas por tiempos y marcar las sílabas compartidas con ligaduras de expresión."}, "source": {"en": "Music Publishers' Association, Standard Music Notation Practice (1993)", "es": "Music Publishers' Association, Standard Music Notation Practice (1993)"}, "url": "https://web.archive.org/web/20080407014159/http://www.mpa.org/music_notation/standard_practice.pdf"},
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "A quaver is half a beat. It has a flag, or it's joined to its neighbor by a beam, and two fit in one beat.", "es": "Una corchea dura medio tiempo. Lleva corchete, o va unida a su vecina con una barra, y caben dos en un tiempo."},
+                            "headline": {"en": "A eighth note is half a beat. It has a flag, or it's joined to its neighbor by a beam, and two fit in one beat.", "es": "Una corchea dura medio tiempo. Lleva corchete, o va unida a su vecina con una barra, y caben dos en un tiempo."},
                             "steps": [
-                                {"title": {"en": "Quaver", "es": "Corchea"}, "detail": {"en": "Half a beat", "es": "Medio tiempo"}},
+                                {"title": {"en": "Eighth note", "es": "Corchea"}, "detail": {"en": "Half a beat", "es": "Medio tiempo"}},
                                 {"title": {"en": "In pairs", "es": "De dos en dos"}, "detail": {"en": "Two to a beat", "es": "Dos por tiempo"}},
                                 {"title": {"en": "Say it", "es": "Dilo"}, "detail": {"en": "One-and, two-and", "es": "Uno y, dos y"}}
                             ],
@@ -914,9 +914,9 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "A dot makes a note half as long again. A dotted minim is three beats, a whole bar of a waltz.", "es": "El puntillo alarga una nota la mitad de su valor. Una blanca con puntillo dura tres tiempos, un compás entero de vals."},
+                            "headline": {"en": "A dot makes a note half as long again. A dotted half note is three beats, a whole bar of a waltz.", "es": "El puntillo alarga una nota la mitad de su valor. Una blanca con puntillo dura tres tiempos, un compás entero de vals."},
                             "steps": [
-                                {"title": {"en": "Dotted minim", "es": "Blanca con puntillo"}, "detail": {"en": "Three beats", "es": "Tres tiempos"}},
+                                {"title": {"en": "Dotted half note", "es": "Blanca con puntillo"}, "detail": {"en": "Three beats", "es": "Tres tiempos"}},
                                 {"title": {"en": "In threes", "es": "En tres tiempos"}, "detail": {"en": "Count 1, 2, 3", "es": "Cuenta 1, 2, 3"}},
                                 {"title": {"en": "A tie", "es": "Ligadura"}, "detail": {"en": "A curve joining two of the same note: sing it once and hold through", "es": "Una curva que une dos notas iguales: se canta una sola vez, sostenida"}}
                             ],
@@ -948,7 +948,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "A dotted crotchet, then a short note: long, short. No names.", "es": "Una negra con puntillo y luego una nota corta: larga, corta. Sin nombres."},
+                            "text": {"en": "A dotted quarter note, then a short note: long, short. No names.", "es": "Una negra con puntillo y luego una nota corta: larga, corta. Sin nombres."},
                             "exercise": {
                                 "tempo": 72,
                                 "turn": false,

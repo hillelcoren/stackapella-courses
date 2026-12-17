@@ -177,8 +177,8 @@ Say them as they are spelled, in the YIVO system: kh as in Scottish "loch", ey a
 - [^leksk]: "Zusman Kiselhof", *Yiddish Leksikon* (2019), from Zalmen Reyzen's *Leksikon*, vol. 3, and Berl Kagan, *Leksikon fun yidish-shraybers* (1986), col. 483. https://yleksikon.blogspot.com/2019/03/zusman-kiselhof.html
 - [^ipri]: *Historical Collection of Jewish Musical Folklore 1912-1947* (Institute for Information Recording, Kyiv), notes to CD 23, Zinoviy Kiselgof. https://www.audio.ipri.kiev.ua/aboutCD23.html
 - [^ego]: EGO, European History Online (Leibniz Institute of European History, Mainz), "An-Ski's ethnographic expedition, 1912 and 1914". https://ego-plone.uni-trier.de/en/mediainfo/san-skis-ethnographic-expedition-1912-and-1914
-- [^penn]: University of Pennsylvania Libraries, catalogue record for *Lider-zamelbukh far der yidisher shul un familie*, 4th ed. (Berlin: Juwal, [1923]). https://find.library.upenn.edu/catalog/9924242913503681
-- [^harkavy]: Alexander Harkavy, *Yidish-English-Hebreyisher verterbukh* (New York: the author, catalogued as 1925), p. 441, "kon". https://archive.org/details/nybc201108
+- [^penn]: University of Pennsylvania Libraries, catalog record for *Lider-zamelbukh far der yidisher shul un familie*, 4th ed. (Berlin: Juwal, [1923]). https://find.library.upenn.edu/catalog/9924242913503681
+- [^harkavy]: Alexander Harkavy, *Yidish-English-Hebreyisher verterbukh* (New York: the author, cataloged as 1925), p. 441, "kon". https://archive.org/details/nybc201108
 - [^league]: League for Yiddish, "Square-dancing" (1 December 2023), glossary entry "circle". https://new.leagueforyiddish.org/en/vfdv/squaredancing/
 - [^psalm4]: Psalm 4:1, in *The Holy Scriptures* (Jewish Publication Society, 1917), via Mechon Mamre. https://mechon-mamre.org/p/pt/pt2604.htm
 - [^1macc]: *The First Book of the Maccabees*, 2:4, 3:1 and 4:36 to 59, Authorized Version, in *Deuterocanonical Books of the Bible* (Project Gutenberg, eBook 124). https://www.gutenberg.org/ebooks/124

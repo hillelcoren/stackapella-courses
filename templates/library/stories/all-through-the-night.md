@@ -54,7 +54,7 @@ Harold Boulton's three verses, as Songs of the Four Nations prints them, are not
 
 **Verse 1.** Sleep, my love, and may peace stay with you all night. God will lend you guardian angels to watch over you. The sleepy hours creep softly by, and hills and valleys are steeped, soaked through, in sleep [^sf4n][^webster]. Only love stays awake to keep watch, all through the night [^sf4n].
 
-**Verse 2.** The singer is a minstrel, a wandering singer and harper, travelling alone [^webster]. The harp will praise no one else. Young love's dream is over, but the singer's strains, the songs, will still hover near the one the singer loves [^sf4n][^webster].
+**Verse 2.** The singer is a minstrel, a wandering singer and harper, traveling alone [^webster]. The harp will praise no one else. Young love's dream is over, but the singer's strains, the songs, will still hover near the one the singer loves [^sf4n][^webster].
 
 ![[2]]
 

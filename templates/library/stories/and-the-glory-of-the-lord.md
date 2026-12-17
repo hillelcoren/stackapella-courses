@@ -28,7 +28,7 @@ And the Glory of the Lord is the first chorus of Messiah, George Frideric Handel
 
 **The music.** Handel's score, now in the British Library, is headed in his hand "Messiah, an Oratorio. Part the First", and its first page notes the day he began, 22 August 1741 [^autograph][^grove1880]. He finished Part One, this chorus with it, on 28 August, and the whole oratorio by 14 September [^grove1880][^vickers2023].
 
-**Dublin and London.** Handel took Messiah to Dublin, where it was first performed in the Musick Hall in Fishamble Street at noon on Tuesday 13 April 1742, for three charities: the relief of prisoners in the city's jails, Mercer's Hospital and the Charitable Infirmary [^townsend1852][^grove1880]. Faulkner's Dublin Journal reported that above 700 people heard it and that about £400 was raised, and found that "Words are wanting to express the exquisite Delight it afforded" [^townsend1852][^schoelcher1857][^vickers2023]. London first heard it at the Covent Garden theatre on 23 March 1743, as "A New Sacred Oratorio" [^grove1880][^vickers2023][^tobin]. The London wordbook, which Jennens saw through the press, carried the motto "Majora canamus", "let us sing of greater things"; the one of 1750 that we read still prints it, and gives this chorus on page 4 [^vickers2023][^wordbook1750].
+**Dublin and London.** Handel took Messiah to Dublin, where it was first performed in the Musick Hall in Fishamble Street at noon on Tuesday 13 April 1742, for three charities: the relief of prisoners in the city's jails, Mercer's Hospital and the Charitable Infirmary [^townsend1852][^grove1880]. Faulkner's Dublin Journal reported that above 700 people heard it and that about £400 was raised, and found that "Words are wanting to express the exquisite Delight it afforded" [^townsend1852][^schoelcher1857][^vickers2023]. London first heard it at the Covent Garden theater on 23 March 1743, as "A New Sacred Oratorio" [^grove1880][^vickers2023][^tobin]. The London wordbook, which Jennens saw through the press, carried the motto "Majora canamus", "let us sing of greater things"; the one of 1750 that we read still prints it, and gives this chorus on page 4 [^vickers2023][^wordbook1750].
 
 **The Foundling Hospital.** From 1750 Handel gave Messiah every spring in the chapel of the Foundling Hospital, London's home for abandoned babies, for its funds [^grove1880][^dnb-handel][^tobin]. When he died, on 14 April 1759, he left the hospital "a fair copy of the score, and all the parts" [^brownlow1847][^dnb-handel].
 
@@ -50,7 +50,7 @@ And the Glory of the Lord is the first chorus of Messiah, George Frideric Handel
 
 Isaiah 40 begins a new message in the book of the prophet: God tells him to comfort his people and to speak kindly to Jerusalem, for her time of hardship is over [^kjv]. A voice cries out to prepare a road for God through the desert, valleys raised and mountains brought low [^kjv]. This verse says what will happen when that road is ready.
 
-**"And the glory of the Lord shall be revealed."** God's glory, his presence and splendour, will be shown openly [^kjv].
+**"And the glory of the Lord shall be revealed."** God's glory, his presence and splendor, will be shown openly [^kjv].
 
 **"And all flesh shall see it together."** "Flesh" here means people, mankind in general [^webster-flesh]: everyone will see it, all at once. The Gospel of Luke quotes this passage when John the Baptist begins to preach, ending "And all flesh shall see the salvation of God" [^kjv]. So Christians read it as pointing to Christ, and that is how Jennens uses it, before the prophecies of his birth [^vickers2023].
 
@@ -70,7 +70,7 @@ It is No. 4 in Prout's edition of Messiah, after the overture, "Comfort ye" and 
 
 Handel gives each phrase of the verse its own tune [^prout1902]. "And the glory of the Lord" dips, leaps up and then climbs step by step to "Lord", first sung by the alto alone. "Shall be revealed" runs in quick notes. "And all flesh shall see it together" falls in short steps. "For the mouth of the Lord hath spoken it" is sung on one note, in long held values. The four tunes come back in different parts and keys and are sung against each other. Near the end all four parts stop together for a bar, then sing the last "hath spoken it" slowly, marked Adagio [^prout1902].
 
-Our arrangement is read from Prout's full score of 1902, No. 4, "Allegro", crotchet = 100, in A major and three beats to the bar [^prout1902]. We sing the whole chorus in Handel's four voice parts, in his key, at his tempo, with every note and word as Prout prints them. The orchestra is left out: the alto starts the song alone, as Handel has it, the orchestra's ten bars of introduction are not played, and its two short interludes become a bar's rest each. The slow ending is written out half as slow again, because a song keeps one tempo. We have written in breaths for beginners where a line ran long. It lasts about three and three quarter minutes, for four singers only, because the tunes pass from part to part.
+Our arrangement is read from Prout's full score of 1902, No. 4, "Allegro", quarter note = 100, in A major and three beats to the bar [^prout1902]. We sing the whole chorus in Handel's four voice parts, in his key, at his tempo, with every note and word as Prout prints them. The orchestra is left out: the alto starts the song alone, as Handel has it, the orchestra's ten bars of introduction are not played, and its two short interludes become a bar's rest each. The slow ending is written out half as slow again, because a song keeps one tempo. We have written in breaths for beginners where a line ran long. It lasts about three and three quarter minutes, for four singers only, because the tunes pass from part to part.
 
 ## Did you know?
 
@@ -92,7 +92,7 @@ Isaiah 40:5, in the King James Version: "And the glory of the LORD shall be reve
 
 ### What key is And the Glory of the Lord in?
 
-A major, in three beats to the bar, marked Allegro, with a crotchet at 100, in Ebenezer Prout's edition of 1902, which follows Handel's own score [^prout1902]. We sing it in that key and at that speed, in Handel's four voice parts [^prout1902].
+A major, in three beats to the bar, marked Allegro, with a quarter note at 100, in Ebenezer Prout's edition of 1902, which follows Handel's own score [^prout1902]. We sing it in that key and at that speed, in Handel's four voice parts [^prout1902].
 
 ### Which part starts And the Glory of the Lord?
 
@@ -106,7 +106,7 @@ The alto, alone. After the orchestra's introduction the altos sing "And the glor
 
 ## Sources
 
-- [^autograph]: George Frideric Handel, *Messiah*, autograph score, 1741, British Library, R.M.20.f.2, 140 folios: folio 1r ("Messiah, an Oratorio. Part the First", with "22 August" and "1741" at the foot), seen in the Library's digitised copy; the catalogue record says the dates Handel added show it was largely written between 22 August and 14 September 1741. https://searcharchives.bl.uk/catalog/040-001948673
+- [^autograph]: George Frideric Handel, *Messiah*, autograph score, 1741, British Library, R.M.20.f.2, 140 folios: folio 1r ("Messiah, an Oratorio. Part the First", with "22 August" and "1741" at the foot), seen in the Library's digitized copy; the catalog record says the dates Handel added show it was largely written between 22 August and 14 September 1741. https://searcharchives.bl.uk/catalog/040-001948673
 - [^grove1880]: W. H. Husk, "Messiah", in George Grove, editor, *A Dictionary of Music and Musicians*, vol. 2 (London: Macmillan, 1880), pp. 314 to 315; University of Toronto copy. https://archive.org/details/musicians02grovuoft
 - [^vickers2023]: David Vickers, "The Subject is Messiah", booklet notes for a recording of Handel's *Messiah* (Erato and Warner Classics, 2023), pp. 6 to 9, with the text of Part One. https://www.warnerclassics.com/sites/default/files/2023-11/5054197741685%20Handel_Messiah_John_Nelson.pdf
 - [^tobin]: John Tobin, preface to G. F. Handel, *Messiah*, HWV 56, Urtext of the Halle Handel Edition (Kassel: Bärenreiter, TP 175), pp. VI to IX. https://www.barenreiter.co.uk/prefaces/9790006201532_Innenansicht.pdf
@@ -120,7 +120,7 @@ The alto, alone. After the orchestra's introduction the altos sing "And the glor
 - [^brownlow1847]: John Brownlow, *Memoranda; or, Chronicles of the Foundling Hospital* (London: Sampson Low, 1847), pp. 143 to 145, with Handel's bequest. https://archive.org/details/memorandaorchro00browgoog
 - [^wordbook1750]: *Messiah. An Oratorio. As it is Perform'd at the Theatre-Royal in Covent-Garden. Set to Musick by Mr. Handel* (London: J. Watts, sold by B. Dod, [1750]), title page ("Majora canamus") and pp. 3 to 4; British Library 11630.d.16.(5), scan at the Internet Archive. https://archive.org/details/bim_eighteenth-century_messiah-an-oratorio-as_jennens-charles_1750
 - [^prout1902]: G. F. Handel, *The Messiah*, edited by Ebenezer Prout, full score (London: Novello and Company; New York: Novello, Ewer and Co., copyright 1902), plate 11570, preface (dated London, April 1902) pp. iii, vi and viii, and No. 4, Chorus, "And the glory of the Lord", pp. 19 to 35; University of Toronto copy. https://archive.org/details/messiahsacredora00hand_0
-- [^koechel1862]: Ludwig Ritter von Köchel, *Chronologisch-thematisches Verzeichniss sämmtlicher Tonwerke Wolfgang Amade Mozart's* (Leipzig: Breitkopf und Härtel, 1862), No. 572, p. 446, quoting Mozart's own catalogue for March 1789. https://archive.org/details/chronologischth01kcgoog
+- [^koechel1862]: Ludwig Ritter von Köchel, *Chronologisch-thematisches Verzeichniss sämmtlicher Tonwerke Wolfgang Amade Mozart's* (Leipzig: Breitkopf und Härtel, 1862), No. 572, p. 446, quoting Mozart's own catalog for March 1789. https://archive.org/details/chronologischth01kcgoog
 - [^holschneider]: Andreas Holschneider, preface to W. A. Mozart, *Der Messias*, KV 572, piano reduction by Ernst R. Barthel after the Neue Mozart-Ausgabe (Kassel: Bärenreiter, BA 4529a, 1999), pp. V to IX; the German text gives the first performance as 6 March 1789, while its English translation gives 7 April, the second performance. https://www.barenreiter.co.uk/prefaces/9790006449897_Innenansicht.pdf
 - [^imslp-k572]: IMSLP, "Der Messias, K.572 (Mozart, Wolfgang Amadeus)": first publication 1803, Leipzig, Breitkopf und Härtel; first performance 6 March 1789. https://imslp.org/wiki/Der_Messias,_K.572_(Mozart,_Wolfgang_Amadeus)
 - [^kjv]: The Holy Bible, King James Version: Isaiah 40:1 to 5 and Luke 3:2 to 6, at Bible Gateway. https://www.biblegateway.com/passage/?search=Isaiah+40%3A1-5%3BLuke+3%3A2-6&version=KJV

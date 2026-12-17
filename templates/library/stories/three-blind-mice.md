@@ -40,7 +40,7 @@ Three Blind Mice is an English nursery rhyme and a round: one short tune that th
 
 **The tune sung today.** In Toronto in 1869, Henry Francis Sefton, music teacher at the Normal and Model Schools of Ontario, printed "Three Blind Mice (Round for three voices.)" in his Three-Part Songs for Canada's public schools, marked "The Original" [^sefton1869]. It is in 6/8, on three staves numbered 1 to 3, and opens with the three falling notes sung today [^sefton1869]. In 1886 a reader of Notes and Queries, Thos. Ratcliffe of Worksop, wrote that he had learned it at school as "And after them the farmer's wife", though in all the copies of the round he had met the line was "They all ran after the farmer's wife". He asked who had composed the words and the music [^nq1886].
 
-**The printing we sing from.** Home Songs, a Boston book of 1906 from the Oliver Ditson Company, gathers favourite songs, hymns and rounds "for the fireside", with no editor named [^homesongs1906]. On page 95 is "Three Blind Mice (Round in Four Parts)": one line of melody in D and 6/8, numbered 1 to 4 every four bars where each voice comes in [^homesongs1906].
+**The printing we sing from.** Home Songs, a Boston book of 1906 from the Oliver Ditson Company, gathers favorite songs, hymns and rounds "for the fireside", with no editor named [^homesongs1906]. On page 95 is "Three Blind Mice (Round in Four Parts)": one line of melody in D and 6/8, numbered 1 to 4 every four bars where each voice comes in [^homesongs1906].
 
 ![[4]]
 

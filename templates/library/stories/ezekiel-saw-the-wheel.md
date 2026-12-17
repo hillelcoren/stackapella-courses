@@ -57,7 +57,7 @@ Ezekiel Saw the Wheel, printed as "Ezekiel Saw de Wheel", is an African American
 
 **"An' de little wheel run by faith, An' de big wheel run by de grace ob God."** The song drives Ezekiel's wheels by faith and God's grace, as older spirituals drove a chariot. Slave Songs (1867) has "De fore wheels run by de grace ob God, An' de hind wheels dey run by faith", and Hampton's book of 1874 has a fore wheel that runs "by love" and a hind wheel "by faith" [^slavesongs1867][^hampton1874].
 
-**Verse 1.** Some people go to church to sing and shout, but within six months they are all "turned out": put out, expelled, here from the church [^webster1913]. The couplet travelled: it is in Hampton's "Danville Chariot" of 1874 and Barton's "Who's Dat Yandah?" of 1899 [^hampton1874][^barton1899].
+**Verse 1.** Some people go to church to sing and shout, but within six months they are all "turned out": put out, expelled, here from the church [^webster1913]. The couplet traveled: it is in Hampton's "Danville Chariot" of 1874 and Barton's "Who's Dat Yandah?" of 1899 [^hampton1874][^barton1899].
 
 **Verse 2.** A hypocrite gossips about me and about you. Jesus warns against hypocrites who pray "that they may be seen of men" [^kjv].
 

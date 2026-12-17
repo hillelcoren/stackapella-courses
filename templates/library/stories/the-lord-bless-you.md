@@ -34,7 +34,7 @@ The Lord Bless You and Keep You is a short choral blessing by Peter C. Lutkin, a
 
 **A farewell.** Carl F. Price, whose guide to the Methodist Hymnal of 1905 thanks Lutkin for helpful letters, told the piece's story in 1911. Lutkin, he wrote, made it as a farewell to William Smedley, choirmaster at St. James. It was sung, everyone kneeling, after the benediction, and Smedley had not known it was coming [^price][^fenner]. A magazine article of 1892 confirms that St. James's choir was then "under the direction of Mr. Smedley" [^whitney]. No source we read dates the farewell itself.
 
-**The printing.** The earliest known printing is Clayton F. Summy's octavo, published in Chicago in 1900 [^summy][^cdh]. We read a later Summy printing from the same plates, scanned at the Internet Archive. Its cover, catalogue number 1089, reads "farewell anthem with sevenfold amen", "for mixed voices", "a cappella ad lib." [^summy]. Inside, page 2 is headed Andante, "Smoothly and deliberately", with an organ part marked "May be omitted, if desired", as the organ only doubles the voices [^summy][^cdh]. The foot of the page reads "Copyright 1900 by Clayton F. Summy Co.", renewed by Lutkin in 1928, plate C. F. S. Co. 524-3 [^summy]. The blessing begins softly; the Amen begins softly too, swells to loud, then fades and slows to a very soft last chord, and a footnote on page 4 says the Amen may be sung on its own [^summy].
+**The printing.** The earliest known printing is Clayton F. Summy's octavo, published in Chicago in 1900 [^summy][^cdh]. We read a later Summy printing from the same plates, scanned at the Internet Archive. Its cover, catalog number 1089, reads "farewell anthem with sevenfold amen", "for mixed voices", "a cappella ad lib." [^summy]. Inside, page 2 is headed Andante, "Smoothly and deliberately", with an organ part marked "May be omitted, if desired", as the organ only doubles the voices [^summy][^cdh]. The foot of the page reads "Copyright 1900 by Clayton F. Summy Co.", renewed by Lutkin in 1928, plate C. F. S. Co. 524-3 [^summy]. The blessing begins softly; the Amen begins softly too, swells to loud, then fades and slows to a very soft last chord, and a footnote on page 4 says the Amen may be sung on its own [^summy].
 
 ![[2]]
 
@@ -53,7 +53,7 @@ The Lord Bless You and Keep You is a short choral blessing by Peter C. Lutkin, a
 
 ## What the words mean
 
-The blessing has three lines, and each asks two things of the Lord. "Bless you and keep you": to keep is to guard and protect [^bdb]. "Make His face to shine upon you, and be gracious unto you": a shining face is a friendly one turned toward you, and to be gracious is to show favour and mercy [^bdb]. "Lift His countenance upon you": to lift up one's face toward someone, said of the Lord, is a sign of favour, of looking on someone kindly [^bdb]. "And give you peace": the Hebrew word is shalom, which means completeness, soundness and welfare as well as peace [^bdb].
+The blessing has three lines, and each asks two things of the Lord. "Bless you and keep you": to keep is to guard and protect [^bdb]. "Make His face to shine upon you, and be gracious unto you": a shining face is a friendly one turned toward you, and to be gracious is to show favor and mercy [^bdb]. "Lift His countenance upon you": to lift up one's face toward someone, said of the Lord, is a sign of favor, of looking on someone kindly [^bdb]. "And give you peace": the Hebrew word is shalom, which means completeness, soundness and welfare as well as peace [^bdb].
 
 Lutkin changed the King James text in four ways. He put "you" for "thee". He moved the third line up, so "lift His countenance upon you, and give you peace" comes second and the blessing ends on "gracious". He wrote "make His face to shine" for "make his face shine" and "lift His countenance" for "lift up his countenance". And he repeated words, "and give you peace" twice and "gracious" again and again near the end [^summy][^kjv1611][^cdh].
 
@@ -89,7 +89,7 @@ Many later hymnals print the blessing without the sevenfold Amen [^phh][^hymnary
 
 ## Did you know?
 
-- Pi Kappa Lambda, the music honour society founded at Northwestern and chartered by the State of Illinois in 1918, took its name from Lutkin's initials in Greek letters, and he was its first member [^esm][^numag][^eoe].
+- Pi Kappa Lambda, the music honor society founded at Northwestern and chartered by the State of Illinois in 1918, took its name from Lutkin's initials in Greek letters, and he was its first member [^esm][^numag][^eoe].
 
 ## Singing it
 
@@ -106,7 +106,7 @@ It is Numbers 6:24 to 26, in the Book of Numbers, the fourth book of the Bible. 
 
 ### What does "The Lord bless you and keep you" mean?
 
-It asks the Lord to bless and protect you, to look on you kindly and be gracious to you, and to give you peace [^bdb]. "Keep" means guard; a face that shines or is lifted toward you is a sign of favour; and the Hebrew word for peace, shalom, also means wholeness and welfare [^bdb].
+It asks the Lord to bless and protect you, to look on you kindly and be gracious to you, and to give you peace [^bdb]. "Keep" means guard; a face that shines or is lifted toward you is a sign of favor; and the Hebrew word for peace, shalom, also means wholeness and welfare [^bdb].
 
 ### Who wrote the song "The Lord Bless You and Keep You"?
 
@@ -145,7 +145,7 @@ The soprano sings the top line of the blessing. But all four parts sing the bles
 - [^kjv1611]: *The Holy Bible, Conteyning the Old Testament and the New* (London, 1611), Numbers 6:22 to 27, image n230; Early English Books microfilm (IA40313703-03), Internet Archive. https://archive.org/details/bim_early-english-books-1475-1640_the-holy-bible-conteyni_bible-english_1611_0
 - [^kjv]: *The Holy Bible*, King James Version, Numbers 6:22 to 27, Bible Gateway. https://www.biblegateway.com/passage/?search=Numbers%206%3A22-27&version=KJV
 - [^masorah]: Numbers 6:24 to 26, Hebrew text, "Miqra according to the Masorah", Sefaria. https://www.sefaria.org/Numbers.6.24-26
-- [^bdb]: Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old Testament* (Oxford: Clarendon Press, 1906), s.v. "shamar" (keep, guard), "chanan" (be gracious, show favour), "nasa" (lift up the face, of the Lord a sign of favour, Numbers 6:26), "shalom" (completeness, soundness, welfare, peace), via Sefaria. https://www.sefaria.org/BDB
+- [^bdb]: Francis Brown, S. R. Driver and Charles A. Briggs, *A Hebrew and English Lexicon of the Old Testament* (Oxford: Clarendon Press, 1906), s.v. "shamar" (keep, guard), "chanan" (be gracious, show favor), "nasa" (lift up the face, of the Lord a sign of favor, Numbers 6:26), "shalom" (completeness, soundness, welfare, peace), via Sefaria. https://www.sefaria.org/BDB
 - [^mishnah]: Mishnah Sotah 7:6, and Mishnah Tamid 7:2, William Davidson Edition, Sefaria. https://www.sefaria.org/Mishnah_Sotah.7.6
 - [^je]: Kaufmann Kohler, David Philipson and Francis L. Cohen, "Blessing, Priestly", *The Jewish Encyclopedia*, vol. 3, pp. 244 to 247 (New York: Funk and Wagnalls, 1901 to 1906). https://www.jewishencyclopedia.com/articles/3317-birkat-kohanim
 - [^imj]: The Israel Museum, Jerusalem, "'Priestly Benediction' on amulets", silver, Ketef Hinnom, Jerusalem, Iron Age II, 6th century BCE, via Google Arts and Culture. https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw

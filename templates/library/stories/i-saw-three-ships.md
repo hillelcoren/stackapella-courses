@@ -20,7 +20,7 @@ searches: i saw three ships meaning | i saw three ships meaning bible verse | wh
 original: Christmas Carols, Ancient and Modern (1833), p. 112, Internet Archive | https://archive.org/details/christmascarolsa00sandrich/page/112/
 ---
 
-I Saw Three Ships, also sung as I Saw Three Ships Come Sailing In, is an English Christmas carol that asks and answers a riddle: who was in the three ships that came sailing in on Christmas morning? Nobody knows who made its words or its tune [^ballad-index][^obc1928]. William Sandys printed nine verses in London in 1833, with an earlier form of its tune in three-four time [^sandys1833][^obc1928]. On the carol sheets it was often As I Sat on a Sunny Bank [^husk1868][^obc1928]. The six-eight tune we sing is in William Henry Husk's Songs of the Nativity of 1868, and in 1878 John Stainer harmonised it, as a Derbyshire tune, for the third series of Christmas Carols New and Old [^husk1868][^mt1878oct][^ccno-complete].
+I Saw Three Ships, also sung as I Saw Three Ships Come Sailing In, is an English Christmas carol that asks and answers a riddle: who was in the three ships that came sailing in on Christmas morning? Nobody knows who made its words or its tune [^ballad-index][^obc1928]. William Sandys printed nine verses in London in 1833, with an earlier form of its tune in three-four time [^sandys1833][^obc1928]. On the carol sheets it was often As I Sat on a Sunny Bank [^husk1868][^obc1928]. The six-eight tune we sing is in William Henry Husk's Songs of the Nativity of 1868, and in 1878 John Stainer harmonized it, as a Derbyshire tune, for the third series of Christmas Carols New and Old [^husk1868][^mt1878oct][^ccno-complete].
 
 ## Where it comes from
 
@@ -30,7 +30,7 @@ I Saw Three Ships, also sung as I Saw Three Ships Come Sailing In, is an English
 
 ![[1]]
 
-**The sheets and the singers.** The Victorian carol editor William Henry Husk (1814 to 1887) wrote that the carol turned up "under various forms, in nearly every collection of sheet carols", The Sunny Bank among the most printed [^husk1868][^canterbury-husk][^dnb-husk]. His Songs of the Nativity gives nine verses close to Sandys's and, at the back, a tune headed "On Christmas Day in the Morning", in A major and 6/8 time, harmonised in four parts [^husk1868]. It is the tune we sing, note for note and in the same rhythm as Bramley and Stainer printed it ten years later, a tone higher. It is also the Sandys air in a new rhythm: six-eight for three-four, and the same notes but one [^husk1868][^ccno-complete][^sandys1833]. In 1911 Cecil Sharp printed three versions sung in Gloucestershire and Worcestershire, as As I Sat on a Sunny Bank [^sharp1911][^obc1928].
+**The sheets and the singers.** The Victorian carol editor William Henry Husk (1814 to 1887) wrote that the carol turned up "under various forms, in nearly every collection of sheet carols", The Sunny Bank among the most printed [^husk1868][^canterbury-husk][^dnb-husk]. His Songs of the Nativity gives nine verses close to Sandys's and, at the back, a tune headed "On Christmas Day in the Morning", in A major and 6/8 time, harmonized in four parts [^husk1868]. It is the tune we sing, note for note and in the same rhythm as Bramley and Stainer printed it ten years later, a tone higher. It is also the Sandys air in a new rhythm: six-eight for three-four, and the same notes but one [^husk1868][^ccno-complete][^sandys1833]. In 1911 Cecil Sharp printed three versions sung in Gloucestershire and Worcestershire, as As I Sat on a Sunny Bank [^sharp1911][^obc1928].
 
 ![[2]]
 
@@ -38,7 +38,7 @@ I Saw Three Ships, also sung as I Saw Three Ships Come Sailing In, is an English
 
 ![[3]]
 
-**Which year?** The Oxford Book of Carols (1928) dates the Bramley and Stainer printing 1871, but the illustrated edition of 1871 ends at No. 42 [^obc1928][^stainer-ill][^hymnarchive-carols]. The Dictionary of National Biography (1912) dates the whole book 1884 [^dnb-stainer]. Husk's undated book is catalogued 1884 in the copies we read, but the Dictionary of National Biography dates it 1868, as does the Oxford Book of Carols; the Canterbury Dictionary of Hymnology says 1867 or 1868, and the Hymnology Archive's list 1866 [^husk1868][^dnb-husk][^obc1928][^canterbury-husk][^hymnarchive-carols].
+**Which year?** The Oxford Book of Carols (1928) dates the Bramley and Stainer printing 1871, but the illustrated edition of 1871 ends at No. 42 [^obc1928][^stainer-ill][^hymnarchive-carols]. The Dictionary of National Biography (1912) dates the whole book 1884 [^dnb-stainer]. Husk's undated book is cataloged 1884 in the copies we read, but the Dictionary of National Biography dates it 1868, as does the Oxford Book of Carols; the Canterbury Dictionary of Hymnology says 1867 or 1868, and the Hymnology Archive's list 1866 [^husk1868][^dnb-husk][^obc1928][^canterbury-husk][^hymnarchive-carols].
 
 **Myth and record.** Often told: the ship verse was sung "about the middle of the 16th century". Sandys wrote that, and Husk and Sharp repeated it [^sandys1833][^husk1868][^sharp1911]. What the record shows: their source, Joseph Ritson in 1794, said only that the pieces at the end of the Aberdeen book were "conjectured" to have been sung by country people at Christmas "before the reformation" [^ritson1794]. The earliest dated printing of the lines is 1666 [^cantus1666][^ballad-index].
 
@@ -49,7 +49,7 @@ Often told: the three ships stand for the ships that carried the bones of the Ma
 - 1666: Cantus, Songs and Fancies, printed in Aberdeen, has a carol with a ship steered by Saint Michael. [^cantus1666]
 - 1833: William Sandys prints nine verses and tune No. 9, "I Saw Three Ships". [^sandys1833]
 - 1868: William Henry Husk prints the words and, as "On Christmas Day in the Morning", the 6/8 tune we sing. [^husk1868][^dnb-husk]
-- 1878: In October, Bramley and Stainer's third series prints it as No. 64, the same tune harmonised by Stainer, which their index calls Derbyshire. [^mt1878oct][^ccno-complete]
+- 1878: In October, Bramley and Stainer's third series prints it as No. 64, the same tune harmonized by Stainer, which their index calls Derbyshire. [^mt1878oct][^ccno-complete]
 - 1911: Cecil Sharp prints three versions as As I Sat on a Sunny Bank. [^sharp1911]
 - 1928: The Oxford Book of Carols prints it as No. 18, with Stainer's tune first. [^obc1928]
 
@@ -57,7 +57,7 @@ Often told: the three ships stand for the ships that carried the bones of the Ma
 
 **Verses 1 to 3.** The singer sees three ships come in on Christmas Day and asks what was in them. The answer in our source, Bramley and Stainer's No. 64, is "The Virgin Mary and Christ were there" [^ccno-complete]. Sandys has "Our Saviour Christ and his lady" instead, the only line whose words differ [^sandys1833][^obc1928]. "Our Lady" is a name for the Virgin Mary, as in the Aberdeen verse, where "our Lady sang" [^webster1913][^cantus1666].
 
-**Verses 4 and 5.** "Pray, whither sailed those ships": where did they sail to? [^webster1828] They sailed into Bethlehem. Bethlehem stands on a hill ridge about five miles south of Jerusalem, far from any sea, and the Bible's Christmas stories have no ships in them [^eb1911-bethlehem][^ce-bethlehem][^kjv][^ballad-index]. The carol does not mind. Husk joked that to learn how two people filled three ships, readers should ask the explainers of miracles, or the Court Newsman, who reported the Queen going to the theatre in six carriages [^husk1868].
+**Verses 4 and 5.** "Pray, whither sailed those ships": where did they sail to? [^webster1828] They sailed into Bethlehem. Bethlehem stands on a hill ridge about five miles south of Jerusalem, far from any sea, and the Bible's Christmas stories have no ships in them [^eb1911-bethlehem][^ce-bethlehem][^kjv][^ballad-index]. The carol does not mind. Husk joked that to learn how two people filled three ships, readers should ask the explainers of miracles, or the Court Newsman, who reported the Queen going to the theater in six carriages [^husk1868].
 
 **Verses 6 to 9.** All the bells on earth ring, all the angels in heaven sing, and all the souls on earth sing. The last verse asks everyone to "rejoice amain", with all their strength [^webster1828].
 
@@ -137,7 +137,7 @@ Our arrangement is set from No. 64 in the complete edition of Bramley and Staine
 
 ## Singing it
 
-- [Soprano](/songs/i-saw-three-ships/soprano): the tune, most often on A, then G, reaching its top D twice a verse, on the "sail-" of "sailing" in verse 1. After each breath the pickup ("I", "And", "The", "Then") comes in a semiquaver late on the low D, so take the breath and still land on the next G with the others.
+- [Soprano](/songs/i-saw-three-ships/soprano): the tune, most often on A, then G, reaching its top D twice a verse, on the "sail-" of "sailing" in verse 1. After each breath the pickup ("I", "And", "The", "Then") comes in a sixteenth note late on the low D, so take the breath and still land on the next G with the others.
 - [Alto](/songs/i-saw-three-ships/alto): under the tune all the way, mostly a third below it and otherwise mostly a sixth, most often on F-sharp. Each verse opens on its low B for three notes ("I saw three"), and its top G comes on many notes, among them the "Christ-" of the first "Christmas" in each half.
 - [Tenor](/songs/i-saw-three-ships/tenor): the middle of the chord, never above the alto, most often on A. Each verse starts and ends on its low D, on the first three notes and on "morning", and it climbs to its top C on many notes, among them the "mas day" of the first "Christmas day" in each half.
 - [Bass](/songs/i-saw-three-ships/bass): the bass line, mostly G and D. Its one sharp note, the low F-sharp, comes only on the "morn-" of each verse's last "morning", rising to G on "ing".
@@ -166,11 +166,11 @@ It has a nursery-rhyme cousin. In 1898 Alice Gomme printed "I saw three ships co
 
 ### Is I Saw Three Ships public domain?
 
-Yes. Its words and tune are traditional, with no known author, and were in print by 1833 and 1868 [^sandys1833][^husk1868]. Husk died in 1887, and John Stainer, who harmonised it in 1878, in 1901 [^dnb-husk][^dnb-stainer]. Our arrangement is our own, adapted from Stainer's harmony; later arrangements by others can carry their own rights.
+Yes. Its words and tune are traditional, with no known author, and were in print by 1833 and 1868 [^sandys1833][^husk1868]. Husk died in 1887, and John Stainer, who harmonized it in 1878, in 1901 [^dnb-husk][^dnb-stainer]. Our arrangement is our own, adapted from Stainer's harmony; later arrangements by others can carry their own rights.
 
 ### Who wrote I Saw Three Ships?
 
-Nobody knows. It is a traditional English carol [^ballad-index][^obc1928]. William Sandys printed nine verses and an earlier form of its tune in 1833 [^sandys1833]. The six-eight tune we sing, which Bramley and Stainer's index calls Derbyshire, was in print by 1868, in William Henry Husk's Songs of the Nativity; John Stainer harmonised it for the third series of Christmas Carols New and Old, published in London in October 1878 [^husk1868][^ccno-complete][^mt1878oct].
+Nobody knows. It is a traditional English carol [^ballad-index][^obc1928]. William Sandys printed nine verses and an earlier form of its tune in 1833 [^sandys1833]. The six-eight tune we sing, which Bramley and Stainer's index calls Derbyshire, was in print by 1868, in William Henry Husk's Songs of the Nativity; John Stainer harmonized it for the third series of Christmas Carols New and Old, published in London in October 1878 [^husk1868][^ccno-complete][^mt1878oct].
 
 ## Sing next
 
@@ -186,7 +186,7 @@ Nobody knows. It is a traditional English carol [^ballad-index][^obc1928]. Willi
 - [^sandys1833]: William Sandys, *Christmas Carols, Ancient and Modern; including the most popular in the West of England, and the airs to which they are sung* (London: Richard Beckley, 1833), Contents, "I Saw Three Ships" pp. 112 to 113, Notes pp. 184 to 185 (on p. 112) and p. 187 (the tunes), and the air No. 9, "I Saw Three Ships" (music, unpaginated, image n348); University of California Libraries copy. https://archive.org/details/christmascarolsa00sandrich
 - [^gilbert1822]: Davies Gilbert, *Some Ancient Christmas Carols, with the Tunes to which they were formerly sung in the West of England* (London: J. Nichols and Son, 1822), Contents (Carols I to VIII). https://archive.org/details/SomeAncientChristmasCarols
 - [^gilbert1823]: Davies Gilbert, *Some Ancient Christmas Carols*, The Second Edition (London: John Nichols and Son, 1823), Contents pp. ix to x (Carols I to XX); Pennsylvania State University Libraries copy, digitized by Google, PDF at the Hymnology Archive. https://hymnologyarchive.com/s/Gilbert-SomeAncientChristmasCarols-1823-2ndEd.pdf
-- [^husk1868]: William Henry Husk (ed.), *Songs of the Nativity; being Christmas Carols, Ancient and Modern* (London: John Camden Hotten, undated, catalogued [1884?]), "On Christmas Day in the Morning", pp. 23 to 25 (images n47 to n49), the note on "God Rest You, Merry Gentlemen", p. 25, and "Christmas Carol Tunes", "On Christmas Day in the Morning", p. 190 (image n213); University of California Libraries copy. https://archive.org/details/songsofnativityb00husk
+- [^husk1868]: William Henry Husk (ed.), *Songs of the Nativity; being Christmas Carols, Ancient and Modern* (London: John Camden Hotten, undated, cataloged [1884?]), "On Christmas Day in the Morning", pp. 23 to 25 (images n47 to n49), the note on "God Rest You, Merry Gentlemen", p. 25, and "Christmas Carol Tunes", "On Christmas Day in the Morning", p. 190 (image n213); University of California Libraries copy. https://archive.org/details/songsofnativityb00husk
 - [^dnb-husk]: Louisa M. Middleton, "Husk, William Henry", *Dictionary of National Biography*, vol. 28 (London: Smith, Elder, 1891), at Wikisource. https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Husk,_William_Henry
 - [^canterbury-husk]: *The Canterbury Dictionary of Hymnology* (Canterbury Press, 2013), "William Henry Husk", open excerpt. https://hymnology.hymnsam.co.uk/w/william-henry-husk
 - [^sharp1911]: Cecil J. Sharp (ed.), *English Folk-Carols* (London: Novello; Taunton: Barnicott and Pearce, 1911), Nos. XII and XIII, "As I Sat on a Sunny Bank" (three versions), and Notes. https://archive.org/details/englishfolkcarol00shar

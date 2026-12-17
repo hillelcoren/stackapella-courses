@@ -27,7 +27,7 @@ Good King Wenceslas, also printed as Good King Wenceslas Looked Out, is an Engli
 
 ## Where it comes from
 
-**The real Wenceslas.** Wenceslas was a duke, not a king [^radio2026][^ce]. He was killed on 28 September at Stará Boleslav, where his younger brother Boleslav had invited him, by one account to a feast, at the door of a church or on his way to one [^ce][^nce][^radio2007][^radio2026]. The year is disputed: some sources give 935, others 929 [^ce][^nce][^radio2007]. Boleslav is the main suspect, but Radio Prague's programmes, drawing on Czech historians, say the sources do not settle who struck the blow [^radio2007][^radio2026]. He was soon honoured as a martyr [^radio2007][^radio2026] and became the patron of Bohemia, and his feast, 28 September, is now a Czech national holiday, Czech Statehood Day [^nce][^czechtourism][^radio2026]. A tradition says the emperor Otto I made him a king after his death [^hymnarchive][^radio2017].
+**The real Wenceslas.** Wenceslas was a duke, not a king [^radio2026][^ce]. He was killed on 28 September at Stará Boleslav, where his younger brother Boleslav had invited him, by one account to a feast, at the door of a church or on his way to one [^ce][^nce][^radio2007][^radio2026]. The year is disputed: some sources give 935, others 929 [^ce][^nce][^radio2007]. Boleslav is the main suspect, but Radio Prague's programs, drawing on Czech historians, say the sources do not settle who struck the blow [^radio2007][^radio2026]. He was soon honored as a martyr [^radio2007][^radio2026] and became the patron of Bohemia, and his feast, 28 September, is now a Czech national holiday, Czech Statehood Day [^nce][^czechtourism][^radio2026]. A tradition says the emperor Otto I made him a king after his death [^hymnarchive][^radio2017].
 
 ![[1]]
 
@@ -37,7 +37,7 @@ Good King Wenceslas, also printed as Good King Wenceslas Looked Out, is an Engli
 
 **From Stockholm to East Grinstead.** Thomas Helmore later wrote that "an extremely rare book was brought from Stockholm" for the editors of the Hymnal Noted, Neale and himself [^julian]. Woodward, who edited the same copy in 1910, says the British envoy at Stockholm brought it "not later than the beginning of 1853"; the Museum of Music History says 1852 [^woodward][^momh]. From its tunes came their Carols for Christmas-tide and Carols for Easter-tide [^julian][^woodward].
 
-**The carol.** Carols for Christmas-tide holds twelve carols, and the title page of its 1854 vocal edition says they are "set to Ancient Melodies" by Helmore, with words "principally in imitation of the original" by Neale [^cvp1854][^hymnarchive]. Good King Wenceslas is not one of those imitations: Neale ignored the spring words and set his Bohemian legend to the tune, moving it from Advent to St Stephen's Day and making the servant a page [^hymnarchive][^obc][^deeds]. In the folio edition, whose pages 28 and 29 the Hymnology Archive reproduces, it is No. 11: the first verse under four voice parts and a keyboard part, in A major, and verses 2 to 5 printed in two columns below [^neale1853]. A small edition of the vocal parts followed, dated 1854 on its title page, with a notice by both men, dated on the feast of Saints Simon and Jude, 1853, saying they had already "put forth" the harmonised folio edition [^cvp1854].
+**The carol.** Carols for Christmas-tide holds twelve carols, and the title page of its 1854 vocal edition says they are "set to Ancient Melodies" by Helmore, with words "principally in imitation of the original" by Neale [^cvp1854][^hymnarchive]. Good King Wenceslas is not one of those imitations: Neale ignored the spring words and set his Bohemian legend to the tune, moving it from Advent to St Stephen's Day and making the servant a page [^hymnarchive][^obc][^deeds]. In the folio edition, whose pages 28 and 29 the Hymnology Archive reproduces, it is No. 11: the first verse under four voice parts and a keyboard part, in A major, and verses 2 to 5 printed in two columns below [^neale1853]. A small edition of the vocal parts followed, dated 1854 on its title page, with a notice by both men, dated on the feast of Saints Simon and Jude, 1853, saying they had already "put forth" the harmonized folio edition [^cvp1854].
 
 ![[2]]
 
@@ -77,7 +77,7 @@ in everything the ways of spring are copied;
 > Hoc quod frigus laeserat, reparant calores,
 what the cold had harmed, the warm days mend;
 > Cernimus hoc fieri per multos labores.
-we see this done by much labour.
+we see this done by much labor.
 
 > Sunt prata plena floribus, iucunda aspectu,
 The meadows are full of flowers, lovely to see,
@@ -201,7 +201,7 @@ In English, WEN-sis-lus, with the stress on the first syllable; American diction
 
 ### Who wrote the music for Good King Wenceslas?
 
-Nobody knows. The tune is Tempus adest floridum, a Latin spring song whose earliest known printing is Piae Cantiones, a songbook of the Swedish and Finnish church and schools printed in Greifswald in 1582 [^pc1582][^hymnarchive][^canterbury-tempus]. Thomas Helmore harmonised it for Neale's words in 1853 [^neale1853][^hymnarchive].
+Nobody knows. The tune is Tempus adest floridum, a Latin spring song whose earliest known printing is Piae Cantiones, a songbook of the Swedish and Finnish church and schools printed in Greifswald in 1582 [^pc1582][^hymnarchive][^canterbury-tempus]. Thomas Helmore harmonized it for Neale's words in 1853 [^neale1853][^hymnarchive].
 
 ## Sing next
 

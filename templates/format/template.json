@@ -58,7 +58,7 @@
         },
         "aliases": {
             "type": "array",
-            "description": "Optional. Other names people know the song by, as a programme or a search might write them: the words it's first sung to, the original language's title, a well-known translation (\"O Haupt voll Blut und Wunden\" for O Sacred Head; \"How lovely is thy dwelling place\" for Brahms's \"Wie lieblich\"). The site's song search finds the song by them, and outreach's concert matcher matches on them. Not part of the music: adding them needs no new version. 1 to 20, each 1 to 200 characters, no repeats (TemplateRules).",
+            "description": "Optional. Other names people know the song by, as a program or a search might write them: the words it's first sung to, the original language's title, a well-known translation (\"O Haupt voll Blut und Wunden\" for O Sacred Head; \"How lovely is thy dwelling place\" for Brahms's \"Wie lieblich\"). The site's song search finds the song by them, and outreach's concert matcher matches on them. Not part of the music: adding them needs no new version. 1 to 20, each 1 to 200 characters, no repeats (TemplateRules).",
             "items": {
                 "type": "string"
             }
@@ -210,7 +210,7 @@
                         "null"
                     ],
                     "format": "date-time",
-                    "description": "When the musician confirmed the licence basis; null for drafts."
+                    "description": "When the musician confirmed the license basis; null for drafts."
                 }
             }
         },

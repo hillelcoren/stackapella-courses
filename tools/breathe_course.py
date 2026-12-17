@@ -6,7 +6,7 @@ only the numbers that change, so the file keeps its own layout (coursefmt.py wou
 Name the lessons: a lesson that teaches a quick catch breath (Breath's unit 4) or a long hold keeps
 its lines as they are.
 
-Lines read from a stave are left as written (see breaths.add_breaths). Prints where a line found no
+Lines read from a staff are left as written (see breaths.add_breaths). Prints where a line found no
 room to breathe, for a hand fix. Run course_check.py after.
 """
 import copy

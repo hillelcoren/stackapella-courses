@@ -117,7 +117,7 @@ Nearer to thee.
 
 First sung by Unitarians, it was in the Church of England's Hymns Ancient and Modern within twenty years [^ham1861][^canterbury] and in churches of many kinds in Britain and America [^julian][^bb1906]. Latter-day Saints sing it, as No. 100 of their 1985 hymnbook [^hymnary-lds1985], and Catholic hymnals have printed it too, from Hymns and Songs for Catholic Children (1870) to Lead Me, Guide Me (2012) [^hymnary-catholic]. In Spanish it is sung as "Más cerca, oh Dios, de ti", in Juan B. Cabrera's version [^hymnary-es]. Its lines run six and four syllables, and BETHANY sings the next-to-last line twice, so the meter is 6.4.6.4.6.6.6.4 [^sabbath1859][^hymnary-text].
 
-Our arrangement is Mason's own four parts in G, read from the 1859 book and checked note for note against Hymns and Songs of Praise of 1874 [^sabbath1859][^hsp1874], written in 3/4 where the 1859 book has six-crotchet bars. We sing verse 1, its repeated line twice, the lower parts one note to a syllable while the tune slurs two notes on "That" and on the last "Nearer". Nine harmony notes are changed, six of them to smooth the alto and tenor. The last note is held, and a breath is marked before every line.
+Our arrangement is Mason's own four parts in G, read from the 1859 book and checked note for note against Hymns and Songs of Praise of 1874 [^sabbath1859][^hsp1874], written in 3/4 where the 1859 book has six-quarter note bars. We sing verse 1, its repeated line twice, the lower parts one note to a syllable while the tune slurs two notes on "That" and on the last "Nearer". Nine harmony notes are changed, six of them to smooth the alto and tenor. The last note is held, and a breath is marked before every line.
 
 ## Versions and other words
 

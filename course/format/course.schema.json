@@ -28,7 +28,7 @@
             "properties": {
                 "id": { "type": "string" },
                 "title": { "$ref": "#/$defs/words" },
-                "colour": { "type": "integer", "minimum": 1, "description": "A part colour" },
+                "colour": { "type": "integer", "minimum": 1, "description": "A part color" },
                 "plus": { "type": "boolean", "description": "The free course's Plus unit" },
                 "boss": { "type": "object", "description": "The unit's boss round (steps.json unitBoss)" },
                 "song": {

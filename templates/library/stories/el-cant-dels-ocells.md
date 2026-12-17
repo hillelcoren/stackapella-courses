@@ -20,7 +20,7 @@ searches: el cant dels ocells meaning | what does el cant dels ocells mean | el 
 original: Millet, Pel nostre ideal, 1917, Internet Archive | https://archive.org/details/pel-nostre-ideal-lluis-millet/page/n237
 ---
 
-El cant dels ocells, "the song of the birds", is a Catalan Christmas carol. Older books spell it El cant dels aucells or Lo cant dels aucells, and in English it is often called Song of the Birds. In it the birds fly to greet the "greater light" that dawns in the most blessed night, from the imperial eagle to the owls [^millet1917][^briz1874]. Its words were in print by 1874 and its tune by 1903, with no author known for either [^briz1874][^capmany1903]. The choirmaster Lluís Millet harmonised it for men's voices [^millet1917][^enccat-millet], and the cellist Pau Casals made it known on the cello, playing it at the United Nations in 1971 [^un-av][^paucasals-un].
+El cant dels ocells, "the song of the birds", is a Catalan Christmas carol. Older books spell it El cant dels aucells or Lo cant dels aucells, and in English it is often called Song of the Birds. In it the birds fly to greet the "greater light" that dawns in the most blessed night, from the imperial eagle to the owls [^millet1917][^briz1874]. Its words were in print by 1874 and its tune by 1903, with no author known for either [^briz1874][^capmany1903]. The choirmaster Lluís Millet harmonized it for men's voices [^millet1917][^enccat-millet], and the cellist Pau Casals made it known on the cello, playing it at the United Nations in 1971 [^un-av][^paucasals-un].
 
 ## Where it comes from
 
@@ -313,7 +313,7 @@ Yes: fifteen six-line verses in Catalan, in print since at least 1874 [^briz1874
 
 ### Who composed El cant dels ocells?
 
-No one knows. The words were printed in 1874 and the tune by 1903, both with no author named [^briz1874][^capmany1903]. Lluís Millet harmonised it for men's voices before 1912 and Pau Casals arranged it for cello [^millet1912][^paucasals-bio]. Its words were in print two years before Casals was born [^briz1874][^loc-casals].
+No one knows. The words were printed in 1874 and the tune by 1903, both with no author named [^briz1874][^capmany1903]. Lluís Millet harmonized it for men's voices before 1912 and Pau Casals arranged it for cello [^millet1912][^paucasals-bio]. Its words were in print two years before Casals was born [^briz1874][^loc-casals].
 
 ### Why did Pau Casals play El cant dels ocells at the United Nations and the White House?
 
@@ -347,7 +347,7 @@ The soprano, alone and with all the words, as the solo voice does in Millet's 19
 - [^loc-casals]: Library of Congress Name Authority File, "Casals, Pablo, 1876-1973", n79015686. https://id.loc.gov/authorities/names/n79015686.html
 - [^paucasals-bio]: Fundació Pau Casals, "Biografia". https://paucasals.org/biografia
 - [^paucasals-un]: Fundació Pau Casals, "Pablo Casals and the United Nations", section "Hymn to the United Nations". https://paucasals.org/en/pablo-casals-and-the-united-nations
-- [^un-av]: United Nations Audiovisual Library, "UN Day Concert 1971", 24 October 1971, General Assembly Hall, New York: programme listing the UN Peace Medal presentation and "Song of the Birds, Traditional, performed by Pablo Casals, cello". https://media.un.org/avlibrary/en/asset/d236/d2362972
+- [^un-av]: United Nations Audiovisual Library, "UN Day Concert 1971", 24 October 1971, General Assembly Hall, New York: program listing the UN Peace Medal presentation and "Song of the Birds, Traditional, performed by Pablo Casals, cello". https://media.un.org/avlibrary/en/asset/d236/d2362972
 - [^stategov]: U.S. Department of State, *Dinner Is Served*, "Pablo Casals", with photographs from the John F. Kennedy Presidential Library. https://stories.state.gov/dinner-is-served/dance/pablo-casals
 - [^nara2013]: National Archives (US), *Pieces of History* blog, "A night of music in honor of President and Mrs. Kennedy" (29 November 2013). https://prologue.blogs.archives.gov/2013/11/29/a-night-of-music-in-honor-of-president-and-mrs-kennedy
 - [^musicweb]: Jonathan Woolf, MusicWeb International, review of *Pablo Casals: A Concert at the White House* (Minuet 428408), September 2015. https://musicweb-international.com/classrev/2015/Sep/Casals_White_House_428408.htm

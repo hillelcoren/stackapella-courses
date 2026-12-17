@@ -176,7 +176,7 @@ The soprano sings the tune, as Sharp printed it in 1906 [^sharp1906]. The alto a
 - [^balladindex]: Robert B. Waltz and David G. Engle, *The Traditional Ballad Index*, "Waly Waly (The Water is Wide)" (California State University, Fresno). https://balladindex.org/Ballads/K149.html
 - [^hymnary-tune]: Hymnary.org, "O WALY WALY" (tune). https://hymnary.org/tune/o_waly_waly
 - [^hymnary-upperroom]: Hymnary.org, "An upper room did our Lord prepare" (text, Fred Pratt Green, 1973). https://hymnary.org/text/an_upper_room_did_our_lord_prepare
-- [^bnf]: Bibliothèque nationale de France, catalogue général, Benjamin Britten, *Folk song arrangements. Volume 3. British Isles*, FRBNF16638240. https://catalogue.bnf.fr/ark:/12148/cb16638240c
+- [^bnf]: Bibliothèque nationale de France, catalog général, Benjamin Britten, *Folk song arrangements. Volume 3. British Isles*, FRBNF16638240. https://catalogue.bnf.fr/ark:/12148/cb16638240c
 - [^ircam]: IRCAM, Brahms database, Benjamin Britten, "Folk Songs, volume 3 (1945-1946)". https://brahms.ircam.fr/en/works/work/23000
 - [^hes]: Historic Environment Scotland, scheduled monument SM13032, "Holyrood Park". https://portal.historicenvironment.scot/designation/SM13032
 - [^mainlynorfolk]: Mainly Norfolk: English Folk and Other Good Music, "Carrickfergus", with the singers' sleeve notes and Dominic Behan's recording of 1961. https://www.mainlynorfolk.info/songs/carrickfergus.html

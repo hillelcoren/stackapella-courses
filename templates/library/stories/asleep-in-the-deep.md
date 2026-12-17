@@ -96,7 +96,7 @@ So beware! beware!
 
 ## How it is sung
 
-Asleep in the Deep is a parlour song of the 1890s, written for one voice and piano, in 12/8, and sold as sheet music [^levy1901][^nypl1897]. Mills sold it in D for a bass, with a male quartet joining in the chorus, and in F for a baritone or contralto [^nypl1897][^levy1901]. The Discography of American Historical Recordings lists the bass William F. Hooley recording it for Victor in 1901 and 1903, and the bass Wilfred Glenn in 1926 [^dahr-hooley][^dahr-glenn].
+Asleep in the Deep is a parlor song of the 1890s, written for one voice and piano, in 12/8, and sold as sheet music [^levy1901][^nypl1897]. Mills sold it in D for a bass, with a male quartet joining in the chorus, and in F for a baritone or contralto [^nypl1897][^levy1901]. The Discography of American Historical Recordings lists the bass William F. Hooley recording it for Victor in 1901 and 1903, and the bass Wilfred Glenn in 1926 [^dahr-hooley][^dahr-glenn].
 
 Our arrangement is read from the Mills printing in F, checked against M. Witmark and Sons' edition in D [^levy1901][^imslp]. We sing the first verse and the refrain, for 2 to 4 singers, slow and rolling, with the 12/8 written as 6/8. The bass sings Petrie's tune and all the words, as he wrote it, with breaths marked for beginners, and leaves out the small slide note into the last "ware!". The alto, soprano and tenor hold soft chords on "oo" built on Petrie's piano harmony, a little like the quartet in his bass edition, which sings very softly under the soloist in the chorus [^nypl1897]. With two singers, the alto joins the bass; with three, the soprano; with four, the tenor.
 
@@ -125,7 +125,7 @@ It depends on the edition. In Petrie's bass edition in D (copyright 1897), the l
 
 ### What does Asleep in the Deep mean?
 
-"Asleep in the deep" means drowned and lying at the bottom of the sea. In Lamb's words two lovers stand together on a ship in a storm, and by morning only wreckage is left on the shore: "Under the billows two hearts found peace" [^levy1901]. The New York Public Library's catalogue sums it up the same way, with the lovers at rest [^nypl1897]. The refrain turns their story into a warning to every sailor: beware.
+"Asleep in the deep" means drowned and lying at the bottom of the sea. In Lamb's words two lovers stand together on a ship in a storm, and by morning only wreckage is left on the shore: "Under the billows two hearts found peace" [^levy1901]. The New York Public Library's catalog sums it up the same way, with the lovers at rest [^nypl1897]. The refrain turns their story into a warning to every sailor: beware.
 
 ### Was Asleep in the Deep written for a bass?
 
@@ -143,7 +143,7 @@ The bass. Because its covers call it a song for baritone or bass voice, our bass
 
 ## Sources
 
-- [^nypl1897]: Arthur J. Lamb (words) and H. W. Petrie (music), *Asleep in the Deep*, bass solo and male quartette chorus, in D (New York: F. A. Mills, 48 West 29th St.; "Copyright, 1897, by Julie C. Petrie"; undated printing, Mills's address of about 1900), cover and music pages; New York Public Library, Music Division, American popular songs, NYPL Digital Collections, images 1165428 (cover), 1710665 (first music page), 1710667 (chorus) and 1710668 (ending); catalogue summary and notes copied to Wikimedia Commons, "Asleep in the deep (NYPL Hades-464373-1710665).jpg". https://digitalcollections.nypl.org/items/d2f26e90-c591-012f-9136-58d385a7bc34
+- [^nypl1897]: Arthur J. Lamb (words) and H. W. Petrie (music), *Asleep in the Deep*, bass solo and male quartette chorus, in D (New York: F. A. Mills, 48 West 29th St.; "Copyright, 1897, by Julie C. Petrie"; undated printing, Mills's address of about 1900), cover and music pages; New York Public Library, Music Division, American popular songs, NYPL Digital Collections, images 1165428 (cover), 1710665 (first music page), 1710667 (chorus) and 1710668 (ending); catalog summary and notes copied to Wikimedia Commons, "Asleep in the deep (NYPL Hades-464373-1710665).jpg". https://digitalcollections.nypl.org/items/d2f26e90-c591-012f-9136-58d385a7bc34
 - [^levy1901]: Arthur J. Lamb and H. W. Petrie, *Asleep in the Deep*, song for baritone or bass voice, "(Baritone or Contralto.)", in F (New York: F. A. Mills, 721 Seventh Ave.; "Copyright, 1901, by F. A. Mills"; undated printing, about 1914, from Mills's 721 Seventh Ave. address), cover and pp. 1 to 4 (PDF pages 1 to 5); Lester S. Levy Sheet Music Collection, Sheridan Libraries, Johns Hopkins University, Box 145, Item 046. https://levysheetmusic.mse.jhu.edu/collection/145/046
 - [^nypl1898]: Arthur J. Lamb (words) and H. W. Petrie (music), *Asleep in the Deep*, "(Baritone or Contralto.)", in F, "Copyright, 1897 by Julie C. Petrie", musical supplement of the *New York Journal and Advertiser*, cover dated December 1898, cover and pp. 1 to 2; New York Public Library, Music Division, American popular songs, NYPL Digital Collections, images 1165432 (cover), 1710691 and 1710692. https://digitalcollections.nypl.org/items/d623c440-c591-012f-b320-58d385a7bc34
 - [^billboard1914]: *The Billboard*, 22 August 1914, p. 12, notices for F. A. Mills, "721 Seventh avenue, New York"; Media History Digital Library (Lantern). https://lantern.mediahist.org/catalog/sim_billboard_1914-08-22_26_34_0011

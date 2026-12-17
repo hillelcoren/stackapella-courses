@@ -27,7 +27,7 @@ God Rest Ye Merry, Gentlemen is an English Christmas carol. Nobody knows who mad
 
 ## Where it comes from
 
-**The earliest printings.** Its earliest known printings are broadsides, songs printed on one side of a single sheet. In the Roxburghe collection at the British Library, a sheet called Four Choice Carols for Christmas Holidays opens with it [^chappell]; the English Broadside Ballad Archive dates the sheet to 1700, with a question mark [^ebba]. Another sheet, Three New Christmas Carols, sold at the printing office in Bow Church Yard, London, is catalogued as about 1760. Woodcuts of six saints frame its text. Its words differ from today's: the refrain is "Which brings tidings of comfort and joy", one verse blesses "the ruler of this house", and the last begins "God rest you merry, Gentlemen, / Who are within this place" [^ecco1760].
+**The earliest printings.** Its earliest known printings are broadsides, songs printed on one side of a single sheet. In the Roxburghe collection at the British Library, a sheet called Four Choice Carols for Christmas Holidays opens with it [^chappell]; the English Broadside Ballad Archive dates the sheet to 1700, with a question mark [^ebba]. Another sheet, Three New Christmas Carols, sold at the printing office in Bow Church Yard, London, is cataloged as about 1760. Woodcuts of six saints frame its text. Its words differ from today's: the refrain is "Which brings tidings of comfort and joy", one verse blesses "the ruler of this house", and the last begins "God rest you merry, Gentlemen, / Who are within this place" [^ecco1760].
 
 **In London's streets.** In 1823 the writer William Hone, expecting the carols then printed to fall out of use, listed the 89 in his own collection. Number 28 is "God rest you, merry gentlemen" [^hone1823]. He remembered it from long before: "The woodcuts round the annual sheets, and the melody of 'God rest you merry Gentlemen' delighted my childhood" [^hone1823].
 
@@ -50,7 +50,7 @@ Ten years later the antiquary William Sandys wrote that carols were "yet printed
 ### Timeline
 
 - About 1650: A Bodleian Library manuscript, MS Eng. poet. b. 5, holds "Sit You, Merry Gentlemen", as Hymns and Carols of Christmas reports. [^hcc-notes]
-- 1700?: The broadside Four Choice Carols for Christmas Holidays opens with it; the date is a cataloguer's estimate. [^ebba]
+- 1700?: The broadside Four Choice Carols for Christmas Holidays opens with it; the date is a cataloger's estimate. [^ebba]
 - 1760?: Three New Christmas Carols, sold in Bow Church Yard, London, prints it. [^ecco1760]
 - 1823: William Hone lists it as No. 28 of the 89 carols in his collection. [^hone1823]
 - 1833: William Sandys prints it among the carols still used in the West of England. [^sandys1833]
@@ -189,7 +189,7 @@ The soprano sings the tune in our arrangement. With two singers you have the tun
 
 ## Sing next
 
-- [Hark! The Herald Angels Sing](/songs/hark-the-herald): another English Christmas favourite in four parts from a Victorian book.
+- [Hark! The Herald Angels Sing](/songs/hark-the-herald): another English Christmas favorite in four parts from a Victorian book.
 - [Greensleeves](/songs/greensleeves): another old English tune in a minor key, from William Chappell's Popular Music of the Olden Time, which also prints this carol's minor tune.
 - [O Come, All Ye Faithful](/songs/o-come-all-ye-faithful): a bright beginner carol for the same season.
 
@@ -205,10 +205,10 @@ The soprano sings the tune in our arrangement. With two singers you have the tun
 - [^mt1868]: *The Musical Times*, vol. 13, no. 310 (1 December 1868), p. 616, review of *Christmas Carols, New and Old*. https://archive.org/details/jstor-3352356
 - [^cam-blog]: William Hale, Cambridge University Library Special Collections, *The Christmas Carol in Print* (blog post, 13 December 2019, updated 24 July 2023). https://specialcollections-blog.lib.cam.ac.uk/?p=19504
 - [^ebba]: English Broadside Ballad Archive, University of California, Santa Barbara, EBBA 31130, *Four Choice Carols for Christmas Holidays*, British Library, Roxburghe 3.452 (C.20.f.9.452), ESTC T40075, dated "1700?". https://ebba.english.ucsb.edu/ballad/31130/citation
-- [^ecco1760]: *Three New Christmas Carols* (London: printed and sold at the printing office in Bow Church Yard, [1760?]), dated [1760?] in library catalogues (e.g. Wellcome Collection), facsimile from Eighteenth Century Collections Online at the Internet Archive; imprint at the foot, 'Printed and Sold at the Printing-Office in Bow Church-Yard, London'; one sheet (image 1). https://archive.org/details/bim_eighteenth-century_three-new-christmas-caro_1760
+- [^ecco1760]: *Three New Christmas Carols* (London: printed and sold at the printing office in Bow Church Yard, [1760?]), dated [1760?] in library catalogs (e.g. Wellcome Collection), facsimile from Eighteenth Century Collections Online at the Internet Archive; imprint at the foot, 'Printed and Sold at the Printing-Office in Bow Church-Yard, London'; one sheet (image 1). https://archive.org/details/bim_eighteenth-century_three-new-christmas-caro_1760
 - [^hone1823]: William Hone, *Ancient Mysteries Described* (London, 1823), "Christmas Carols", pp. 97 to 99 (the list; No. 28 on p. 98) and p. 106. https://archive.org/details/ancientmysteries00honeuoft
 - [^sandys1833]: William Sandys, *Christmas Carols, Ancient and Modern; including the most popular in the West of England, and the airs to which they are sung* (London: Richard Beckley, 1833), Introduction, and Part the Second, "God rest you merry, Gentlemen", pp. 102 to 104; and its airs at the end, 'God rest you merry Gentlemen' (music, unpaginated). https://archive.org/details/christmascarolsa00sandrich
-- [^dickens-mcgill]: Charles Dickens, *A Christmas Carol. In Prose. Being a Ghost Story of Christmas* (London: Chapman and Hall, 1843), Stave One, pp. 16 to 17; McGill University Library copy. https://archive.org/details/McGillLibrary-97856-8
+- [^dickens-mcgill]: Charles Dickens, *A Christmas Carol. In Prose. Being a Ghost Story of Christmas* (London: Chapman and Hall, 1843), Staff One, pp. 16 to 17; McGill University Library copy. https://archive.org/details/McGillLibrary-97856-8
 - [^chappell]: William Chappell, *Popular Music of the Olden Time*, vol. 2 (London: Cramer, Beale and Chappell, [1855 to 1859]), "God rest you merry, gentlemen", pp. 752 to 753. https://archive.org/details/popularmusicov2185559chap
 - [^grove-nares]: George Grove (ed.), *A Dictionary of Music and Musicians* (Macmillan, 1879 to 1889), "Nares, James", at Wikisource. https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Nares,_James
 - [^dnb-nares]: J. C. Hadden, "Nares, James", *Dictionary of National Biography* (1885 to 1900), at Wikisource. https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Nares,_James

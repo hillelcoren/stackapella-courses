@@ -144,7 +144,7 @@ It is a Christmas song about the night Jesus was born. In verse 1 everything sle
 
 ### When is Noche de paz sung?
 
-At Christmas, above all on Christmas Eve: the song was first sung at the Christmas Eve Mass of 1818 in Oberndorf [^sng-time][^hymnarchive]. Hymnals print it among their Christmas songs; the Spanish-language hymnal of 1907 files it under "Navidad", Christmas [^h1907]. In Oberndorf, every 24 December at five in the afternoon, a gathering by the Silent Night Chapel honours its makers, and people come from many countries to hear and sing it [^salzburgerland][^salzburginfo].
+At Christmas, above all on Christmas Eve: the song was first sung at the Christmas Eve Mass of 1818 in Oberndorf [^sng-time][^hymnarchive]. Hymnals print it among their Christmas songs; the Spanish-language hymnal of 1907 files it under "Navidad", Christmas [^h1907]. In Oberndorf, every 24 December at five in the afternoon, a gathering by the Silent Night Chapel honors its makers, and people come from many countries to hear and sing it [^salzburgerland][^salzburginfo].
 
 ### Is Noche de paz public domain?
 
@@ -185,7 +185,7 @@ The soprano sings Gruber's tune as the 1893 Spanish hymnal prints it. With two s
 - [^eldebate]: Fernando Carratalá, "'Noche de paz', el villancico que entonaron soldados rivales en la Navidad de la Primera Guerra Mundial", *El Debate* (26 December 2023), in Spanish. https://www.eldebate.com/religion/20231226/noche-paz-villancico-entonaron-soldados-rivales-navidad-primera-guerra-mundial_162271.html
 - [^cyber2009]: The Cyber Hymnal, *Noche de paz, noche de amor*, as archived by the Internet Archive on 8 March 2009: "traductor desconocido". https://web.archive.org/web/20090308132026/http://www.cyberhymnal.org/non/es/nochepaz.htm
 - [^salzburgerland]: SalzburgerLand Tourismus, *Oberndorf bei Salzburg* (in German): every year on Christmas Eve at 5 p.m. by the chapel, to hear and sing "Stille Nacht! Heilige Nacht!". https://www.salzburgerland.com/de/oberndorf-stille-nacht/
-- [^salzburginfo]: Tourismus Salzburg, *Stille Nacht Museum Oberndorf* (in German): "Jedes Jahr am 24. Dezember um 17.00 Uhr" a commemoration in honour of the song's makers. https://salzburg.info/de/sehenswertes/ausflugsziele/stille-nacht-museum-oberndorf
+- [^salzburginfo]: Tourismus Salzburg, *Stille Nacht Museum Oberndorf* (in German): "Jedes Jahr am 24. Dezember um 17.00 Uhr" a commemoration in honor of the song's makers. https://salzburg.info/de/sehenswertes/ausflugsziele/stille-nacht-museum-oberndorf
 - [^sng-time]: Stille Nacht Gesellschaft (Silent Night Association), *Research Timetable*. https://www.stillenacht.at/en/research/timetable
 - [^sng-text]: Stille Nacht Gesellschaft, *Text and Music* (the autographs and the six verses). https://www.stillenacht.at/en/text-and-music
 - [^hymnarchive]: Hymnology Archive, *Stille Nacht / Silent Night*. https://www.hymnologyarchive.com/stille-nacht-silent-night

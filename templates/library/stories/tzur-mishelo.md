@@ -61,7 +61,7 @@ Where the Hebrew has the four-letter name, we sing Adoshem, the substituted name
 
 ### The full words
 
-These are the refrain and all four verses as the Siddur Ashkenaz on Sefaria prints them, from the Metsudah Siddur (1981) under a Creative Commons Attribution licence; the meanings are our own.[^metsudah] We print the refrain once, and every divine name in the substituted form we sing; the four-letter name takes the short form many prayer books use.
+These are the refrain and all four verses as the Siddur Ashkenaz on Sefaria prints them, from the Metsudah Siddur (1981) under a Creative Commons Attribution license; the meanings are our own.[^metsudah] We print the refrain once, and every divine name in the substituted form we sing; the four-letter name takes the short form many prayer books use.
 
 **Refrain**
 > צוּר מִשֶּׁלּוֹ אָכַֽלְנוּ בָּרְכוּ אֱמוּנַי
@@ -143,7 +143,7 @@ Our arrangement reads the tune from page 658 of the Jewish Encyclopedia's twelft
 
 **Other tunes for these words.** Loewe's book of 1926 gives Tzur Mishelo two tunes, marked A and B. Its tunes are those of one family, which, Henriques wrote, traced its history to Königsberg around 1650.[^loewe]
 
-**In English.** The 1914 annotated Singer's prayer book prints an English version by Nina Salaman, taking some phrases and its metre from a rendering by Israel Zangwill.[^abrahams][^loewe][^salaman]
+**In English.** The 1914 annotated Singer's prayer book prints an English version by Nina Salaman, taking some phrases and its meter from a rendering by Israel Zangwill.[^abrahams][^loewe][^salaman]
 
 ## Did you know?
 
@@ -183,7 +183,7 @@ The soprano sings the German melody the Jewish Encyclopedia printed, all the way
 - [^ejzem]: Ernst Daniel Goldschmidt, "Zemirot", *Encyclopaedia Judaica*, via Encyclopedia.com. https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zemirot
 - [^abrahams]: Israel Abrahams, *Annotated Edition of the Authorised Daily Prayer Book* (Eyre and Spottiswoode, 1914), Appendix IV, "Table Hymns", pp. cclix to cclxi. https://archive.org/details/annotatededition00unknuoft
 - [^loewe]: Herbert Loewe, *Mediaeval Hebrew Minstrelsy: Songs for the Bride Queen's Feast*, tunes arranged by Rose L. Henriques (James Clarke, 1926), pp. 3, 9 to 11, 15 and 75 to 77. https://archive.org/details/mediaevalhebrewm00loewuoft
-- [^metsudah]: *Siddur Ashkenaz*, Zemirot for Shabbat Evening, "Tzur Mishelo", Hebrew text and the English and notes of the Metsudah Siddur (Avrohom Davis, 1981), via Sefaria, under the licence [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). https://www.sefaria.org/Siddur_Ashkenaz%2C_Shabbat%2C_Shabbat_Evening%2C_Zemirot_for_Shabbat_Evening%2C_Tzur_Mishelo
+- [^metsudah]: *Siddur Ashkenaz*, Zemirot for Shabbat Evening, "Tzur Mishelo", Hebrew text and the English and notes of the Metsudah Siddur (Avrohom Davis, 1981), via Sefaria, under the license [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). https://www.sefaria.org/Siddur_Ashkenaz%2C_Shabbat%2C_Shabbat_Evening%2C_Zemirot_for_Shabbat_Evening%2C_Tzur_Mishelo
 - [^yomzeh]: *Siddur Ashkenaz*, Zemirot for Shabbat Evening, "Yom Zeh L'yisrael", Hebrew text (Metsudah Siddur, 1981), via Sefaria. https://www.sefaria.org/Siddur_Ashkenaz%2C_Shabbat%2C_Shabbat_Evening%2C_Zemirot_for_Shabbat_Evening%2C_Yom_zeh_L'yisrael
 - [^mishnah]: Mishnah Berakhot 7:3, William Davidson edition, via Sefaria. https://www.sefaria.org/Mishnah_Berakhot.7.3
 - [^talmud]: Babylonian Talmud, Berakhot 48b, 50a and 51a, William Davidson edition, via Sefaria. https://www.sefaria.org/Berakhot.48b

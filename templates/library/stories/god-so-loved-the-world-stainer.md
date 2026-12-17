@@ -16,7 +16,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: god so loved the world stainer | god so loved the world stainer lyrics | god so loved the world stainer text | stainer crucifixion god so loved the world | what verse is god so loved the world | what key is god so loved the world in | who wrote god so loved the world | what is stainer's crucifixion | god so loved the world stainer alto part | god so loved the world stainer tenor part | god so loved the world stainer bass part | god so loved the world stainer soprano
-listen: Internet Archive, 78 rpm record catalogued as 1928 | https://archive.org/details/78_god-so-loved-the-world_choir-of-city-temple-london-stainer-allan-brown_gbia3016194b
+listen: Internet Archive, 78 rpm record cataloged as 1928 | https://archive.org/details/78_god-so-loved-the-world_choir-of-city-temple-london-stainer-allan-brown_gbia3016194b
 original: Stainer, The Crucifixion (Novello, plate 8002), No. 9, p. 30, Internet Archive | https://archive.org/details/crucifixionmedit00stai_0/page/n37/mode/1up
 ---
 
@@ -78,7 +78,7 @@ The Crucifixion is music for Lent and above all for Holy Week. It was first sung
 
 ![[4]]
 
-Stainer marks it "Andante ma non lento", at a walking pace but not slow, with a crotchet at 90, in D major and three beats to the bar. The print adds an organ part "for rehearsal" only [^novello]. The music falls into four parts [^novello]:
+Stainer marks it "Andante ma non lento", at a walking pace but not slow, with a quarter note at 90, in D major and three beats to the bar. The print adds an organ part "for rehearsal" only [^novello]. The music falls into four parts [^novello]:
 
 - **Verse 16.** All four voices sing "God so loved the world" twice, softly, then the rest of the verse, growing to forte at "but have everlasting life".
 - **Verse 17.** The sopranos, altos and tenors begin "For God sent not His Son" quietly on their own, and the basses join four bars later. At "But that the world through Him might be saved" the sopranos sing six syllables on one F sharp while the tenors hold F sharp an octave below for the whole line, dipping only once to F natural inside "saved". The section ends quietly in F sharp minor.
@@ -107,7 +107,7 @@ John 3:16, "For God so loved the world, that he gave his only begotten Son, that
 
 ### What key is Stainer's God so loved the world in?
 
-D major, with three beats to the bar, marked "Andante ma non lento" with a crotchet at 90 in Novello's edition; the Musical Times printing of 1892 gives the same marks [^novello][^mt1892]. The middle section, on verse 17, closes in F sharp minor before the opening returns in D. We sing it in Stainer's key and at his tempo.
+D major, with three beats to the bar, marked "Andante ma non lento" with a quarter note at 90 in Novello's edition; the Musical Times printing of 1892 gives the same marks [^novello][^mt1892]. The middle section, on verse 17, closes in F sharp minor before the opening returns in D. We sing it in Stainer's key and at his tempo.
 
 ### Is God so loved the world sung by a quartet or a choir?
 
@@ -125,7 +125,7 @@ The soprano. Hers is the top line, most often on F sharp, then D and A, and she 
 
 ## Sources
 
-- [^novello]: John Stainer, *The Crucifixion: A Meditation on the Sacred Passion of the Holy Redeemer*, words selected and written by the Rev. J. Sparrow-Simpson, "Revised edition", "The only authorized edition" (New York: The H. W. Gray Co., sole agents for Novello and Co., Ltd., London; undated, catalogued as 1900), plate No. 8002: title page (/page/n6), No. 8, p. 29 (n36), and No. 9, "Quartet or Chorus (unaccompanied)", pp. 30 to 33 (n37 to n40); University of Toronto, Faculty of Music Library, M2023 .S775 C7 1900. https://archive.org/details/crucifixionmedit00stai_0
+- [^novello]: John Stainer, *The Crucifixion: A Meditation on the Sacred Passion of the Holy Redeemer*, words selected and written by the Rev. J. Sparrow-Simpson, "Revised edition", "The only authorized edition" (New York: The H. W. Gray Co., sole agents for Novello and Co., Ltd., London; undated, cataloged as 1900), plate No. 8002: title page (/page/n6), No. 8, p. 29 (n36), and No. 9, "Quartet or Chorus (unaccompanied)", pp. 30 to 33 (n37 to n40); University of Toronto, Faculty of Music Library, M2023 .S775 C7 1900. https://archive.org/details/crucifixionmedit00stai_0
 - [^mt1887feb]: *The Musical Times*, vol. 28, no. 528 (1 February 1887), p. 72, Novello, Ewer and Co.'s advertisement, "Ready February 7. For Lent. The Crucifixion". https://archive.org/details/sim_musical-times_1887-02-01_28_528
 - [^mt1887mar]: *The Musical Times*, vol. 28, no. 529 (1 March 1887), p. 155, "St. Marylebone Parish Church"; p. 174, note on the special services in Lent; pp. 174 to 175, review of *The Crucifixion*. https://archive.org/details/sim_musical-times_1887-03-01_28_529
 - [^mt1892]: *The Musical Times*, vol. 33, no. 588 (1 February 1892), music supplement, "God so loved the world. Quartet or chorus (unaccompanied) from 'The Crucifixion'. Composed by J. Stainer", p. (1). https://archive.org/details/sim_musical-times_1892-02-01_33_588

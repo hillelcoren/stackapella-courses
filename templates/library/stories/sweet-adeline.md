@@ -31,13 +31,13 @@ Sweet Adeline, printed in 1903 as You're the Flower of My Heart, Sweet Adeline, 
 
 **Myth and record.** Often told: Gerard saw a poster for the singer Adelina Patti's farewell tour and borrowed her name. Armstrong himself told Spaeth in 1945 of a Broadway sign reading "Farewell appearance, Adelina Patti" [^rotarian1945]. What the earlier record shows: in the publisher's history of 1939, Gerard says he took the name from Patti, with no sign or poster, and kept "Adeline" rather than "Adeleen" so that it would rhyme with "pine" [^witmark1939][^time1934]. Spaeth, in 1940, said the name was changed chiefly for its long, singable last syllable [^spaeth1940].
 
-**The sheet music.** Our melody is read from a copy in the Lilly Library at Indiana University, printed from the original plates (plate 6003) in 1914 or later, with no renewal notice: an advertisement on its last page of music is for a Witmark song of 1914, You Planted a Rose in the Garden of Love [^lilly1903][^wmich][^yorku]. Its cover credits the music to "Henry W. Armstrong" and page 3 to Harry Armstrong [^lilly1903]. Page 3 is headed "To Miss Emma F. Tolen", above "Copyright, MCMIII, by M. Witmark & Sons" [^lilly1903][^byu]. Witmark's first catalogue notice of the song said: "The refrain is of the responsive sort, making it valuable for choruses" [^witmark1939].
+**The sheet music.** Our melody is read from a copy in the Lilly Library at Indiana University, printed from the original plates (plate 6003) in 1914 or later, with no renewal notice: an advertisement on its last page of music is for a Witmark song of 1914, You Planted a Rose in the Garden of Love [^lilly1903][^wmich][^yorku]. Its cover credits the music to "Henry W. Armstrong" and page 3 to Harry Armstrong [^lilly1903]. Page 3 is headed "To Miss Emma F. Tolen", above "Copyright, MCMIII, by M. Witmark & Sons" [^lilly1903][^byu]. Witmark's first catalog notice of the song said: "The refrain is of the responsive sort, making it valuable for choruses" [^witmark1939].
 
 ![[1]]
 
 **The minstrel stage.** The cover's top line reads "Sung with Great Success by William R. Moore with Haverly's Mastodon Minstrels" [^lilly1903]. The showman J. H. Haverly had founded his large touring Mastodon company in Chicago in October 1878 [^rice1911][^paskman1928]. His own last company began its season in 1898 [^rice1911], and by 1901 the troupe under his name belonged to W. E. Nankeville [^gazette1901]. In December 1903 a Reno paper listed a "William Moore, the famous Canadian tenor" among its singers [^nsj1903]. Blackface minstrelsy was a stage show in which white performers darkened their faces to mock Black people. The song's words have nothing of that stage, but it was sold partly through it.
 
-**The first hit.** By Armstrong's own accounts, the song sat on a stockroom shelf for a year until a quartet from Philadelphia, the Quaker City Four, took it up and sang it at Hammerstein's Victoria theatre in New York, where it was a hit at once [^witmark1939][^etude1942][^rotarian1945]. Edison and Columbia recorded it on cylinders in 1904; the Edison duet by Albert C. Campbell and James F. Harrison is free to hear in the UC Santa Barbara Library's archive [^ucsb4243][^ucsb10500]. In Boston, John F. Fitzgerald sang it as he campaigned; he was mayor from 1906 and again from 1910 to 1914 [^witmark1939][^nps].
+**The first hit.** By Armstrong's own accounts, the song sat on a stockroom shelf for a year until a quartet from Philadelphia, the Quaker City Four, took it up and sang it at Hammerstein's Victoria theater in New York, where it was a hit at once [^witmark1939][^etude1942][^rotarian1945]. Edison and Columbia recorded it on cylinders in 1904; the Edison duet by Albert C. Campbell and James F. Harrison is free to hear in the UC Santa Barbara Library's archive [^ucsb4243][^ucsb10500]. In Boston, John F. Fitzgerald sang it as he campaigned; he was mayor from 1906 and again from 1910 to 1914 [^witmark1939][^nps].
 
 **Barbershop.** This kind of close harmony grew among Black singers in the late 1800s [^bhs-roots][^carnegie]. The poet James Weldon Johnson remembered in 1925 that in the South "every barber shop had its quartet", and that "barber-shop harmonies" spread "first on the minstrel stage, then in vaudeville", before white young men took up "harmonizing" too [^johnson1925]. Among quartets, Black and white, Sweet Adeline became the standard [^spaeth1940][^carnegie]. In 1938 men in Tulsa, Oklahoma, led by O. C. Cash, founded the Society for the Preservation and Encouragement of Barber Shop Quartet Singing in America, which kept Black singers out until the early 1960s [^okhist][^spaeth1940][^carnegie][^fhc]. In July 1945 Edna Mae Anderson gathered women in Tulsa to sing in quartets, the start of Sweet Adelines; one history gives 1947, the year of its first national convention [^okhist][^sai2015][^carnegie]. From 1957 Sweet Adelines, too, admitted only white women, until it removed the restriction from its bylaws in 1966, by its own history; a Carnegie Hall history gives 1967 [^sai-dei][^carnegie]. In 2026 Sweet Adelines International became SingUnited International [^singunited][^region21].
 
@@ -56,7 +56,7 @@ Sweet Adeline, printed in 1903 as You're the Flower of My Heart, Sweet Adeline, 
 
 ## What the words mean
 
-Witmark's first catalogue notice called the story "pathetic", meaning full of pathos [^witmark1939]: it is a lament for a love that is gone.
+Witmark's first catalog notice called the story "pathetic", meaning full of pathos [^witmark1939]: it is a lament for a love that is gone.
 
 1. **Verse 1.** Alone in the evening, the singer daydreams of days gone by. A picture keeps coming to him "in fancy", in his imagination [^webster-fancy], of the time his love was near. He wonders where she is and whether her heart is still the same; the sighing wind and the nightingale seem to breathe her name.
 2. **Verse 2.** He sees her smiling face from their walks by the brook, so real that he wakes to find it gone, "a dream gone by". If they meet again "in after years", in later years, he trusts her love will still be his; then, though clouds hang over his sad heart, the sun would shine again.
@@ -135,11 +135,11 @@ A lost love. In the verses a man alone in the evening remembers walks by a brook
 
 ### Who first sang Sweet Adeline?
 
-Armstrong's own accounts say the Quaker City Four, a quartet from Philadelphia, first sang it at Hammerstein's Victoria theatre in New York, where it was a hit at once [^witmark1939][^etude1942][^rotarian1945]. The cover of one printing credits William R. Moore, a singer with Haverly's Mastodon Minstrels [^lilly1903].
+Armstrong's own accounts say the Quaker City Four, a quartet from Philadelphia, first sang it at Hammerstein's Victoria theater in New York, where it was a hit at once [^witmark1939][^etude1942][^rotarian1945]. The cover of one printing credits William R. Moore, a singer with Haverly's Mastodon Minstrels [^lilly1903].
 
 ## Sing next
 
-- [Let Me Call You Sweetheart](/songs/let-me-call-you-sweetheart): a 1910 love song, another barbershop favourite at the same intermediate level.
+- [Let Me Call You Sweetheart](/songs/let-me-call-you-sweetheart): a 1910 love song, another barbershop favorite at the same intermediate level.
 - [Down by the Old Mill Stream](/songs/down-by-the-old-mill-stream): a 1910 waltz song, sung in barbershop harmony.
 - [Daisy Bell](/songs/daisy-bell): an 1890s popular song with a chorus crowds sang.
 

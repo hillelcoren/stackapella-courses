@@ -44,7 +44,7 @@ Now is the month of Maying is No. III, on one page of each book [^morley1595]. I
 
 ![[4]]
 
-**What happened next.** The set was printed again in English in 1600 [^dnb][^fellowes1921]. In 1921 Fellowes wrote that it had become better known than any other English madrigal book, and named Now is the month of Maying first among its favourites [^fellowes1921].
+**What happened next.** The set was printed again in English in 1600 [^dnb][^fellowes1921]. In 1921 Fellowes wrote that it had become better known than any other English madrigal book, and named Now is the month of Maying first among its favorites [^fellowes1921].
 
 ### Timeline
 
@@ -65,7 +65,7 @@ Morley printed three stanzas; our arrangement sings the first [^morley1595]. Sta
 
 **Stanza 3.** "Fie then": come on, for shame. Why do we sit here lost in thought ("musing"), turning down the sweet pleasures of being young? Speak up, pretty nymphs: shall we play barley-break? Barley-break was a country chasing game for three couples, each a man and a woman holding hands. One couple stood in the middle ground, called "hell", and had to catch the others [^fellowes1920][^nares][^strutt]. An old epigram quoted in Nares's glossary jokes that the last couple left in hell passed the time kissing [^nares]. So the last line is a flirtation as well as a game.
 
-**The Italian words.** In our own plain words, and roughly, since the lines are in dialect, the Italian words of No. III in Morley's Italian book say: I know well who is having a good time, I know it, but enough said. Its second stanza: I know who is the favourite, but alas, I cannot say [^morley1595it]. Morley printed only that one extra stanza; Vecchi's own song goes on for more [^chilesotti].
+**The Italian words.** In our own plain words, and roughly, since the lines are in dialect, the Italian words of No. III in Morley's Italian book say: I know well who is having a good time, I know it, but enough said. Its second stanza: I know who is the favorite, but alas, I cannot say [^morley1595it]. Morley printed only that one extra stanza; Vecchi's own song goes on for more [^chilesotti].
 
 ### The full words
 
