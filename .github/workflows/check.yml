@@ -24,3 +24,5 @@ jobs:
         run: python3 -I tools/song_dna.py --check
       - name: How to say it
         run: python3 -I tools/say_check.py
+      - name: American spelling
+        run: python3 -I tools/spelling_check.py
