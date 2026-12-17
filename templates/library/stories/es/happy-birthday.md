@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: cumpleaños feliz historia | quién escribió cumpleaños feliz | origen de cumpleaños feliz | happy birthday to you historia | quién escribió happy birthday | happy birthday derechos de autor
-translatedFrom: 8d42ce64cc44
+translatedFrom: 118eb6021213
 ---
 
 Happy Birthday to You, a menudo llamada solo Happy Birthday, es la canción que un grupo le canta a alguien el día de su cumpleaños, con el nombre de esa persona en el tercer verso. Su melodía nació como Good Morning to All, un saludo para el aula que compuso Mildred J. Hill sobre una letra de su hermana Patty Smith Hill, publicado en Chicago en 1893 en su libro Song Stories for the Kindergarten [^order2015][^filson][^brauneis]. La letra de cumpleaños llegó después y nadie la firmó: su primera impresión conocida, en un manual metodista de escuela dominical de 1911, no nombra a ningún autor [^ew1911][^order2015]. Durante décadas, una editorial musical cobró por usar la canción [^brauneis][^order2015], hasta que en 2015 un tribunal federal de Estados Unidos resolvió que el copyright que reclamaba no cubría la letra [^order2015][^kqed].

@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: swing low sweet chariot significado | swing low sweet chariot significado esclavitud | swing low sweet chariot ferrocarril subterráneo | quién escribió swing low sweet chariot | swing low sweet chariot historia | swing low sweet chariot rugby inglaterra
-translatedFrom: b4392568e0b9
+translatedFrom: fe789866acb2
 original: Jubilee Songs (1872), página 6, Emory University | https://archive.org/details/29208201.4853.emory.edu/page/n8/mode/1up
 listen: National Jukebox, grabación de 1909 | https://www.loc.gov/item/jukebox-128141/
 ---

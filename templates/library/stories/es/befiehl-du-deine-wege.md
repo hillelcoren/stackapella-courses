@@ -19,7 +19,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: befiehl du deine wege | befiehl du deine wege letra | befiehl du deine wege texto | befiehl du deine wege bach | befiehl du deine wege traducción | befiehl du deine wege letra en español | befiehl du deine wege en español | coral de bach befiehl du deine wege | befiehl du deine wege significado
-translatedFrom: ac8ea0dac091
+translatedFrom: d551c27bd75e
 ---
 
 "Befiehl du deine Wege", encomienda tus caminos, es un himno alemán de confianza del pastor y poeta luterano Paul Gerhardt, impreso en Berlín en 1653 [^ppm1653][^canterbury-befiehl][^ft1906]. En inglés se ha cantado como "Commit thou all thy griefs" (encomienda todas tus penas), la versión de John Wesley de 1739, y como "Commit thy way to God" (encomienda tu camino a Dios) [^julian][^wesley1739][^charles1858]. Sus doce estrofas deletrean un versículo de los Salmos en el alemán de Lutero, una o dos palabras al comienzo de cada estrofa [^julian][^canterbury-befiehl]. Johann Sebastian Bach puso música a su primera estrofa en la Pasión según san Mateo, como n.º 44, con la melodía que conocemos por "O Sacred Head, Now Wounded" [^bachdigital-44][^bga1854][^ha-ohaupt]. Aquí cantas las cuatro voces de Bach para el n.º 44, en alemán, en su tonalidad de Re mayor [^bga1854].

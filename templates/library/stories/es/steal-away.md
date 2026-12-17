@@ -16,7 +16,7 @@ updated: 2026-11-12
 checked: 2026-11-12
 reviewed: true
 searches: steal away significado | steal away espiritual historia | quién escribió steal away | steal away to jesus significado | steal away letra en español | steal away nat turner
-translatedFrom: 69d6b8a8fcb0
+translatedFrom: b6c6a28d5595
 listen: Internet Archive, disco Victor 1716, Dinwiddie Colored Quartet (de la Library of Congress National Jukebox) | https://archive.org/details/loc-jukebox-4649-steal-away || Internet Archive, grabación de 1916 de los Tuskegee Institute Singers (de la Library of Congress National Jukebox) | https://archive.org/details/loc-jukebox-187640-steal-away
 original: Jubilee Songs (1872), página 28, Emory University | https://archive.org/details/29208201.4853.emory.edu/page/n30
 ---

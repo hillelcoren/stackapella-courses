@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: quién escribió la paloma | la paloma significado | la paloma historia | la paloma de iradier | la paloma letra completa | la paloma habanera cuba
-translatedFrom: 433579a62aae
+translatedFrom: 3ebf264e83ba
 original: La Paloma (Nueva York: Century Music, 1906), Internet Archive | https://archive.org/details/lapalomadovecanc00yrad
 listen: National Jukebox, grabación de 1902 | https://archive.org/details/loc-jukebox-422018-la-paloma || National Jukebox, grabación de 1903 | https://archive.org/details/loc-jukebox-117554-la-paloma
 ---

@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: the lord bless you and keep you significado | the lord bless you and keep you historia | quién escribió the lord bless you and keep you | the lord bless you and keep you lutkin | bendición sacerdotal números 6 24 26 | jehová te bendiga y te guarde
-translatedFrom: 0f820934e13f
+translatedFrom: 26662684d08d
 original: Lutkin, The Lord Bless You and Keep You (Summy), Internet Archive | https://archive.org/details/TheLordBlessYouAndKeepYou_700
 ---
 

@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: sakura sakura significado | sakura sakura letra en español | sakura sakura historia | quién escribió sakura sakura | sakura sakura letra en japonés | sakura sakura letra romaji
-translatedFrom: 2e0704e76e6c
+translatedFrom: 2d00cb7ca756
 original: Rudolf Dittrich, Nippon Gakufu (Leipzig, 1894), Biblioteca Estatal de Baviera | https://www.digitale-sammlungen.de/en/view/bsb11462745
 ---
 

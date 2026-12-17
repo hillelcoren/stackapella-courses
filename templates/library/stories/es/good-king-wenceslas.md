@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: good king wenceslas historia | good king wenceslas significado | good king wenceslas letra significado | quién escribió good king wenceslas | villancico del rey wenceslao | san wenceslao villancico
-translatedFrom: 6fd7efe34909
+translatedFrom: a9139af5d298
 original: The Condensed Vocal Parts to the Carols for Christmas-tide (1854), HathiTrust | https://catalog.hathitrust.org/Record/011630024
 listen: UCSB Cylinder Audio Archive, grabación de 1921, instrumental, con campanas de iglesia, un popurrí que incluye Good King Wenceslas | https://www.library.ucsb.edu/OBJID/Cylinder12124
 ---

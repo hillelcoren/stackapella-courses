@@ -16,7 +16,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: and the glory of the lord handel | and the glory of the lord letra en español | and the glory of the lord significado | y la gloria del señor handel | and the glory of the lord el mesías | and the glory of the lord versículo | and the glory of the lord historia
-translatedFrom: 677f7e4ddc95
+translatedFrom: 8a003721ef17
 listen: Internet Archive, grabación de 1926 | https://archive.org/details/78_and-the-glory-of-the-lord-messiah_royal-choral-society-royal-albert-hall-orchestr || Internet Archive, grabación de 1927 | https://archive.org/details/messiah_sheffield
 original: La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 4, p. 19, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n44/mode/1up
 ---

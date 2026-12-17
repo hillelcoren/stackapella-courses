@@ -14,7 +14,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: bully in the alley significado | qué significa bully in the alley | bully in the alley historia | bully in the alley origen | quién escribió bully in the alley | bully in the alley letra
-translatedFrom: 83dd7fde95c4
+translatedFrom: ab3a4528f37a
 original: Cecil J. Sharp, English Folk-Chanteys (1914), Internet Archive | https://archive.org/details/englishfolkchant00shar
 ---
 

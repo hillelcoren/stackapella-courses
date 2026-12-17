@@ -17,7 +17,7 @@ updated: 2026-11-12
 checked: 2026-11-12
 reviewed: true
 searches: shenandoah canción significado | shenandoah historia | quién escribió shenandoah | oh shenandoah significado | shenandoah canción marinera | qué significa shenandoah
-translatedFrom: 5773c606372d
+translatedFrom: 5c08e0f8a442
 original: The Riverside Magazine for Young People, abril de 1868, p. 185, Internet Archive | https://archive.org/details/sim_riverside-magazine-for-young-people_1868-04_2_16/page/n40/mode/1up
 ---
 

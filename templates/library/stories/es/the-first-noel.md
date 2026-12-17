@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: the first noel historia | the first noel significado | quién escribió the first noel | qué significa noel en the first noel | the first noel letra | the first nowell
-translatedFrom: aa83e64cf59f
+translatedFrom: 5b3787df17d1
 listen: Internet Archive, grabación de 1910 | https://archive.org/details/loc-jukebox-733500-the-first-nowell || Internet Archive, grabación de 1914 | https://archive.org/details/loc-jukebox-10792-the-first-nowell
 original: Christmas Carols, Ancient and Modern (1833), p. 74, Internet Archive | https://archive.org/details/christmascarolsa00sandrich/page/74/
 ---

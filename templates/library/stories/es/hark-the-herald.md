@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: hark the herald angels sing historia | quién escribió hark the herald angels sing | hark the herald angels sing significado | qué significa herald en hark the herald angels sing | quién compuso la melodía de hark the herald angels sing | oíd un son en alta esfera
-translatedFrom: c88f6df85c34
+translatedFrom: 949407e5c13c
 listen: National Jukebox, grabación de 1919 | https://www.loc.gov/item/jukebox-661398/ || National Jukebox, grabación de 1911 | https://www.loc.gov/item/jukebox-130938/
 original: Hymns and Sacred Poems (1739, segunda edición), Internet Archive | https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_1/page/n219
 ---

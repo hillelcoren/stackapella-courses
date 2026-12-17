@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: jerusalem himno | jerusalem himno significado | quién compuso la música de jerusalem | dark satanic mills significado | es jerusalem el himno nacional de inglaterra | jerusalem william blake poema completo
-translatedFrom: 0e4fc6adac16
+translatedFrom: 5ab98378aab0
 original: The Old Country (1917), Internet Archive | https://archive.org/details/oldcountrybookof0000erne
 ---
 

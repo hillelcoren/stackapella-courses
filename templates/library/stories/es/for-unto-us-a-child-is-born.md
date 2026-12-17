@@ -16,7 +16,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: for unto us a child is born handel | for unto us a child is born letra en español | porque un niño nos es nacido handel | for unto us a child is born significado | for unto us a child is born el mesías | for unto us a child is born versículo | admirable consejero handel
-translatedFrom: 8ed5a810def0
+translatedFrom: 7d8ffa9a50a6
 listen: Internet Archive, grabación antigua del Sheffield Choir | https://archive.org/details/78_messiah-for-unto-us-a-child-is-born_sheffield-choir-the || Internet Archive, grabación de banda de 1912 | https://archive.org/details/78_for-unto-us-a-child-is-born_the-black-diamonds-band-handel_gbia3036765a
 original: La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 12, p. 93, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n118/mode/1up
 ---

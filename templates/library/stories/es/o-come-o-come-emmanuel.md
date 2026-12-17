@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: oh ven oh ven emanuel historia | oh ven oh ven emanuel significado | quién escribió o come o come emmanuel | o come o come emmanuel significado | veni veni emmanuel significado | veni veni emmanuel letra en latín
-translatedFrom: 1a35a87cdfb3
+translatedFrom: 8eb3e0c9cfb1
 original: The Hymnal Noted, Part II (Londres, 1856; una impresión posterior), página 131, la melodía con el inglés revisado de Neale | https://archive.org/details/bub_gb_2E3Dya5ON5oC/page/n143/mode/1up
 ---
 

@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: three blind mice historia | three blind mice significado | quién escribió three blind mice | three blind mice canon | three blind mice bloody mary significado | tres ratones ciegos canción
-translatedFrom: 06fac3d5c76e
+translatedFrom: 707294500306
 original: Deuteromelia (Londres, 1609), Internet Archive | https://archive.org/details/bim_early-english-books-1475-1640_deuteromelia-or-the-sec_ravenscroft-thomas_1609
 ---
 

@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: joy to the world historia | quién escribió joy to the world | joy to the world es un villancico | joy to the world significado | al mundo paz himno historia | joy to the world händel
-translatedFrom: e3c1a411f681
+translatedFrom: aee74f17ce61
 listen: Internet Archive, grabación de 1916 | https://archive.org/details/78_joy-to-the-world_the-carol-singers_gbia0132469b || Internet Archive, grabación de 1920 | https://archive.org/details/78_joy-to-the-world_regal-male-quartette-handel_gbia0177355b
 original: Psalms of David Imitated de Watts (1719), Internet Archive | https://archive.org/details/chrtwimi00watt/page/n288/mode/1up
 ---

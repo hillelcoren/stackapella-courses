@@ -19,7 +19,7 @@ updated: 2026-11-19
 checked: 2026-11-13
 reviewed: true
 searches: o little town of bethlehem historia | o little town of bethlehem significado | quién escribió o little town of bethlehem | o little town of bethlehem letra significado | o little town of bethlehem melodía st louis | o little town of bethlehem en qué tonalidad está
-translatedFrom: fcf4759fb4b0
+translatedFrom: 870c21b869b5
 original: The Church Porch, Nueva York, 1874, n.º 43, Internet Archive | https://archive.org/details/churchporchservi00hunt/page/n112
 listen: Internet Archive, grabación de 1916 (Library of Congress National Jukebox) | https://archive.org/details/loc-jukebox-19923-oh-little-town-of-bethlehem
 ---

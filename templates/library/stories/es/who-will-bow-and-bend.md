@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: who will bow and bend | who will bow and bend like a willow | who will bow and bend like a willow lyrics
-translatedFrom: 008853c853e5
+translatedFrom: 3a2bb775a372
 original: Winterthur Library, Mary Hazzard, "A Collection of Extra Songs of Various Kinds" (iniciada en 1847), ASC 893 | https://winterthur.libraryhost.com/repositories/2/archival_objects/95
 ---
 

@@ -20,7 +20,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: quién escribió praise to the lord the almighty | praise to the lord the almighty historia | praise to the lord the almighty significado | en qué salmo se basa praise to the lord the almighty | lobe den herren significado | alma bendice al señor himno historia
-translatedFrom: 10ae3b57959c
+translatedFrom: 647ff8b5b115
 ---
 
 Praise to the Lord, the Almighty, the King of Creation es la forma inglesa de Lobe den Herren, den mächtigen König der Ehren, un himno alemán de gratitud de Joachim Neander, predicador y maestro reformado de Bremen, que en español se conoce como "Alma, bendice al Señor" [^julian][^ndb][^hymnary-es]. Se imprimió en Bremen en 1680, el año en que murió Neander, con unos 30 años [^neander1680][^adb][^suub]. Su melodía, LOBE DEN HERREN, es más antigua: su primera impresión conocida está en un himnario de Stralsund de 1665 [^zahn][^dli]. Bach compuso sobre él una cantata en 1725 [^bachvereniging][^durr]. En inglés se canta la traducción de Catherine Winkworth, de 1863 [^cbe1863][^julian]. Y el valle cercano a Düsseldorf por el que paseaba Neander, que más tarde recibió su nombre, se lo dio a los neandertales [^kuladig][^si].

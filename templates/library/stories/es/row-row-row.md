@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: row row row your boat historia | row row row your boat significado | quién escribió row row row your boat | row row row your boat canon | cómo cantar row row row your boat en canon | row row row your boat letra en español
-translatedFrom: c97297fd3a39
+translatedFrom: 1682890e8e6d
 ---
 
 Row, Row, Row Your Boat es un canon: una melodía de cuatro versos que dos, tres o cuatro cantantes empiezan en momentos distintos, de modo que la melodía suena superpuesta a sí misma [^hall1874][^grove]. Sus dos primeros versos ya se imprimieron en 1852, con otra melodía, como estribillo de The Old Log Hut, una canción de los espectáculos de minstrel con la cara pintada de negro (blackface) [^sinclair1852][^rice][^ballad]. El canon, que termina con "Merrily, merrily" y "Life is but a dream", aparece en The Teachers' Institute Glee Book de 1874, preparado en Lancaster, Pensilvania, por W. B. Hall y E. O. Lyte; desde 1881 se imprime con el nombre de Lyte, pero ninguna fuente que hayamos encontrado dice quién compuso la melodía [^hall1874][^mccaskey1881][^ballad]. Después pasó al repertorio de los campamentos: el Ballad Index la encuentra en cancioneros de los Boy Scouts y de los clubes 4-H [^ballad].

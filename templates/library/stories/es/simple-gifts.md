@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: simple gifts aaron copland | simple gifts canción shaker | simple gifts significado | simple gifts letra completa | quién escribió simple gifts | simple gifts tonalidad
-translatedFrom: e70e88e2d053
+translatedFrom: e4394c38989b
 original: Winterthur Library, Mary Hazzard, "A Collection of Extra Songs of Various Kinds" (iniciada en 1847), ASC 893 | https://winterthur.libraryhost.com/repositories/2/archival_objects/95 || Edward D. Andrews, "Shaker Songs", The Musical Quarterly (octubre de 1937), Internet Archive | https://archive.org/details/sim_musical-quarterly_1937-10_23_4 || Edward D. Andrews, The Gift to Be Simple (1940), Internet Archive | https://archive.org/details/gifttobesimpleso027839mbp
 ---
 

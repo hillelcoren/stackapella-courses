@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: london's burning historia | london's burning significado | london's burning letra | quién escribió london's burning | london's burning canon | london's burning gran incendio de londres
-translatedFrom: 9ab95e72f76f
+translatedFrom: 28e7c04ebf16
 original: The Masonick Minstrel, de David Vinton (1816), Internet Archive | https://archive.org/details/masonickminstrel00vint
 ---
 

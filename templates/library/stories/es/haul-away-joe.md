@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: haul away joe significado | haul away joe historia | quién escribió haul away joe | haul away joe letra significado | haul away joe canción marinera | haul away joe letra en español
-translatedFrom: 275e23fdd21d
+translatedFrom: 64ad32d50e61
 original: Sharp, English Folk-Chanteys (1914), n.º XXVII, p. 32, Internet Archive | https://archive.org/details/englishfolkchant00shar/page/n51/mode/1up
 ---
 

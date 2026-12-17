@@ -14,7 +14,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: will ye no come back again significado | will ye no come back again traducción | quién escribió will ye no come back again | will ye no come back again letra en español | will ye no come back again historia | bonnie prince charlie canción
-translatedFrom: a6ca4299b1c9
+translatedFrom: f66a30040491
 original: Gems of Scottish Song (Boston: Oliver Ditson & Company, catalogada como de 1883), Internet Archive | https://archive.org/details/gemsofscottishso0000vari
 ---
 

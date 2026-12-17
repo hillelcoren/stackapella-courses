@@ -15,7 +15,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: go down moses significado | go down moses historia | quién escribió go down moses | go down moses espiritual historia | go down moses letra en español | go down moses louis armstrong
-translatedFrom: 7ec94518441b
+translatedFrom: 61b053f331d7
 original: Jubilee Songs (1872), página 22, Emory University | https://archive.org/details/29208201.4853.emory.edu/page/n24
 listen: Internet Archive, grabación de 1914 (Library of Congress National Jukebox) | https://archive.org/details/loc-jukebox-11026-go-down-moses
 ---

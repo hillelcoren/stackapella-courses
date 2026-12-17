@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: with cat like tread significado | with cat like tread letra | with cat like tread los piratas de penzance | come friends who plough the sea letra | hail hail the gang's all here origen | with cat like tread partitura
-translatedFrom: 480e63bc4422
+translatedFrom: 39dfadec5e62
 original: The Pirates of Penzance, partitura vocal de Chappell (Londres, hacia 1920), Internet Archive | https://archive.org/details/vocalscoreofpira00sull
 listen: National Jukebox, grabación de 1910, un popurrí que incluye With Cat-like Tread | https://archive.org/details/loc-jukebox-129632-gems-from-pirates-of-penzance
 ---

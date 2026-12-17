@@ -16,7 +16,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: lacrimosa mozart | lacrimosa significado | lacrimosa significado en español | lacrimosa letra en latín y español | lacrimosa traducción | lacrimosa requiem de mozart | quién terminó el lacrimosa de mozart | cuánto del lacrimosa escribió mozart | mozart terminó el lacrimosa | es el lacrimosa de dominio público
-translatedFrom: e98de83d281d
+translatedFrom: 40d6eed3d3b1
 original: La primera edición de la partitura, Breitkopf & Härtel (Leipzig, 1800), p. 89, Internet Archive | https://archive.org/details/missaprodefuncti00moza/page/n98/mode/1up
 listen: Internet Archive, grabación de 1928 | https://archive.org/details/78_requiem-lacrymosa_st-williams-strasbourg-choir-of
 ---

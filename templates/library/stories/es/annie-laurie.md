@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: quién escribió annie laurie | quién era annie laurie | annie laurie significado | annie laurie historia | annie laurie letra traducción | maxwelton braes are bonnie significado
-translatedFrom: 25e6dbf4d487
+translatedFrom: 2152c3f7a360
 original: Annie Laurie (Nueva York: William Hall & Son, hacia 1850), Internet Archive | https://archive.org/details/b10258073
 listen: National Jukebox, grabación de 1912 | https://archive.org/details/loc-jukebox-131511-annie-laurie || National Jukebox, grabación de 1914 | https://archive.org/details/loc-jukebox-649596-annie-laurie
 ---

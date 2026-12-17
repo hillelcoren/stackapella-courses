@@ -14,7 +14,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: spanish ladies significado | spanish ladies tiburón | por qué quint canta spanish ladies | spanish ladies historia | quién escribió spanish ladies | spanish ladies letra
-translatedFrom: b3670bfd26dd
+translatedFrom: 43f8aacc1394
 original: Cuaderno de bitácora de Peter Pease (1769), New Bedford Whaling Museum, Internet Archive | https://archive.org/details/nellesloopofdart00nell/page/n146
 ---
 

@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: locus iste significado | locus iste traducción | locus iste letra en español | locus iste bruckner historia | cuándo se escribió locus iste | qué es un gradual
-translatedFrom: 1630aa9ba4b6
+translatedFrom: 13395edc9bdf
 ---
 
 Locus iste, "este lugar", es un breve motete latino para cuatro voces sin acompañamiento del compositor austriaco Anton Bruckner, que lo terminó el 11 de agosto de 1869 para la dedicación de la primera parte acabada de la nueva catedral de Linz [^howie][^imslp][^dioezese2017]. Su letra es el gradual, el canto entre las lecturas, de la misa de la dedicación de una iglesia: "Locus iste a Deo factus est", este lugar lo hizo Dios [^graduale1908][^dioezese2017]. Tiene 48 compases, unos tres minutos. Cantamos las cuatro voces del propio Bruckner, en latín, a partir de la impresión más antigua que se conoce (1886), hecha en Viena.

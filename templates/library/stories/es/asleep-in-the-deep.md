@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: asleep in the deep historia | asleep in the deep significado | quién escribió asleep in the deep | asleep in the deep letra en español | asleep in the deep solo de bajo | asleep in the deep nota más grave
-translatedFrom: b2e48b61a896
+translatedFrom: 31b29f8175ef
 original: Lester S. Levy Sheet Music Collection, caja 145, ítem 046, Johns Hopkins | https://levysheetmusic.mse.jhu.edu/collection/145/046
 listen: National Jukebox, grabación de 1901 | https://www.loc.gov/item/jukebox-5329/ || National Jukebox, grabación de 1913 | https://www.loc.gov/item/jukebox-186846/
 ---

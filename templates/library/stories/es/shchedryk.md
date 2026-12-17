@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: shchedryk historia | shchedryk significado | quién escribió shchedryk | shchedryk letra en español | carol of the bells historia ucraniana | villancico de las campanas historia
-translatedFrom: 5283067c4cb8
+translatedFrom: cb0000dbf775
 original: Cancionero de Polishchuk y Ostapovych, Kyiv 1913, Internet Archive | https://archive.org/details/zbirnychoknakras00poli/page/n154/mode/1up
 ---
 

@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: sweet adeline historia | sweet adeline significado | quién escribió sweet adeline | sweet adeline letra en español | sweet adeline barbershop | quién cantó primero sweet adeline
-translatedFrom: 677c2875da0d
+translatedFrom: 04b070598d68
 original: You're the Flower of My Heart, Sweet Adeline (Witmark, 1903), Lilly Library, Universidad de Indiana | https://purl.dlib.indiana.edu/iudl/lilly/devincent/LL-SDV-250085
 listen: National Jukebox, grabación de 1904 | https://archive.org/details/loc-jukebox-245492-sweet-adeline || National Jukebox, grabación de 1908 | https://archive.org/details/loc-jukebox-726049-you-re-the-flower-of-my-heart-sweet-adeline
 ---

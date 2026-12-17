@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: the water is wide significado | the water is wide historia | quién escribió the water is wide | the water is wide letra traducida | o waly waly significado | the water is wide letra en español
-translatedFrom: 59b66e3300c1
+translatedFrom: 6ba81a17e27d
 original: Folk Songs from Somerset, tercera serie (1906), p. 32, Internet Archive | https://archive.org/details/imslp-songs-from-somerset-sharp-cecil/SIBLEY1802.5603.14257.9a16-39087013594496thirdseries/page/n43/mode/1up
 ---
 

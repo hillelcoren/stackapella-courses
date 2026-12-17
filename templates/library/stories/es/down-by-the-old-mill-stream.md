@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: down by the old mill stream historia | down by the old mill stream significado | quién escribió down by the old mill stream | down by the old mill stream letra en español | down by the old mill stream barbershop | down by the old mill stream partitura
-translatedFrom: 93d80a3c87cb
+translatedFrom: 91c7cde7ce11
 original: Connecticut College, Greer Music Library, Historic Sheet Music Collection, Internet Archive | https://archive.org/details/sm_downbytheoldmillstream
 listen: Internet Archive, grabación de 1911 con cuarteto | https://archive.org/details/loc-jukebox-645949-down-by-the-old-mill-stream || Internet Archive, grabación de 1911 con estribillo de cuarteto | https://archive.org/details/loc-jukebox-130891-down-by-the-old-mill-stream
 ---

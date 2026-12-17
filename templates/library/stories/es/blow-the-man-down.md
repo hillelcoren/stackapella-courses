@@ -15,7 +15,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: blow the man down significado | qué significa blow the man down | blow the man down historia | blow the man down origen | quién escribió blow the man down | blow the man down letra
-translatedFrom: c153b7866718
+translatedFrom: 37783374cfec
 original: Whall, Ships, Sea Songs and Shanties (1913), p. 92, Internet Archive | https://archive.org/details/shipsseasongssha00whal/page/n111/mode/1up
 listen: National Jukebox, grabación de 1914 (popurrí) | https://www.loc.gov/item/jukebox-649564/
 ---

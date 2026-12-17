@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: noche de paz historia | noche de paz significado | quién escribió noche de paz en español | noche de paz letra | noche de paz autor y año | noche de paz original en alemán
-translatedFrom: 5db71e6b47c2
+translatedFrom: 079a4a1630d0
 original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n43
 listen: Internet Archive, grabación de 1906, en alemán | https://archive.org/details/loc-jukebox-122507-stille-nacht-heilige-nacht || Internet Archive, grabación de 1912, en alemán | https://archive.org/details/loc-jukebox-131775-stille-nacht-heilige-nacht
 ---

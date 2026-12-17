@@ -13,7 +13,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: blow boys blow significado | blow my bully boys blow significado | blow boys blow historia | quién escribió blow boys blow | blow boys blow letra | blow boys blow canción marinera
-translatedFrom: cdb9401c51bf
+translatedFrom: 34ada3dffcc1
 original: Richard Runciman Terry, The Shanty Book, Part I (1921), Internet Archive | https://archive.org/details/shantybooksailor00terr
 ---
 

@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: now is the month of maying significado | now is the month of maying historia | quién escribió now is the month of maying | now is the month of maying letra en español | now is the month of maying thomas morley | now is the month of maying traducción
-translatedFrom: 4efc75878c32
+translatedFrom: cd22af6450f8
 original: The First Booke of Balletts to Five Voyces de Thomas Morley (Londres: Thomas Este, 1595), microfilm de Early English Books, Internet Archive | https://archive.org/details/bim_early-english-books-1475-1640_the-first-booke-of-balle_morley-thomas-este_1595
 ---
 

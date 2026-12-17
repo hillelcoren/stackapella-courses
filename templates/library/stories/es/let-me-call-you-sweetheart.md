@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: let me call you sweetheart historia | let me call you sweetheart significado | quién escribió let me call you sweetheart | let me call you sweetheart letra en español | quién cantó primero let me call you sweetheart
-translatedFrom: 11c1b9aa3d42
+translatedFrom: c1f5f78caea0
 original: Edición de Leo Friedman de 1910, Lilly Library, Indiana University | https://purl.dlib.indiana.edu/iudl/lilly/devincent/LL-SDV-244050
 listen: National Jukebox, grabación de 1911 | https://archive.org/details/loc-jukebox-646117-let-me-call-you-sweetheart || National Jukebox, grabación de 1924 | https://archive.org/details/loc-jukebox-71293-let-me-call-you-sweetheart-i-m-in-love-with-you
 ---

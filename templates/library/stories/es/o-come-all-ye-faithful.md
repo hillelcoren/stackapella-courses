@@ -19,7 +19,7 @@ updated: 2026-11-19
 checked: 2026-11-13
 reviewed: true
 searches: adeste fideles historia | adeste fideles significado | quién escribió adeste fideles | adeste fideles letra original en latín | o come all ye faithful significado | o come all ye faithful historia | venid fieles todos letra | adeste fideles en español
-translatedFrom: 22cd2b157e3d
+translatedFrom: 63e517453ec4
 listen: National Jukebox, grabación de 1919 | https://www.loc.gov/item/jukebox-661390/ || National Jukebox, grabación de 1915 | https://www.loc.gov/item/jukebox-12842/
 original: Hymns of Worship and Service (1909), Internet Archive | https://archive.org/details/hymnsofworship00newy/page/n102
 ---

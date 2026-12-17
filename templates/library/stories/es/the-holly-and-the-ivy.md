@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: the holly and the ivy significado | the holly and the ivy historia | quién escribió the holly and the ivy | the holly and the ivy letra en español | the holly and the ivy es pagana | el acebo y la hiedra villancico
-translatedFrom: 1e8f09e3456f
+translatedFrom: 602284c38ad7
 original: Cecil J. Sharp, English Folk-Carols (1911), n.º VII, p. 17, Internet Archive | https://archive.org/details/englishfolkcarol00shar/page/n34/mode/2up
 ---
 

@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: ye banks and braes significado | ye banks and braes letra traducida | quién escribió ye banks and braes | ye banks and braes historia | ye banks and braes letra en español
-translatedFrom: 707259040795
+translatedFrom: a86929d69fe0
 original: The Scots Musical Museum de James Johnson, vol. 4 (Edimburgo, 1792), National Library of Scotland, Internet Archive | https://archive.org/details/scotsmusicalmuse04rugg
 listen: National Jukebox, grabación de 1909 | https://archive.org/details/loc-jukebox-127860-ye-banks-and-braes-o-bonnie-doon || National Jukebox, grabación de 1915, solo de celesta, sin letra | https://archive.org/details/loc-jukebox-650692-ye-banks-and-braes-o-bonny-doon
 ---

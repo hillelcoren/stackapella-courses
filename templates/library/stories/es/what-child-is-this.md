@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: what child is this significado | what child is this historia | quién escribió what child is this | what child is this letra en español | what child is this y greensleeves
-translatedFrom: b15c47e66fe6
+translatedFrom: b66417c7c870
 original: Christmas Carols New and Old, primera serie, n.º XIV, p. 32, Internet Archive | https://archive.org/details/christmascarolsn00staiiala/page/n37/
 ---
 

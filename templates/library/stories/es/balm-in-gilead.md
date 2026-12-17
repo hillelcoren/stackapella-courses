@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: balm in gilead significado | balm in gilead historia | bálsamo de galaad significado | there is a balm in gilead letra en español | quién escribió there is a balm in gilead | bálsamo de galaad el cuervo poe
-translatedFrom: 943ac954d241
+translatedFrom: 6804bb63a59f
 listen: Internet Archive, grabación de 1909 de un cuarteto masculino de la Fisk University (Library of Congress National Jukebox) | https://archive.org/details/loc-jukebox-128181-there-is-a-balm-in-gilead
 original: Religious Folk-Songs of the Negro as Sung at Hampton Institute (1927), biblioteca del Princeton Theological Seminary | https://archive.org/details/religiousfolkson00dett
 ---

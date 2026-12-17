@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: wade in the water significado | wade in the water historia | quién escribió wade in the water | wade in the water harriet tubman | wade in the water letra en español | wade in the water espiritual
-translatedFrom: 20f9e28206fa
+translatedFrom: bc1758c7b0f7
 original: New Jubilee Songs, segunda edición (1904), páginas 8 y 9, Digital Library of Georgia | https://dlg.usg.edu/record/dlg_aaed_aarl90-001-001-001
 ---
 

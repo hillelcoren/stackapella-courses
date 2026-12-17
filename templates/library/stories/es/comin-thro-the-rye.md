@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: comin thro the rye significado | comin thro the rye letra significado | comin thro the rye poema significado | quién escribió comin thro the rye | robert burns comin thro the rye significado | comin thro the rye traducción
-translatedFrom: e66df88e037b
+translatedFrom: 83706b590477
 original: The Scots Musical Museum, vol. 5 (1796), National Library of Scotland, Internet Archive | https://archive.org/details/scotsmusicalmuv300john
 listen: Internet Archive, grabación de 1914 | https://archive.org/details/loc-jukebox-10755-comin-thro-the-rye || Internet Archive, grabación de 1912 | https://archive.org/details/loc-jukebox-646995-comin-thro-the-rye
 ---

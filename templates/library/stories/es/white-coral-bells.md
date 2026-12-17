@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: white coral bells historia | white coral bells significado | quién escribió white coral bells | white coral bells letra en español | white coral bells canon
-translatedFrom: 711710199855
+translatedFrom: 084e310b4327
 original: Hollis Dann, Fourth Year Music (American Book Company, Nueva York, 1916), Internet Archive | https://archive.org/details/hollisdannmusic01danngoog
 ---
 

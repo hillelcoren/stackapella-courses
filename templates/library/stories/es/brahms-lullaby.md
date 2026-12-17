@@ -17,7 +17,7 @@ updated: 2026-11-12
 checked: 2026-11-12
 reviewed: true
 searches: canción de cuna de brahms historia | canción de cuna de brahms significado | quién escribió la canción de cuna de brahms | canción de cuna de brahms letra original en alemán | guten abend gut nacht significado | lullaby and good night letra en español
-translatedFrom: 6b2ac8e398f6
+translatedFrom: b507ab416e0d
 listen: National Jukebox, grabación de 1906, en alemán | https://www.loc.gov/item/jukebox-123756/ || National Jukebox, grabación de 1912, en inglés | https://www.loc.gov/item/jukebox-132112/
 original: La primera edición, N. Simrock, Berlín, 1868, Brahms-Institut Lübeck | https://www.brahms-portal.de/objekt/dc00008243
 ---

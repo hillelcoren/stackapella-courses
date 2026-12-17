@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: riu riu chiu significado | qué significa riu riu chiu | quién escribió riu riu chiu | riu riu chiu historia | riu riu chiu letra | cancionero de upsala
-translatedFrom: 48cd7eb4f5e4
+translatedFrom: b6a4fa51b861
 original: Cancionero de Upsala, Biblioteca de la Universidad de Uppsala | https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:55063
 ---
 

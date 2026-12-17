@@ -20,7 +20,7 @@ updated: 2026-11-13
 checked: 2026-11-12
 reviewed: true
 searches: all through the night significado | all through the night historia | ar hyd y nos significado | ar hyd y nos traducción | quién escribió all through the night | all through the night letra en español
-translatedFrom: 160b3e74cf1b
+translatedFrom: 437fce82e63c
 original: Edward Jones, Musical and Poetical Relicks of the Welsh Bards (1784), Internet Archive | https://archive.org/details/bib_fict_4103341
 ---
 

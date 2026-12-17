@@ -14,7 +14,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: tzur mishelo significado | tzur mishelo traducción | tzur mishelo letra | tzur mishelo origen | tzur mishelo achalnu | tzur mishelo canción
-translatedFrom: b965b19a29be
+translatedFrom: b68b07a12e71
 original: Jewish Encyclopedia, vol. 12, p. 658, Internet Archive | https://archive.org/details/cu31924091768295/page/n705/mode/1up
 ---
 

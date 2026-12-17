@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: god rest ye merry gentlemen historia | god rest ye merry gentlemen significado | quién escribió god rest ye merry gentlemen | god rest ye merry gentlemen dónde va la coma | god rest ye merry gentlemen letra original
-translatedFrom: fa26fc8660f4
+translatedFrom: 21238dad257e
 listen: Internet Archive, grabación de 1917 | https://archive.org/details/edison-50447_01_5677 || Internet Archive, grabación de 1923 | https://archive.org/details/78_god-rest-ye-merry-gentlemen_champion-quartette_gbia0535287a
 original: Four Choice Carols for Christmas Holidays (hacia 1700), English Broadside Ballad Archive | https://ebba.english.ucsb.edu/ballad/31130/citation || Three New Christmas Carols (hacia 1760), Internet Archive | https://archive.org/details/bim_eighteenth-century_three-new-christmas-caro_1760
 ---

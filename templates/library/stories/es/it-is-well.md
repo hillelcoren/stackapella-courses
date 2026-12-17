@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: estoy bien con mi dios historia | alcancé salvación himno historia | quién escribió it is well with my soul y por qué | it is well with my soul historia | it is well with my soul significado | it is well with my soul versículo bíblico
-translatedFrom: ff35e0e0339f
+translatedFrom: ca09c7d90550
 listen: National Jukebox, grabación de 1906 | https://archive.org/details/loc-jukebox-422502-it-is-well-with-my-soul
 ---
 

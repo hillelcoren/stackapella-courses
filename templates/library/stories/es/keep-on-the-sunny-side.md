@@ -16,7 +16,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: keep on the sunny side significado | keep on the sunny side historia | quién escribió keep on the sunny side | keep on the sunny side carter family | keep on the sunny side o brother | keep on the sunny side letra en español
-translatedFrom: 706a6b6452a8
+translatedFrom: 01cfa8075a0e
 original: Bright Melodies (1899), Internet Archive | https://archive.org/details/brightmelodiesfo00swen
 ---
 

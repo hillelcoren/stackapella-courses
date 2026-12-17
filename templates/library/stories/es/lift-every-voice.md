@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: lift every voice and sing historia | quién escribió lift every voice and sing | lift every voice and sing significado | lift every voice and sing himno nacional negro | lift every voice and sing letra en español | lift every voice and sing escultura
-translatedFrom: e24e42cc3859
+translatedFrom: 71582b747509
 original: Lift Every Voice and Sing, National Hymn for the Colored People of America (Jos. W. Stern & Co., 1900), Biblioteca del Congreso | https://www.loc.gov/item/2021561009/
 ---
 

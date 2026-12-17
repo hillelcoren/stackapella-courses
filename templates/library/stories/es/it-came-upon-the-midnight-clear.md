@@ -19,7 +19,7 @@ updated: 2026-11-19
 checked: 2026-11-13
 reviewed: true
 searches: it came upon the midnight clear historia | it came upon the midnight clear significado | quién escribió it came upon the midnight clear | it came upon the midnight clear letra significado | it came upon a midnight clear melodía | it came upon the midnight clear dominio público
-translatedFrom: a641ddd9d8af
+translatedFrom: 984c14065d3c
 original: Christian Register, Boston, 29 de diciembre de 1849, p. 206, Internet Archive (de microfilm) | https://archive.org/details/sim_unitarian-register-and-the-universalist-leader_christian-register_1849-12-29_28_52/page/n1
 listen: Internet Archive, grabación de 1914 | https://archive.org/details/loc-jukebox-190754-it-came-upon-the-midnight-clear
 ---

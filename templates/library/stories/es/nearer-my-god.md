@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: más cerca oh dios de ti historia | quién escribió nearer my god to thee | quién compuso la música de nearer my god to thee | nearer my god to thee significado versículo bíblico | nearer my god to thee titanic | nearer my god to thee historia del himno
-translatedFrom: 06b66470e5f1
+translatedFrom: d027045d71ec
 listen: National Jukebox, grabación de 1901 | https://archive.org/details/loc-jukebox-5890-nearer-my-god-to-thee || National Jukebox, grabación de 1908 | https://archive.org/details/loc-jukebox-119042-nearer-my-god-to-thee
 ---
 

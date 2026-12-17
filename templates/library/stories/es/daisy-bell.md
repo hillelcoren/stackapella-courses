@@ -17,7 +17,7 @@ updated: 2026-11-12
 checked: 2026-11-12
 reviewed: true
 searches: daisy bell historia | daisy bell significado | quién escribió daisy bell | daisy bell letra en español | daisy bell computadora | daisy bell hal 9000
-translatedFrom: aba757e83258
+translatedFrom: 46a8a263fd53
 original: Harry Dacre, Daisy Bell (T. B. Harms & Co., copyright 1892), Internet Archive | https://archive.org/details/daisybell00harr
 listen: UCSB Cylinder Audio Archive, grabación de 1894 | https://www.library.ucsb.edu/OBJID/Cylinder10477 || National Jukebox, grabación de 1915, un popurrí que incluye Daisy Bell | https://archive.org/details/loc-jukebox-13605-songs-of-the-past-no-1 || National Jukebox, grabación de 1922, un popurrí que incluye Daisy Bell | https://archive.org/details/loc-jukebox-669619-medley-of-old-timers
 ---

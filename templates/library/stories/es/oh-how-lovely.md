@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: oh how lovely is the evening historia | oh how lovely is the evening significado | quién escribió oh how lovely is the evening | oh how lovely is the evening letra en español | o wie wohl ist mir am abend significado | o wie wohl ist mir am abend canon
-translatedFrom: 9f62cbd4e83b
+translatedFrom: 3e4f155a5db7
 ---
 
 Oh, How Lovely Is the Evening, también impreso como "O How Lovely Is the Evening" y "Lovely Evening" [^dann1916], es un canon corto sobre las campanas del atardecer: tres versos que las voces cantan entrando una tras otra; el último es solo "Ding, dong" en una nota grave [^emc1896]. Es la versión inglesa de un canon alemán, "O wie wohl ist mir am Abend", que significa "oh, qué bien me siento al atardecer" [^fliedner1842][^liederprojekt]. La impresión más antigua que encontramos está en un cancionero alemán para niños pequeños de 1842, donde los niños hacían como que tiraban de las cuerdas de las campanas al cantar su "bim, bam, bom!" [^fliedner1842]. En 1869 se imprimió una versión inglesa en Canadá, y la letra que cantamos se enseñó en 1892 a una sala llena de trabajadores de Nueva York [^sefton1869][^harpers1892].

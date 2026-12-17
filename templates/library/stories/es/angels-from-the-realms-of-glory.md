@@ -19,7 +19,7 @@ updated: 2026-11-19
 checked: 2026-11-18
 reviewed: true
 searches: angels from the realms of glory historia | angels from the realms of glory significado | quién escribió angels from the realms of glory | angels from the realms of glory letra | angels from the realms of glory letra en español | himno angels from the realms of glory historia
-translatedFrom: 155302541851
+translatedFrom: 4ff0e4591d57
 listen: Internet Archive, grabación de 1915 | https://archive.org/details/edison-50303_01_4132 || Internet Archive, grabación de 1916 | https://archive.org/details/loc-jukebox-19919-angels-from-the-realms-of-glory
 original: The Christian Psalmist (Glasgow, 1825), p. 389, texto revisado de Montgomery, Internet Archive | https://archive.org/details/christianpsalmis00montiala/page/n406/mode/1up
 ---

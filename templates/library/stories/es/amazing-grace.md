@@ -18,7 +18,7 @@ updated: 2026-11-12
 checked: 2026-11-12
 reviewed: false
 searches: sublime gracia historia | amazing grace historia | amazing grace significado | quién escribió amazing grace | amazing grace capitán de barco negrero | amazing grace todas las estrofas
-translatedFrom: 20971904b167
+translatedFrom: 108822bffc5d
 listen: Library of Congress, grabación de 1922 | https://www.loc.gov/item/ihas.200049050/
 original: Olney Hymns (1779), Internet Archive | https://archive.org/details/bim_eighteenth-century_olney-hymns-in-three-bo_newton-john_1779/page/n78
 ---

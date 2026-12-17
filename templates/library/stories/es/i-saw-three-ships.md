@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: i saw three ships significado | i saw three ships letra | i saw three ships historia | quién escribió i saw three ships | i saw three ships letra en español | i saw three ships villancico
-translatedFrom: 6b4f60d87333
+translatedFrom: 874404259c17
 original: Christmas Carols, Ancient and Modern (1833), p. 112, Internet Archive | https://archive.org/details/christmascarolsa00sandrich/page/112/
 ---
 

@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: we three kings significado | we three kings historia | quién escribió we three kings | we three kings of orient are significado | we three kings letra en español | villancico de los reyes magos en inglés
-translatedFrom: 9af29636ab79
+translatedFrom: 10c6a1b2e488
 original: Carols, Hymns, and Songs, Nueva York, 1863, pp. 12 a 13, Internet Archive | https://archive.org/details/carolshym00hopk/page/n19/mode/1up
 ---
 

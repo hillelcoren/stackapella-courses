@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: in the bleak midwinter historia | in the bleak midwinter significado | quién escribió in the bleak midwinter | in the bleak midwinter letra significado | in the bleak midwinter holst | in the bleak midwinter dominio público
-translatedFrom: a02bc32f790e
+translatedFrom: 34ab38dc8982
 original: Scribner's Monthly, enero de 1872, p. 278, Internet Archive | https://archive.org/details/scribnersmonthly03newy/page/n287
 ---
 

@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: aleluya de handel historia | quién escribió el aleluya de handel | coro aleluya el mesías | por qué se ponen de pie en el aleluya | aleluya de handel letra en español | aleluya de handel significado | aleluya de handel versículo de la biblia | cuándo se escribió el aleluya de handel
-translatedFrom: f0248ce69505
+translatedFrom: 660a5426b440
 listen: Internet Archive, grabación de 1909 | https://archive.org/details/loc-jukebox-128280-hallelujah-chorus || Internet Archive, grabación de 1916 | https://archive.org/details/loc-jukebox-751572-hallelujah-chorus
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; el Aleluya termina en el folio 106 | https://searcharchives.bl.uk/catalog/040-001948673
 ---

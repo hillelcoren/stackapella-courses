@@ -16,7 +16,7 @@ updated: 2026-11-13
 reviewed: true
 checked: 2026-11-13
 searches: ezekiel saw the wheel significado | ezekiel saw the wheel historia | ezekiel saw the wheel letra en español | quién escribió ezekiel saw the wheel | la rueda de ezequiel espiritual | ezequiel vio la rueda canción
-translatedFrom: 50da390e4e0a
+translatedFrom: 11d570b7dcc2
 original: Religious Folk Songs of the Negro as Sung on the Plantations, New Edition (1909), pp. 164 a 165, biblioteca de la Facultad de Música de la University of Toronto | https://archive.org/details/religiousfolkson00hamp/page/n173
 ---
 

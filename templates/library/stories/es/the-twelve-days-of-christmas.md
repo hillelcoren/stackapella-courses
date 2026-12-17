@@ -17,7 +17,7 @@ updated: 2026-12-09
 checked: 2026-12-09
 reviewed: true
 searches: los doce días de navidad canción | los 12 días de navidad significado | twelve days of christmas letra en español | twelve days of christmas significado | por qué son doce días de navidad | qué significan los regalos de los doce días de navidad
-translatedFrom: b122711b1c0e
+translatedFrom: ef5274b02215
 original: Mirth without Mischief, pp. 5 a 16, Internet Archive | https://archive.org/details/bim_eighteenth-century_mirth-without-mischief-_1800
 ---
 

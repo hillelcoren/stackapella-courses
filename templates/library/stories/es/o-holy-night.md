@@ -18,7 +18,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: o holy night historia | quién escribió o holy night | cuándo se escribió o holy night | minuit chrétiens historia | oh noche santa significado | o holy night significado de la letra | o holy night letra completa | o holy night primera canción en la radio
-translatedFrom: ac1cc8ab7e49
+translatedFrom: 25e9f20351bc
 listen: Internet Archive, grabación de 1914 | https://archive.org/details/78_holy-night-cantique-de-nol_evan-williams-louis-heine-adolphe-adam_gbia0310892a || Internet Archive, grabación de 1919 | https://archive.org/details/edison-82171_01_6817
 original: La edición de París del Cantique de Noël de Adam (hacia 1847), Bayerische Staatsbibliothek | https://www.digitale-sammlungen.de/en/view/bsb00149249?page=2
 ---

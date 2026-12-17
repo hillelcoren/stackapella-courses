@@ -15,7 +15,7 @@ checked: 2026-11-13
 reviewed: true
 searches: o the beautiful treasures | o the beautiful treasure canción shaker | qué son las canciones shaker | canciones shaker significado | haceos tesoros en el cielo significado | haceos tesoros en el cielo versículo
 original: Winterthur Library, Mary Hazzard, "A Collection of Extra Songs of Various Kinds" (iniciada en 1847), ASC 893 | https://winterthur.libraryhost.com/repositories/2/archival_objects/95
-translatedFrom: 97fc82a26278
+translatedFrom: de5d14964f8f
 ---
 
 O the Beautiful Treasure, titulada "Valuable Riches" (riquezas valiosas) en su manuscrito, es una breve canción shaker en tonalidad menor. Sus dos secciones alaban un tesoro guardado para los sabios, más brillante que los diamantes en la frente de un príncipe. Mary Hazzard, una hermana shaker de New Lebanon, Nueva York, la copió en su cancionero manuscrito hacia 1849 y la firmó "Holy Ground", que, según el historiador Edward Deming Andrews, era el nombre que los shakers daban a Canterbury, Nuevo Hampshire [^hazzard][^andrews]. No se nombra a ningún autor [^hazzard]. Su imagen del tesoro guardado recuerda las palabras de Jesús sobre hacerse tesoros en el cielo, una imagen que los shakers cantaron una y otra vez [^kjv-bg][^kjv-pg][^hazzardbook][^andrews]. En 1940, Andrews la imprimió en su libro de canciones shakers con el título "Oh the Beautiful Treasures" [^andrews].

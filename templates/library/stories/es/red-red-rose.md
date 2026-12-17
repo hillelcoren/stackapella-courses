@@ -17,7 +17,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: a red red rose significado | a red red rose poema significado | quién escribió a red red rose | my love is like a red red rose traducción | a red red rose robert burns historia | a red red rose canción
-translatedFrom: 72327a48ae99
+translatedFrom: c1ec644048f9
 original: A Selection of Scots Songs de Peter Urbani, libro 2 (Edimburgo, 1794), Internet Archive | https://archive.org/details/selectionofscots02urba
 ---
 

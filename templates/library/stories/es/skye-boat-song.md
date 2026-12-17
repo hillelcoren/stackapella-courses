@@ -15,7 +15,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: skye boat song significado | skye boat song letra original | quién escribió skye boat song | skye boat song historia | skye boat song letra en gaélico | skye boat song traducción
-translatedFrom: 951e3f616bac
+translatedFrom: 834eb71d2476
 original: Songs of the North, vol. I (reimpresión de Cramer), Internet Archive | https://archive.org/details/31761034118778
 ---
 

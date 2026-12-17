@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: come thou fount of every blessing historia | come thou fount significado | qué significa ebenezer en come thou fount | quién escribió come thou fount of every blessing | quién compuso la música de come thou fount
-translatedFrom: 973a88288a75
+translatedFrom: 4f480ad20d07
 listen: National Jukebox, grabación de 1922 | https://archive.org/details/loc-jukebox-61007-come-thou-fount-of-every-blessing
 ---
 

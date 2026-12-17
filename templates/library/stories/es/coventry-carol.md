@@ -18,7 +18,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: coventry carol significado | coventry carol historia | coventry carol letra en español | quién escribió el coventry carol | lully lullay significado | villancico de coventry
-translatedFrom: 674c49a0c2be
+translatedFrom: 18c8fc7be648
 ---
 
 El Coventry Carol, conocido también por su primer verso, Lully, Lulla, Thou Little Tiny Child, es la canción que cantan las madres de Belén en el Pageant of the Shearmen and Tailors (la obra de los tundidores y los sastres), una obra de la Natividad que un gremio de Coventry representaba sobre un carro por las calles de la ciudad en la fiesta del Corpus Christi [^sharp1825][^king1997][^hone1823]. La cantan para calmar a sus bebés mientras los soldados del rey Herodes se acercan para matarlos: es la matanza de los inocentes que narra el Evangelio de Mateo [^kjv][^craig1902]. Su letra y su música a tres voces se conocen solo por una copia fechada el 13 de mayo de 1591, que Thomas Sharp imprimió en 1825, música incluida. El manuscrito de la obra, que era de Sharp, se quemó en 1879, y sus páginas impresas son hoy la única fuente [^sharp1825][^craig1902].

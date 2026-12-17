@@ -15,7 +15,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: haul on the bowline significado | qué significa haul on the bowline | haul on the bowline historia | haul on the bowline letra | haul on the bowline letra significado | haul on the bowline canción marinera
-translatedFrom: dae50911d5af
+translatedFrom: d1440c5deb53
 original: Sharp, English Folk-Chanteys (1914), n.º XXXVII, p. 42, Internet Archive | https://archive.org/details/englishfolkchant00shar/page/n61/mode/1up
 ---
 

@@ -19,7 +19,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: once in royal david's city historia | once in royal david's city significado | quién escribió once in royal david's city | quién compuso la música de once in royal david's city | once in royal david's city letra | once in royal david's city letra completa
-translatedFrom: 2b2c857dc6b3
+translatedFrom: d490b4fc551e
 listen: Internet Archive, grabación de 1909 | https://archive.org/details/78_once-in-royal-davids-city_a-church-choir_gbia3039242b || Internet Archive, grabación de 1915 | https://archive.org/details/edison-50302_01_4144
 original: Hymns for Little Children, First American Edition (Filadelfia, 1850), p. 30, Internet Archive | https://archive.org/details/hymnsforlittlech00alex/page/n35/mode/2up
 ---

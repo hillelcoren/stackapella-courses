@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: santo santo santo himno historia | quién escribió santo santo santo señor omnipotente | quién escribió holy holy holy | quién compuso la música de holy holy holy | holy holy holy himno significado | el que era el que es y el que ha de venir significado
-translatedFrom: 11c67c21514f
+translatedFrom: 0be731a1e07d
 listen: National Jukebox, grabación de 1901 | https://archive.org/details/loc-jukebox-5485-holy-holy-holy || National Jukebox, grabación de 1904 | https://archive.org/details/loc-jukebox-119201-holy-holy-holy
 ---
 

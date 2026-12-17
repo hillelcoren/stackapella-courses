@@ -16,7 +16,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: dies irae mozart | dies irae requiem de mozart | dies irae mozart letra | dies irae mozart letra en español | dies irae mozart traducción | dies irae letra en latín y español | dies irae significado | dies irae significado en español | qué es el dies irae | quién escribió el dies irae | mozart escribió el dies irae | es el dies irae un canto gregoriano | es el dies irae de dominio público
-translatedFrom: 512854f126d8
+translatedFrom: 289aea06ce92
 original: El borrador autógrafo de Mozart del Dies irae, fol. 65r, Biblioteca Nacional de Austria | https://data.onb.ac.at/rep/10040BE4
 ---
 

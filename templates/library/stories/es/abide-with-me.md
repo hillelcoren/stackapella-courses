@@ -20,7 +20,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: abide with me historia | quién escribió abide with me y por qué | quién compuso la música de abide with me | abide with me final de la fa cup | señor jesús la luz del sol se fue himno | abide with me significado versículo bíblico
-translatedFrom: 8e535fcff91a
+translatedFrom: 3206e864d493
 listen: National Jukebox, grabación de 1904 | https://archive.org/details/loc-jukebox-119028-abide-with-me || National Jukebox, grabación de 1914 | https://archive.org/details/loc-jukebox-11743-abide-with-me
 ---
 

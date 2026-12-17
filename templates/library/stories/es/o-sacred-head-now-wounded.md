@@ -20,7 +20,7 @@ updated: 2026-12-11
 checked: 2026-12-11
 reviewed: true
 searches: o sacred head now wounded letra | o sacred head now wounded significado | o sacred head now wounded historia | o sacred head now wounded bach | o haupt voll blut und wunden traducción | o haupt voll blut und wunden bach | quién escribió o sacred head now wounded | quién compuso la música de o sacred head now wounded | es o sacred head now wounded de dominio público | en qué tonalidad está o sacred head now wounded
-translatedFrom: 7751a47dcd24
+translatedFrom: 95c105d17387
 ---
 
 O Sacred Head, Now Wounded es la forma inglesa de "O Haupt voll Blut und Wunden", el himno alemán de la Pasión que Paul Gerhardt publicó en 1656, cantado con la melodía conocida como el coral de la Pasión [^julian][^ha-ohaupt][^bachdigital-54]. Gerhardt lo hizo a partir de "Salve caput cruentatum", un saludo latino medieval a la cabeza herida de Cristo en la cruz [^julian][^canterbury-salve]. La melodía nació como una canción de amor de Hans Leo Hassler, impresa en Núremberg en 1601 [^zelle1887][^julian]. Johann Sebastian Bach usa la melodía cinco veces en su Pasión según san Mateo, y la cuarta, el n.º 54, llega justo después de que los soldados se burlan de Jesús [^bga1854][^bachdigital-54][^ha-ohaupt]. Aquí cantas las cuatro voces del propio Bach para el n.º 54, en su tonalidad de Fa, con la letra inglesa de James W. Alexander [^bga1854][^schaff1869].

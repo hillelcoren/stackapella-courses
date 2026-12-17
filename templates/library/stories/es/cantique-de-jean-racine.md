@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: cantique de jean racine significado | cantique de jean racine traducción | cantique de jean racine letra en español | cantique de jean racine historia | cuándo escribió fauré el cantique de jean racine | cantique de jean racine fauré
-translatedFrom: 1b903d5cb2e4
+translatedFrom: 155ecac31722
 ---
 
 El Cantique de Jean Racine, "el cántico de Jean Racine", es una obra para coro a cuatro voces y órgano de Gabriel Fauré, que la escribió en 1865 siendo estudiante en una escuela de música sacra de París [^koechlin][^nectoux]. Nectoux escribe que lo compuso para el concurso de fin de estudios de la escuela y que con él ganó el primer premio de composición ese verano [^nectoux]. La letra es del dramaturgo y poeta Jean Racine [^bnf-racine]: una versión francesa de Consors paterni luminis, un himno latino atribuido desde hace siglos a san Ambrosio y cantado los martes en el oficio nocturno [^mesnard][^julian]. Empieza "Verbe égal au Très-Haut", "Verbo igual al Altísimo", y también se llama Cantique de Racine, la op. 11 de Fauré [^koechlin][^schoen1876]. Cantamos las cuatro voces del propio Fauré, en francés, a partir de su impresión más antigua conocida.
