@@ -90,7 +90,7 @@ def _case(src, rep):
 
 
 # A word counts only on its own: not part of an identifier (letters, digits, _ . / or camelCase around it).
-_WORD_ANY = re.compile(r'(?<![\w./$#@-])([A-Za-z]+(?:-[A-Za-z]+)*)(?![\w/]|\.\w)')
+_WORD_ANY = re.compile(r'(?<![\w./$#@:{-])([A-Za-z]+(?:-[A-Za-z]+)*)(?![\w/]|\.\w)')
 
 
 class _Words:
@@ -127,7 +127,7 @@ class _Hit:
 
 
 _WORD = _Words()
-_PHRASE = re.compile(r'(?<![\w./$#@])(' + '|'.join(re.escape(b) for b, _ in PHRASES) + r')(?![\w/]|\.\w)', re.I)
+_PHRASE = re.compile(r'(?<![\w./$#@:{])(' + '|'.join(re.escape(b) for b, _ in PHRASES) + r')(?![\w/]|\.\w)', re.I)
 _PH = {b: a for b, a in PHRASES}
 
 
