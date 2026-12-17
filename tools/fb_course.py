@@ -195,7 +195,7 @@ def b_1_call():
         "fact": fact("roll-yell-belt", "Studying the teachers behind Broadway's belters, Christianne Roll found they built belt as a blend, always working the light voice beside it: \"a full chest voice 'yell belt' was never encouraged\".",
                      "Roll, The Evolution of the Female Broadway Belt Voice, Journal of Voice (2016)", "https://www.nats.org/_Library/Science_Informed_Voice_Pedagogy_Resource/Article_Evolution_of_the_Female_Broadway_Belt_Voice-_Implications_for_Teachers_and_Singers.pdf"),
         "steps": [
-            first("Belting is the bright, speech-like sound of musical theatre and pop. It starts as a call: the way you'd call a friend across a room. Bright and easy, never a shout.",
+            first("Belting is the bright, speech-like sound of musical theater and pop. It starts as a call: the way you'd call a friend across a room. Bright and easy, never a shout.",
                   [("Speak it first", "\"Hey!\", across a room"), ("Then sing it", "Two notes, falling, short")], visual="echo", voice=["belting.unit-1"]),
             warmup("mm"),
             selfcheck("Say \"Hey!\" first, as if calling a friend across a room. Then record it sung on the two notes, and listen back.", model,
@@ -373,7 +373,7 @@ def b_3_colours():
         notes += [call("hey", step, k * 5, 1), {"beat": k * 5 + 2, "length": 1.5, "step": step, "lyric": "hoo"}]
     return {
         "id": "belting-3-colours", "title": EN("Same note, two colours"),
-        "fact": fact("belt-legit-same-notes", "On the same notes, music theatre singers' \"chesty belt\" had more energy above 1,000 hertz than their \"legit\" voice, and their vocal folds stayed closed for more of each vibration.", "Bourne and Garnier, JASA (2012)", "https://pubmed.ncbi.nlm.nih.gov/22352528/"),
+        "fact": fact("belt-legit-same-notes", "On the same notes, music theater singers' \"chesty belt\" had more energy above 1,000 hertz than their \"legit\" voice, and their vocal folds stayed closed for more of each vibration.", "Bourne and Garnier, JASA (2012)", "https://pubmed.ncbi.nlm.nih.gov/22352528/"),
         "steps": [
             first("The same note two ways: \"hey\" bright, then \"hoo\" light. Singers who belt well always keep the light voice beside it.",
                   [("Bright", "\"hey\", like a call"), ("Light", "\"hoo\", like an owl")]),
@@ -505,4 +505,13 @@ if GAME:
 for where in add_breaths(course):
     print("no room to breathe:", where)
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "belting-1-call": {4: "Hey, Ho, Nobody Home"},
+    "belting-3-hold": {4: "Three short holds"},
+    "belting-3-lighter": {3: "Lighter as you go up"},
+    "belting-4-heyho": {3: "Sing it as a round"},
+    "belting-4-wade": {3: "All together, once"},
+})
 json.dump(course, open(OUT, "w"), ensure_ascii=False)

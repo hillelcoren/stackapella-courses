@@ -156,7 +156,7 @@ def gr_1_stairs():
     hum[0]["lyric"] = "mm"
     return {
         "id": "gr-1-stairs", "title": EN("Five stairs"), "strictness": "relaxed",
-        "fact": fact("amen-cadence", "A move from chord IV to home, I, is called the plagal or Amen cadence, after the \"Amen\" so often sung to it in hymns. It has long been a favourite close in church music.", "Baker, A Dictionary of Musical Terms (1907), \"Cadence\"", "https://archive.org/details/dictionaryofmusi1907bake"),
+        "fact": fact("amen-cadence", "A move from chord IV to home, I, is called the plagal or Amen cadence, after the \"Amen\" so often sung to it in hymns. It has long been a favorite close in church music.", "Baker, A Dictionary of Musical Terms (1907), \"Cadence\"", "https://archive.org/details/dictionaryofmusi1907bake"),
         "steps": [
             learn("A run is a few notes on one syllable, each one clean, like stairs. The spirituals were made by enslaved Black Americans as sacred songs, and gospel grew from them in Black churches: here a run serves the word.",
                   [("One syllable", "Several clean notes"), ("One run a line", "On a held word; the tune comes first"), ("Light", SAFETY)], voice=["gospel-runs.unit-1"]),
@@ -486,4 +486,9 @@ course = {
 for where in add_breaths(course):
     print("no room to breathe:", where)
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "gr-1-stairs": {1: "Five stairs down", 2: "The run on Amen"},
+})
 json.dump(course, open(OUT, "w"))

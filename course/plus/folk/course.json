@@ -136,6 +136,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "It goes up this time", "es": "Esta vez sube"},
                             "text": { "en": "Now the last two lines. Listen for the bright note on \"-en\" of \"drunk-en\": this time it goes up, not down.", "es": "Ahora las dos últimas frases. Fíjate en la nota brillante de \"-en\" en \"drunk-en\": esta vez sube, no baja." },
                             "exercise": {
                                 "keep": "folk.first",
@@ -243,6 +244,7 @@
                         },
                         {
                             "kind": "try",
+                            "headline": {"en": "Slide up until it rings", "es": "Sube deslizándote hasta que resuene"},
                             "text": { "en": "Start a touch low and slide up onto the drone's note until the wobble goes.", "es": "Empieza un poco por debajo y sube deslizándote hasta la nota del bordón, hasta que la ondulación desaparezca." },
                             "exercise": {
                                 "tempo": 60,
@@ -266,7 +268,7 @@
                                 "tuning": true, "score": "lock"
                             },
                             "measures": {
-                                "en": "Scored on how close your note's centre stayed to the drone's, close enough to ring. A light wave is fine.",
+                                "en": "Scored on how close your note's center stayed to the drone's, close enough to ring. A light wave is fine.",
                                 "es": "Se puntúa que el centro de tu nota se mantenga lo bastante cerca del bordón para resonar con él. Un leve vibrato está bien."
                             }
                         }
@@ -612,6 +614,7 @@
                         },
                         {
                             "kind": "try",
+                            "headline": {"en": "Find the bright sixth", "es": "Encuentra la sexta brillante"},
                             "text": { "en": "The Dorian scale from the home note up to the sixth note and back. The sixth is the bright one.", "es": "La escala dórica desde la nota base hasta la sexta nota, y de vuelta. La sexta es la brillante." },
                             "exercise": {
                                 "tempo": 72,
@@ -634,6 +637,10 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {
+                                "en": "The plain minor way",
+                                "es": "En menor natural"
+                            },
                             "text": {
                                 "en": "First the third line as plain minor would sing it, with the dark note on \"-en\": listen, then sing it back.",
                                 "es": "Primero, la tercera frase como sonaría en menor natural, con la nota oscura en \"-en\": escucha y repítela."
@@ -658,6 +665,10 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {
+                                "en": "The real tune",
+                                "es": "La melodía de verdad"
+                            },
                             "text": {
                                 "en": "Now as it really goes, with the bright note. Hear the difference one note makes, then sing it back, the top notes light.",
                                 "es": "Ahora como es de verdad, con la nota brillante. Escucha la diferencia que marca una sola nota y repítela, con las notas agudas ligeras."
@@ -739,6 +750,7 @@
                         },
                         {
                             "kind": "try",
+                            "headline": {"en": "Find the soft seventh", "es": "Encuentra la séptima suave"},
                             "text": { "en": "The scale from the soft note below the home note up to the fifth, and back.", "es": "La escala desde la nota suave, bajo la nota base, hasta la quinta, y de vuelta." },
                             "exercise": {
                                 "tempo": 72,
@@ -784,6 +796,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Old Joe Clark's chorus", "es": "El estribillo de Old Joe Clark"},
                             "text": { "en": "After a bar of the drone, sing the chorus. Light and bouncy, strong, not loud.", "es": "Tras un compás de bordón, canta el estribillo. Ligero y saltarín, con cuerpo, sin gritar." },
                             "exercise": {
                                 "tempo": 92,
@@ -850,6 +863,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Sing the Dorian first", "es": "Primero, la dórica"},
                             "text": { "en": "First sing each: the Dorian scale, the bright sixth near the top. Listen, then sing it back.", "es": "Primero canta cada una: la escala dórica, con la sexta brillante arriba. Escucha y repítela." },
                             "exercise": {
                                 "tempo": 72,
@@ -2266,6 +2280,10 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {
+                                "en": "The whole verse, alone",
+                                "es": "La estrofa entera, a solas"
+                            },
                             "text": {
                                 "en": "Now the verse, all on your own. The guide gives you your first note; after your last, it sings the home note, so you hear where you landed.",
                                 "es": "Ahora la estrofa, completamente a solas. La guía te da la primera nota; después de la última, canta la nota base, para que oigas adónde has llegado."
@@ -2429,6 +2447,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "The whole verse, alone", "es": "La estrofa entera, a solas"},
                             "text": { "en": "The verse on your own. The guide gives you your first note, and the home note after your last.", "es": "La estrofa a solas. La guía te da la primera nota, y la nota base después de la última." },
                             "exercise": {
                                 "thenAndNow": "folk.first",

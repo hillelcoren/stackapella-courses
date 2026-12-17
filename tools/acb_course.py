@@ -427,4 +427,16 @@ for where in add_breaths(course):
 from voices import place_voices  # noqa: E402
 place_voices(course, {"acb-1-root": {0: ["a-cappella-bass.unit-1"]}})
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "acb-1-root": {1: "Four chords, four roots", 2: "The roots, with the group"},
+    "acb-1-low": {2: "Without the guide"},
+    "acb-1-hear": {2: "Make it dark"},
+    "acb-1-challenge": {2: "A new order, no guide"},
+    "acb-2-doom": {2: "Stop the hum on time"},
+    "acb-2-dm": {2: "Dm dm dm, rest"},
+    "acb-3-fifth": {2: "Root and fifth, every chord"},
+    "acb-4-challenge": {1: "Keep the key on your own"},
+})
 json.dump(course, open(OUT, "w"))

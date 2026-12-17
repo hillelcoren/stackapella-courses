@@ -373,4 +373,11 @@ course = {
 for where in add_breaths(course):
     print("no room to breathe:", where)
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "di-1-heard": {1: "Sing it your usual way"},
+    "di-2-onset": {1: "Vowels on the beat"},
+    "di-4-challenge": {3: "Every word, to the back"},
+})
 json.dump(course, open(OUT, "w"))

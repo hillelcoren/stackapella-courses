@@ -54,6 +54,7 @@
                         },
                         {
                             "kind": "try",
+                            "headline": {"en": "Just the scoop", "es": "Solo el arrastre"},
                             "text": { "en": "The scoop on its own: start a little below \"val-\" and slide up into it.", "es": "El arrastre por sí solo: empieza un poco por debajo de \"val-\" y desliza la voz hacia arriba hasta la nota." },
                             "exercise": { "tempo": 96, "notes": [{ "beat": 0, "length": 3, "step": 4, "lyric": "val-", "style": "scoop" }], "turn": false }
                         },
@@ -84,6 +85,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Add your scoop", "es": "Añade tu arrastre"},
                             "text": { "en": "Now the same line with your scoop into \"val-\". If we don't hear it, try a bigger, slower one.", "es": "Ahora la misma frase con tu arrastre hacia \"val-\". Si no lo oímos, prueba uno más amplio y más lento." },
                             "exercise": {
                                 "tempo": 96,
@@ -165,6 +167,7 @@
                         },
                         {
                             "kind": "try",
+                            "headline": {"en": "Scoop into three notes", "es": "Tres notas, desde abajo"},
                             "text": { "en": "Three notes at your own pace: start a little below each and slide up into it.", "es": "Tres notas a tu ritmo: empieza un poco por debajo de cada una y desliza la voz hacia arriba hasta ella." },
                             "exercise": {
                                 "tempo": 72,
@@ -540,6 +543,7 @@
                         },
                         {
                             "kind": "try",
+                            "headline": {"en": "Flip up and back", "es": "Quiebro arriba y de vuelta"},
                             "text": { "en": "A slow practice cry first, at your own pace: the note, a quick step up, and back.", "es": "Primero, un quiebro lento de práctica, a tu ritmo: la nota, un paso rápido arriba, y de vuelta." },
                             "exercise": {
                                 "tempo": 60,
@@ -932,7 +936,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": { "en": "The same line can be breathy, bright or twangy. These are tone colours: we can't score them yet, so you'll be the judge.", "es": "La misma frase puede sonar con aire, con brillo o con twang (un brillo metálico y estrecho). Son colores de la voz: aún no podemos puntuarlos, así que tú decides." },
+                            "headline": { "en": "The same line can be breathy, bright or twangy. These are tone colors: we can't score them yet, so you'll be the judge.", "es": "La misma frase puede sonar con aire, con brillo o con twang (un brillo metálico y estrecho). Son colores de la voz: aún no podemos puntuarlos, así que tú decides." },
                             "steps": [
                                 { "title": { "en": "Breathy", "es": "Con aire" }, "detail": { "en": "A little air, quiet and close; water nearby", "es": "Un poco de aire, voz suave y cercana; ten agua a mano" } },
                                 { "title": { "en": "Bright", "es": "Con brillo" }, "detail": { "en": "A clear ring from the vowel, never louder", "es": "Una resonancia clara desde la vocal, nunca más fuerte" } },
@@ -943,7 +947,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": { "en": "First the line plain, over the chords: the colours come next.", "es": "Primero, la frase tal cual, sobre los acordes: los colores vienen después." },
+                            "text": { "en": "First the line plain, over the chords: the colors come next.", "es": "Primero, la frase tal cual, sobre los acordes: los colores vienen después." },
                             "exercise": {
                                 "tempo": 96,
                                 "notes": [
@@ -964,7 +968,7 @@
                                     { "beat": 30, "root": 0, "quality": "maj", "bass": null }
                                 ]
                             },
-                            "measures": { "en": "Scored on the plain line's notes; the colours that follow are yours to judge.", "es": "Se puntúan las notas de la frase sin adornos; los colores que siguen los juzgas tú." }
+                            "measures": { "en": "Scored on the plain line's notes; the colors that follow are yours to judge.", "es": "Se puntúan las notas de la frase sin adornos; los colores que siguen los juzgas tú." }
                         },
                         {
                             "kind": "selfcheck",
@@ -1064,7 +1068,7 @@
                                 },
                                 "questions": [
                                     { "en": "Pinch your nose and sing it again: did it sound about the same? (If it changed a lot, it was nasal, not twang.)", "es": "Tápate la nariz y cántalo otra vez: ¿sonó más o menos igual? (Si cambió mucho, era voz nasal, no twang.)" },
-                                    { "en": "Did one colour feel most like you? Keep it in mind for Your colour.", "es": "¿Algún color te pareció más tuyo? Tenlo en cuenta para la lección Tu color." }
+                                    { "en": "Did one color feel most like you? Keep it in mind for Your color.", "es": "¿Algún color te pareció más tuyo? Tenlo en cuenta para la lección Tu color." }
                                 ]
                             }
                         }
@@ -1138,6 +1142,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Croon it", "es": "Cántalo como un crooner"},
                             "text": { "en": "Sing them breathy and close, with a fall-off on \"Spring\" and on \"tree\".", "es": "Cántalas con aire y voz cercana, con una caída en \"Spring\" y en \"tree\"." },
                             "exercise": {
                                 "tempo": 76,
@@ -1255,6 +1260,7 @@
                         },
                         {
                             "kind": "try",
+                            "headline": {"en": "Nyeh on each note", "es": "\"Nyeh\" en cada nota"},
                             "text": { "en": "Find the twang first: a light, bratty \"nyeh\" on the line's notes, at your own pace.", "es": "Primero, encuentra el twang: un \"nyeh\" ligero y burlón en las notas de la frase, a tu ritmo." },
                             "exercise": {
                                 "tempo": 84,
@@ -1334,15 +1340,15 @@
                 },
                 {
                     "id": "pop-3-challenge",
-                    "title": { "en": "Your colour", "es": "Tu color" },
+                    "title": { "en": "Your color", "es": "Tu color" },
                     "challenge": true,
                     "strictness": "relaxed",
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": { "en": "Aura Lee's verse in the colour that felt most like you, with two slides from unit 2 and fall-offs at the line ends.", "es": "La estrofa de Aura Lee en el color que sentiste más tuyo, con dos portamentos de la unidad 2 y caídas al final de las frases." },
+                            "headline": { "en": "Aura Lee's verse in the color that felt most like you, with two slides from unit 2 and fall-offs at the line ends.", "es": "La estrofa de Aura Lee en el color que sentiste más tuyo, con dos portamentos de la unidad 2 y caídas al final de las frases." },
                             "steps": [
-                                { "title": { "en": "Pick your colour", "es": "Elige tu color" }, "detail": { "en": "Breathy, bright or a little twang", "es": "Con aire, con brillo o con un poco de twang" } },
+                                { "title": { "en": "Pick your color", "es": "Elige tu color" }, "detail": { "en": "Breathy, bright or a little twang", "es": "Con aire, con brillo o con un poco de twang" } },
                                 { "title": { "en": "Slides", "es": "Portamentos" }, "detail": { "en": "From \"bird\" and from \"him\"", "es": "Desde \"bird\" y desde \"him\"" } },
                                 { "title": { "en": "Fall-offs", "es": "Caídas" }, "detail": { "en": "On \"tree\" and \"Lea\"", "es": "En \"tree\" y \"Lea\"" } }
                             ],
@@ -1435,7 +1441,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": { "en": "After a bar of chords, sing the verse in your colour, styled.", "es": "Tras un compás de acordes, canta la estrofa en tu color, con estilo." },
+                            "text": { "en": "After a bar of chords, sing the verse in your color, styled.", "es": "Tras un compás de acordes, canta la estrofa en tu color, con estilo." },
                             "exercise": {
                                 "tempo": 76,
                                 "notes": [
@@ -1477,7 +1483,7 @@
                                     { "beat": 32, "root": 0, "quality": "maj", "bass": null }
                                 ]
                             },
-                            "measures": { "en": "Scored on the moves and the notes, judged gently. The colour is yours to judge: listen back.", "es": "Se puntúan los recursos y las notas, con más tolerancia. El color lo juzgas tú: escúchate." }
+                            "measures": { "en": "Scored on the moves and the notes, judged gently. The color is yours to judge: listen back.", "es": "Se puntúan los recursos y las notas, con más tolerancia. El color lo juzgas tú: escúchate." }
                         }
                     ]
                 }
@@ -1931,10 +1937,10 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": { "en": "Back to lesson 1's song. Then: plain. Now: your record, your way, in your colour.", "es": "Volvemos a la canción de la lección 1. Antes: tal cual. Ahora: tu versión, a tu manera, en tu color." },
+                            "headline": { "en": "Back to lesson 1's song. Then: plain. Now: your record, your way, in your color.", "es": "Volvemos a la canción de la lección 1. Antes: tal cual. Ahora: tu versión, a tu manera, en tu color." },
                             "steps": [
                                 { "title": { "en": "Down in the Valley", "es": "Down in the Valley" }, "detail": { "en": "The whole verse, over chords", "es": "La estrofa entera, sobre acordes" } },
-                                { "title": { "en": "Your moves, your colour", "es": "Tus recursos, tu color" }, "detail": { "en": "Two or three moves, where they fit", "es": "Dos o tres recursos, donde encajen" } },
+                                { "title": { "en": "Your moves, your color", "es": "Tus recursos, tu color" }, "detail": { "en": "Two or three moves, where they fit", "es": "Dos o tres recursos, donde encajen" } },
                                 { "title": { "en": "Look after your voice", "es": "Cuida tu voz" }, "detail": { "en": "Stop if anything tightens, tickles or hurts; rest when hoarse", "es": "Si notas tensión, carraspera o dolor, para; descansa si notas la voz ronca" } }
                             ],
                             "visual": "phrase",
@@ -2040,7 +2046,7 @@
                         },
                         {
                             "kind": "selfcheck",
-                            "text": { "en": "Hear yours beside the guide's plain verse. We don't score the colour yet.", "es": "Escúchate junto a la estrofa sin adornos de la guía. Aún no puntuamos el color." },
+                            "text": { "en": "Hear yours beside the guide's plain verse. We don't score the color yet.", "es": "Escúchate junto a la estrofa sin adornos de la guía. Aún no puntuamos el color." },
                             "exercise": {
                                 "tempo": 96,
                                 "lead": 3,
@@ -2073,7 +2079,7 @@
                                 },
                                 "questions": [
                                     { "en": "Did your moves land on the long notes?", "es": "¿Tus recursos cayeron en las notas largas?" },
-                                    { "en": "Did your colour stay easy, never pushed?", "es": "¿Tu color siguió cómodo, sin forzar?" }
+                                    { "en": "Did your color stay easy, never pushed?", "es": "¿Tu color siguió cómodo, sin forzar?" }
                                 ]
                             }
                         }

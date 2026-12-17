@@ -22,6 +22,7 @@ steps from the singer's comfortable note (do = 0). The checks fail the build on:
 """
 import json
 import re
+import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
@@ -290,7 +291,7 @@ FACTS = {
                       "Whall, Ships, Sea Songs and Shanties (1913), Internet Archive", "https://archive.org/details/shipsseasongssha00whal"),
     "2-pull": fact("doyle-pull-on-main-note", "Arthur Conan Doyle had pulled to shanties himself, hauling up heavy whaling boats. Their rise and fall, he wrote, \"with the pull coming on the main note, lightened the labour.\"",
                    "Arthur Conan Doyle's letter in Bullen and Arnold, Songs of Sea Labour (1914), Internet Archive", "https://archive.org/details/songsofsealabour1914bull"),
-    "2-stamp": fact("masefield-runaway-chorus", "John Masefield printed Drunken Sailor as the favourite runaway chorus, sung by all hands as they raced along the deck with the rope. Sailors, he wrote, would stamp with their feet as they sang it.",
+    "2-stamp": fact("masefield-runaway-chorus", "John Masefield printed Drunken Sailor as the favorite runaway chorus, sung by all hands as they raced along the deck with the rope. Sailors, he wrote, would stamp with their feet as they sang it.",
                     "Masefield, A Sailor's Garland (1906), \"Chanties\", Internet Archive", "https://archive.org/details/asailorsgarland01masegoog"),
     "2-hoist": fact("long-hoist-slack-rope", "Richard Terry wrote that the long-hoist shanty was for the beginning of a hoist, while the rope was still slack and fairly easy to work. Once the sail was up and the rope taut, the crew changed to a sweating-up shanty.",
                     "Terry, The Shanty Book Part I (1921), introduction, Internet Archive", "https://archive.org/details/shantybooksailor00terr"),
@@ -614,6 +615,15 @@ for u in course["units"]:
             ex = s.get("exercise") or {}
             if s["kind"] == "play":
                 print(f"{l['id']}[{i}] {len(sung(ex))} notes, {timed_moments(sung(ex), ex['tempo'])} timed moments{', rhythm' if ex.get('rhythm') else ''}")
+# Short titles over the sung steps' words (tools/headlines.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "sh-1-answer": {3: "You sing the chorus"},
+    "sh-1-joe": {2: "Answer the call"},
+    "sh-2-pull": {1: "Pull on the beat"},
+    "sh-3-find": {1: "Your turn to call"},
+})
 if WRITE:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     json.dump(course, open(OUT, "w"))

@@ -27,6 +27,7 @@ The checks fail the build on:
 """
 import json
 import re
+import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
@@ -589,6 +590,13 @@ for u in course["units"]:
                 lo, hi = min(n["step"] for n in notes), max(n["step"] for n in notes)
                 print(f"{l['id']}[{i}] {ex.get('score', 'default')}: {len(notes)} notes, {lo} to {hi},"
                       f" {timed_moments(notes, ex['tempo'])} timed, {len(judged_entries(notes))} entries{', rhythm' if ex.get('rhythm') else ''}")
+# Short titles over the sung steps' words (tools/headlines.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "bl-1-say": {1: "A 1924 blues"},
+    "bl-3-room": {1: "The Fives"},
+})
 if WRITE:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     json.dump(course, open(OUT, "w"))

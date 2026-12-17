@@ -218,7 +218,7 @@ FACTS = {
                       'Azola A. et al., "The physiology of oral whistling: a combined radiographic and MRI analysis", Journal of Applied Physiology 124 (2018) (PMC6048461)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6048461/'),
     '4-drone': fact('whistle-sharp-sing-flat', 'Copying short tunes, 22 of 28 people were less precise singing than whistling, and they tended to sing flat but whistle sharp.',
                        'Belyk M., Johnson J.F., Kotz S.A., "Poor neuro-motor tuning of the human larynx: a comparison of sung and whistled pitch imitation", Royal Society Open Science 5 (2018) 171544 (PMC5936900)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5936900/'),
-    '4-breath': fact('whistled-speech-carries', 'About 80 remote communities whistle their language, almost all in mountains or thick forest. Whistled speech typically carries from about 50 metres to 2 kilometres, most often 400 to 500 metres.',
+    '4-breath': fact('whistled-speech-carries', 'About 80 remote communities whistle their language, almost all in mountains or thick forest. Whistled speech typically carries from about 50 meters to 2 kilometers, most often 400 to 500 meters.',
                         'Meyer J., Magnasco M.O., Reiss D., "The Relevance of Human Whistled Languages for the Analysis and Decoding of Dolphin Communication", Frontiers in Psychology 12 (2021) 689501 (PMC8490682)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8490682/'),
     '4-wave': fact('double-tone-tremolo', 'Some rare whistlers seem to whistle two notes at once. A 1975 sound analysis of two found they nearly always switch back and forth between the notes, which sounds like a tremolo; one could move the tongue in time with each switch.',
                       'Wieser M., Schlorhaufer W., "Whistler for two voices (sound of whistle produced by man)", Archives of Oto-Rhino-Laryngology 211 (1975) 51-58, English abstract (PMID 1243641)', 'https://europepmc.org/article/MED/1243641'),
@@ -447,6 +447,11 @@ if missing:
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from voices import place_voices  # noqa: E402
 place_voices(course, {"wh-1-find": {0: ["whistling.unit-1"]}})
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "wh-1-start": {2: "Four clean starts"},
+})
 if WRITE:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     json.dump(course, open(OUT, "w"), ensure_ascii=False)

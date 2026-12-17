@@ -268,7 +268,7 @@ def major_general(first=0, last=None, start=0):
 
 def mt_2_two():
     one = major_general(0, MG_LINE1)
-    steps = [learn("The Major-General knows everything but soldiering, and he can't stop showing it off. Patter: lots of words on two neighbouring notes.",
+    steps = [learn("The Major-General knows everything but soldiering, and he can't stop showing it off. Patter: lots of words on two neighboring notes.",
                    [("Two notes", "A step apart"), ("One word a beat", "Slowly first"), ("Echo", "The guide sings a bar, you answer")], visual="echo")]
     bars = [(0, 9), (9, MG_LINE1)]
     for k, (a, b) in enumerate(bars):
@@ -512,4 +512,10 @@ for where in add_breaths(course):
 for notes, keep in WHOLE_THOUGHTS:
     hold_commas(notes, keep)
 OUT.parent.mkdir(parents=True, exist_ok=True)
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "mt-1-speak": {1: "Speak like Buttercup", 2: "Sing it like talking"},
+    "mt-3-challenge": {1: "Slow and clear first"},
+})
 json.dump(course, open(OUT, "w"))

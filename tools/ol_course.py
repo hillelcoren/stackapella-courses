@@ -536,4 +536,17 @@ OUT.parent.mkdir(parents=True, exist_ok=True)
 # Our host's recorded clips (course/plus/clips.json): a word to start the course, and demonstrations (tools/voices.py).
 from voices import place_voices  # noqa: E402
 place_voices(course, {"ol-1-sakura": {0: ["other-languages.unit-1"]}, "ol-1-vowels": {0: ["other-languages.five-vowels"]}}, {"ol-1-vowels": {1: "other-languages.no"}, "ol-3-latin": {2: "other-languages.ave"}})
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "ol-1-sakura": {2: "Add the words", 3: "With the other parts"},
+    "ol-1-mora": {2: "Don't drop the su"},
+    "ol-1-challenge": {2: "Hum the final n"},
+    "ol-2-join": {3: "Join the vowels"},
+    "ol-3-latin": {3: "Slowly, phrase by phrase"},
+    "ol-3-letters": {2: "The soft c in cruce"},
+    "ol-3-challenge": {2: "With the other parts"},
+    "ol-4-figure": {4: "Faster, still light"},
+    "ol-4-challenge": {2: "Two lines, up to speed"},
+})
 json.dump(course, open(OUT, "w"), ensure_ascii=False)

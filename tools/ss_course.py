@@ -137,10 +137,10 @@ def unit_number(uid):
 
 FACTS = {
     # Each lesson page's "Did you know?" (2026-11-08): read in its source, then checked again.
-    "ss-1-do": {"id": "guido-lines-a-third-apart", "text": W("In the 1000s Guido of Arezzo set staff lines a third apart, so lines and spaces each hold a note, and coloured two lines red and yellow. Chant books still use his four lines."), "source": W("Encyclopedia.com, Guido of Arezzo (New Catholic Encyclopedia)"), "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guido-arezzo"},
+    "ss-1-do": {"id": "guido-lines-a-third-apart", "text": W("In the 1000s Guido of Arezzo set staff lines a third apart, so lines and spaces each hold a note, and colored two lines red and yellow. Chant books still use his four lines."), "source": W("Encyclopedia.com, Guido of Arezzo (New Catholic Encyclopedia)"), "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guido-arezzo"},
     "ss-1-up": {"id": "neumes-showed-only-rise-and-fall", "text": W("Early Western chant notation, from the 800s, had no staff. Its marks showed a tune's general rise and fall, not its exact notes, probably as reminders of melodies singers had already learned by ear."), "source": W("Hanning, Concise History of Western Music, Norton, chapter 2"), "url": "https://nerd.wwnorton.com/ebooks/epub/concisehwm5anth/EPUB/content/1.2.2-chapter02.xhtml"},
     "ss-2-chord": {"id": "taps-home-chord", "text": W("Taps, the US Army's lights-out call, was worked out in July 1862 by a Union general and his bugler. A bugle plays only its harmonic series, so Taps uses just one major chord: so, do and mi."), "source": W("Oliver W. Norton, Army Letters, 1861-1865 (1903)"), "url": "https://archive.org/details/armyletters1861100nort"},
-    "ss-2-below": {"id": "ledger-lines-printers-disliked", "text": W("Old vocal music avoided ledger lines where it could. It used many different clefs instead, each set to fit a part's range, to keep the notes on the stave."), "source": W("C. F. Abdy Williams, The Story of Notation (1903)"), "url": "https://archive.org/details/storyofnotation00willuoft"},
+    "ss-2-below": {"id": "ledger-lines-printers-disliked", "text": W("Old vocal music avoided ledger lines where it could. It used many different clefs instead, each set to fit a part's range, to keep the notes on the staff."), "source": W("C. F. Abdy Williams, The Story of Notation (1903)"), "url": "https://archive.org/details/storyofnotation00willuoft"},
     "ss-3-long": {"id": "minim-was-the-smallest", "text": W("The minim's Latin name, minima, means \"smallest\": it was once the shortest note value. And the breve, now worth two semibreves, was named from the Latin for \"short\", the root of \"brief\"."), "source": W("C. F. Abdy Williams, The Story of Notation (1903)"), "url": "https://archive.org/details/storyofnotation00willuoft"},
     "ss-3-quick": {"id": "beams-meant-one-syllable", "text": W("Vocal scores traditionally beamed quavers only when they shared one syllable, so each new syllable got its own flag. Today it's more common to beam by the beat and show shared syllables with slurs."), "source": W("Music Publishers' Association, Standard Music Notation Practice (1993)"), "url": "https://web.archive.org/web/20080407014159/http://www.mpa.org/music_notation/standard_practice.pdf"},
     "ss-5-la": {"id": "four-syllables-king-lear", "text": W("In the 1600s, English singers named notes with just four syllables, mi, fa, sol and la, singing fa, sol, la twice to fill a scale. In King Lear's 1623 Folio, Edmund adds \"Fa, sol, la, me.\""), "source": W("John Playford, An Introduction to the Skill of Musick (1694 edition)"), "url": "https://archive.org/details/introductiontosk00play"},
@@ -165,23 +165,23 @@ UNITS = {}
 
 UNITS["ss-find-do"] = {"id": "ss-find-do", "title": EN("Find do on the stave"), "lessons": [
     lesson("ss-1-do", "Do on the stave", [
-        learn("A stave is five lines. Every line and every space is one note, and the higher it sits, the higher the note. You'll read with do, re, mi: the notes' names, counted up from home.", [
+        learn("A staff is five lines. Every line and every space is one note, and the higher it sits, the higher the note. You'll read with do, re, mi: the notes' names, counted up from home.", [
             ("Do is home", "Every line here starts on it"),
             ("The signs at the start", f"The clef and any sharps or flats, set for your voice. Skip them for now: unit {unit_number('ss-part-in-chord')} explains them"),
             ("Easy voice", "Medium volume; stop if anything tightens or hurts"),
         ]),
-        watch("Watch the stave while it plays, then sing it back: do, re, mi, re, do.", "do re mi re do", 60),
+        watch("Watch the staff while it plays, then sing it back: do, re, mi, re, do.", "do re mi re do", 60),
         read("Your turn to read. Do sounds while you look; then sing each note as it lights up, its name under it.", "do re do re mi re do", "on", 60, generous=True),
-        read("Names faint now: read the stave. The same line or space twice is the same note again.", "do re mi mi re re do", "faint", 60, generous=True),
+        read("Names faint now: read the staff. The same line or space twice is the same note again.", "do re mi mi re re do", "faint", 60, generous=True),
     ]),
     lesson("ss-1-up", "Steps up and down", [
-        learn("A step goes from a line to the next space, or a space to the next line. Up the stave is up in pitch.", [
+        learn("A step goes from a line to the next space, or a space to the next line. Up the staff is up in pitch.", [
             ("Count the steps", "Line, space, line: three notes in a row"),
             ("Up to so", "Do, re, mi, fa, so"),
             ("Then back", "The same steps, down"),
         ]),
         read("Read up to so, names under the notes.", "do re mi fa so", "on", 60),
-        read("Now back down. The names are faint: read the stave first.", "so fa mi re do", "faint", 60),
+        read("Now back down. The names are faint: read the staff first.", "so fa mi re do", "faint", 60),
         read("The whole climb, up to so and back down, with no names.", "do re mi fa so fa mi re do", "off", 60),
     ]),
     lesson("ss-1-turns", "Lines that turn", [
@@ -207,7 +207,7 @@ UNITS["ss-find-do"] = {"id": "ss-find-do", "title": EN("Find do on the stave"), 
 
 UNITS["ss-leaps"] = {"id": "ss-leaps", "title": EN("Leaps you can see"), "lessons": [
     lesson("ss-2-chord", "Do, mi, so", [
-        learn("Do, mi and so are the notes of your home chord. On the stave each sits two steps above the last: line to line, or space to space.", [
+        learn("Do, mi and so are the notes of your home chord. On the staff each sits two steps above the last: line to line, or space to space.", [
             ("A skip", "Jumps over one line or space"),
             ("Do, mi, so", "Each a skip apart"),
             ("Hear it in your head", "Before you sing it"),
@@ -222,10 +222,10 @@ UNITS["ss-leaps"] = {"id": "ss-leaps", "title": EN("Leaps you can see"), "lesson
         read("More skips through the chord, names faint.", "do so mi do mi so do", "faint", 72),
     ]),
     lesson("ss-2-below", "So below do", [
-        learn("Many tunes start below do, on the so beneath it, and leap up home. On the stave it's a skip and a step lower.", [
+        learn("Many tunes start below do, on the so beneath it, and leap up home. On the staff it's a skip and a step lower.", [
             ("So below", "A fourth under do"),
             ("Leap up home", "So to do, like a call"),
-            ("Below the stave", "A short extra line counts like the stave's own"),
+            ("Below the staff", "A short extra line counts like the staff's own"),
         ]),
         read("So below do, then up by step and home: names under the notes.", "so, do re mi re do", "on", 72),
         read("So below do, then home: names faint.", "so, do so, do mi do", "faint", 72),
@@ -264,7 +264,7 @@ UNITS["ss-reading-time"] = {"id": "ss-reading-time", "title": EN("Reading time")
         read("Three bars, no names: long notes, and a rest that counts.", "do mi so/2 | fa mi re (rest) | mi re do/2", "off", 72, time="4/4"),
     ]),
     lesson("ss-3-quick", "Quick notes", [
-        learn("A quaver is half a beat. It has a flag, or it's joined to its neighbour by a beam, and two fit in one beat.", [
+        learn("A quaver is half a beat. It has a flag, or it's joined to its neighbor by a beam, and two fit in one beat.", [
             ("Quaver", "Half a beat"),
             ("In pairs", "Two to a beat"),
             ("Say it", "One-and, two-and"),
@@ -296,7 +296,7 @@ UNITS["ss-reading-time"] = {"id": "ss-reading-time", "title": EN("Reading time")
 
 UNITS["ss-further"] = {"id": "ss-further", "title": EN("Further from do"), "lessons": [
     lesson("ss-5-la", "Up to la", [
-        learn("La is a step above so: on the stave, the next line or space up. There's a low la too, a skip below do, just above low so.", [
+        learn("La is a step above so: on the staff, the next line or space up. There's a low la too, a skip below do, just above low so.", [
             ("Up to la", "A step above so"),
             ("Low la", "A skip below do"),
             ("So, la, so, mi", "The notes of a playground chant"),
@@ -310,12 +310,12 @@ UNITS["ss-further"] = {"id": "ss-further", "title": EN("Further from do"), "less
         read("Up to la and back down, with no names.", "do re mi so | la so mi do", "off", 72),
     ]),
     lesson("ss-5-half", "The two half steps", [
-        learn("Ti sits just below do. Mi to fa and ti to do look like every other step on the stave, but they're half as far: sing them close.", [
+        learn("Ti sits just below do. Mi to fa and ti to do look like every other step on the staff, but they're half as far: sing them close.", [
             ("Mi to fa", "Half a step: sing it close"),
             ("Ti to do", "Half a step: ti leans into do"),
-            ("On the stave", "They look like every other step"),
+            ("On the staff", "They look like every other step"),
         ]),
-        wait_for_me("Off the stave for a moment: each note waits until you're on it. Keep fa close to mi.", "mi fa mi fa so", 72),
+        wait_for_me("Off the staff for a moment: each note waits until you're on it. Keep fa close to mi.", "mi fa mi fa so", 72),
         read("Both half steps, names under the notes.", "mi fa mi re | do ti, do/2", "on", 72),
         read("Ti below do, then up to fa and back: names faint.", "do ti, do re | mi fa mi re | do", "faint", 72),
         read("From so down through both half steps, with no names.", "so la so fa | mi re do ti, | do", "off", 72),
@@ -364,13 +364,13 @@ UNITS["ss-part-in-chord"] = {"id": "ss-part-in-chord", "title": EN("Your part in
             ("Its signature", "Find do from it first"),
         ]),
         read_song("The alto's first line, on its own, the chords under you.", "michael-row", "alto", [0], "4/4"),
-        read_song("The alto's second line: it climbs down below the stave's lowest notes so far, then back. Names faint.", "michael-row", "alto", [1], "4/4", names="faint"),
+        read_song("The alto's second line: it climbs down below the staff's lowest notes so far, then back. Names faint.", "michael-row", "alto", [1], "4/4", names="faint"),
         read_song("Another song's alto, cold: Amazing Grace's first line, on its own.", "amazing-grace", "alto", [0], "3/4"),
     ]),
     lesson("ss-4-chord", "Inside the chord", [
         learn("Now the other parts sing while you read yours. Keep your eyes on your line and let the chord sound around you.", [
             ("Headphones on", "So the mic hears only you"),
-            ("Don't follow the tune", "Your notes are on the stave"),
+            ("Don't follow the tune", "Your notes are on the staff"),
             ("Lost your place?", "Find the next bar's first note"),
         ]),
         read_song("The alto's first line, the other parts singing with you.", "michael-row", "alto", [0], "4/4", others=True),
@@ -378,7 +378,7 @@ UNITS["ss-part-in-chord"] = {"id": "ss-part-in-chord", "title": EN("Your part in
         read_song("Back to Michael, Row: its second line, inside the chord.", "michael-row", "alto", [1], "4/4", others=True),
     ]),
     lesson("ss-4-challenge", "Your part, read", [
-        learn("The whole alto part of Michael, Row, read from the stave while the other parts sing. No names, no guide: you're reading in a choir.", [
+        learn("The whole alto part of Michael, Row, read from the staff while the other parts sing. No names, no guide: you're reading in a choir.", [
             ("Find do", "From the signature"),
             ("Look ahead", "At the shape, not each note"),
             ("Keep going", "A slip? Catch the next beat"),
@@ -403,4 +403,16 @@ OUT.parent.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from voices import place_voices  # noqa: E402
 place_voices(course, {"ss-1-do": {0: ["sight-singing.unit-1"], 1: ["sight-singing.do-re-mi"]}})
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "ss-1-do": {2: "Read it yourself", 3: "The names fade"},
+    "ss-1-turns": {3: "Start on so"},
+    "ss-5-half": {1: "The half step, by ear"},
+    "ss-5-minor": {1: "Home on la"},
+    "ss-4-signature": {2: "Find do, then read"},
+    "ss-4-alto": {2: "Lower than before"},
+    "ss-4-chord": {2: "With the other parts"},
+    "ss-4-challenge": {1: "Where you began"},
+})
 json.dump(course, open(OUT, "w"), ensure_ascii=False)

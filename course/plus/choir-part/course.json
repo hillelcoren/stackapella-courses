@@ -95,6 +95,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "With the other parts", "es": "Con las demás voces"},
                             "text": {"en": "Sing lines 1 and 2. Best with headphones: the guide and the other parts sing around you.", "es": "Canta las frases 1 y 2. Mejor con auriculares: la guía y las demás voces cantan a tu alrededor."},
                             "exercise": {
                                 "song": {
@@ -180,6 +181,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Start without the guide", "es": "Empieza sin guía"},
                             "text": {"en": "Now line 1 starting cold: no guide, the other parts on. Give me my note is there if you need it.", "es": "Ahora la frase 1 en frío: sin guía, con las demás voces. Si lo necesitas, toca \"Escuchar mi nota\"."},
                             "exercise": {
                                 "song": {
@@ -240,7 +242,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Read line 1 on the stave and sing it with the guide.", "es": "Lee la frase 1 en el pentagrama y cántala con la guía."},
+                            "text": {"en": "Read line 1 on the staff and sing it with the guide.", "es": "Lee la frase 1 en el pentagrama y cántala con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "o-come-all-ye-faithful",
@@ -276,6 +278,7 @@
                     "steps": [
                         {
                             "kind": "play",
+                            "headline": {"en": "Two lines, no guide", "es": "Dos frases, sin guía"},
                             "text": {"en": "Lines 1 and 2 cold: find your first note, then no guide, just you and the other parts.", "es": "Frases 1 y 2 en frío: busca tu primera nota y luego sin guía, solo tú y las demás voces."},
                             "exercise": {
                                 "song": {
@@ -422,7 +425,8 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Line 3 slowly on the stave, with the guide: watch for the note from outside the key.", "es": "Frase 3 despacio en el pentagrama, con la guía: atención a la nota de fuera de la tonalidad."},
+                            "headline": {"en": "Watch the tricky spot", "es": "Atención al paso difícil"},
+                            "text": {"en": "Line 3 slowly on the staff, with the guide: watch for the note from outside the key.", "es": "Frase 3 despacio en el pentagrama, con la guía: atención a la nota de fuera de la tonalidad."},
                             "exercise": {
                                 "song": {
                                     "template": "o-come-all-ye-faithful",
@@ -433,7 +437,7 @@
                                 "tempo": 60,
                                 "staff": {"names": "on", "look": 4}
                             },
-                            "textByPart": {"soprano": {"en": "Line 3 slowly on the stave, with the guide: watch for the drop on \"Bethlehem\".", "es": "Frase 3 despacio en el pentagrama, con la guía: atención a la bajada en \"Bethlehem\"."}, "tenor": {"en": "Line 3 slowly on the stave, with the guide: watch the dip on \"to\" and the long last note.", "es": "Frase 3 despacio en el pentagrama, con la guía: atención a la bajada en \"to\" y a la última nota larga."}, "bass": {"en": "Line 3 slowly on the stave, with the guide: watch the drop on \"to\" and the jumps on \"Bethlehem\".", "es": "Frase 3 despacio en el pentagrama, con la guía: atención a la bajada en \"to\" y a los saltos de \"Bethlehem\"."}},
+                            "textByPart": {"soprano": {"en": "Line 3 slowly on the staff, with the guide: watch for the drop on \"Bethlehem\".", "es": "Frase 3 despacio en el pentagrama, con la guía: atención a la bajada en \"Bethlehem\"."}, "tenor": {"en": "Line 3 slowly on the staff, with the guide: watch the dip on \"to\" and the long last note.", "es": "Frase 3 despacio en el pentagrama, con la guía: atención a la bajada en \"to\" y a la última nota larga."}, "bass": {"en": "Line 3 slowly on the staff, with the guide: watch the drop on \"to\" and the jumps on \"Bethlehem\".", "es": "Frase 3 despacio en el pentagrama, con la guía: atención a la bajada en \"to\" y a los saltos de \"Bethlehem\"."}},
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         }
                     ]
@@ -535,7 +539,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "The three \"O come, let us adore him\" lines share the words and the same three neighbouring notes, in a different order each time. The first drops low on \"him\", the second ends high, and the third drops low again, then goes on to \"Christ the Lord\".", "es": "Las tres frases de \"O come, let us adore him\" tienen la misma letra y las mismas tres notas vecinas, en otro orden cada vez. La primera baja al grave en \"him\", la segunda termina arriba y la tercera vuelve a bajar y sigue hasta \"Christ the Lord\"."},
+                            "headline": {"en": "The three \"O come, let us adore him\" lines share the words and the same three neighboring notes, in a different order each time. The first drops low on \"him\", the second ends high, and the third drops low again, then goes on to \"Christ the Lord\".", "es": "Las tres frases de \"O come, let us adore him\" tienen la misma letra y las mismas tres notas vecinas, en otro orden cada vez. La primera baja al grave en \"him\", la segunda termina arriba y la tercera vuelve a bajar y sigue hasta \"Christ the Lord\"."},
                             "steps": [
                                 {"title": {"en": "Not the tune", "es": "No es la melodía"}, "detail": {"en": "Meanwhile the tune climbs, so you can't just follow it", "es": "Mientras tanto la melodía sube, así que no puedes limitarte a seguirla"}},
                                 {"title": {"en": "The rests", "es": "Silencios"}, "detail": {"en": "Cut \"him\" off short, breathe in the rest, and come in on \"O\" just before the beat", "es": "Corta \"him\" en seco, respira en el silencio y entra en \"O\" justo antes del tiempo"}}
@@ -590,7 +594,8 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Line 6 on the stave, a little slower, with the guide: spot what changed.", "es": "La frase 6 en el pentagrama, un poco más despacio, con la guía: descubre qué ha cambiado."},
+                            "headline": {"en": "What's different here?", "es": "¿Qué cambia aquí?"},
+                            "text": {"en": "Line 6 on the staff, a little slower, with the guide: spot what changed.", "es": "La frase 6 en el pentagrama, un poco más despacio, con la guía: descubre qué ha cambiado."},
                             "exercise": {
                                 "song": {
                                     "template": "o-come-all-ye-faithful",
@@ -723,6 +728,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Start to end, with the guide", "es": "De principio a fin, con la guía"},
                             "text": {"en": "The whole part with the guide and the other parts. Halfway, the lights fade.", "es": "Toda tu parte con la guía y las demás voces. A mitad, las luces se apagan."},
                             "exercise": {
                                 "song": {
@@ -745,6 +751,7 @@
                     "steps": [
                         {
                             "kind": "play",
+                            "headline": {"en": "Start to end, no guide", "es": "De principio a fin, sin guía"},
                             "text": {"en": "The whole part, start to end: no guide, the other parts on. Find your first note as you did before; Give me my note is there if you need it.", "es": "Toda tu parte, de principio a fin: sin guía, con las demás voces. Busca tu primera nota como antes; si lo necesitas, toca \"Escuchar mi nota\"."},
                             "exercise": {
                                 "song": {
@@ -835,6 +842,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Just like rehearsal", "es": "Como en el ensayo"},
                             "text": {"en": "The whole part with the other parts, no guide, nothing lit while you sing. Sing it as you will at rehearsal.", "es": "Toda tu parte con las demás voces, sin guía y sin nada iluminado mientras cantas. Cántala como lo harás en el ensayo."},
                             "exercise": {
                                 "song": {
@@ -869,6 +877,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Where you began", "es": "Donde empezaste"},
                             "text": {"en": "First, the two lines you began with, now on your own. Then hear how far you've come.", "es": "Primero, las dos frases con las que empezaste, ahora sin guía. Luego escucha cuánto has avanzado."},
                             "exercise": {
                                 "song": {

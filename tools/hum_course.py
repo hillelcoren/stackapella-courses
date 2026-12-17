@@ -17,6 +17,7 @@ its first learn card when it opens a unit; a missing fact; a challenge with one;
 """
 import json
 import re
+import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
@@ -288,6 +289,13 @@ course = {
 missing = [l["id"] for u in course["units"] for l in u["lessons"] if not l.get("challenge") and "fact" not in l]
 if missing:
     print("facts still to come:", ", ".join(missing))
+# Short titles over the sung steps' words (tools/headlines.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "hum-1-tune": {0: "Trill up and back"},
+    "hum-4-trill-line": {0: "Trill a line"},
+})
 if WRITE:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     json.dump(course, open(OUT, "w"), ensure_ascii=False)

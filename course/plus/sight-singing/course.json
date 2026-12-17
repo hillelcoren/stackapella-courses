@@ -11,12 +11,12 @@
                 {
                     "id": "ss-1-do",
                     "title": {"en": "Do on the stave", "es": "\"do\" en el pentagrama"},
-                    "fact": {"id": "guido-lines-a-third-apart", "text": {"en": "In the 1000s Guido of Arezzo set staff lines a third apart, so lines and spaces each hold a note, and coloured two lines red and yellow. Chant books still use his four lines.", "es": "Hacia el siglo XI, Guido de Arezzo separó las líneas una tercera, para que cada línea y cada espacio tuvieran una nota, y coloreó dos líneas de rojo y amarillo. Los libros de canto llano aún usan sus cuatro líneas."}, "source": {"en": "Encyclopedia.com, Guido of Arezzo (New Catholic Encyclopedia)", "es": "Encyclopedia.com, Guido of Arezzo (New Catholic Encyclopedia)"}, "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guido-arezzo"},
+                    "fact": {"id": "guido-lines-a-third-apart", "text": {"en": "In the 1000s Guido of Arezzo set staff lines a third apart, so lines and spaces each hold a note, and colored two lines red and yellow. Chant books still use his four lines.", "es": "Hacia el siglo XI, Guido de Arezzo separó las líneas una tercera, para que cada línea y cada espacio tuvieran una nota, y coloreó dos líneas de rojo y amarillo. Los libros de canto llano aún usan sus cuatro líneas."}, "source": {"en": "Encyclopedia.com, Guido of Arezzo (New Catholic Encyclopedia)", "es": "Encyclopedia.com, Guido of Arezzo (New Catholic Encyclopedia)"}, "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guido-arezzo"},
                     "steps": [
                         {
                             "kind": "learn",
                             "voice": ["sight-singing.unit-1"],
-                            "headline": {"en": "A stave is five lines. Every line and every space is one note, and the higher it sits, the higher the note. You'll read with do, re, mi: the notes' names, counted up from home.", "es": "Un pentagrama tiene cinco líneas. Cada línea y cada espacio es una nota, y cuanto más arriba, más aguda. Leerás con \"do\", \"re\", \"mi\": los nombres de las notas, contados desde la nota base. Es do móvil: \"do\" no es una nota fija, es tu nota base, así que puede caer en cualquier línea o espacio. En minúscula (\"do\", \"mi\") dicen el lugar de la nota en la tonalidad; con mayúscula (Do, Sol), la nota en sí."},
+                            "headline": {"en": "A staff is five lines. Every line and every space is one note, and the higher it sits, the higher the note. You'll read with do, re, mi: the notes' names, counted up from home.", "es": "Un pentagrama tiene cinco líneas. Cada línea y cada espacio es una nota, y cuanto más arriba, más aguda. Leerás con \"do\", \"re\", \"mi\": los nombres de las notas, contados desde la nota base. Es do móvil: \"do\" no es una nota fija, es tu nota base, así que puede caer en cualquier línea o espacio. En minúscula (\"do\", \"mi\") dicen el lugar de la nota en la tonalidad; con mayúscula (Do, Sol), la nota en sí."},
                             "steps": [
                                 {"title": {"en": "Do is home", "es": "\"do\" es la nota base"}, "detail": {"en": "Every line here starts on it", "es": "Aquí todas las frases empiezan en \"do\""}},
                                 {"title": {"en": "The signs at the start", "es": "Los signos del principio"}, "detail": {"en": "The clef and any sharps or flats, set for your voice. Skip them for now: unit 5 explains them", "es": "La clave y los sostenidos o bemoles, según tu voz. Por ahora no les hagas caso: la unidad 5 los explica"}},
@@ -27,7 +27,7 @@
                         {
                             "kind": "play",
                             "voice": ["sight-singing.do-re-mi"],
-                            "text": {"en": "Watch the stave while it plays, then sing it back: do, re, mi, re, do.", "es": "Mira el pentagrama mientras suena y luego repítelo: \"do\", \"re\", \"mi\", \"re\", \"do\"."},
+                            "text": {"en": "Watch the staff while it plays, then sing it back: do, re, mi, re, do.", "es": "Mira el pentagrama mientras suena y luego repítelo: \"do\", \"re\", \"mi\", \"re\", \"do\"."},
                             "exercise": {
                                 "tempo": 60,
                                 "turn": true,
@@ -44,6 +44,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Read it yourself", "es": "Léelo tú"},
                             "text": {"en": "Your turn to read. Do sounds while you look; then sing each note as it lights up, its name under it.", "es": "Te toca leer. Mientras miras, suena \"do\"; luego canta cada nota cuando se ilumine, con su nombre debajo."},
                             "exercise": {
                                 "tempo": 60,
@@ -69,7 +70,8 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Names faint now: read the stave. The same line or space twice is the same note again.", "es": "Ahora los nombres se ven tenues: lee el pentagrama. La misma línea o el mismo espacio dos veces es la misma nota repetida."},
+                            "headline": {"en": "The names fade", "es": "Los nombres se desvanecen"},
+                            "text": {"en": "Names faint now: read the staff. The same line or space twice is the same note again.", "es": "Ahora los nombres se ven tenues: lee el pentagrama. La misma línea o el mismo espacio dos veces es la misma nota repetida."},
                             "exercise": {
                                 "tempo": 60,
                                 "turn": false,
@@ -101,7 +103,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "A step goes from a line to the next space, or a space to the next line. Up the stave is up in pitch.", "es": "Un grado conjunto va de una línea al espacio siguiente, o de un espacio a la línea siguiente. Subir en el pentagrama es subir de altura."},
+                            "headline": {"en": "A step goes from a line to the next space, or a space to the next line. Up the staff is up in pitch.", "es": "Un grado conjunto va de una línea al espacio siguiente, o de un espacio a la línea siguiente. Subir en el pentagrama es subir de altura."},
                             "steps": [
                                 {"title": {"en": "Count the steps", "es": "Cuenta los grados"}, "detail": {"en": "Line, space, line: three notes in a row", "es": "Línea, espacio, línea: tres notas seguidas"}},
                                 {"title": {"en": "Up to so", "es": "Hasta \"so\" (sol)"}, "detail": {"en": "Do, re, mi, fa, so", "es": "\"do\", \"re\", \"mi\", \"fa\", \"so\""}},
@@ -133,7 +135,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Now back down. The names are faint: read the stave first.", "es": "Ahora, de bajada. Los nombres se ven tenues: lee primero el pentagrama."},
+                            "text": {"en": "Now back down. The names are faint: read the staff first.", "es": "Ahora, de bajada. Los nombres se ven tenues: lee primero el pentagrama."},
                             "exercise": {
                                 "tempo": 60,
                                 "turn": false,
@@ -249,6 +251,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Start on so", "es": "Empieza en \"so\""},
                             "text": {"en": "This one starts on so: hear do, step up to so in your head, then read. No names.", "es": "Esta empieza en \"so\": escucha \"do\", sube por grados mentalmente hasta \"so\" y lee. Sin nombres."},
                             "exercise": {
                                 "tempo": 66,
@@ -359,7 +362,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "Do, mi and so are the notes of your home chord. On the stave each sits two steps above the last: line to line, or space to space.", "es": "Las notas de tu acorde de tónica son \"do\", \"mi\" y \"so\". En el pentagrama, cada una está dos grados por encima de la anterior: de línea a línea, o de espacio a espacio."},
+                            "headline": {"en": "Do, mi and so are the notes of your home chord. On the staff each sits two steps above the last: line to line, or space to space.", "es": "Las notas de tu acorde de tónica son \"do\", \"mi\" y \"so\". En el pentagrama, cada una está dos grados por encima de la anterior: de línea a línea, o de espacio a espacio."},
                             "steps": [
                                 {"title": {"en": "A skip", "es": "Un salto"}, "detail": {"en": "Jumps over one line or space", "es": "Se salta una línea o un espacio"}},
                                 {"title": {"en": "Do, mi, so", "es": "\"do\", \"mi\", \"so\""}, "detail": {"en": "Each a skip apart", "es": "Separadas por un salto"}},
@@ -465,15 +468,15 @@
                 {
                     "id": "ss-2-below",
                     "title": {"en": "So below do", "es": "\"so\" bajo \"do\""},
-                    "fact": {"id": "ledger-lines-printers-disliked", "text": {"en": "Old vocal music avoided ledger lines where it could. It used many different clefs instead, each set to fit a part's range, to keep the notes on the stave.", "es": "La música vocal antigua evitaba las líneas adicionales siempre que podía. En su lugar usaba muchas claves distintas, cada una colocada según la extensión de la voz, para que las notas quedaran dentro del pentagrama."}, "source": {"en": "C. F. Abdy Williams, The Story of Notation (1903)", "es": "C. F. Abdy Williams, The Story of Notation (1903)"}, "url": "https://archive.org/details/storyofnotation00willuoft"},
+                    "fact": {"id": "ledger-lines-printers-disliked", "text": {"en": "Old vocal music avoided ledger lines where it could. It used many different clefs instead, each set to fit a part's range, to keep the notes on the staff.", "es": "La música vocal antigua evitaba las líneas adicionales siempre que podía. En su lugar usaba muchas claves distintas, cada una colocada según la extensión de la voz, para que las notas quedaran dentro del pentagrama."}, "source": {"en": "C. F. Abdy Williams, The Story of Notation (1903)", "es": "C. F. Abdy Williams, The Story of Notation (1903)"}, "url": "https://archive.org/details/storyofnotation00willuoft"},
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "Many tunes start below do, on the so beneath it, and leap up home. On the stave it's a skip and a step lower.", "es": "Muchas melodías empiezan por debajo de \"do\", en el \"so\" de abajo, y saltan hasta la nota base. En el pentagrama, un salto y un grado más abajo."},
+                            "headline": {"en": "Many tunes start below do, on the so beneath it, and leap up home. On the staff it's a skip and a step lower.", "es": "Muchas melodías empiezan por debajo de \"do\", en el \"so\" de abajo, y saltan hasta la nota base. En el pentagrama, un salto y un grado más abajo."},
                             "steps": [
                                 {"title": {"en": "So below", "es": "\"so\" grave"}, "detail": {"en": "A fourth under do", "es": "Una cuarta por debajo de \"do\""}},
                                 {"title": {"en": "Leap up home", "es": "Salta hasta \"do\""}, "detail": {"en": "So to do, like a call", "es": "De \"so\" a \"do\", como una llamada"}},
-                                {"title": {"en": "Below the stave", "es": "Debajo del pentagrama"}, "detail": {"en": "A short extra line counts like the stave's own", "es": "Una línea adicional cuenta como las del pentagrama"}}
+                                {"title": {"en": "Below the staff", "es": "Debajo del pentagrama"}, "detail": {"en": "A short extra line counts like the staff's own", "es": "Una línea adicional cuenta como las del pentagrama"}}
                             ],
                             "reviewed": false
                         },
@@ -813,7 +816,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "A quaver is half a beat. It has a flag, or it's joined to its neighbour by a beam, and two fit in one beat.", "es": "Una corchea dura medio tiempo. Lleva corchete, o va unida a su vecina con una barra, y caben dos en un tiempo."},
+                            "headline": {"en": "A quaver is half a beat. It has a flag, or it's joined to its neighbor by a beam, and two fit in one beat.", "es": "Una corchea dura medio tiempo. Lleva corchete, o va unida a su vecina con una barra, y caben dos en un tiempo."},
                             "steps": [
                                 {"title": {"en": "Quaver", "es": "Corchea"}, "detail": {"en": "Half a beat", "es": "Medio tiempo"}},
                                 {"title": {"en": "In pairs", "es": "De dos en dos"}, "detail": {"en": "Two to a beat", "es": "Dos por tiempo"}},
@@ -1086,7 +1089,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "La is a step above so: on the stave, the next line or space up. There's a low la too, a skip below do, just above low so.", "es": "El \"la\" está un grado por encima de \"so\": en el pentagrama, la línea o el espacio siguiente hacia arriba. También hay un \"la\" grave, un salto por debajo de \"do\", justo encima del \"so\" grave."},
+                            "headline": {"en": "La is a step above so: on the staff, the next line or space up. There's a low la too, a skip below do, just above low so.", "es": "El \"la\" está un grado por encima de \"so\": en el pentagrama, la línea o el espacio siguiente hacia arriba. También hay un \"la\" grave, un salto por debajo de \"do\", justo encima del \"so\" grave."},
                             "steps": [
                                 {"title": {"en": "Up to la", "es": "Hasta \"la\""}, "detail": {"en": "A step above so", "es": "Un grado por encima de \"so\""}},
                                 {"title": {"en": "Low la", "es": "\"la\" grave"}, "detail": {"en": "A skip below do", "es": "Un salto por debajo de \"do\""}},
@@ -1198,17 +1201,18 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "Ti sits just below do. Mi to fa and ti to do look like every other step on the stave, but they're half as far: sing them close.", "es": "El \"ti\" está justo debajo de \"do\". De \"mi\" a \"fa\" y de \"ti\" a \"do\" parecen grados como los demás en el pentagrama, pero están a la mitad de distancia: cántalos bien cerca."},
+                            "headline": {"en": "Ti sits just below do. Mi to fa and ti to do look like every other step on the staff, but they're half as far: sing them close.", "es": "El \"ti\" está justo debajo de \"do\". De \"mi\" a \"fa\" y de \"ti\" a \"do\" parecen grados como los demás en el pentagrama, pero están a la mitad de distancia: cántalos bien cerca."},
                             "steps": [
                                 {"title": {"en": "Mi to fa", "es": "De \"mi\" a \"fa\""}, "detail": {"en": "Half a step: sing it close", "es": "Un semitono: cántalo bien cerca"}},
                                 {"title": {"en": "Ti to do", "es": "De \"ti\" a \"do\""}, "detail": {"en": "Half a step: ti leans into do", "es": "Un semitono: \"ti\" tira hacia \"do\""}},
-                                {"title": {"en": "On the stave", "es": "En el pentagrama"}, "detail": {"en": "They look like every other step", "es": "Parecen grados como los demás"}}
+                                {"title": {"en": "On the staff", "es": "En el pentagrama"}, "detail": {"en": "They look like every other step", "es": "Parecen grados como los demás"}}
                             ],
                             "reviewed": false
                         },
                         {
                             "kind": "try",
-                            "text": {"en": "Off the stave for a moment: each note waits until you're on it. Keep fa close to mi.", "es": "Fuera del pentagrama un momento: cada nota espera a que estés en ella. Mantén \"fa\" bien cerca de \"mi\"."},
+                            "headline": {"en": "The half step, by ear", "es": "El semitono, de oído"},
+                            "text": {"en": "Off the staff for a moment: each note waits until you're on it. Keep fa close to mi.", "es": "Fuera del pentagrama un momento: cada nota espera a que estés en ella. Mantén \"fa\" bien cerca de \"mi\"."},
                             "exercise": {
                                 "tempo": 72,
                                 "notes": [
@@ -1316,6 +1320,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Home on la", "es": "Con \"la\" como base"},
                             "text": {"en": "Out from la and home again, over the drone on la: names under the notes.", "es": "Sal de \"la\" y vuelve, sobre el bordón en \"la\": nombres bajo las notas."},
                             "exercise": {
                                 "tempo": 72,
@@ -1491,6 +1496,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Find do, then read", "es": "Busca \"do\" y lee"},
                             "text": {"en": "Amazing Grace's first line. Find do from the signature, then read: names faint.", "es": "La primera frase de Amazing Grace. Busca \"do\" a partir de la armadura y lee: nombres tenues."},
                             "exercise": {
                                 "song": {
@@ -1588,7 +1594,8 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "The alto's second line: it climbs down below the stave's lowest notes so far, then back. Names faint.", "es": "La segunda frase de la voz de contralto: baja por debajo de las notas más graves del pentagrama que has visto hasta ahora, y vuelve. Nombres tenues."},
+                            "headline": {"en": "Lower than before", "es": "Más grave que antes"},
+                            "text": {"en": "The alto's second line: it climbs down below the staff's lowest notes so far, then back. Names faint.", "es": "La segunda frase de la voz de contralto: baja por debajo de las notas más graves del pentagrama que has visto hasta ahora, y vuelve. Nombres tenues."},
                             "exercise": {
                                 "song": {
                                     "template": "michael-row",
@@ -1637,7 +1644,7 @@
                             "headline": {"en": "Now the other parts sing while you read yours. Keep your eyes on your line and let the chord sound around you.", "es": "Ahora las demás voces cantan mientras lees la tuya. No apartes la vista de tu parte y deja que el acorde suene a tu alrededor."},
                             "steps": [
                                 {"title": {"en": "Headphones on", "es": "Con auriculares"}, "detail": {"en": "So the mic hears only you", "es": "Para que el micrófono solo te oiga a ti"}},
-                                {"title": {"en": "Don't follow the tune", "es": "No sigas la melodía"}, "detail": {"en": "Your notes are on the stave", "es": "Tus notas están en el pentagrama"}},
+                                {"title": {"en": "Don't follow the tune", "es": "No sigas la melodía"}, "detail": {"en": "Your notes are on the staff", "es": "Tus notas están en el pentagrama"}},
                                 {"title": {"en": "Lost your place?", "es": "¿Te pierdes?"}, "detail": {"en": "Find the next bar's first note", "es": "Busca la primera nota del compás siguiente"}}
                             ],
                             "reviewed": false
@@ -1665,6 +1672,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "With the other parts", "es": "Con las demás voces"},
                             "text": {"en": "Amazing Grace's alto, its second line, the other parts singing with you.", "es": "La contralto de Amazing Grace, su segunda frase, con las demás voces cantando contigo."},
                             "exercise": {
                                 "song": {
@@ -1715,7 +1723,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "The whole alto part of Michael, Row, read from the stave while the other parts sing. No names, no guide: you're reading in a choir.", "es": "Toda la voz de contralto de Michael, Row, leída del pentagrama mientras cantan las demás voces. Sin nombres ni guía: estás leyendo en un coro."},
+                            "headline": {"en": "The whole alto part of Michael, Row, read from the staff while the other parts sing. No names, no guide: you're reading in a choir.", "es": "Toda la voz de contralto de Michael, Row, leída del pentagrama mientras cantan las demás voces. Sin nombres ni guía: estás leyendo en un coro."},
                             "steps": [
                                 {"title": {"en": "Find do", "es": "Busca \"do\""}, "detail": {"en": "From the signature", "es": "A partir de la armadura"}},
                                 {"title": {"en": "Look ahead", "es": "Adelanta la vista"}, "detail": {"en": "At the shape, not each note", "es": "Al dibujo, no a cada nota"}},
@@ -1725,6 +1733,7 @@
                         },
                         {
                             "kind": "play",
+                            "headline": {"en": "Where you began", "es": "Donde empezaste"},
                             "text": {"en": "First, the line you read cold in your first challenge, read again. Then hear how far you've come.", "es": "Primero, otra vez la frase que leíste a primera vista en tu primer desafío. Luego escucha cuánto has avanzado."},
                             "exercise": {
                                 "tempo": 66,

@@ -419,14 +419,14 @@ def imp_2_echo():
                 "exercise": {"tempo": 92, "notes": sung(call0, DO, 0), "answer": sung(part, DO, 0), "turn": True,
                              "with": [guide_line(call0, DO, span + 1)], "chords": chords_window(DO, frm, to, span + 1)}}
     first = round_(0, 16, "Hear the line; then the guide sings it again and you sing the part above.")
-    second = round_(16, 32, "The second line: hear it, then harmonise it as it comes round again.")
+    second = round_(16, 32, "The second line: hear it, then harmonize it as it comes round again.")
     second["measures"] = EN("Scored on your part's notes on pitch as the line came round again.")
     return {
         "id": "imp-2-echo", "title": EN("Answer in harmony"),
         "steps": [
-            learn("Hear a line once, then harmonise it as it comes round again: the first step to harmonising a tune you've never heard.",
+            learn("Hear a line once, then harmonize it as it comes round again: the first step to harmonizing a tune you've never heard.",
                   [("Listen", "The guide sings a line"),
-                   ("Then harmonise", "The line again, you above it"),
+                   ("Then harmonize", "The line again, you above it"),
                    ("The next chord tone up", "Lit for you, as before")], "echo"),
             first, second,
         ],
@@ -633,9 +633,9 @@ def imp_4_challenge():
         "id": "imp-4-challenge", "title": EN("A trio of you"), "challenge": True,
         "keepSong": {"title": EN("Shenandoah, a trio of me"), "takes": [{"step": 2, "name": EN("My harmony")}, {"step": 3, "name": EN("My bass")}], "from": 3, "partners": [EN("The tune")], "chords": EN("Chords")},
         "steps": [
-            learn("Shenandoah, a tune new to this course. Hear it once; then harmonise it by ear, again, and then a part under your own.",
+            learn("Shenandoah, a tune new to this course. Hear it once; then harmonize it by ear, again, and then a part under your own.",
                   [("Hear it once", "Just the tune"),
-                   ("Harmonise it twice", "Lights off; the second time you know it"),
+                   ("Harmonize it twice", "Lights off; the second time you know it"),
                    ("Then a bass under yourself", "Roots and fifths: three of you")], "harmony",
                   {"tempo": tempo, "notes": sung(mel, do, 0), "turn": False, "chords": lib_chords(chs, do)}),
             {"kind": "play", "text": EN("First listen: a harmony by ear, lights off."), "exercise": ex(above)},
@@ -699,6 +699,20 @@ for where in add_breaths(course):
 # Our host's recorded clips (course/plus/clips.json): a word to start the course (tools/voices.py).
 from voices import place_voices  # noqa: E402
 place_voices(course, {"imp-1-third": {0: ["improvising-harmony.unit-1"]}})
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "imp-1-third": {2: "Two long notes above", 3: "A whole verse above"},
+    "imp-1-switch": {2: "A third above each"},
+    "imp-1-ear": {2: "Keep going by ear"},
+    "imp-1-challenge": {1: "Home on the Range's refrain"},
+    "imp-2-below": {1: "Under the tune"},
+    "imp-2-hold": {1: "Step off at the rub"},
+    "imp-2-echo": {1: "Second time, in harmony"},
+    "imp-3-two-ways": {1: "Barely move"},
+    "imp-4-hints": {2: "Steal Away, by ear"},
+    "imp-4-challenge": {3: "Add the bass"},
+})
 json.dump(course, open(OUT, "w"))
 if FALLBACKS:
     print("rests where nothing fits:", len(FALLBACKS))

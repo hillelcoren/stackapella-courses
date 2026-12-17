@@ -170,7 +170,7 @@ def cp_1_ostinato():
         "fact": {"id": "bolero-169", "text": {"en": "Ravel's Boléro is built on one snare drum rhythm played 169 times. Ravel warned it was \"orchestral tissue without music\", one very long crescendo."}, "source": {"en": "Blades, Percussion Instruments and Their History (1992)"}, "url": "https://books.google.com/books?id=a8V3Z6j2ExEC"},
         "steps": [
             learn("A pattern sung over and over is an ostinato. Once you know it, it keeps itself going.",
-                  [("Four notes", "Do ti do la: a darker colour you'll meet properly in unit 2"),
+                  [("Four notes", "Do ti do la: a darker color you'll meet properly in unit 2"),
                    ("Over and over", "Eight times through"),
                    ("A line falls above it", "Let it pass; keep your pattern")], "echo",
                   {"tempo": 84, "notes": notes(MOTIF * 4, start=3), "turn": False, "with": [{"notes": notes([(6, 9), (6, 7)])}]}),
@@ -246,7 +246,7 @@ def cp_2_minor():
         "fact": {"id": "sad-speech-minor-third", "text": {"en": "In a 2010 study, nine actresses spoke two-syllable phrases in four emotions. In the sad ones, the two main pitches tended to sit a minor third apart: the step from do up to a minor tune's mi."}, "source": {"en": "Curtis and Bharucha, Emotion (2010)"}, "url": "https://pubmed.ncbi.nlm.nih.gov/20515223/"},
         "steps": [
             learn("This tune in minor: its mi and la a half step lower (the smallest step on a piano), and it sounds darker.",
-                  [("Listen to the minor tune", "The same shape, a darker colour"),
+                  [("Listen to the minor tune", "The same shape, a darker color"),
                    ("You're the third voice", "Two are singing before you come in"),
                    ("Your mi is lower now", "Listen for it against the others")], "round",
                   {"tempo": 80, "notes": notes(AYS_MINOR, 0, AYS_DO), "turn": False}),
@@ -772,4 +772,23 @@ for where in add_breaths(course):
 # Our host's recorded clips (course/plus/clips.json): a word to start the course (tools/voices.py).
 from voices import place_voices  # noqa: E402
 place_voices(course, {"cp-1-round": {0: ["counterpoint.unit-1"]}})
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "cp-1-round": {1: "Learn the fast part", 2: "Keep your own line"},
+    "cp-1-pedal": {2: "Hold do under the tune"},
+    "cp-1-ostinato": {2: "The pattern, eight times"},
+    "cp-1-challenge": {1: "Pattern, then long note"},
+    "cp-2-canon": {2: "Lead the canon"},
+    "cp-2-challenge": {2: "Third voice in"},
+    "cp-3-call": {2: "Answer each call"},
+    "cp-3-partners": {1: "Keep to Row, Row, Row"},
+    "cp-3-challenge": {2: "Your descant"},
+    "cp-4-consonance": {3: "Smooth, then rubbing"},
+    "cp-4-motion": {2: "Move against the guide"},
+    "cp-4-challenge": {1: "Your slow line"},
+    "cp-5-yours": {1: "Try the lit notes", 2: "Make your own line"},
+    "cp-5-hold": {2: "Feel the rub"},
+    "cp-5-challenge": {1: "Write your duet"},
+})
 json.dump(course, open(OUT, "w"))

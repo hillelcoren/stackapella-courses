@@ -154,7 +154,7 @@ FACTS = {
     "3-row": {"id": "barcarolle-stroke", "text": EN("A barcarolle, a boat song of Venice's gondoliers, is nearly always in 6/8: perhaps to suggest the boat's rise and fall, or the steady strokes of the oars. Offenbach's opera The Tales of Hoffmann (1881) has one, sung as a duet."), "source": EN("Grove, A Dictionary of Music and Musicians, vol. 1 (1904), Barcarole"), "url": "https://archive.org/details/dictionaryofmusi01grov_1"},
     "3-frere": {"id": "sumer-pes", "text": EN("Sumer Is Icumen In, an English round copied in the 13th century, has a part for two lower voices beneath it, marked \"pes\", Latin for \"foot\", repeated over and over under the tune."), "source": EN("Grove, A Dictionary of Music and Musicians, vol. 4 (1908), Sumer is icumen in"), "url": "https://archive.org/details/dictionaryofmusi04grov_1", "distinct": ["patter-pater-noster"]},
     "3-sailor": {"id": "up-she-rises-1841", "text": EN("Drunken Sailor's earliest known printing is in an 1841 whaling book, as just \"Ho! Ho! and up she rises... Early in the morning\". One man usually struck up the song; the rest joined in."), "source": EN("Olmsted, Incidents of a Whaling Voyage (1841), Internet Archive"), "url": "https://archive.org/details/incidentsofwhali00olmsrich"},
-    "4-bass": {"id": "la-folia", "text": EN("La Folia, an old Spanish dance, gave Europe a favourite ground: a bass and chords to vary over and over. Corelli ended his 12 violin sonatas (Rome, 1700) with variations on it, and Vivaldi wrote a set too."), "source": EN("Grove, A Dictionary of Music and Musicians, vol. 2 (1906), Follia"), "url": "https://archive.org/details/dictionaryofmusi02grov_1"},
+    "4-bass": {"id": "la-folia", "text": EN("La Folia, an old Spanish dance, gave Europe a favorite ground: a bass and chords to vary over and over. Corelli ended his 12 violin sonatas (Rome, 1700) with variations on it, and Vivaldi wrote a set too."), "source": EN("Grove, A Dictionary of Music and Musicians, vol. 2 (1906), Follia"), "url": "https://archive.org/details/dictionaryofmusi02grov_1"},
     "4-layers": {"id": "dido-ground", "text": EN("In Dido's Lament, from Purcell's opera Dido and Aeneas, the same short falling bass line repeats eleven times through the aria, and Dido sings her own line over it."), "source": EN("Purcell, Dido and Aeneas, ed. Edward J. Dent (Oxford, 1925), score, Internet Archive"), "url": "https://archive.org/details/31761058016775"},
 }
 
@@ -546,4 +546,23 @@ OUT.parent.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from voices import place_voices  # noqa: E402
 place_voices(course, {"ll-1-loop": {0: ["live-looping.unit-1"], 1: ["live-looping.doom-bass"]}})
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "ll-1-loop": {1: "Start with the bass", 2: "Fill the gaps"},
+    "ll-1-lock": {1: "Start with the bass", 2: "Drop out, come back in"},
+    "ll-1-longer": {3: "Stop before it loops"},
+    "ll-1-first": {1: "Start with the bass", 2: "Drop out, come back in"},
+    "ll-2-pad": {1: "Start with the bass", 2: "A soft pad on top"},
+    "ll-2-rhythm": {2: "Start with the bass"},
+    "ll-2-three": {1: "Start with the bass", 2: "Add the pad", 3: "Add the rhythm"},
+    "ll-2-band": {1: "Bass from memory"},
+    "ll-3-row": {1: "Start with the bass"},
+    "ll-3-frere": {1: "The round's own bass", 2: "Add the pad"},
+    "ll-3-sailor": {2: "Eight bars of bass", 3: "The tune on top"},
+    "ll-3-round": {1: "Start with the bass", 3: "Come in two bars late"},
+    "ll-4-bass": {1: "Learn the bars", 2: "Pick a note each bar"},
+    "ll-4-layers": {1: "Start with your bass", 2: "Pick your pad"},
+    "ll-4-song": {1: "Start with your bass"},
+})
 json.dump(strip(course), open(OUT, "w"), ensure_ascii=False)

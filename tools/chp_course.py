@@ -153,11 +153,11 @@ OCOME = {
         ("tenor", "On \"to\" you dip a third to a low note, climb back on \"Bethlehem\", then stay on one note from \"-le-\" to the end, almost seven beats. Keep it steady as the chords change."),
         ("bass", "The line steps up and rocks, drops a third on \"to\", then \"Bethlehem\" jumps: up a third, down a fourth, then up a fourth to a long note."),
     ],
-    "find_sing": "Line 3 slowly on the stave, with the guide: watch for the note from outside the key.",
-    "find_sing_by": {"soprano": "Line 3 slowly on the stave, with the guide: watch for the drop on \"Bethlehem\".",
-                     "tenor": "Line 3 slowly on the stave, with the guide: watch the dip on \"to\" and the long last note.",
-                     "bass": "Line 3 slowly on the stave, with the guide: watch the drop on \"to\" and the jumps on \"Bethlehem\"."},
-    "refrain": ("The three \"O come, let us adore him\" lines share the words and the same three neighbouring notes, in a different order each time. The first drops low on \"him\", the second ends high, and the third drops low again, then goes on to \"Christ the Lord\".", [
+    "find_sing": "Line 3 slowly on the staff, with the guide: watch for the note from outside the key.",
+    "find_sing_by": {"soprano": "Line 3 slowly on the staff, with the guide: watch for the drop on \"Bethlehem\".",
+                     "tenor": "Line 3 slowly on the staff, with the guide: watch the dip on \"to\" and the long last note.",
+                     "bass": "Line 3 slowly on the staff, with the guide: watch the drop on \"to\" and the jumps on \"Bethlehem\"."},
+    "refrain": ("The three \"O come, let us adore him\" lines share the words and the same three neighboring notes, in a different order each time. The first drops low on \"him\", the second ends high, and the third drops low again, then goes on to \"Christ the Lord\".", [
         ("Not the tune", "Meanwhile the tune climbs, so you can't just follow it"),
         ("The rests", "Cut \"him\" off short, breathe in the rest, and come in on \"O\" just before the beat"),
     ]),
@@ -224,10 +224,10 @@ WELL = {
         ("tenor", "You climb to your top note on \"-ev-\" and hold it through \"-er my\", drop a third on \"lot\", then stay near one note while the alto above you moves outside the key."),
         ("bass", "You start high and leap down a fifth on \"-ev-\", climb to \"lot\", walk down a step at a time to \"taught\", hold that note through \"me to\", then leap up a fourth to \"say\"."),
     ],
-    "find_sing": "Line 3 slowly on the stave, with the guide: watch for the two notes from outside the key.",
-    "find_sing_by": {"soprano": "Line 3 slowly on the stave, with the guide: watch for the leap up to \"taught\".",
-                     "tenor": "Line 3 slowly on the stave, with the guide: watch the hold on \"-ev-\" and the drop to \"lot\".",
-                     "bass": "Line 3 slowly on the stave, with the guide: watch the leap down on \"-ev-\" and up on \"say\"."},
+    "find_sing": "Line 3 slowly on the staff, with the guide: watch for the two notes from outside the key.",
+    "find_sing_by": {"soprano": "Line 3 slowly on the staff, with the guide: watch for the leap up to \"taught\".",
+                     "tenor": "Line 3 slowly on the staff, with the guide: watch the hold on \"-ev-\" and the drop to \"lot\".",
+                     "bass": "Line 3 slowly on the staff, with the guide: watch the leap down on \"-ev-\" and up on \"say\"."},
     "refrain": ("In the chorus the tune sings \"It is well\" and holds, and you answer it with your own \"It is well\", then \"with my soul\" the same way. The last line every part sings together.", [
         ("Count the rest", "The tune goes first: rest four beats, then come in on \"It\" right on the beat"),
         ("Then all together", "\"It is well, it is well with my soul\": every part at once"),
@@ -297,7 +297,7 @@ UNIT1 = {
                 p: ("In a choir score your line is one of four. Find it, follow it with the words, and see where it climbs and where it holds.", [
                     a, b, ("Mark your breaths", "Pencil in your score where you'll breathe, so you never run out mid-line"),
                 ]) for p, a, b in T["page_by"]}),
-            sing("Read line 1 on the stave and sing it with the guide.", [0], staff={"names": "on", "look": 4}),
+            sing("Read line 1 on the staff and sing it with the guide.", [0], staff={"names": "on", "look": 4}),
             sing("Line 2, the names fainter now: read it and sing it with the guide.", [1], staff={"names": "faint", "look": 4}),
         ], strictness="relaxed"),
         lesson("1-two", "The first two lines", [
@@ -355,7 +355,7 @@ UNIT3 = {
         lesson("3-refrain", "The refrain", [
             learn(T["refrain"][0], T["refrain"][1], listen=hear([4, 5, 6]), by_part=T["refrain_by"]),
             sing("Hear line 5, a little slower, then sing it back.", [4], turn=True, tempo=72),
-            sing("Line 6 on the stave, a little slower, with the guide: spot what changed.", [5], tempo=72, staff={"names": "faint", "look": 4}),
+            sing("Line 6 on the staff, a little slower, with the guide: spot what changed.", [5], tempo=72, staff={"names": "faint", "look": 4}),
             sing("The whole refrain at speed, with the guide and the other parts.", [4, 5, 6], others=True),
         ]),
         lesson("3-last", "The last line", [
@@ -434,4 +434,17 @@ OUT.parent.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from voices import place_voices  # noqa: E402
 place_voices(course, {"chp-1-hear": {0: ["choir-part.unit-1", "choir-part.blend"]}})
+# Short titles over the sung steps' words (tools/headlines.py).
+from headlines import place_headlines  # noqa: E402
+place_headlines(course, {
+    "chp-1-hear": {3: "With the other parts"},
+    "chp-1-first": {2: "Start without the guide"},
+    "chp-1-two": {0: "Two lines, no guide"},
+    "chp-2-find": {2: "Watch the tricky spot"},
+    "chp-3-refrain": {2: "What's different here?"},
+    "chp-3-away": {1: "Start to end, with the guide"},
+    "chp-3-alone": {0: "Start to end, no guide"},
+    "chp-4-keep": {1: "Just like rehearsal"},
+    "chp-4-dress": {1: "Where you began"},
+})
 json.dump(course, open(OUT, "w"), ensure_ascii=False)
