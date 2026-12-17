@@ -293,8 +293,13 @@ if missing:
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from headlines import place_headlines  # noqa: E402
 place_headlines(course, {
+    "hum-1-coaster": {1: "One long bubble"},
+    "hum-1-bubble": {0: "Bubble over a hill", 1: "Longer, one breath"},
     "hum-1-tune": {0: "Trill up and back"},
+    "hum-1-challenge": {1: "Up an octave and back"},
     "hum-4-trill-line": {0: "Trill a line"},
+    "hum-4-warmup": {0: "Start easy"},
+    "hum-4-challenge": {1: "Today's roller coaster"},
 })
 if WRITE:
     OUT.parent.mkdir(parents=True, exist_ok=True)

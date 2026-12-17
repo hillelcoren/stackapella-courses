@@ -1,10 +1,14 @@
-"""A sung step's short title in a generated course: its `headline` (course/format/steps.json, kinds.play), placed by
+"""A step's short title in a generated course: its `headline` (course/format/steps.json), placed by
 lesson id and step number, as tools/voices.py places clips, so a course's generator names them in one list. The
 step's text still says what to do on its own (the site's lesson pages show it alone); the title sits over it where
 the app shows the step in turns. Used by the generated courses before they're written.
 """
+import json
+from pathlib import Path
 
-TITLED = ("learn", "try", "play")
+# The step kinds whose fields include a headline.
+KINDS = json.loads((Path(__file__).resolve().parent.parent / "course/format/steps.json").read_text())["kinds"]
+TITLED = {kind for kind, k in KINDS.items() if "headline" in k.get("fields", [])}
 
 
 def place_headlines(course, headlines):

@@ -438,13 +438,14 @@ place_voices(course, {"chp-1-hear": {0: ["choir-part.unit-1", "choir-part.blend"
 from headlines import place_headlines  # noqa: E402
 place_headlines(course, {
     "chp-1-hear": {3: "With the other parts"},
-    "chp-1-first": {2: "Start without the guide"},
+    "chp-1-first": {1: "Find your note in the chord", 2: "Start without the guide"},
     "chp-1-two": {0: "Two lines, no guide"},
     "chp-2-find": {2: "Watch the tricky spot"},
     "chp-3-refrain": {2: "What's different here?"},
     "chp-3-away": {1: "Start to end, with the guide"},
     "chp-3-alone": {0: "Start to end, no guide"},
+    "chp-4-ready": {1: "A gentle warm-up hum"},
     "chp-4-keep": {1: "Just like rehearsal"},
-    "chp-4-dress": {1: "Where you began"},
+    "chp-4-dress": {1: "Where you began", 2: "Record your part"},
 })
 json.dump(course, open(OUT, "w"), ensure_ascii=False)

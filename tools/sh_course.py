@@ -623,6 +623,7 @@ place_headlines(course, {
     "sh-1-joe": {2: "Answer the call"},
     "sh-2-pull": {1: "Pull on the beat"},
     "sh-3-find": {1: "Your turn to call"},
+    "sh-3-line": {2: "Make up your own line"},
 })
 if WRITE:
     OUT.parent.mkdir(parents=True, exist_ok=True)

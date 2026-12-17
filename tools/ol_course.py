@@ -540,9 +540,11 @@ place_voices(course, {"ol-1-sakura": {0: ["other-languages.unit-1"]}, "ol-1-vowe
 from headlines import place_headlines  # noqa: E402
 place_headlines(course, {
     "ol-1-sakura": {2: "Add the words", 3: "With the other parts"},
+    "ol-1-vowels": {1: "A whole o"},
     "ol-1-mora": {2: "Don't drop the su"},
     "ol-1-challenge": {2: "Hum the final n"},
     "ol-2-join": {3: "Join the vowels"},
+    "ol-2-light": {1: "A soft Spanish v"},
     "ol-3-latin": {3: "Slowly, phrase by phrase"},
     "ol-3-letters": {2: "The soft c in cruce"},
     "ol-3-challenge": {2: "With the other parts"},

@@ -508,7 +508,7 @@ OUT.parent.mkdir(parents=True, exist_ok=True)
 # Short titles over the sung steps' words (tools/headlines.py).
 from headlines import place_headlines  # noqa: E402
 place_headlines(course, {
-    "belting-1-call": {4: "Hey, Ho, Nobody Home"},
+    "belting-1-call": {2: "Call, then sing it", 4: "Hey, Ho, Nobody Home"},
     "belting-3-hold": {4: "Three short holds"},
     "belting-3-lighter": {3: "Lighter as you go up"},
     "belting-4-heyho": {3: "Sing it as a round"},

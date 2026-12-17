@@ -517,5 +517,6 @@ from headlines import place_headlines  # noqa: E402
 place_headlines(course, {
     "mt-1-speak": {1: "Speak like Buttercup", 2: "Sing it like talking"},
     "mt-3-challenge": {1: "Slow and clear first"},
+    "mt-4-challenge": {2: "Record Hail, Poetry"},
 })
 json.dump(course, open(OUT, "w"))

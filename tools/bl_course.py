@@ -594,7 +594,7 @@ for u in course["units"]:
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from headlines import place_headlines  # noqa: E402
 place_headlines(course, {
-    "bl-1-say": {1: "A 1924 blues"},
+    "bl-1-say": {1: "A 1924 blues", 2: "Spot the repeat"},
     "bl-3-room": {1: "The Fives"},
 })
 if WRITE:

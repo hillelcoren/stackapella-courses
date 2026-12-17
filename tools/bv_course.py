@@ -714,7 +714,7 @@ place_voices(course, {"bv-1-pad": {0: ["backing-vocals.unit-1", "backing-vocals.
 from headlines import place_headlines  # noqa: E402
 place_headlines(course, {
     "bv-1-pad": {2: "The pad, chords only", 3: "With the tune over you"},
-    "bv-1-moving": {2: "A pad that moves", 3: "Hold it by ear"},
+    "bv-1-moving": {2: "A pad that moves", 3: "Hold it by ear", 4: "Hear yours back"},
     "bv-1-together": {2: "Stop with the tune", 3: "Stop as each phrase ends"},
     "bv-1-shenandoah": {3: "Rock between so and la"},
     "bv-2-doo-wah": {2: "Doo-wah on one note", 3: "Up on the wah"},
@@ -725,7 +725,7 @@ place_headlines(course, {
     "bv-3-on-time": {1: "Echo, then answer"},
     "bv-3-verse": {2: "Every call and echo"},
     "bv-4-red-river": {2: "Start with the pad", 3: "Pad, echo and fill"},
-    "bv-4-two-more": {3: "Add the top part"},
+    "bv-4-two-more": {3: "Add the top part", 4: "Hear yours back"},
     "bv-4-amazing-grace": {1: "Your pad, from memory", 3: "All three parts"},
 })
 json.dump(strip(course), open(OUT, "w"), ensure_ascii=False)

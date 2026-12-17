@@ -437,6 +437,6 @@ place_headlines(course, {
     "acb-2-doom": {2: "Stop the hum on time"},
     "acb-2-dm": {2: "Dm dm dm, rest"},
     "acb-3-fifth": {2: "Root and fifth, every chord"},
-    "acb-4-challenge": {1: "Keep the key on your own"},
+    "acb-4-challenge": {1: "Keep the key on your own", 2: "Swing Low's bass"},
 })
 json.dump(course, open(OUT, "w"))

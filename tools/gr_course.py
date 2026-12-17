@@ -490,5 +490,6 @@ OUT.parent.mkdir(parents=True, exist_ok=True)
 from headlines import place_headlines  # noqa: E402
 place_headlines(course, {
     "gr-1-stairs": {1: "Five stairs down", 2: "The run on Amen"},
+    "gr-4-ladder": {4: "At real speed"},
 })
 json.dump(course, open(OUT, "w"))

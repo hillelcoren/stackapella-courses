@@ -156,6 +156,7 @@
                         },
                         {
                             "kind": "bullseye",
+                            "headline": {"en": "Find your note in the chord", "es": "Encuentra tu nota en el acorde"},
                             "text": {"en": "Hear the chord's three notes, then sing the one asked for: the middle note, the top note, then the bottom one.", "es": "Escucha las tres notas del acorde y canta la que se pida: la central, la aguda y luego la grave."},
                             "exercise": {
                                 "tempo": 72,
@@ -792,6 +793,7 @@
                         },
                         {
                             "kind": "wave",
+                            "headline": {"en": "A gentle warm-up hum", "es": "Un calentamiento suave a boca cerrada"},
                             "text": {"en": "Hum a soft, easy, straight \"mm\" on the drone's note, three times: one plain tone, no wave.", "es": "Canta a boca cerrada un \"mm\" suave, cómodo y liso en la nota del bordón, tres veces: un solo sonido, sin ondular."},
                             "exercise": {
                                 "tempo": 60,
@@ -893,7 +895,7 @@
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         },
-                        {"kind": "record", "text": {"en": "The dress rehearsal: record your part in Sing, with the other three parts around you.", "es": "El ensayo general: graba tu parte en Cantar, con las otras tres voces a tu alrededor."}, "template": "o-come-all-ye-faithful", "singers": 4, "part": "yours", "measures": {"en": "Scored on the notes of your recording.", "es": "Se puntúan las notas de tu grabación."}}
+                        {"kind": "record", "headline": {"en": "Record your part", "es": "Graba tu parte"}, "text": {"en": "The dress rehearsal: record your part in Sing, with the other three parts around you.", "es": "El ensayo general: graba tu parte en Cantar, con las otras tres voces a tu alrededor."}, "template": "o-come-all-ye-faithful", "singers": 4, "part": "yours", "measures": {"en": "Scored on the notes of your recording.", "es": "Se puntúan las notas de tu grabación."}}
                     ]
                 }
             ]

@@ -450,7 +450,9 @@ place_voices(course, {"wh-1-find": {0: ["whistling.unit-1"]}})
 # Short titles over the sung steps' words (tools/headlines.py).
 from headlines import place_headlines  # noqa: E402
 place_headlines(course, {
+    "wh-1-find": {1: "Find a note", 3: "Hold a whistle"},
     "wh-1-start": {2: "Four clean starts"},
+    "wh-2-slide": {2: "Low to high and back"},
 })
 if WRITE:
     OUT.parent.mkdir(parents=True, exist_ok=True)
