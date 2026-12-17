@@ -356,11 +356,11 @@ def sc_2_third():
         notes += trade(0, chord, k * 16, choose_last=1, sets=[third[chord]])
         names += [chord] * 4
     return {
-        "id": "sc-2-third", "title": EN("The colour note"),
+        "id": "sc-2-third", "title": EN("The color note"),
         "fact": fact("shell-voicings-third-seventh", "A jazz \"shell voicing\" leaves out a chord's fifth, sometimes its root too: the third and seventh alone imply what kind of chord it is. Bud Powell and Bill Evans used them extensively.", "University of North Carolina Wilmington, Using Shell Voicings", "https://people.uncw.edu/russellr/ShellVoicings.html"),
         "steps": [
             learn("The third is the chord's color: it says major. Land your phrases on it.",
-                  [("Listen", "Bright or dark?"), ("The third", "The colour note"), ("Land it", "Right on, no slide")]),
+                  [("Listen", "Bright or dark?"), ("The third", "The color note"), ("Land it", "Right on, no slide")]),
             choose("Listen to each, then choose.", rounds),
             play("Echo four calls, each ending on the chord's third.", exercise(notes, names, score="landing"), "Scored on where each note landed, and whether it slid in."),
         ],
@@ -453,7 +453,7 @@ def sc_3_challenge():
         "id": "sc-3-challenge", "title": EN("Trading twos"), "challenge": True,
         "steps": [
             learn("Lesson 1's trades, then four calls and your answers, each ending on the chord's third, unit 2's color note.",
-                  [("Then and now", "Lesson 1's trades"), ("Trading twos", "Two bars each"), ("The colour note", "Every answer ends on the third")]),
+                  [("Then and now", "Lesson 1's trades"), ("Trading twos", "Two bars each"), ("The color note", "Every answer ends on the third")]),
             play("Lesson 1's four trades again.", first_trades(thenAndNow="sc.first-trade"), LANDED, rhythm="swing"),
             play("Four calls; your answers end on the third.", exercise(notes, names), LANDED, rhythm="swing"),
         ],

@@ -163,8 +163,8 @@ FIRST_COLD = "do re mi re | mi fa so fa | mi re do"  # ss-1-challenge's line, re
 
 UNITS = {}
 
-UNITS["ss-find-do"] = {"id": "ss-find-do", "title": EN("Find do on the stave"), "lessons": [
-    lesson("ss-1-do", "Do on the stave", [
+UNITS["ss-find-do"] = {"id": "ss-find-do", "title": EN("Find do on the staff"), "lessons": [
+    lesson("ss-1-do", "Do on the staff", [
         learn("A staff is five lines. Every line and every space is one note, and the higher it sits, the higher the note. You'll read with do, re, mi: the notes' names, counted up from home.", [
             ("Do is home", "Every line here starts on it"),
             ("The signs at the start", f"The clef and any sharps or flats, set for your voice. Skip them for now: unit {unit_number('ss-part-in-chord')} explains them"),

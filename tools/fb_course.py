@@ -372,7 +372,7 @@ def b_3_colours():
     for k, step in enumerate([-2, 0, 2]):
         notes += [call("hey", step, k * 5, 1), {"beat": k * 5 + 2, "length": 1.5, "step": step, "lyric": "hoo"}]
     return {
-        "id": "belting-3-colours", "title": EN("Same note, two colours"),
+        "id": "belting-3-colours", "title": EN("Same note, two colors"),
         "fact": fact("belt-legit-same-notes", "On the same notes, music theater singers' \"chesty belt\" had more energy above 1,000 hertz than their \"legit\" voice, and their vocal folds stayed closed for more of each vibration.", "Bourne and Garnier, JASA (2012)", "https://pubmed.ncbi.nlm.nih.gov/22352528/"),
         "steps": [
             first("The same note two ways: \"hey\" bright, then \"hoo\" light. Singers who belt well always keep the light voice beside it.",
