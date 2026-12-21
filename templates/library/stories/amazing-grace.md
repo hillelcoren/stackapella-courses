@@ -14,7 +14,7 @@ alsoKnownAs: Amazing Grace! (How Sweet the Sound) | Faith's Review and Expectati
 wikidata: Q210211
 quote: Thro' many dangers, toils and snares, I have already come
 quoteSource: olney1779
-updated: 2026-11-12
+updated: 2026-12-22
 checked: 2026-11-12
 reviewed: true
 searches: amazing grace meaning | amazing grace history | amazing grace story behind the hymn | who wrote amazing grace | who wrote amazing grace melody | was amazing grace written by a slave ship captain | amazing grace meaning in the bible | amazing grace all verses | is amazing grace scottish | amazing grace tune new britain
@@ -132,8 +132,8 @@ Our arrangement sings verse 1, in G, for 2 to 4 singers, with the tune in the so
 
 ## Singing it
 
-- [Soprano](/songs/amazing-grace/soprano): you carry the tune, built on five notes, and sing the first "A-" alone before the others join. Your top D comes on the held "me" ending line 2 and again on "once", early in line 3; give the last "see" its full length.
-- [Alto](/songs/amazing-grace/alto): you sing a third or a sixth below the tune on almost every note, often holding a note while the tune moves, up to B on "once" and ending on a low B for "see".
+- [Soprano](/songs/amazing-grace/soprano): you carry the tune, built on five notes, and sing the first "A-" alone before the others join. Your top D comes on the held "me" ending line 2 and again early in line 3, on "once" and "was"; give the last "see" its full length.
+- [Alto](/songs/amazing-grace/alto): you sing a third or a sixth below the tune for most of the song, often holding a note while the tune moves, up to B on "once", where the tune drops to meet you, and ending on a low B for "see".
 - [Tenor](/songs/amazing-grace/tenor): you sing almost every word on G, moving only to A on "me" and the last "now", and to C on the last "I", before the final G.
 - [Bass](/songs/amazing-grace/bass): you hold the bass line on "oo", one long note a bar, mostly low G, changing to C under "sweet" and "now am", B under "lost", and D under "me" and "now I".
 

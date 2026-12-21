@@ -14,11 +14,11 @@ alsoKnownAs: Amazing Grace! (How Sweet the Sound) | Faith's Review and Expectati
 wikidata: Q210211
 quote: Thro' many dangers, toils and snares, I have already come
 quoteSource: olney1779
-updated: 2026-11-12
+updated: 2026-12-22
 checked: 2026-11-12
 reviewed: false
 searches: sublime gracia historia | amazing grace historia | amazing grace significado | quién escribió amazing grace | amazing grace capitán de barco negrero | amazing grace todas las estrofas
-translatedFrom: 108822bffc5d
+translatedFrom: 5448d54e13cf
 listen: Library of Congress, grabación de 1922 | https://www.loc.gov/item/ihas.200049050/
 original: Olney Hymns (1779), Internet Archive | https://archive.org/details/bim_eighteenth-century_olney-hymns-in-three-bo_newton-john_1779/page/n78
 ---
@@ -161,8 +161,8 @@ Nuestro arreglo canta la estrofa 1, en Sol, para 2 a 4 cantantes, con la melodí
 
 ## Cómo cantarla
 
-- [Soprano](/songs/amazing-grace/soprano): llevas la melodía, hecha con cinco notas, y cantas a solas la primera "A-" antes de que entren los demás. Tu Re agudo llega en el "me" sostenido que cierra el verso 2 y de nuevo en "once", al principio del verso 3; dale al último "see" toda su duración.
-- [Contralto](/songs/amazing-grace/alto): cantas una tercera o una sexta por debajo de la melodía en casi todas las notas, a menudo sosteniendo una nota mientras la melodía se mueve; subes hasta Si en "once" y terminas en un Si grave en "see".
+- [Soprano](/songs/amazing-grace/soprano): llevas la melodía, hecha con cinco notas, y cantas a solas la primera "A-" antes de que entren los demás. Tu Re agudo llega en el "me" sostenido que cierra el verso 2 y de nuevo al principio del verso 3, en "once" y "was"; dale al último "see" toda su duración.
+- [Contralto](/songs/amazing-grace/alto): cantas una tercera o una sexta por debajo de la melodía durante la mayor parte de la canción, a menudo sosteniendo una nota mientras la melodía se mueve; subes hasta Si en "once", donde la melodía baja a tu encuentro, y terminas en un Si grave en "see".
 - [Tenor](/songs/amazing-grace/tenor): cantas casi toda la letra en Sol, y solo te mueves a La en "me" y en el último "now", y a Do en el último "I", antes del Sol final.
 - [Bajo](/songs/amazing-grace/bass): sostienes la línea del bajo en "oo", una nota larga por compás, casi siempre un Sol grave; cambias a Do bajo "sweet" y "now am", a Si bajo "lost", y a Re bajo "me" y "now I".
 

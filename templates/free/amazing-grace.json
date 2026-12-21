@@ -1,6 +1,6 @@
 {
  "id": "amazing-grace",
- "version": 4,
+ "version": 6,
  "reviewed": true,
  "title": "Amazing Grace",
  "description": "The best-loved hymn, for 2 to 4 singers: the soprano sings the melody, the alto moves beneath it, the bass holds the roots on \"oo\", and the tenor fills the chord. A gentle first harmony.",
@@ -22,10 +22,10 @@
  "licence": {
   "words": "public domain: published 1779",
   "tune": "public domain: published 1829",
-  "arrangement": "original, written for Stackapella. Accepted exceptions (singable.py): the alto steps or repeats on 15 of its 26 moves (58%), as it holds the chord's third under the tune's leaps; the bass leaps a fourth or fifth twice in one line, on the roots; and the bass's average pitch sits a hair under the beginner middle.",
+  "arrangement": "original, written for Stackapella. Accepted exceptions (singable.py): the alto steps or repeats on 14 of its 26 moves (54%), as it holds the chord's third under the tune's leaps; the alto and bass move in octaves once, from B to C into \"now\"; the bass leaps a fourth or fifth twice in one line, on the roots; and the bass's average pitch sits a hair under the beginner middle.",
   "recordings": "synthesized guides",
   "checked": null,
-  "source": "melody checked against \"Amazing Grace\", arr. E. O. Excell, No. 282 in E. O. Excell, ed., Coronation Hymns for the Church and Sunday-School (Chicago: E. O. Excell, 1910; Excell died 1921), archive.org/details/coronationhymns0000eoex_f0r6 (leaf n281), in G, 3/4, verse 1, which our tune follows in its first, second and fourth lines; our third line, \"I once was lost, but now am found\", differs: it repeats the end of the first line (B, A, G, E, D) where the print, and the tune as it is sung, has D, B, D, B, G, D, E, G, G, E, D; a corrected version is being prepared for the next recording of this song; \"sound\" and \"found\" are shortened to a quarter with a breath, \"me\" is held a bar longer and \"see\" to the end of the bar"
+  "source": "melody checked against \"Amazing Grace\", arr. E. O. Excell, No. 282 in E. O. Excell, ed., Coronation Hymns for the Church and Sunday-School (Chicago: E. O. Excell, 1910; Excell died 1921), archive.org/details/coronationhymns0000eoex_f0r6 (leaf n281), in G, 3/4, verse 1, which our tune follows note for note in its pitches; \"sound\" and \"found\" are shortened to a quarter with a breath, \"me\" is held a bar longer and \"see\" a bar longer, to the end"
  },
  "makers": [
   {
@@ -102,6 +102,12 @@
   },
   {
    "beat": 28.0,
+   "root": 4,
+   "quality": "min",
+   "bass": 11
+  },
+  {
+   "beat": 30.0,
    "root": 7,
    "quality": "maj",
    "bass": 11
@@ -334,44 +340,59 @@
      },
      {
       "beat": 25,
-      "length": 2,
+      "length": 1.5,
       "pitch": 74,
       "lyric": "once"
      },
      {
+      "beat": 26.5,
+      "length": 0.5,
+      "pitch": 71
+     },
+     {
       "beat": 27,
       "length": 0.5,
-      "pitch": 71,
+      "pitch": 74,
       "lyric": "was"
      },
      {
       "beat": 27.5,
       "length": 0.5,
-      "pitch": 74
+      "pitch": 71
      },
      {
       "beat": 28,
       "length": 2,
-      "pitch": 71,
+      "pitch": 67,
       "lyric": "lost,"
      },
      {
       "beat": 30,
       "length": 1,
-      "pitch": 69,
+      "pitch": 62,
       "lyric": "but"
      },
      {
       "beat": 31,
-      "length": 2,
-      "pitch": 67,
+      "length": 1.5,
+      "pitch": 64,
       "lyric": "now"
      },
      {
+      "beat": 32.5,
+      "length": 0.5,
+      "pitch": 67
+     },
+     {
       "beat": 33,
-      "length": 1,
-      "pitch": 64,
+      "length": 0.5,
+      "pitch": 67,
       "lyric": "am"
+     },
+     {
+      "beat": 33.5,
+      "length": 0.5,
+      "pitch": 64
      },
      {
       "beat": 34,
@@ -537,19 +558,19 @@
      {
       "beat": 28,
       "length": 2,
-      "pitch": 67,
+      "pitch": 64,
       "lyric": "lost,"
      },
      {
       "beat": 30,
       "length": 1,
-      "pitch": 66,
+      "pitch": 59,
       "lyric": "but"
      },
      {
       "beat": 31,
       "length": 2,
-      "pitch": 64,
+      "pitch": 60,
       "lyric": "now"
      },
      {
