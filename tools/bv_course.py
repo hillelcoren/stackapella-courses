@@ -481,7 +481,7 @@ UNIT2 = {"id": "bv-doo-wop", "title": EN("Doo-wop"), "colour": COLOUR, "lessons"
              chords=loop_chords(2), lights="fade"),
     ]),
     lesson("2-shoo-bop", "Shoo-bop", [
-        learn("Shoo-bop: the \"sh\" is breath, and the note is on \"bop\". Short and light, on the beat. Here, just \"bop\".", [
+        learn("Shoo-bop: whisper \"shoo\" (just air, no note), then sing \"bop\" on the note. Short and light, on the beat. Here, just \"bop\".", [
             ("On beats two and four", "Two bops a bar, in the gaps"),
             ("Short and light", f"A low bop is never pushed; {SAFE}"),
             HEADPHONES,
