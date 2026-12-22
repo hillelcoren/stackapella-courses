@@ -1,0 +1,1152 @@
+{
+ "id": "twinkle-twinkle-little-star",
+ "version": 1,
+ "reviewed": false,
+ "title": "Twinkle, Twinkle, Little Star",
+ "aliases": [
+  "The Star"
+ ],
+ "description": "The nursery song everyone knows, for 2 to 4 singers: the whole first verse, slow enough to breathe. The soprano sings the tune just as you know it. The alto starts in unison with it, then opens into thirds and sixths underneath, and on the very last word rises a third above it. The tenor and bass begin on a soft \"oo\", the tenor joins the words at \"Up above the world\" and the bass in the last line. Under \"diamond\" the bass comes in on a B-flat, and the whole chord lights up.",
+ "difficulty": "beginner",
+ "genre": [
+  "lullaby",
+  "children's"
+ ],
+ "style": "free",
+ "tempo": 80,
+ "key": "C",
+ "timeSignature": "4/4",
+ "pickupBeats": 0,
+ "credits": {
+  "words": "Jane Taylor, \"The Star\" (1806)",
+  "tune": "\"Ah! vous dirai-je, maman\", traditional French (published in 1761)",
+  "arrangement": "Stackapella"
+ },
+ "licence": {
+  "words": "public domain: Jane Taylor's poem \"The Star\", published in 1806 in Rhymes for the Nursery (London: Darton and Harvey); she died in 1824. The last two lines repeat her first two, as the 1838 printing below sings them",
+  "tune": "public domain: \"Ah! vous dirai-je, maman\", French, by no known composer, published in 1761",
+  "arrangement": "original, written for Stackapella: our own harmony, not the 1838 book's second voice or bass. Accepted exceptions (singable.py --choir): the tune runs from C4 to A4, so its lowest note is a tone under the beginner soprano range and its average sits a little low, since the song is written in C and sung in whatever key fits the singer; the alto sings \"Twinkle, twinkle\" in unison with the tune at the start (counted as parallel octaves), and the first \"Twinkle\" when it comes back, so the duet and trio have no third there; and the alto sings the last word, \"are\", a third above the tune, reached by step, so that the last chord has its third at every size.",
+  "recordings": "synthesized guides",
+  "checked": null,
+  "source": "tune and words together from W. E. Hickson, The Singing Master, No. III, The First Class Tune-Book, third edition (London: Taylor and Walton, 1838; Hickson died in 1870), No. 1, \"Twinkle, twinkle, little star\", pp. 100 to 101, headed \"'Ah vous dirai-je.' The words from 'Rhymes from the Nursery.'\" (as printed), in A in 2/4; Boston Public Library copy, archive.org/details/singingmasterno100hick (scan leaves 122 and 123). Verse 1, the first voice, every pitch and syllable as printed, written here a major sixth lower in C and in 4/4, two of the print's bars to one of ours. The print holds the last note of each line for a half note; the first five are sung here as a quarter note and a quarter rest, so there is a full beat to breathe, and the last is held as printed"
+ },
+ "makers": [
+  {
+   "name": "Jane Taylor",
+   "role": "words",
+   "died": 1824,
+   "nationality": "GB"
+  },
+  {
+   "name": "William Edward Hickson",
+   "role": "edition",
+   "died": 1870,
+   "nationality": "GB"
+  }
+ ],
+ "firstPublished": {
+  "year": 1838,
+  "country": "GB"
+ },
+ "order": [
+  "soprano",
+  "bass",
+  "alto",
+  "tenor"
+ ],
+ "voicings": {
+  "2": [
+   "soprano",
+   "alto"
+  ],
+  "3": [
+   "soprano",
+   "alto",
+   "bass"
+  ],
+  "4": [
+   "soprano",
+   "alto",
+   "tenor",
+   "bass"
+  ]
+ },
+ "chords": [
+  {
+   "beat": 0.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 4.0,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 6.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 8.0,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 10.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": 7
+  },
+  {
+   "beat": 12.0,
+   "root": 7,
+   "quality": "7",
+   "bass": null
+  },
+  {
+   "beat": 14.0,
+   "root": 5,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 16.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 18.0,
+   "root": 2,
+   "quality": "min",
+   "bass": 5
+  },
+  {
+   "beat": 20.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 22.0,
+   "root": 7,
+   "quality": "7",
+   "bass": null
+  },
+  {
+   "beat": 24.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 26.0,
+   "root": 10,
+   "quality": "maj7",
+   "bass": null
+  },
+  {
+   "beat": 28.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 30.0,
+   "root": 7,
+   "quality": "7",
+   "bass": null
+  },
+  {
+   "beat": 32.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 34.0,
+   "root": 4,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 36.0,
+   "root": 2,
+   "quality": "min7",
+   "bass": null
+  },
+  {
+   "beat": 38.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 40.0,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 42.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 44.0,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 46.0,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "sections": [
+  {
+   "name": "Verse 1",
+   "startBeat": 0,
+   "endBeat": 48.0,
+   "phrases": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     8.0,
+     16.0
+    ],
+    [
+     16.0,
+     24.0
+    ],
+    [
+     24.0,
+     32.0
+    ],
+    [
+     32.0,
+     40.0
+    ],
+    [
+     40.0,
+     48.0
+    ]
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "key": "soprano",
+   "name": "Soprano",
+   "range": {
+    "low": 60,
+    "high": 69
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Twin-",
+      "br": true
+     },
+     {
+      "beat": 1.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 2.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "twin-"
+     },
+     {
+      "beat": 3.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 4.0,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "lit-"
+     },
+     {
+      "beat": 5.0,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "tle"
+     },
+     {
+      "beat": 6.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "star,"
+     },
+     {
+      "beat": 8.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "How",
+      "br": true
+     },
+     {
+      "beat": 9.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "I"
+     },
+     {
+      "beat": 10.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "won-"
+     },
+     {
+      "beat": 11.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "der"
+     },
+     {
+      "beat": 12.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "what"
+     },
+     {
+      "beat": 13.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "you"
+     },
+     {
+      "beat": 14.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "are."
+     },
+     {
+      "beat": 16.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "Up",
+      "br": true
+     },
+     {
+      "beat": 17.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "a-"
+     },
+     {
+      "beat": 18.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "bove"
+     },
+     {
+      "beat": 19.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "the"
+     },
+     {
+      "beat": 20.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "world"
+     },
+     {
+      "beat": 21.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "so"
+     },
+     {
+      "beat": 22.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "high,"
+     },
+     {
+      "beat": 24.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "Like",
+      "br": true
+     },
+     {
+      "beat": 25.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "a"
+     },
+     {
+      "beat": 26.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "dia-"
+     },
+     {
+      "beat": 27.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "mond"
+     },
+     {
+      "beat": 28.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "in"
+     },
+     {
+      "beat": 29.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "the"
+     },
+     {
+      "beat": 30.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "sky."
+     },
+     {
+      "beat": 32.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Twin-",
+      "br": true
+     },
+     {
+      "beat": 33.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 34.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "twin-"
+     },
+     {
+      "beat": 35.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 36.0,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "lit-"
+     },
+     {
+      "beat": 37.0,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "tle"
+     },
+     {
+      "beat": 38.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "star,"
+     },
+     {
+      "beat": 40.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "How",
+      "br": true
+     },
+     {
+      "beat": 41.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "I"
+     },
+     {
+      "beat": 42.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "won-"
+     },
+     {
+      "beat": 43.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "der"
+     },
+     {
+      "beat": 44.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "what"
+     },
+     {
+      "beat": 45.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "you"
+     },
+     {
+      "beat": 46.0,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "are."
+     }
+    ]
+   },
+   "melody": true
+  },
+  {
+   "key": "alto",
+   "name": "Alto",
+   "range": {
+    "low": 57,
+    "high": 67
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Twin-",
+      "br": true
+     },
+     {
+      "beat": 1.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 2.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "twin-"
+     },
+     {
+      "beat": 3.0,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 4.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "lit-"
+     },
+     {
+      "beat": 5.0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "tle"
+     },
+     {
+      "beat": 6.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "star,"
+     },
+     {
+      "beat": 8.0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "How",
+      "br": true
+     },
+     {
+      "beat": 9.0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "I"
+     },
+     {
+      "beat": 10.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "won-"
+     },
+     {
+      "beat": 11.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "der"
+     },
+     {
+      "beat": 12.0,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "what"
+     },
+     {
+      "beat": 13.0,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "you"
+     },
+     {
+      "beat": 14.0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "are."
+     },
+     {
+      "beat": 16.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Up",
+      "br": true
+     },
+     {
+      "beat": 17.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "a-"
+     },
+     {
+      "beat": 18.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "bove"
+     },
+     {
+      "beat": 19.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "the"
+     },
+     {
+      "beat": 20.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "world"
+     },
+     {
+      "beat": 21.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "so"
+     },
+     {
+      "beat": 22.0,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "high,"
+     },
+     {
+      "beat": 24.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Like",
+      "br": true
+     },
+     {
+      "beat": 25.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "a"
+     },
+     {
+      "beat": 26.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "dia-"
+     },
+     {
+      "beat": 27.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "mond"
+     },
+     {
+      "beat": 28.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "in"
+     },
+     {
+      "beat": 29.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "the"
+     },
+     {
+      "beat": 30.0,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "sky."
+     },
+     {
+      "beat": 32.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Twin-",
+      "br": true
+     },
+     {
+      "beat": 33.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 34.0,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "twin-"
+     },
+     {
+      "beat": 35.0,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 36.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "lit-"
+     },
+     {
+      "beat": 37.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "tle"
+     },
+     {
+      "beat": 38.0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "star,"
+     },
+     {
+      "beat": 40.0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "How",
+      "br": true
+     },
+     {
+      "beat": 41.0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "I"
+     },
+     {
+      "beat": 42.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "won-"
+     },
+     {
+      "beat": 43.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "der"
+     },
+     {
+      "beat": 44.0,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "what"
+     },
+     {
+      "beat": 45.0,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "you"
+     },
+     {
+      "beat": 46.0,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "are."
+     }
+    ]
+   }
+  },
+  {
+   "key": "tenor",
+   "name": "Tenor",
+   "range": {
+    "low": 52,
+    "high": 60
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0.0,
+      "length": 4,
+      "pitch": 52,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 4.0,
+      "length": 2,
+      "pitch": 53
+     },
+     {
+      "beat": 6.0,
+      "length": 2,
+      "pitch": 55
+     },
+     {
+      "beat": 10.0,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 12.0,
+      "length": 2,
+      "pitch": 53
+     },
+     {
+      "beat": 14.0,
+      "length": 1,
+      "pitch": 53
+     },
+     {
+      "beat": 16.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Up",
+      "br": true
+     },
+     {
+      "beat": 17.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "a-"
+     },
+     {
+      "beat": 18.0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "bove"
+     },
+     {
+      "beat": 19.0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 20.0,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "world"
+     },
+     {
+      "beat": 21.0,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "so"
+     },
+     {
+      "beat": 22.0,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "high,"
+     },
+     {
+      "beat": 24.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Like",
+      "br": true
+     },
+     {
+      "beat": 25.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "a"
+     },
+     {
+      "beat": 26.0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "dia-"
+     },
+     {
+      "beat": 27.0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "mond"
+     },
+     {
+      "beat": 28.0,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "in"
+     },
+     {
+      "beat": 29.0,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "the"
+     },
+     {
+      "beat": 30.0,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "sky."
+     },
+     {
+      "beat": 32.0,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "Twin-",
+      "br": true
+     },
+     {
+      "beat": 33.0,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 34.0,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "twin-"
+     },
+     {
+      "beat": 35.0,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "kle,"
+     },
+     {
+      "beat": 36.0,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "lit-"
+     },
+     {
+      "beat": 37.0,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "tle"
+     },
+     {
+      "beat": 38.0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "star,"
+     },
+     {
+      "beat": 40.0,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "How",
+      "br": true
+     },
+     {
+      "beat": 41.0,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "I"
+     },
+     {
+      "beat": 42.0,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "won-"
+     },
+     {
+      "beat": 43.0,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "der"
+     },
+     {
+      "beat": 44.0,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "what"
+     },
+     {
+      "beat": 45.0,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "you"
+     },
+     {
+      "beat": 46.0,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "are."
+     }
+    ]
+   }
+  },
+  {
+   "key": "bass",
+   "name": "Bass",
+   "range": {
+    "low": 41,
+    "high": 53
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0.0,
+      "length": 4,
+      "pitch": 48,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 4.0,
+      "length": 3,
+      "pitch": 48
+     },
+     {
+      "beat": 8.0,
+      "length": 2,
+      "pitch": 41,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 10.0,
+      "length": 2,
+      "pitch": 43
+     },
+     {
+      "beat": 12.0,
+      "length": 2,
+      "pitch": 43
+     },
+     {
+      "beat": 14.0,
+      "length": 2,
+      "pitch": 45
+     },
+     {
+      "beat": 18.0,
+      "length": 2,
+      "pitch": 53,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 20.0,
+      "length": 2,
+      "pitch": 48
+     },
+     {
+      "beat": 22.0,
+      "length": 2,
+      "pitch": 43
+     },
+     {
+      "beat": 26.0,
+      "length": 2,
+      "pitch": 46,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 28.0,
+      "length": 2,
+      "pitch": 48
+     },
+     {
+      "beat": 30.0,
+      "length": 2,
+      "pitch": 43
+     },
+     {
+      "beat": 34.0,
+      "length": 2,
+      "pitch": 52,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 36.0,
+      "length": 2,
+      "pitch": 50
+     },
+     {
+      "beat": 38.0,
+      "length": 1,
+      "pitch": 52
+     },
+     {
+      "beat": 40.0,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "How",
+      "br": true
+     },
+     {
+      "beat": 41.0,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "I"
+     },
+     {
+      "beat": 42.0,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "won-"
+     },
+     {
+      "beat": 43.0,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "der"
+     },
+     {
+      "beat": 44.0,
+      "length": 1,
+      "pitch": 43,
+      "lyric": "what"
+     },
+     {
+      "beat": 45.0,
+      "length": 1,
+      "pitch": 43,
+      "lyric": "you"
+     },
+     {
+      "beat": 46.0,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "are."
+     }
+    ]
+   }
+  }
+ ]
+}
