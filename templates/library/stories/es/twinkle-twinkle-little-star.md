@@ -1,14 +1,14 @@
 ---
 title: Twinkle, Twinkle, Little Star: historia, significado y la letra explicada
-description: El poema The Star, de Jane Taylor, se publicó en Londres en 1806 y tiene cinco estrofas. La melodía es más antigua, francesa y de autor desconocido.
-lead: Twinkle, Twinkle, Little Star es un poema inglés de 1806 cantado con una melodía francesa conocida en París ya en 1761. La letra es de Jane Taylor. Nadie sabe quién compuso la melodía, y no fue Mozart.
+description: El poema The Star, de Jane Taylor, se publicó en Londres en 1806 y tiene cinco estrofas. La melodía es más antigua y de autor desconocido.
+lead: Twinkle, Twinkle, Little Star es un poema inglés de 1806 cantado con una melodía conocida en París ya en 1761, considerada francesa. La letra es de Jane Taylor. Nadie sabe quién compuso la melodía; no fue Mozart.
 words: Jane Taylor (1783 a 1824), con el título The Star, publicada en 1806
-tune: Tradicional francesa, Ah! vous dirai-je, maman, conocida en París ya en 1761
+tune: Ah! vous dirai-je, maman, tradicional, que se suele llamar francesa, conocida en París ya en 1761
 meter: 7.7.7.7, con los dos primeros versos repetidos al final
 earliestPrinting: La letra, Rhymes for the Nursery (Londres: Darton and Harvey, 1806), pp. 10 y 11
 earliestPrintingSource: rpo
 language: inglés
-origin: Inglaterra (la letra) y Francia (la melodía)
+origin: Inglaterra (la letra) y, según se suele decir, Francia (la melodía)
 occasion: Canción de cuna e infantil
 alsoKnownAs: The Star; Twinkle Twinkle; Twinkle Twinkle Little Star; Estrellita
 wikidata: Q1058356
@@ -18,11 +18,11 @@ updated: 2026-12-23
 checked: 2026-12-23
 reviewed: true
 searches: quién escribió twinkle twinkle little star | twinkle twinkle little star significado | twinkle twinkle little star letra | twinkle twinkle little star letra en español | twinkle twinkle little star original | estrellita dónde estás en inglés
-translatedFrom: 8a0fd489e49f
+translatedFrom: e8739354ee92
 original: The Singing Master, n.º III (1838), página 100, Boston Public Library | https://archive.org/details/singingmasterno100hick/page/n121
 ---
 
-Twinkle, Twinkle, Little Star fue un poema antes de ser una canción. Jane Taylor escribió la letra, titulada The Star (la estrella), que se publicó en Londres en 1806 en Rhymes for the Nursery, un libro que hizo con su hermana Ann [^rpo][^jackson][^gilbert1878]. La melodía es francesa, un aire llamado Ah! vous dirai-je, maman, conocido en París ya en 1761 [^barenreiter]. En 1838 un libro inglés de canto para niños pequeños ya las había unido [^singing1838]. Casi todo el mundo conoce una sola estrofa; el poema tiene cinco, y en ellas quien viaja de noche encuentra el camino gracias a la luz de la estrella [^rpo][^cso]. La misma melodía lleva la canción del abecedario en inglés y Baa, Baa, Black Sheep, así que muchos niños la conocen antes de saber cómo se llama [^cso].
+Twinkle, Twinkle, Little Star fue un poema antes de ser una canción. Jane Taylor escribió la letra, titulada The Star (la estrella), que se publicó en Londres en 1806 en Rhymes for the Nursery, un libro que hizo con su hermana Ann [^rpo][^jackson][^gilbert1878]. La melodía es un aire llamado Ah! vous dirai-je, maman, que se suele decir francés y que se conocía en París ya en 1761 [^barenreiter][^henle]. En 1838 un libro inglés de canto para niños pequeños ya las había unido [^singing1838]. Casi todo el mundo conoce una sola estrofa; el poema tiene cinco, y en ellas quien viaja de noche encuentra el camino gracias a la luz de la estrella [^rpo][^cso]. La misma melodía lleva la canción del abecedario en inglés y Baa, Baa, Black Sheep, así que muchos niños la conocen antes de saber cómo se llama [^cso][^mentalfloss].
 
 ## De dónde viene
 
@@ -30,9 +30,9 @@ Twinkle, Twinkle, Little Star fue un poema antes de ser una canción. Jane Taylo
 
 **La ventana.** En Colchester, Jane despejó un trastero del desván, puso una mesa y "una silla para mí y otra para mi musa", y tuvo vistas al campo y al cielo [^memoirs1826]. En unos versos que su familia leyó como un recuerdo propio, escribió: "I used to roam and revel 'mid the stars" (vagaba feliz entre las estrellas) [^memoirs1826][^gilbert1878]. En una carta de febrero de 1809 contó a un amigo que, si "la luna, un planeta o una estrella" se dignaba brillar por su ventana, revivía [^memoirs1826]. No hemos encontrado constancia de la noche ni del lugar en que escribió el poema. Pero su estrella también se asoma a una ventana: "often thro' my curtains peep" (a menudo te asomas entre mis cortinas) [^rpo].
 
-**La melodía.** Ah! vous dirai-je, maman no tiene compositor conocido. El editor de las variaciones de Mozart sobre ella dice que se conocía en París al menos desde 1761 y que después de 1770 fue allí una de las melodías favoritas para hacer variaciones [^barenreiter]. Muchos relatos nombran un libro de París, Les Amusements d'une heure et demy, como su primera impresión, en 1761 [^cso]; la Bibliothèque nationale de France fecha su ejemplar en 1762 [^bnf]. En francés tiene su propia letra infantil, sobre una criatura que aún no ha cumplido siete años y cree que los dulces valen más que las lecciones [^weckerlin].
+**La melodía.** Ah! vous dirai-je, maman no tiene compositor conocido. Se suele decir que es francesa, aunque un editor de las variaciones de Mozart sobre ella pone en duda incluso eso, porque melodías construidas como ella se conocían desde hacía mucho en toda Europa [^henle]. Otro dice que se conocía en París al menos desde 1761 y que después de 1770 fue allí una de las melodías favoritas para hacer variaciones [^barenreiter]. Muchos relatos nombran un libro de París, Les Amusements d'une heure et demy, como su primera impresión, en 1761 [^cso]; la Bibliothèque nationale de France fecha su ejemplar en 1762 [^bnf]. El título de la melodía es el comienzo de un poema de amor francés y anónimo, Les Amours de Silvandre, en el que una muchacha se confía a su madre [^henle]. La letra infantil francesa, sobre una criatura que aún no ha cumplido siete años y cree que los dulces valen más que las lecciones, es otro texto [^weckerlin].
 
-**Las dos juntas.** La primera impresión conocida de esta letra con esta melodía es de 1838 [^cso]. Las leímos juntas en The Singing Master, de William Edward Hickson, en la tercera edición de su First Class Tune-Book, para escuelas de párvulos y niños menores de diez años, impresa ese año. Twinkle es la primera canción, a dos voces con violonchelo o piano, y sobre la música está el nombre francés de la melodía, "Ah vous dirai-je" [^singing1838].
+**Las dos juntas.** Esta letra y esta melodía ya estaban impresas juntas en 1838, el año que se suele dar para su primera impresión [^singing1838][^cso][^mentalfloss]. Las leímos en The Singing Master, de William Edward Hickson, en la tercera edición de su First Class Tune-Book, para escuelas de párvulos y niños menores de diez años, impresa ese año. No hemos visto las ediciones anteriores, así que la unión puede ser algo más antigua. Twinkle es la primera canción, a dos voces con violonchelo o piano, y sobre la música está el nombre francés de la melodía, "Ah vous dirai-je" [^singing1838].
 
 ![[2]]
 
@@ -118,13 +118,13 @@ La página de 1838 pide más que una canción de cuna. Marca suave "Up above the
 
 ![[3]]
 
-Nuestro arreglo es la primera estrofa para 2 a 4 cantantes. La melodía y la letra son las del libro de 1838, escritas en Do; la armonía es nuestra, no la segunda voz ni el bajo del libro. El impreso mantiene la última nota de cada verso, y nosotros dejamos la mitad en silencio, para que haya un tiempo entero para respirar [^singing1838]. La soprano lleva la melodía. La contralto también empieza en ella y luego se abre por debajo. El tenor y el bajo empiezan en "oo" (una u); el tenor toma la letra en "Up above the world" y el bajo en el último verso.
+Nuestro arreglo es la primera estrofa para 2 a 4 cantantes. La melodía y la letra son las del libro de 1838, escritas en Do; la armonía es nuestra, no la segunda voz ni el bajo del libro. El impreso mantiene la última nota de cada verso. Nosotros dejamos la mitad en silencio en todos los versos menos el último, para que haya un tiempo entero para respirar [^singing1838]. La soprano lleva la melodía. La contralto también empieza en ella y luego se abre por debajo. El tenor y el bajo empiezan en "oo" (una u); el tenor toma la letra en "Up above the world" y el bajo en el último verso.
 
 ## Versiones y otras letras
 
 - **La estrofa 5.** En la 23.ª edición, de 1831, empezaba "As your bright and tiny spark Lights the trav'ller in the dark", de modo que la estrofa es una sola frase y no dos [^rhymes1831]. The Singing Master la omite, y cambia la estrofa 4 a "While you through my curtains peep" [^singing1838].
 - **La letra infantil francesa.** "Papa veut que je raisonne Comme une grande personne": papá quiere que razone como una persona mayor. La respuesta es que los dulces valen más que las lecciones [^weckerlin].
-- **La canción del abecedario en inglés y Baa, Baa, Black Sheep** comparten la melodía, y también Campanita del lugar en español [^cso][^dictionary].
+- **La canción del abecedario en inglés y Baa, Baa, Black Sheep** comparten la melodía, y también Campanita del lugar en español [^cso][^mentalfloss].
 - **El murciélago.** En la merienda de locos de Alicia en el país de las maravillas, el Sombrerero recuerda haber cantado en un concierto "Twinkle, twinkle, little bat! How I wonder what you're at!", con un murciélago por estrella y una bandeja de té en lugar del diamante. "¿Conoces la canción, quizá?", le pregunta a Alicia [^alice].
 
 ## ¿Sabías que...?
@@ -143,7 +143,7 @@ Nuestro arreglo es la primera estrofa para 2 a 4 cantantes. La melodía y la let
 
 ### ¿Quién escribió Twinkle, Twinkle, Little Star?
 
-Jane Taylor escribió la letra. Se publicó en 1806 con el título The Star, en Rhymes for the Nursery, un libro de Jane y su hermana Ann que no llevaba sus nombres [^rpo][^jackson]. El hijo de Ann dijo después que este poema era de Jane [^gilbert1878]. La melodía es francesa y más antigua, conocida en París ya en 1761, y nadie sabe quién la compuso [^barenreiter]. La primera impresión conocida de las dos juntas es de 1838 [^cso].
+Jane Taylor escribió la letra. Se publicó en 1806 con el título The Star, en Rhymes for the Nursery, un libro de Jane y su hermana Ann que no llevaba sus nombres [^rpo][^jackson]. El hijo de Ann dijo después que este poema era de Jane [^gilbert1878]. La melodía es más antigua, conocida en París ya en 1761 y que se suele llamar francesa, y nadie sabe quién la compuso [^barenreiter][^henle]. Las dos ya estaban impresas juntas en 1838 [^singing1838][^cso].
 
 ### ¿Mozart compuso Twinkle, Twinkle, Little Star?
 
@@ -151,7 +151,7 @@ No. Mozart escribió doce variaciones para piano sobre la melodía, muy probable
 
 ### ¿La canción del abecedario en inglés tiene la misma melodía que Twinkle, Twinkle?
 
-Sí. La canción del abecedario en inglés y Twinkle, Twinkle, Little Star se cantan con la misma melodía, la francesa Ah! vous dirai-je, maman, y también Baa, Baa, Black Sheep [^cso][^dictionary]. Las palabras encajan de forma un poco distinta, y por eso a veces cuesta un momento notarlo. Canta el primer verso de una y luego el de la otra: las notas suben y bajan en los mismos sitios.
+Sí. La canción del abecedario en inglés y Twinkle, Twinkle, Little Star se cantan con la misma melodía, Ah! vous dirai-je, maman, y también Baa, Baa, Black Sheep [^cso][^mentalfloss]. Las palabras encajan de forma un poco distinta, y por eso a veces cuesta un momento notarlo. Canta el primer verso de una y luego el de la otra: las notas suben y bajan en los mismos sitios.
 
 ### ¿Twinkle, Twinkle, Little Star tiene derechos de autor?
 
@@ -163,9 +163,9 @@ La soprano, de la primera nota a la última. La contralto también la canta en "
 
 ## Canta después
 
-- [Frère Jacques](/songs/are-you-sleeping): otra melodía infantil francesa con letra inglesa, esta vez en canon.
+- [Frère Jacques](/songs/are-you-sleeping): otra canción infantil conocida en francés y en inglés, esta vez en canon.
 - [Brahms's Lullaby](/songs/brahms-lullaby): otra canción para la hora de dormir, esta de Johannes Brahms.
-- [All Through the Night](/songs/all-through-the-night): una canción de cuna galesa bajo el mismo cielo nocturno, con las cuatro voces cantando la letra.
+- [All Through the Night](/songs/all-through-the-night): una melodía galesa que se canta como canción de cuna, bajo el mismo cielo nocturno, con las cuatro voces cantando la letra.
 
 ## Fuentes
 
@@ -180,4 +180,5 @@ La soprano, de la primera nota a la última. La contralto también la canta en "
 - [^rhymes1831]: Ann y Jane Taylor, *Rhymes for the Nursery*, 23.ª edición (Londres: Harvey and Darton, 1831), "The Star"; Project Gutenberg, libro electrónico 77549. https://www.gutenberg.org/ebooks/77549
 - [^alice]: Lewis Carroll, *Alice's Adventures in Wonderland* (Londres: Macmillan and Co., 1867), "A Mad Tea-Party", p. 103; ejemplar de la University of Toronto, Internet Archive, elemento alicesadventu00carr. https://archive.org/details/alicesadventu00carr
 - [^cso]: "Mozart wished upon a star, and it sounds just like that 'Twinkle, Twinkle' song", Chicago Symphony Orchestra (3 de febrero de 2025). https://cso.org/experience/article/22330/mozart-wished-upon-a-star-and-it-sounds-just
-- [^dictionary]: "Who Wrote The Alphabet Song?", Dictionary.com (2 de octubre de 2018), por la melodía compartida. https://www.dictionary.com/e/abcsong/
+- [^mentalfloss]: Stacy Conradt, "8 Famous Songs Using Borrowed Tunes", Mental Floss (13 de marzo de 2023), por la melodía compartida con la canción del abecedario y Baa, Baa, Black Sheep, y por 1838. https://www.mentalfloss.com/entertainment/music/8-famous-songs-using-borrowed-tunes
+- [^henle]: Ulrich Konrad, prefacio a W. A. Mozart, *Variations on "Ah vous dirai-je Maman"*, K. 265 (300e), Urtext (Múnich: G. Henle, HN 165, prefacio fechado en otoño de 2005), p. IV. https://henle.de/media/4c/7b/a4/1690886062/0165-1690886062-sync.pdf

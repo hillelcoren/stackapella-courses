@@ -8,8 +8,8 @@ Sourced 2026-12-23. Every image opened and looked at in full. No human figure ap
   Exact words: "Title: Milky Way over Long Pine Key"; "PhotoCredit: NPS photo by Federico Acevedo"; "Constraints
   Information: Public domain:Full Granting Rights"; "Content Dates: 09/28/2019"; "Digital assets without any copyright
   restrictions are public domain."
-- A work of the US National Park Service, in the public domain in the US (17 U.S.C. 105) and granted with full rights by
-  its holder for use anywhere.
+- Its holder, the US National Park Service, credits it "NPS photo by" and marks it public domain with full rights
+  granted, for use anywhere. The page doesn't say whether the photographer was on its payroll.
 - Downloaded as the page's "Large jpg" (2739 x 1826) and made smaller; not cropped.
 
 ## 2.jpg and 3.jpg: The Singing Master, No. III (London, 1838)

@@ -1,14 +1,14 @@
 ---
 title: Twinkle, Twinkle, Little Star: history, meaning and the words explained
-description: Jane Taylor's poem The Star was published in London in 1806, with five verses. The tune is older, French, and no one knows who made it.
-lead: Twinkle, Twinkle, Little Star is an English poem of 1806 sung to a French tune that was known in Paris by 1761. Jane Taylor wrote the words. Nobody knows who made the tune, and it wasn't Mozart.
+description: Jane Taylor's poem The Star was published in London in 1806, with five verses. The tune is older, known in Paris by 1761, and no one knows who made it.
+lead: Twinkle, Twinkle, Little Star is an English poem of 1806 sung to a tune known in Paris by 1761 and usually called French. Jane Taylor wrote the words. Nobody knows who made the tune, and it wasn't Mozart.
 words: Jane Taylor (1783 to 1824), as The Star, published 1806
-tune: Traditional French, Ah! vous dirai-je, maman, known in Paris by 1761
+tune: Ah! vous dirai-je, maman, traditional, usually called French, known in Paris by 1761
 meter: 7.7.7.7, with the first two lines sung again
 earliestPrinting: The words, Rhymes for the Nursery (London: Darton and Harvey, 1806), pp. 10 to 11
 earliestPrintingSource: rpo
 language: English
-origin: England (the words) and France (the tune)
+origin: England (the words) and, by the usual account, France (the tune)
 occasion: A lullaby and nursery song
 alsoKnownAs: The Star; Twinkle Twinkle; Twinkle Twinkle Little Star
 wikidata: Q1058356
@@ -21,7 +21,7 @@ searches: who wrote twinkle twinkle little star | twinkle twinkle little star me
 original: The Singing Master, No. III (1838), page 100, Boston Public Library | https://archive.org/details/singingmasterno100hick/page/n121
 ---
 
-Twinkle, Twinkle, Little Star is a poem before it is a song. Jane Taylor wrote the words, called The Star, and they came out in London in 1806 in Rhymes for the Nursery, a book she made with her sister Ann [^rpo][^jackson][^gilbert1878]. The tune is French, an air called Ah! vous dirai-je, maman, already known in Paris by 1761 [^barenreiter]. By 1838 an English singing book for young children had put the two together [^singing1838]. Most people know one verse; the poem has five, and in them a traveler finds the way in the dark by the star's light [^rpo][^cso]. The same tune carries the alphabet song and Baa, Baa, Black Sheep, so many children know it before they know its name [^cso].
+Twinkle, Twinkle, Little Star is a poem before it is a song. Jane Taylor wrote the words, called The Star, and they came out in London in 1806 in Rhymes for the Nursery, a book she made with her sister Ann [^rpo][^jackson][^gilbert1878]. The tune is an air called Ah! vous dirai-je, maman, usually said to be French and known in Paris by 1761 [^barenreiter][^henle]. By 1838 an English singing book for young children had put the two together [^singing1838]. Most people know one verse; the poem has five, and in them a traveler finds the way in the dark by the star's light [^rpo][^cso]. The same tune carries the alphabet song and Baa, Baa, Black Sheep, so many children know it before they know its name [^cso][^mentalfloss].
 
 ## Where it comes from
 
@@ -29,9 +29,9 @@ Twinkle, Twinkle, Little Star is a poem before it is a song. Jane Taylor wrote t
 
 **The window.** At Colchester Jane cleared a lumber room in the attic, moved in a table and "one chair for myself, and another for my muse", and had a view of the country and of the sky [^memoirs1826]. In lines of a poem that her family read as her own memory, she wrote: "I used to roam and revel 'mid the stars" [^memoirs1826][^gilbert1878]. In a letter of February 1809 she told a friend that "if moon, planet, or star, condescends to beam through my casement, I revive" [^memoirs1826]. We have found no record of the night or the place she wrote the poem. But its star comes to a window too: "often thro' my curtains peep" [^rpo].
 
-**The tune.** Ah! vous dirai-je, maman has no known composer. The editor of Mozart's variations on it says it was known in Paris at least from 1761, and was among the favorite tunes for variations there after 1770 [^barenreiter]. Many accounts name a Paris book, Les Amusements d'une heure et demy, as its first printing, in 1761 [^cso]; the Bibliothèque nationale de France dates its copy of that book 1762 [^bnf]. In French it has nursery words of its own, about a child not yet seven who thinks sweets are worth more than lessons [^weckerlin].
+**The tune.** Ah! vous dirai-je, maman has no known composer. It is usually called French, though one editor of Mozart's variations on it questions even that, since tunes built like it were long known across Europe [^henle]. Another says it was known in Paris at least from 1761, and was among the favorite tunes for variations there after 1770 [^barenreiter]. Many accounts name a Paris book, Les Amusements d'une heure et demy, as its first printing, in 1761 [^cso]; the Bibliothèque nationale de France dates its copy of that book 1762 [^bnf]. The tune's title is the opening of an anonymous French love poem, Les Amours de Silvandre, in which a girl confides in her mother [^henle]. The French nursery words, about a child not yet seven who thinks sweets are worth more than lessons, are a different text [^weckerlin].
 
-**The two together.** The earliest known printing of these words with this tune is from 1838 [^cso]. We read them together in William Edward Hickson's The Singing Master, in the third edition of its First Class Tune-Book, for infant schools and children under ten, printed that year. Twinkle is the first song in it, for two voices with a cello or a piano, and over the music stands the tune's French name, "Ah vous dirai-je" [^singing1838].
+**The two together.** These words and this tune were in print together by 1838, the year usually given for their first printing [^singing1838][^cso][^mentalfloss]. We read them in William Edward Hickson's The Singing Master, in the third edition of its First Class Tune-Book, for infant schools and children under ten, printed that year. We haven't seen the earlier editions, so the pairing may be a little older. Twinkle is the first song in it, for two voices with a cello or a piano, and over the music stands the tune's French name, "Ah vous dirai-je" [^singing1838].
 
 ![[2]]
 
@@ -97,13 +97,13 @@ The 1838 page asks for more than a lullaby does. It marks "Up above the world so
 
 ![[3]]
 
-Our arrangement is the first verse for 2 to 4 singers. The tune and words are the 1838 book's, written in C; the harmony is our own, not the book's second voice or bass. The print holds the last note of each line, and we give half of that to a rest, so there is a full beat to breathe [^singing1838]. The soprano has the tune. The alto starts on it too, then opens out below. The tenor and bass begin on "oo"; the tenor takes up the words at "Up above the world", and the bass in the last line.
+Our arrangement is the first verse for 2 to 4 singers. The tune and words are the 1838 book's, written in C; the harmony is our own, not the book's second voice or bass. The print holds the last note of each line. We give half of that to a rest in every line but the last, so there is a full beat to breathe [^singing1838]. The soprano has the tune. The alto starts on it too, then opens out below. The tenor and bass begin on "oo"; the tenor takes up the words at "Up above the world", and the bass in the last line.
 
 ## Versions and other words
 
 - **Verse 5.** By the 23rd edition of 1831 it began "As your bright and tiny spark Lights the trav'ller in the dark", so the verse is one sentence, not two [^rhymes1831]. The Singing Master leaves it out, and changes verse 4 to "While you through my curtains peep" [^singing1838].
 - **The French nursery words.** "Papa veut que je raisonne Comme une grande personne": Papa wants me to reason like a grown-up. The child answers that sweets are worth more than lessons [^weckerlin].
-- **The alphabet song and Baa, Baa, Black Sheep** share the tune, and so does Campanita del lugar in Spanish [^cso][^dictionary].
+- **The alphabet song and Baa, Baa, Black Sheep** share the tune, and so does Campanita del lugar in Spanish [^cso][^mentalfloss].
 - **The bat.** At the Mad Tea-Party in Alice's Adventures in Wonderland, the Hatter recalls singing "Twinkle, twinkle, little bat! How I wonder what you're at!" at a concert, with a tea-tray in place of the diamond. "You know the song, perhaps?" he asks Alice [^alice].
 
 ## Did you know?
@@ -122,7 +122,7 @@ Our arrangement is the first verse for 2 to 4 singers. The tune and words are th
 
 ### Who wrote Twinkle, Twinkle, Little Star?
 
-Jane Taylor wrote the words. They were published in 1806 as The Star, in Rhymes for the Nursery, a book by Jane and her sister Ann with no names on it [^rpo][^jackson]. Ann's son later named Jane as the writer of this one [^gilbert1878]. The tune is French and older, known in Paris by 1761, and nobody knows who made it [^barenreiter]. The earliest known printing of the two together is from 1838 [^cso].
+Jane Taylor wrote the words. They were published in 1806 as The Star, in Rhymes for the Nursery, a book by Jane and her sister Ann with no names on it [^rpo][^jackson]. Ann's son later named Jane as the writer of this one [^gilbert1878]. The tune is older, known in Paris by 1761 and usually called French, and nobody knows who made it [^barenreiter][^henle]. The two were in print together by 1838 [^singing1838][^cso].
 
 ### Did Mozart write Twinkle, Twinkle, Little Star?
 
@@ -130,7 +130,7 @@ No. Mozart wrote twelve piano variations on the tune, most probably in 1781 or 1
 
 ### Is the ABC song the same tune as Twinkle, Twinkle?
 
-Yes. The alphabet song and Twinkle, Twinkle, Little Star are sung to the same melody, the French Ah! vous dirai-je, maman, and so is Baa, Baa, Black Sheep [^cso][^dictionary]. The words are fitted a little differently, which is why it can take a moment to notice. Sing the first line of one and then the other: the notes go up and come down in the same places.
+Yes. The alphabet song and Twinkle, Twinkle, Little Star are sung to the same melody, Ah! vous dirai-je, maman, and so is Baa, Baa, Black Sheep [^cso][^mentalfloss]. The words are fitted a little differently, which is why it can take a moment to notice. Sing the first line of one and then the other: the notes go up and come down in the same places.
 
 ### Is Twinkle, Twinkle, Little Star copyrighted?
 
@@ -142,9 +142,9 @@ The soprano, from the first note to the last. The alto sings it too for "Twinkle
 
 ## Sing next
 
-- [Are You Sleeping](/songs/are-you-sleeping): another French nursery tune with English words, this one a round.
+- [Are You Sleeping](/songs/are-you-sleeping): another nursery song known in both French and English, this one a round.
 - [Brahms's Lullaby](/songs/brahms-lullaby): another song for bedtime, this one by Johannes Brahms.
-- [All Through the Night](/songs/all-through-the-night): a Welsh lullaby under the same night sky, with all four parts on the words.
+- [All Through the Night](/songs/all-through-the-night): a Welsh air sung as a lullaby, under the same night sky, with all four parts on the words.
 
 ## Sources
 
@@ -159,4 +159,5 @@ The soprano, from the first note to the last. The alto sings it too for "Twinkle
 - [^rhymes1831]: Ann and Jane Taylor, *Rhymes for the Nursery*, 23rd edition (London: Harvey and Darton, 1831), "The Star"; Project Gutenberg eBook 77549. https://www.gutenberg.org/ebooks/77549
 - [^alice]: Lewis Carroll, *Alice's Adventures in Wonderland* (London: Macmillan and Co., 1867), "A Mad Tea-Party", p. 103; University of Toronto copy, Internet Archive, item alicesadventu00carr. https://archive.org/details/alicesadventu00carr
 - [^cso]: "Mozart wished upon a star, and it sounds just like that 'Twinkle, Twinkle' song", Chicago Symphony Orchestra (3 February 2025). https://cso.org/experience/article/22330/mozart-wished-upon-a-star-and-it-sounds-just
-- [^dictionary]: "Who Wrote The Alphabet Song?", Dictionary.com (2 October 2018), for the shared tune. https://www.dictionary.com/e/abcsong/
+- [^mentalfloss]: Stacy Conradt, "8 Famous Songs Using Borrowed Tunes", Mental Floss (13 March 2023), for the tune shared with the alphabet song and Baa, Baa, Black Sheep, and for 1838. https://www.mentalfloss.com/entertainment/music/8-famous-songs-using-borrowed-tunes
+- [^henle]: Ulrich Konrad, preface to W. A. Mozart, *Variations on "Ah vous dirai-je Maman"*, K. 265 (300e), Urtext (Munich: G. Henle, HN 165, preface dated autumn 2005), p. IV. https://henle.de/media/4c/7b/a4/1690886062/0165-1690886062-sync.pdf
