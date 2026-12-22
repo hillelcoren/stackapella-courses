@@ -59,6 +59,26 @@
   },
   "kin": [
     {
+      "id": "twinkle-twinkle-little-star",
+      "kind": "sharedRun",
+      "notes": 11,
+      "solfa": [
+        "la",
+        "sol",
+        "fa",
+        "mi",
+        "re",
+        "do",
+        "sol",
+        "fa",
+        "mi",
+        "re",
+        "sol"
+      ],
+      "beat": 100.0,
+      "theirBeat": 4.0
+    },
+    {
       "id": "ezekiel-saw-the-wheel",
       "kind": "sharedRun",
       "notes": 9,
@@ -93,19 +113,6 @@
       ],
       "beat": 152.0,
       "theirBeat": 24.0
-    },
-    {
-      "id": "come-thou-fount",
-      "kind": "sameOpening",
-      "notes": 4,
-      "solfa": [
-        "mi",
-        "re",
-        "do",
-        "mi"
-      ],
-      "beat": 0.0,
-      "theirBeat": 0.0
     }
   ]
 }

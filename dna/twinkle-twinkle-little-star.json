@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "twinkle-twinkle-little-star",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 60,
+    "high": 69,
+    "semitones": 9
+  },
+  "scale": {
+    "notes": 6,
+    "kind": "hexatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la"
+    ],
+    "missing": [
+      "ti"
+    ]
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 42,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 1.95,
+  "climaxAt": 0.1,
+  "opening": [
+    "do",
+    "sol",
+    "la",
+    "sol"
+  ],
+  "ending": [
+    "mi",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 16,
+    "parts": {
+      "soprano": 16,
+      "alto": 19,
+      "tenor": 19,
+      "bass": 45
+    }
+  },
+  "kin": [
+    {
+      "id": "panis-angelicus",
+      "kind": "sharedRun",
+      "notes": 11,
+      "solfa": [
+        "la",
+        "sol",
+        "fa",
+        "mi",
+        "re",
+        "do",
+        "sol",
+        "fa",
+        "mi",
+        "re",
+        "sol"
+      ],
+      "beat": 4.0,
+      "theirBeat": 100.0
+    }
+  ]
+}
