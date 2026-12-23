@@ -1,12 +1,12 @@
 {
  "id": "twinkle-twinkle-little-star",
- "version": 1,
+ "version": 2,
  "reviewed": true,
  "title": "Twinkle, Twinkle, Little Star",
  "aliases": [
   "The Star"
  ],
- "description": "The nursery song everyone knows, for 2 to 4 singers: the whole first verse, slow enough to breathe. The soprano sings the tune just as you know it. The alto starts in unison with it, then opens into thirds and sixths underneath, and on the very last word rises a third above it. The tenor and bass begin on a soft \"oo\", the tenor joins the words at \"Up above the world\" and the bass in the last line. Under \"diamond\" the bass comes in on a B-flat, and the whole chord lights up.",
+ "description": "The nursery song everyone knows, for 2 to 4 singers: the whole first verse, slow enough to breathe. The soprano sings the tune just as you know it. The alto starts in unison with it, then opens into thirds and sixths underneath, and on \"are\", both times, rises a third above it. The tenor and bass begin on a soft \"oo\", the tenor joins the words at \"Up above the world\" and the bass in the last line. Under \"diamond\" the bass comes in on a B-flat, and the whole chord lights up.",
  "difficulty": "beginner",
  "genre": [
   "lullaby",
@@ -25,7 +25,7 @@
  "licence": {
   "words": "public domain: Jane Taylor's poem \"The Star\", published in 1806 in Rhymes for the Nursery (London: Darton and Harvey); she died in 1824. The last two lines repeat her first two, as the 1838 printing below sings them",
   "tune": "public domain: \"Ah! vous dirai-je, maman\", by no known composer, usually called French, known in Paris by 1761",
-  "arrangement": "original, written for Stackapella: our own harmony, not the 1838 book's second voice or bass. Accepted exceptions (singable.py --choir): the tune runs from C4 to A4, so its lowest note is a tone under the beginner soprano range and its average sits a little low, since the song is written in C and sung in whatever key fits the singer; the alto sings \"Twinkle, twinkle\" in unison with the tune at the start (counted as parallel octaves), and the first \"Twinkle\" when it comes back, so the duet and trio have no third there; and the alto sings the last word, \"are\", a third above the tune, reached by step, so that the last chord has its third at every size.",
+  "arrangement": "original, written for Stackapella: our own harmony, not the 1838 book's second voice or bass. Accepted exceptions (singable.py --choir): the tune runs from C4 to A4, so its lowest note is a tone under the beginner soprano range and its average sits a little low, since the song is written in C and sung in whatever key fits the singer; the alto sings \"Twinkle, twinkle\" in unison with the tune at the start (counted as parallel octaves), and the first \"Twinkle\" when it comes back, so the duet and trio have no third there; and the alto sings \"are\", both times it comes, a third above the tune, reached by step through a note in unison with it on \"you\", so that the chord the line comes home to has its third at every size.",
   "recordings": "synthesized guides",
   "checked": null,
   "source": "tune and words together from W. E. Hickson, The Singing Master, No. III, The First Class Tune-Book, third edition (London: Taylor and Walton, 1838; Hickson died in 1870), No. 1, \"Twinkle, twinkle, little star\", pp. 100 to 101, headed \"'Ah vous dirai-je.' The words from 'Rhymes from the Nursery.'\" (as printed), in A in 2/4; Boston Public Library copy, archive.org/details/singingmasterno100hick (scan leaves 122 and 123). Verse 1, the first voice, every pitch and syllable as printed, written here a major sixth lower in C and in 4/4, two of the print's bars to one of ours. The print holds the last note of each line for a half note; the first five are sung here as a quarter note and a quarter rest, so there is a full beat to breathe, and the last is held as printed"
@@ -110,12 +110,6 @@
   },
   {
    "beat": 14.0,
-   "root": 5,
-   "quality": "maj",
-   "bass": 9
-  },
-  {
-   "beat": 16.0,
    "root": 0,
    "quality": "maj",
    "bass": null
@@ -604,13 +598,13 @@
      {
       "beat": 13.0,
       "length": 1,
-      "pitch": 59,
+      "pitch": 62,
       "lyric": "you"
      },
      {
       "beat": 14.0,
       "length": 1,
-      "pitch": 57,
+      "pitch": 64,
       "lyric": "are."
      },
      {
@@ -830,7 +824,7 @@
      {
       "beat": 14.0,
       "length": 1,
-      "pitch": 53
+      "pitch": 55
      },
      {
       "beat": 16.0,
@@ -1049,7 +1043,7 @@
      {
       "beat": 14.0,
       "length": 2,
-      "pitch": 45
+      "pitch": 48
      },
      {
       "beat": 18.0,

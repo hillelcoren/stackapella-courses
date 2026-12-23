@@ -114,7 +114,7 @@ Our arrangement is the first verse for 2 to 4 singers. The tune and words are th
 ## Singing it
 
 - [Soprano](/songs/twinkle-twinkle-little-star/soprano): you have the tune, from C up to the A on "little", both times. The one leap inside a line is from "Twinkle" up to the second "twinkle"; hear the higher note before you sing it. Between the lines there's a full beat to breathe.
-- [Alto](/songs/twinkle-twinkle-little-star/alto): you begin on the very notes of the tune, and part from it on "little". From there you're mostly a third below. On the last word you step up above the soprano, from "you" to "are": let that note ring.
+- [Alto](/songs/twinkle-twinkle-little-star/alto): you begin on the very notes of the tune, and part from it on "little". From there you're mostly a third below. At the end of "what you are", both times, you step up above the soprano, from "you" to "are": let that note ring.
 - [Tenor](/songs/twinkle-twinkle-little-star/tenor): two lines of soft "oo", then the words. You come in on your top note, C, at "Up above the world", and again at "Like a diamond", so start both of them gently.
 - [Bass](/songs/twinkle-twinkle-little-star/bass): long notes on "oo", mostly C and G. Listen for the B-flat you bring in under "diamond", the one color in the song that isn't in the key. You get the words only for the last line.
 
