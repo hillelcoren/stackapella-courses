@@ -6,7 +6,7 @@
  "aliases": [
   "The Star"
  ],
- "description": "The nursery song everyone knows, for 2 to 4 singers: the whole first verse, slow enough to breathe. The soprano sings the tune just as you know it. The alto starts in unison with it, then opens into thirds and sixths underneath, and on \"are\", both times, rises a third above it. The tenor and bass begin on a soft \"oo\", the tenor joins the words at \"Up above the world\" and the bass in the last line. Under \"diamond\" the bass comes in on a B-flat, and the whole chord lights up.",
+ "description": "The nursery song everyone knows, for 2 to 4 singers: the whole first verse, slow enough to breathe. The soprano sings the tune just as you know it. The alto starts in unison with it, then opens into thirds and sixths underneath, and on \"are\", both times, rises a third above it. The tenor and bass begin on a soft \"oo\", the tenor joins the words at \"Up above the world\" and the bass in the last line. The third and fourth lines have the same notes in every voice, so when you know one, you know both.",
  "difficulty": "beginner",
  "genre": [
   "lullaby",
@@ -140,9 +140,9 @@
   },
   {
    "beat": 26.0,
-   "root": 10,
-   "quality": "maj7",
-   "bass": null
+   "root": 2,
+   "quality": "min",
+   "bass": 5
   },
   {
    "beat": 28.0,
@@ -1065,7 +1065,7 @@
      {
       "beat": 26.0,
       "length": 2,
-      "pitch": 46,
+      "pitch": 53,
       "lyric": "oo",
       "br": true
      },
