@@ -137,7 +137,7 @@ Nuestro arreglo es la primera estrofa para 2 a 4 cantantes. La melodía y la let
 - [Soprano](/songs/twinkle-twinkle-little-star/soprano): llevas la melodía, desde Do hasta el La de "little", las dos veces. El único salto dentro de un verso va de "Twinkle" al segundo "twinkle"; oye la nota aguda antes de cantarla. Entre verso y verso hay un tiempo entero para respirar.
 - [Contralto](/songs/twinkle-twinkle-little-star/alto): empiezas en las mismas notas de la melodía y te separas de ella en "little". Desde ahí vas casi siempre una tercera por debajo. Al final de "what you are", las dos veces, subes por encima de la soprano, de "you" a "are": deja que esa nota resuene.
 - [Tenor](/songs/twinkle-twinkle-little-star/tenor): dos versos de "oo" suave y luego la letra. Entras en tu nota más aguda, Do, en "Up above the world", y otra vez en "Like a diamond", así que empieza los dos con suavidad.
-- [Bajo](/songs/twinkle-twinkle-little-star/bass): notas largas en "oo", sobre todo Do y Sol. Escucha el Si bemol que traes bajo "diamond", el único color de la canción que no está en la tonalidad. La letra te llega solo en el último verso.
+- [Bajo](/songs/twinkle-twinkle-little-star/bass): notas largas en "oo", sobre todo Do y Sol. El tercer verso y el cuarto son las mismas tres notas, Fa, Do y Sol: cuando te sabes uno, te sabes los dos. La letra te llega solo en el último verso.
 
 ## Preguntas
 
