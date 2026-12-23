@@ -19,7 +19,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "course/plus/live-looping/course.json"
-ROW = REPO / "templates/library/row-row-row.json"
+ROW = REPO / "templates/free/row-row-row.json"
 FRERE = REPO / "templates/free/are-you-sleeping.json"
 
 BANNED = re.compile(r"\bstars?\b|—", re.I)
