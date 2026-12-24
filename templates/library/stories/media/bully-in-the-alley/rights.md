@@ -119,3 +119,10 @@ rijks_parent.json (the Rijksmuseum's linked-data records for the page and the bo
   publication ended in 1944.
 - Makers gate: Sharp died 1924, so it is public domain under life+100 as well.
 - links.md: "original" was p. 40 (n59), the page 1.jpg shows; it is now the item page.
+
+## 5.jpg: the card picture, chosen by Hillel 2026-12-24
+
+- Brixham, England (photochrom print, print no. 11310, Detroit Publishing Co. catalogue J, 1905). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons), LC-DIG-ppmsc-08056; LCCN 2002696427.
+- https://commons.wikimedia.org/wiki/File:Brixham,_England-LCCN2002696427.jpg
+- Licence: PD-old. The Library of Congress record (LCCN 2002696427), copied on the Commons file page: dated between 1890 and 1900, title from the Detroit Publishing Co. catalogue of 1905, "No known restrictions on reproduction."; the file page cites it ({{LOC-image|id=ppmsc.08056}}) with {{PD-1923}}.
+- Read twice by one reader, 2026-12-24. No people to be recognized and nothing demeaning.

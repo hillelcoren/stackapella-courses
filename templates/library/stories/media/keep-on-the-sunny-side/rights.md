@@ -91,3 +91,11 @@ public domain by age, reasoned below. Metadata saved as raw/bm1899_meta.json and
   the final (ribbon, bow and papers) was zoomed: no letters and no figure.
 - 2.jpg: Spanish alt now names the key as the glossary does: "en La bemol y en 4/4".
 - 3.jpg stays dropped (the lead's decision, Fithian's death year unknown).
+
+## 4.jpg: the card picture, chosen by Hillel 2026-12-24
+
+- East Tennessee Crossing - The Lakes of the Crossing from Clinch Mountain (photograph by Michael Sledjeski, 1 November 2008), Digital Photographs Relating to America's Byways. US National Archives, Record Group 406: Records of the Federal Highway Administration (via Wikimedia Commons), NAID 7718101.
+- https://commons.wikimedia.org/wiki/File:East_Tennessee_Crossing_-_The_Lakes_of_the_Crossing_from_Clinch_Mountain_-_NARA_-_7718101.jpg
+- Licence: PD-US-gov. The National Archives' own description of NAID 7718101, quoted on the Commons file page: "Status: Public domain. Photo by Michael Sledjeski"; the file page is tagged {{PD-USGov}}, creator the Federal Highway Administration's National Scenic Byways Program.
+- Read twice by one reader, 2026-12-24. No people to be recognized and nothing demeaning.
+- The Carter homestead: https://carterfamilyfold.org/heritage/ ("Located at the foot of Clinch Mountain in Hiltons, Virginia", on "the land of the original Carter Family homestead").

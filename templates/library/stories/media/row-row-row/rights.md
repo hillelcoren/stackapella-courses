@@ -96,3 +96,10 @@ other song's media.json (checked against content-lead stories/media/*/media.json
 - 4.jpg: no Tenniel picture on p. 224; text and "THE END." only.
 - links: "original" is now one whole item, The School Bell (the song file's source); the Glee Book link is dropped
   from it. The story's front matter still has two page links and needs the same change.
+
+## 5.jpg: the card picture, chosen by Hillel 2026-12-24
+
+- A rowboat with two oars (photograph, 29 March 2015). Unsplash (via Wikimedia Commons), File:Robert Crawford 2015 (Unsplash).jpg.
+- https://commons.wikimedia.org/wiki/File:Robert_Crawford_2015_(Unsplash).jpg
+- Licence: CC0. The photo's own Unsplash page was up on 4 May 2017 (https://web.archive.org/web/20170504075731/https://unsplash.com/photos/ZytJjcoeyl8), while Unsplash's license page read "All photos published on Unsplash are licensed under Creative Commons Zero" (archived 2 and 30 May 2017); the change of terms came in June 2017.
+- Read twice by one reader, 2026-12-24. No people to be recognized and nothing demeaning.
