@@ -41,3 +41,12 @@ Checked 2026-11-12. Every image was opened and looked at: no drawn, painted or e
 - Met Collection API record https://collectionapi.metmuseum.org/public/collection/v1/objects/501469: "isPublicDomain": true; title "Uilleann Pipe"; culture "Irish"; period "19th century"; medium "Sheepskin, ivory, brass, wood, leather"; creditLine "The Crosby Brown Collection of Musical Instruments, 1889"; primaryImage https://images.metmuseum.org/CRDImages/mi/original/89.4.858 Uilleann pipe.jpg (6540 x 2877, downloaded).
 - The Met's Open Access terms, https://github.com/metmuseum/openaccess: "To the extent possible under law, The Metropolitan Museum of Art has waived all copyright and related or neighboring rights to this dataset using Creative Commons Zero", and "Companion artworks listed in the dataset covered by the policy are identified in the Collection section of the Museum's website with the Creative Commons Zero (CC0) icon." The API documentation (https://metmuseum.github.io/) says "isPublicDomain ... When "true" indicates an artwork in the Public Domain", and that the API gives "corresponding high resolution images (JPEG format) that are in the public domain".
 - This is a 3D object. The photograph is the Met's own and is released under its Open Access (CC0) policy, which licenses the photo itself. The object is 19th century and anonymous.
+
+## 4.jpg: the card picture, chosen by Hillel 2026-12-24
+
+- Glenariff. County Antrim, Ireland (photochrom print, print no. 12068, Detroit Publishing Co. catalogue J, 1905). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons), LC-DIG-ppmsc-09830; LCCN 2002717352.
+- https://hdl.loc.gov/loc.pnp/ppmsc.09830
+- Licence: LoC-no-known-restrictions. The Library of Congress's own Flickr copy, saved on Commons (https://commons.wikimedia.org/wiki/File:Glenariff._County_Antrim,_Ireland_LOC_4427447306.jpg): "Rights Info: No known restrictions on publication."; the Library's record (https://lccn.loc.gov/2002717352), as copied on https://commons.wikimedia.org/wiki/File:Glenariff._County_Antrim,_Ireland-LCCN2002717352.jpg, says the same, and dates the print between 1890 and 1900.
+- Read twice by one reader, 2026-12-24. No people to be recognized and nothing demeaning.
+- What was read: the two Commons pages above, which carry the Library's own words. The Library's page itself (the handle address) turns scripts away and wasn't opened.
+- The picture here is the Library's own scan, not a retouched copy.
