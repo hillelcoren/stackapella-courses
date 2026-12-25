@@ -118,3 +118,8 @@
   restrictions on reproduction.", "[between ca. 1890 and ca. 1900]", print no. "8822", LOT 13419, no. 100.
 - The lamp is now **3.jpg**. Commons API re-read: LicenseShortName "CC0", {{own}}, Wmpearl, {{self|Cc-zero}}.
 - The Lithuanian museum lamp stays in dropped/ (licence seen only via Europeana).
+
+## place-wc-*: the street in Fly the Song, painted 2026-12-25
+
+- Painted from 2.jpg above (Nevsky Prospekt, Library of Congress, no known restrictions), with its sky and light changed to dusk. No signs can be read in it.
+- It's shown in the game, on its links and on its videos (places.json). The song's page keeps the lamp.
