@@ -137,3 +137,10 @@ Not used: Songs of the North, Graham, the Scots Musical Museum, Cunningham, or a
 - 4.jpg evidence fixed: the page names only Finlay Dun. Lady Nairne is not named on it. The cover names no editor
   ("Arranged and compiled from the very best sources").
 - Original link: now the whole Gems item, not leaf n104; es label added.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- View on the Ern, (i.e., Earn), Comrie, Scotland (photochrom print, print no. 13157). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LCCN 2001705955. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2001705955/. Downloaded from https://commons.wikimedia.org/wiki/File:View_on_the_Ern,_(i.e.,_Earn),_Comrie,_Scotland-LCCN2001705955.tif
+- Licence: PD-old. The Library's own page could not be opened on 2026-12-25; the Commons file page carries its record (LCCN 2001705955, a photochrom, about 1890 to 1900). No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed.

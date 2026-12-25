@@ -64,3 +64,10 @@ Checked 2026-11-13. Every image was opened and looked at: no drawn, painted or e
 - Old media.json and links.md: dropped/media.before-check11.json and dropped/links.before-check11.md.
 
 - Lead, 2026-11-13: the Four Nations page (Boulton d. 1935, Somervell d. 1937) dropped: the song page is withheld only by Boulton's term, so under life+100 it could reopen while Somervell's setting is still protected. The harp is now 2.jpg.
+
+## 3.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Town and lake, Bala, Wales (photochrom print, print no. 10547). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-07350; LCCN 2001703413; LOT 13408, no. 014. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2001703413/. Downloaded from https://commons.wikimedia.org/wiki/File:Town_and_lake,_Bala,_Wales-LCCN2001703413.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/item/2001703413/, read through the Wayback Machine, capture of 2025-04-30): photochrom, "No known restrictions on reproduction." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 3-wc-*: a watercolor painted from it, with its sky, light and colors changed.

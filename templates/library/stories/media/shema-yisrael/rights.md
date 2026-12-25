@@ -82,3 +82,10 @@ square rosettes and a carved fan, its door a plain panel (drawing) or an oval or
   CC BY-SA except "SalomonSulzerSaal2.jpg" (public domain claim, 1320 x 1845, portrait, unclear author "e.H.").
 - Mezuzah cases on Commons with a clean licence: none landscape, large and clearly sourced enough to beat the
   Stadttempel views.
+
+## 3.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Stephany (i.e., Stephanie) Bridge, Vienna, Austro-Hungary (photochrom print, print no. 6443). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LCCN 2002708410. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002708410/. Downloaded from https://commons.wikimedia.org/wiki/File:Stephany_(i.e.,_Stephanie)_Bridge,_Vienna,_Austro-Hungary-LCCN2002708410.tif
+- Licence: PD-old. The Library's own page could not be opened on 2026-12-25; the Commons file page carries its record (LCCN 2002708410, a photochrom, about 1890 to 1900). No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 3-wc-*: a watercolor painted from it, with its sky, light and colors changed.

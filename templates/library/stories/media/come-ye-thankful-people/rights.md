@@ -82,3 +82,10 @@ opened and looked at. One photograph on the page (3.jpg); no people in any image
   show no people; the carvings are crowned badges.
 - links.md original reduced to one link, the 1844 book's item page. Both old links were pages pictured as 1.jpg and
   2.jpg.
+
+## 4.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Malvern Wells, England (photochrom print, print no. 11053). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LCCN 2002697061. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002697061/. Downloaded from https://commons.wikimedia.org/wiki/File:Malvern_Wells,_England-LCCN2002697061.tif
+- Licence: PD-old. The Library's own page could not be opened on 2026-12-25; the Commons file page carries its record (LCCN 2002697061, a photochrom, about 1890 to 1900). No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 4-wc-*: a watercolor painted from it, with its sky, light and colors changed.

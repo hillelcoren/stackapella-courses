@@ -95,3 +95,10 @@ Music|Bouchard").
 - 1.jpg caption: "he made" is now "he compiled" (es "compiló"), as the story calls him the compiler.
 - 4.jpg alt: the inner quotation marks are now 'in the presence of', as the story quotes it.
 - Bouchard's death year is not known, but a plate of 1772 puts her death long before 1926.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- "Ithaca, N.Y., East Hill from South Hill", tinted halftone postcard no. 3473, Hugh C. Leighton Co., Portland, Maine, printed in Germany. Wikimedia Commons (scan of the postcard). No call number given. Date: about 1908.
+- Page: https://commons.wikimedia.org/wiki/File:Ithaca_-_East_Hill_from_south_hill.jpg. Downloaded from https://commons.wikimedia.org/wiki/File:Ithaca_-_East_Hill_from_south_hill.jpg
+- Licence: PD-old. A postcard of about 1908 with no photographer named: published before 1931, so out of copyright in the US. The Commons file page (read 2026-12-25) tags it {{PD-US-expired}}.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed. The painting leaves out the lettering along the bottom.

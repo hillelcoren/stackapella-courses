@@ -96,3 +96,10 @@ file's raw metadata (the `rightsadvisory` field). The image files themselves cam
     "Public Domain" badge on it.
   - A 3D object: the photograph is the Met's own, released under CC0 by the Met. The chair (1840 to 1860, maker
     unnamed) is long out of copyright. No people, no trademark.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Sabbathday Lake, Me., Near Shaker Village, postcard, Detroit Publishing Company; its white border is cropped off. The New York Public Library, The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography Collection, Detroit Publishing Company postcards (via Wikimedia Commons). NYPL b12647398, image 79305. Date: after 1898.
+- Page: https://digitalcollections.nypl.org/items/510d47da-6292-a3d9-e040-e00a18064a99. Downloaded from https://commons.wikimedia.org/wiki/File:Sabbathday_Lake,_Me.,_Near_Shaker_Village_(NYPL_b12647398-79305).tiff
+- Licence: PD-old. An anonymous color postcard of the Detroit Publishing Company, dated "after 1898": the Commons file page (read 2026-12-25) tags it {{PD-1923}}, published before 1923 and so out of copyright in the US.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed.

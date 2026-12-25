@@ -168,3 +168,10 @@ sips -c and --cropOffset on the BMP, then -Z 1600 to JPEG at quality 82). Every 
   sips BMP round trip, -Z 1600, jpeg 82. New caption from p. 205 (read on the scan): "The best known of the other
   traditional antiphonal settings exists in two or three forms, the oldest of which appears to be the one given
   below (C)." Old final, if the lead rules Latin transliteration fine: dropped/4-uncropped-shows-adonai.jpg.
+
+## 6.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Petit fontan, near Odessa, Russia, (i.e., Ukraine) (photochrom print). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-03864; LCCN 2001697472; LOT 13419, no. 079. Date: about 1896.
+- Page: https://www.loc.gov/pictures/item/2001697472/. Downloaded from https://commons.wikimedia.org/wiki/File:Petit_fontan,_near_Odessa,_Russia,_(i.e.,_Ukraine)-LCCN2001697472.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2001697472/, read through the Wayback Machine, capture of 2025-05-14): photochrom, "No known restrictions on reproduction." Commons names Pyotr Pavlov as the photographer; the print was published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 6-wc-*: a watercolor painted from it, with its sky, light and colors changed.

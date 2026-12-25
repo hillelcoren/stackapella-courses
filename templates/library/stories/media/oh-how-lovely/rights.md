@@ -129,3 +129,10 @@ How Lovely Is the Evening"; not reused.)
 - 2.jpg FIX (alt). The voice numbers 1, 2, 3 at the left are cut by the edge of the scan itself (raw checked), so
   the alt now says so.
 - links: original is the whole Educational Music Course item, not leaf n32.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Düsseldorf from the Rhine, the Rhine, Germany (photochrom print). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsca-00828; LCCN 2002714104; LOT 13411, no. 0828. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002714104/. Downloaded from https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_from_the_Rhine,_the_Rhine,_Germany-LCCN2002714104.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2002714104/, read through the Wayback Machine, capture of 2025-12-05): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed. The painting leaves out the two men at the right.

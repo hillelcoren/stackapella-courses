@@ -206,3 +206,10 @@ Gathered 2026-11-13. Adds one image to the live page, which shows 1.jpg (Millenn
 - licenceEvidence fixed: it no longer infers Grosvenor's death; the rights rest on the covenant text alone.
 
 Lead, 2026-11-13: files renumbered into page order (the covenant is now 1.jpg, Millennial Praises 2.jpg).
+
+## 4.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- South (front) and west elevations, Shaker Church Family Dwelling House, Shaker Village Road, Canterbury, Merrimack County, New Hampshire (photograph by Bill Finney, 1976, for the Historic American Buildings Survey); the film's border is cropped off. Library of Congress, Prints and Photographs Division, Historic American Buildings Survey (via Wikimedia Commons). HABS NH,7-CANT,4-5. Date: 1976.
+- Page: https://www.loc.gov/pictures/item/nh0060.photos.105390p. Downloaded from https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Bill_Finney,_Photographer_1976_SOUTH_(FRONT)_AND_WEST_ELEVATIONS_-_Shaker_Church_Family_Dwelling_House,_Shaker_Village_Road,_Canterbury,_Merrimack_HABS_NH,7-CANT,4-5.tif
+- Licence: PD-US-gov. The Commons file page (read 2026-12-25) tags it {{PD-USGov-NPS}} and gives the Library of Congress as its source. The Library's rights statement for the collection: "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted." Its title names the survey's own photographer and no other source.
+- 4-wc-*: a watercolor painted from it, with its sky, light and colors changed and the picture colored from black and white.

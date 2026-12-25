@@ -148,3 +148,10 @@ the Smithsonian as CC0 in its Open Access programme (with one caveat, below).
   Orchestra", "The Carol Singers", matrix "5672", and the item carries DAHR disc 2000152889 and date 1917-07-09. A US
   recording published in 1917, so public domain in the US since 2022 by the Music Modernization Act. DAHR's page
   itself answered with a challenge and was not read.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- On the road to Jericho, Khan-el-Ahmar, Holy Land, (i.e., West Bank) (photochrom print). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsca-02718; LCCN 2002725031; LOT 13424, no. 081. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002725031/. Downloaded from https://commons.wikimedia.org/wiki/File:On_the_road_to_Jericho,_Khan-el-Ahmar,_Holy_Land,_(i.e.,_West_Bank)-LCCN2002725031.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2002725031/, read through the Wayback Machine, capture of 2025-11-01): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed.

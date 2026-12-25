@@ -172,3 +172,10 @@ any final.
   spice box.--Made in form of a tower resting on a base. Supposed to have been manufactured in Laupheim, Germany,
   about 1740. Height, 8 inches. (Plate 3 (lower), fig. 4, Cat. No. 130297, U.S.N.M.)"; "Immanuel Moses Casanowicz
   ... Died, September 26, 1927".
+
+## 4.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- The River Jordan, Holy Land (photochrom print); cropped to the river, the man sitting at its left edge left out. Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsca-02716; LCCN 2002725029; LOT 13424, no. 079. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002725029/. Downloaded from https://commons.wikimedia.org/wiki/File:The_River_Jordan,_Holy_Land-LCCN2002725029.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/item/2002725029/, read through the Wayback Machine, capture of 2023-02-02): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 4-wc-*: a watercolor painted from it, with its sky, light and colors changed. The photo is cropped to the river: a man with a rifle sits at the left of the whole print.

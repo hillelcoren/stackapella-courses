@@ -122,4 +122,4 @@
 ## place-wc-*: the street in Fly the Song, painted 2026-12-25
 
 - Painted from 2.jpg above (Nevsky Prospekt, Library of Congress, no known restrictions), with its sky and light changed to dusk. No signs can be read in it.
-- It's shown in the game, on its links and on its videos (places.json). The song's page keeps the lamp.
+- It's shown in the game, on its links and on its videos (places.json). The song's page shows a painting of the same street, from 2.jpg (2-wc-*, 2026-12-25); the lamp stays in its story as 3.jpg.

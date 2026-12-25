@@ -123,3 +123,10 @@ Checker, 2026-11-13: the Alvin record's licence field, read through the Wayback 
 http://web.archive.org/web/20260830054609/https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record%3A55063):
 "Licensing of the work: Public Domain Mark (No Known Copyright)"; shelfmark "Utl.vok.mus. i tr. 611". Mitjana (the
 1909 book, now 2.jpg) died 1921, so Spain's life plus 80 for authors who died before 1987 also ended, in 2001.
+
+## 4.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Grand Canal and Doges' Palace by moonlight, Venice, Italy (photochrom print, print no. 8691). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-06723; LCCN 2001701063; LOT 13434, no. 295. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2001701063/. Downloaded from https://commons.wikimedia.org/wiki/File:Grand_Canal_and_Doges%27_Palace_by_moonlight,_Venice,_Italy-LCCN2001701063.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2001701063/, read through the Wayback Machine, capture of 2017-09-02): photochrom, "No known restrictions on reproduction." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 4-wc-*: a watercolor painted from it, with its sky, light and colors changed. The painting leaves out the ship and its flag at the left.

@@ -98,3 +98,10 @@ digiCULT IIIF server, mab.digicult-verbund.de.
 - Listen: both loc.gov pages were read through Wayback captures (2026-01-16 and 2026-02-06). Their Rights & Access
   says all recordings published before 1923 entered the public domain on 1 January 2022; the IA mirrors say "Public
   domain" with the PD Mark. 1906 in German and 1912 in English, as labelled.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Bonn, the Rhine, Germany (photochrom print). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsca-00787; LCCN 2002714063; LOT 13411, no. 0787. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002714063/. Downloaded from https://commons.wikimedia.org/wiki/File:Bonn,_the_Rhine,_Germany-LCCN2002714063.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2002714063/, read through the Wayback Machine, capture of 2025-04-05): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed.

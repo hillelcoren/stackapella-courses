@@ -156,3 +156,10 @@ likewise requires originality.
   stanzas, the first beginning "Alas my loue", under a capital A decorated with flowers (zoomed: floral only).
 - **4.jpg belongs to Greensleeves only.** What Child Is This is getting its own song page soon: this image (Bramley and
   Stainer No. XIV) must not be reused there; that page needs its own images.
+
+## 6.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Windsor, view of the castle from the river, England (photochrom print, print no. 1517). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-08597; LCCN 2002696958; LOT 13415, no. 610. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002696958/. Downloaded from https://commons.wikimedia.org/wiki/File:Windsor,_view_of_the_castle_from_the_river,_England-LCCN2002696958.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2002696958/, read through the Wayback Machine, capture of 2025-04-14): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 6-wc-*: a watercolor painted from it, with its sky, light and colors changed.

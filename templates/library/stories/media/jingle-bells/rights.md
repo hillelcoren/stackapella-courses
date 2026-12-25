@@ -75,3 +75,10 @@ Checked 2026-11-12. Originals in raw/ (all downloaded in this run; raw/ was empt
   CC0 metadata but no CC0 image. The Met's Brewster & Co. sleigh drawings are PD, but the closest in date (about
   1860) is "The 'Albert' sleigh", a two-seat design marked Montreal, not the one-horse open sleigh of the song.
 - A photograph of Pierpont: none found with a clear free licence from a holder.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- "Snow on Boston Common", photograph in Pictorial Guide to Boston and the Country Around (Boston, 1902); the photographer isn't named. Internet Archive Book Images, item pictorialguideto00bost (via Wikimedia Commons). pictorialguideto00bost, image n68. Date: about 1902.
+- Page: https://commons.wikimedia.org/wiki/File:Snow_on_Boston_Common,_circa_1902_(14595657548).jpg. Downloaded from https://commons.wikimedia.org/wiki/File:Snow_on_Boston_Common,_circa_1902_(14595657548).jpg
+- Licence: PD-old. Printed in a Boston guidebook of about 1902, so out of copyright in the US (published before 1931); no photographer is named. The Commons file page (read 2026-12-25) carries "Flickr-no known copyright restrictions", as the Internet Archive gave it.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed and the picture colored from black and white.

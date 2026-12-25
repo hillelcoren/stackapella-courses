@@ -103,3 +103,10 @@ other song's media.json (checked against content-lead stories/media/*/media.json
 - https://commons.wikimedia.org/wiki/File:Robert_Crawford_2015_(Unsplash).jpg
 - Licence: CC0. The photo's own Unsplash page was up on 4 May 2017 (https://web.archive.org/web/20170504075731/https://unsplash.com/photos/ZytJjcoeyl8), while Unsplash's license page read "All photos published on Unsplash are licensed under Creative Commons Zero" (archived 2 and 30 May 2017); the change of terms came in June 2017.
 - Read twice by one reader, 2026-12-24. No people to be recognized and nothing demeaning.
+
+## 6.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Exterior perspective of east arch, Weaverland Bridge over the Conestoga River, Lancaster County, Pennsylvania (photograph by Jet Lowe, 2003, for the Historic American Engineering Record). Library of Congress, Prints and Photographs Division, Historic American Engineering Record (via Wikimedia Commons). HAER PA-589-4. Date: 2003.
+- Page: https://commons.wikimedia.org/wiki/File:Weaverland_Bridge.jpg. Downloaded from https://commons.wikimedia.org/wiki/File:Weaverland_Bridge.jpg
+- Licence: PD-US-gov. The Commons file page (read 2026-12-25) tags it {{PD-USGov}} and gives the Library of Congress as its source. The Library's rights statement for the collection: "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted." Its title names the survey's own photographer and no other source.
+- 6-wc-*: a watercolor painted from it, with its sky, light and colors changed and the picture colored from black and white.

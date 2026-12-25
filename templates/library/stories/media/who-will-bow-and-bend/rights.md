@@ -101,3 +101,10 @@ and life plus 100, and are not used.
   Library, 1838, Vol. 7, "This work is available under the Creative Commons, Public Domain Mark".
 - placement.md: both anchors had a closing quote after "willow" that is not in the story; fixed, en and es.
 - links.md gets en and es labels for the original.
+
+## 3.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- View looking northwest, Shaker Church Family Syrup Shop, Shaker Village Road, Canterbury, Merrimack County, New Hampshire (photograph by Elmer R. Pearson, 1969, for the Historic American Buildings Survey); the film's border is cropped off. Library of Congress, Prints and Photographs Division, Historic American Buildings Survey (via Wikimedia Commons). HABS NH,7-CANT,13-1. Date: 1969.
+- Page: https://www.loc.gov/pictures/item/nh0067.photos.105380p. Downloaded from https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Elmer_R._Pearson,_Photographer_1969_VIEW_LOOKING_NORTHWEST_-_Shaker_Church_Family_Syrup_Shop,_Shaker_Village_Road,_Canterbury,_Merrimack_County,_HABS_NH,7-CANT,13-1.tif
+- Licence: PD-US-gov. The Commons file page (read 2026-12-25) tags it {{PD-USGov-NPS}} and gives the Library of Congress as its source. The Library's rights statement for the collection: "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted." Its title names the survey's own photographer and no other source.
+- 3-wc-*: a watercolor painted from it, with its sky, light and colors changed and the picture colored from black and white.

@@ -106,3 +106,10 @@ life plus 100 (Mexico).
   this song but another Shaker hymn of 1847 that also promises the faithful treasure. Show-through on 3.jpg (read
   flipped): hymn 74's heading and verse from North Union, Ohio, harmless and faint.
 - links.md: en and es labels added for the Winterthur original.
+
+## 4.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Copy of a photograph taken about 1904 showing part of the Enfield, New Hampshire, Shaker community with the Great Stone House in the center (copy photo by Albern Color Research, Inc., for the Historic American Buildings Survey). Library of Congress, Prints and Photographs Division, Historic American Buildings Survey (via Wikimedia Commons). HABS NH,5-ENFI.V,1-1. Date: about 1904 (copied for the survey in July 1960).
+- Page: https://www.loc.gov/pictures/item/nh0020.photos.104892p/. Downloaded from https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Copy_photo-_Albern_Color_Research,_Inc.,_Philadelphia,_July_1960_COPY_OF_A_PHOTOGRAPH_TAKEN_ca._1904_SHOWING_PART_OF_THE_ENFIELD,_NEW_HAMPSHIRE_HABS_NH,5-ENFI.V,1-1.tif
+- Licence: PD-old. An anonymous photograph of about 1904: the Library of Congress record (read through the Wayback Machine, capture of 2017-06-08) titles it "COPY OF A PHOTOGRAPH TAKEN ca. 1904" and names no photographer, only the firm that copied it in 1960, and a faithful copy adds no new right. Published before 1931, or unpublished and more than 120 years old, it is out of copyright in the US; anonymous, it is out of copyright in the EU 70 years after it was made public or made. The record's advisory: "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted."
+- 4-wc-*: a watercolor painted from it, with its sky, light and colors changed and the picture colored from black and white.

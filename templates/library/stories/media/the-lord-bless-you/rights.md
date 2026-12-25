@@ -118,3 +118,10 @@ James translators died in the 1600s; nothing else by a named person is printed o
   paragraph mark; no initial or border ornament.
 - 3.jpg: Princeton record re-read (1905, no rights field). Only "Peter C. Lutkin" is credited on the page; no editor
   is named on it.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Field Columbian Museum, Jackson Park, Chicago, photochrom print, Detroit Photographic Co., 1901 (cleaned copy by the Commons editor trialsanderrors). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsca-18167. Date: 1901.
+- Page: https://www.loc.gov/pictures/resource/ppmsca.18167/. Downloaded from https://commons.wikimedia.org/wiki/File:Field_Columbian_Museum,_Jackson_Park,_Chicago,_1901.jpg
+- Licence: PD-old. A photochrom of 1901 with no photographer named: published before 1931, so out of copyright in the US. The Commons file page (read 2026-12-25) names the Library of Congress, digital ID ppmsca.18167, as its source and tags it {{PD-US-1923}}.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed. The painting leaves out the three girls at the water.

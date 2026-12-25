@@ -81,3 +81,10 @@ round trip, which drops all metadata. No photographs on this page: all three are
 - No people on any page: the tandem is drawn with no riders, and the cover is type and ornament. The owner's
   signature is cropped off 2.jpg. "Columbia" appears only in the catalogue's text, not as a logo.
 - No changes.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Rotten Row and Hyde Park Corner, London, England (photochrom print, print no. 10277). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-08575; LCCN 2002696936; LOT 13415, no. 588. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002696936/. Downloaded from https://commons.wikimedia.org/wiki/File:Rotten_Row_and_Hyde_Park_Corner,_London,_England-LCCN2002696936.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2002696936/, read through the Wayback Machine, capture of 2025-04-02): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed.

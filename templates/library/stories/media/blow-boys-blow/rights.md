@@ -137,3 +137,10 @@ LoC record, Wayback snapshot of 2026-01-28). Every word in each final image was 
   line showing.
 - links.md: "original" was p. 32 (n53), the page 2.jpg shows; it is now the item page. The second "original" (Smith
   p. 38) is removed.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Tynemouth, Newcastle-on-Tyne, England (photochrom print, print no. 1545). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-08746; LCCN 2002708007; LOT 13415, no. 759. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002708007/. Downloaded from https://commons.wikimedia.org/wiki/File:Tynemouth,_Newcastle-on-Tyne,_England-LCCN2002708007.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2002708007/, read through the Wayback Machine, capture of 2026-01-09): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed.

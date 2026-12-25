@@ -108,3 +108,10 @@ Checked 2026-11-12. Originals in raw/ (all downloaded in this run; raw/ was empt
   years, so life plus 70 is not shown to have ended in the EU and Israel. Dropped.
 - Met Welsh triple harp 15.117 ("18th century (?)", no maker named, also CC0): not viewed; 89.4.1087 was preferred
   because it is dated and attributed.
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Dolgelly and Cader Idris (i.e. Dolgellau and Cadair Idris), Wales (photochrom print, print no. 10543). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-07410; LCCN 2001703473; LOT 13408, no. 074. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2001703473/. Downloaded from https://commons.wikimedia.org/wiki/File:Dolgelly_and_Cader_Idris_(i.e._Dolgellau_and_Cadair_Idris),_Wales-LCCN2001703473.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2001703473/, read through the Wayback Machine, capture of 2025-08-19): photochrom, "No known restrictions on reproduction." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed.

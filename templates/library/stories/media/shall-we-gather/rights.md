@@ -118,3 +118,10 @@ the three songbooks: no hits). Makers' death years checked for every work printe
   2011 photograph, Wikimedia Commons (CC0)". Alt: the wreaths hang on the column bases, not the doorways.
 - 4.jpg: alt quote of Revelation 22:1 tidied (a stray closing quote).
 - Links: es labels added; listen record re-read (PD Mark, 1924, MMA wording as quoted).
+
+## 5.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- Up the Delaware from the Water Gap (photochrom print). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsca-18085; LCCN 2008678285; LOT 13923, no. 277. Date: 1900.
+- Page: https://www.loc.gov/pictures/item/2008678285/. Downloaded from https://commons.wikimedia.org/wiki/File:Up_the_Delaware_from_the_Water_Gap-LCCN2008678285.jpg
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2008678285/, read through the Wayback Machine, capture of 2020-01-27): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 5-wc-*: a watercolor painted from it, with its sky, light and colors changed.

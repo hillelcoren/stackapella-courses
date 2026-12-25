@@ -122,3 +122,10 @@ download of leaf 69 (printed p. 63) and shows the same page as scans/hb-check/ew
   a maker, so wherever a longer term (life plus 100) still runs for her, the song page is withheld and these pages go
   with it. Kept.
 - The set now has two images.
+
+## 4.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
+
+- "Louisville, Ky.", engraving from the Ladies' Repository, October 1854; cropped to the picture. The New York Public Library, The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: I. N. Phelps Stokes Collection of American Historical Prints (via Wikimedia Commons). Stokes C.1853-G-43i; image 54970. Date: 1854.
+- Page: https://digitalcollections.nypl.org/items/510d47d9-7d0f-a3d9-e040-e00a18064a99. Downloaded from https://commons.wikimedia.org/wiki/File:Louisville,_Ky_(NYPL_Hades-118819-54970).tif
+- Licence: PD-old. Printed in October 1854: out of copyright everywhere by age. The Commons file page (read 2026-12-25) tags it {{PD-old-auto-expired}}.
+- 4-wc-*: a watercolor painted from it, with its sky, light and colors changed and the picture colored from black and white.
