@@ -96,3 +96,10 @@ Checked 2026-11-13. Originals in raw/; finals made with sips only (BMP round tri
 - The Met's other Hanukkah lamps (889186, 928696, 192064, 751313): fine on rights, but 912984 is German, as the
   hymn is, and plain of any figure. Italian lamps often carry a figure of Judith; none was used.
 - National Library of Israel manuscripts: not needed once the two printed pages the story cites were found.
+
+## 4.jpg: the song's card and its watercolor, with the lamp seen at once and lit (2026-12-25)
+
+- A Hanukkah lamp with all its lights, for the eighth night (photograph, December 11, 2026; the file's Hebrew description: "a hanukkiah with all the candles (eighth candle of Hanukkah)"). Wikimedia Commons. File:8nerot.jpg. Date: December 11, 2026.
+- Page: https://commons.wikimedia.org/wiki/File:8nerot.jpg. Downloaded from https://commons.wikimedia.org/wiki/File:8nerot.jpg
+- Licence: CC0. The Commons file page (read 2026-12-25): own work of its uploader and photographer, named there as עמית לונן, dedicated to the public domain under CC0 1.0. Its categories place it in Israel. A plain present-day lamp: no figure, no words, no maker's mark, nobody in the picture.
+- 4-wc-*: a watercolor painted from it, with its sky, light and colors changed.

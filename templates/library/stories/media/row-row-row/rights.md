@@ -106,7 +106,7 @@ other song's media.json (checked against content-lead stories/media/*/media.json
 
 ## 6.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
 
-- Exterior perspective of east arch, Weaverland Bridge over the Conestoga River, Lancaster County, Pennsylvania (photograph by Jet Lowe, 2003, for the Historic American Engineering Record). Library of Congress, Prints and Photographs Division, Historic American Engineering Record (via Wikimedia Commons). HAER PA-589-4. Date: 2003.
-- Page: https://commons.wikimedia.org/wiki/File:Weaverland_Bridge.jpg. Downloaded from https://commons.wikimedia.org/wiki/File:Weaverland_Bridge.jpg
-- Licence: PD-US-gov. The Commons file page (read 2026-12-25) tags it {{PD-USGov}} and gives the Library of Congress as its source. The Library's rights statement for the collection: "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted." Its title names the survey's own photographer and no other source.
-- 6-wc-*: a watercolor painted from it, with its sky, light and colors changed and the picture colored from black and white.
+- Derwentwater, Scarfclose Bay, Lake District, England (photochrom print, print no. 10012). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-08495; LCCN 2002696856; LOT 13415, no. 508. Date: about 1890 to 1900.
+- Page: https://www.loc.gov/pictures/item/2002696856/. Downloaded from https://commons.wikimedia.org/wiki/File:Derwentwater,_Scarfclose_Bay,_Lake_District,_England-LCCN2002696856.tif
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2002696856/marc/, read through the Wayback Machine, capture of 2016-07-23): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- 6-wc-*: a watercolor painted from it, with its sky, light and colors changed.

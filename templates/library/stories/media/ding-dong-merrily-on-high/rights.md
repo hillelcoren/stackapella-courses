@@ -12,7 +12,7 @@ Checked 2026-11-19 (the courses lead's carol-versions lane, a picture subagent u
 
 ## 2.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
 
-- General view, Dijon, France (photochrom print). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LCCN 2001698104. Date: about 1890 to 1900.
+- General view, Dijon, France (photochrom print). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-05014; LCCN 2001698104; LOT 13418, no. 108. Date: about 1890 to 1900.
 - Page: https://www.loc.gov/pictures/item/2001698104/. Downloaded from https://commons.wikimedia.org/wiki/File:General_view,_Dijon,_France-LCCN2001698104.tif
-- Licence: PD-old. The Library's own page could not be opened on 2026-12-25; the Commons file page carries its record (LCCN 2001698104, a photochrom, about 1890 to 1900). No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2001698104/, read through the Wayback Machine, capture of 2016-07-02): photochrom, "No known restrictions on reproduction." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
 - 2-wc-*: a watercolor painted from it, with its sky, light and colors changed.

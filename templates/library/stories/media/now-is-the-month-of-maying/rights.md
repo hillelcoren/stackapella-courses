@@ -116,7 +116,7 @@ a public-domain page adds no new right.
 
 ## 6.jpg: the song's card and its watercolor, a place instead of a thing or a flat building front (2026-12-25)
 
-- Magdalen Tower, from the river, Oxford, England (photochrom print, print no. 10084). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LCCN 2002708031. Date: about 1890 to 1900.
+- Magdalen Tower, from the river, Oxford, England (photochrom print, print no. 10084). Library of Congress, Prints and Photographs Division, Photochrom Print Collection (via Wikimedia Commons). LC-DIG-ppmsc-08770; LCCN 2002708031; LOT 13415, no. 783. Date: about 1890 to 1900.
 - Page: https://www.loc.gov/pictures/item/2002708031/. Downloaded from https://commons.wikimedia.org/wiki/File:Magdalen_Tower,_from_the_river,_Oxford,_England-LCCN2002708031.tif
-- Licence: PD-old. The Library's own page could not be opened on 2026-12-25; the Commons file page carries its record (LCCN 2002708031, a photochrom, about 1890 to 1900). No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2002708031/marc/, read through the Wayback Machine, capture of 2016-08-04): photochrom, "No known restrictions on publication." No photographer is named: an anonymous print, published more than a century ago. The Commons file page (read 2026-12-25) names the Library of Congress as source and gives it as public domain.
 - 6-wc-*: a watercolor painted from it, with its sky, light and colors changed.
