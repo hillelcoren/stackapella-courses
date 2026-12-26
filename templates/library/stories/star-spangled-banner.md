@@ -22,13 +22,13 @@ reviewed: false
 searches: who wrote the star spangled banner | star spangled banner who wrote the music | star spangled banner meaning line by line | star spangled banner third verse meaning | when did the star spangled banner become the national anthem | why is star spangled banner so hard to sing | what key is the star spangled banner in | star spangled banner satb | star spangled banner alto part
 ---
 
-The Star-Spangled Banner, often searched for by its first words, "O say can you see", is the national anthem of the United States. Francis Scott Key, a lawyer, wrote the words in September 1814, after watching British ships bombard Fort McHenry at Baltimore through a day and a night [^sonneck][^npskey]. The tune is older and English: John Stafford Smith wrote it for a London music club in about 1775 [^sonneck][^nmahmel]. Congress made the song the national anthem in 1931 [^house][^usc]. Key wrote four verses, but the first is the one people sing. Its tune spans a twelfth, an octave and a half, which is why it has a name for being hard to sing [^npsanthem].
+The Star-Spangled Banner, often searched for by its first words, "O say can you see", is the national anthem of the United States. Francis Scott Key, a lawyer, wrote the words in September 1814, after watching British ships bombard Fort McHenry at Baltimore through a day and a night [^sonneck][^npskey]. The tune is older and English: John Stafford Smith wrote it for a London music club in about 1775 [^sonneck][^nmahmel]. Congress made the song the national anthem in 1931 [^house][^usc]. Key wrote four verses, but the first is the one people sing. Its tune spans a twelfth, an octave and a half [^twice55], which is why it has a name for being hard to sing [^npsanthem].
 
 ## Where it comes from
 
 **Why Key was there.** In August 1814, during the War of 1812, the British took Washington and arrested a Maryland doctor, William Beanes [^sonneck][^npskey]. His friends asked Key, a lawyer in Georgetown, to win his release. Key sailed out to the British fleet with John Skinner, the American agent for prisoners, and the British agreed to let the doctor go. But they were about to attack Baltimore, so they would not let the Americans leave until it was over [^sonneck][^npskey].
 
-**The night of 13 September.** The bombardment of Fort McHenry began on the morning of 13 September and lasted about 25 hours [^sonneck][^npsfomc]. Key told the story afterward to his brother-in-law, Roger Taney, who wrote it down more than forty years later. By that account Key and Skinner paced the deck all night. While the shells kept coming, they knew the fort had not given up. Then the firing stopped before dawn, and they could not tell why. When the light came, they saw the American flag still flying [^sonneck].
+**The night of 13 September.** The bombardment of Fort McHenry began on the morning of 13 September and lasted about 25 hours [^sonneck][^npsfomc]. Key told the story afterward to his brother-in-law, Roger Taney, who wrote it down more than forty years later. By that account Key and Skinner stayed on deck through the night, watching the shells. While the shells kept coming, they knew the fort had not given up. Then the firing stopped before dawn, they could not tell why, and they paced the deck until morning. When the light came, they saw the American flag still flying [^sonneck].
 
 **The words.** Key told Taney that he began the song on deck, making notes on the back of a letter, finished it in the boat on the way to shore, and wrote it out at a hotel in Baltimore that night [^sonneck]. It was printed within days as a broadside, a single sheet, headed "Defence of Fort M'Henry". This is the earliest known printing, and the Library of Congress dates it to about 17 September [^locprint][^nmah]. The Baltimore Patriot printed the words on 20 September and the Baltimore American the next day. Both named the tune, "Anacreon in Heaven", and neither named Key [^sonneck].
 
@@ -38,7 +38,7 @@ The Star-Spangled Banner, often searched for by its first words, "O say can you 
 
 **Myth and record.** Often told: Key was a prisoner on a British ship, and he set his words to an old drinking song. What the record shows: he was held back, but not as a captive of war. In Taney's account he was first lodged on a British frigate, then sent back to his own American vessel under guard, and he watched the battle from there [^sonneck]. The Park Service puts him on the American truce ship too, though the Smithsonian's page says a British troopship [^npsfomc][^nmahkey]. The Library of Congress says plainly that the tune was not a bawdy drinking song [^locbring]. Its first words do praise wine as well as love and music, but it was a club's formal song, sung by a solo voice with everyone joining the refrain [^sonneck][^nmahmel].
 
-**How it became the anthem.** By the Smithsonian's account, the Navy ordered it played at morning flag raising in 1889 [^nmahanth], and in 1916 President Woodrow Wilson ordered it used on military occasions [^npsanthem][^hoover]. John Linthicum, a congressman from Maryland, brought in the bill that finally succeeded in 1929 [^house][^hoover]. It passed the House in April 1930 and the Senate on 3 March 1931, and President Herbert Hoover signed it that same day [^house][^hoover]. The law names the song's words and music as the national anthem. It sets no key, harmony or arrangement [^usc].
+**How it became the anthem.** By the Smithsonian's account, the Navy ordered it played at morning flag raising in 1889 [^nmahanth]; the Library of Congress says it did so on John Philip Sousa's advice [^locbring]. In 1916 President Woodrow Wilson ordered it used on military occasions [^npsanthem][^hoover]. In 1929 John Linthicum, a congressman from Maryland, brought in the bill that finally succeeded [^house][^hoover]. It passed the House in April 1930 and the Senate on 3 March 1931, and President Herbert Hoover signed it that same day [^house][^hoover]. The law names the song's words and music as the national anthem. It sets no key, harmony or arrangement [^usc].
 
 ### Timeline
 
@@ -60,7 +60,7 @@ Key wrote four verses, and each ends with the flag waving "o'er the land of the 
 
 **Verse 3.** Key turns on the enemy. Where are the men who boasted that war would leave Americans with no home and no country? Their own blood, he says, has washed away the dirt of their footsteps. Then comes the line most argued over: "No refuge could save the hireling and slave" from flight or death [^carr1814]. A hireling is someone who fights for pay.
 
-What Key meant by "slave" is not settled, and he left no explanation that historians know of [^gbh]. In this war thousands of enslaved people escaped to the British, who offered freedom, and some of the men fought in a British unit, the Corps of Colonial Marines [^hnn][^gbh]. Many historians think Key meant them, and some hear the line rejoicing in their deaths [^gbh]. One music historian reads it as aimed at the whole British force, white soldiers and Black marines alike, and argues that the song does not celebrate slavery [^hnn]. Others take the phrase as a stock insult for a king's soldiers [^gbh]. The National Park Service, which keeps Fort McHenry, says it is not clear what Key intended [^npsfomc]. Key's own life is part of the discussion: he owned enslaved people, freed some of them, went to court for some people seeking their freedom and against others, and opposed abolition [^npsfomc].
+What Key meant by "slave" is not settled, and he left no explanation that historians know of [^gbh]. In this war thousands of enslaved people escaped to the British, who offered freedom, and some of the men fought in a British unit, the Corps of Colonial Marines [^hnn][^gbh]. Many historians think Key meant them, and some hear the line rejoicing in their deaths [^gbh]. One music historian also takes "slave" to mean the Black marines, but reads the verse as an attack on the whole British force, white and Black, and argues that the song does not celebrate slavery [^hnn]. Others take the phrase as a stock insult for a king's soldiers [^gbh]. The National Park Service, which keeps Fort McHenry, says it is not clear what Key intended [^npsfomc]. Key's own life is part of the discussion: he owned enslaved people, freed some of them, went to court for some people seeking their freedom and against others, and opposed abolition [^npsfomc].
 
 The verse was being left out long before that debate. In 1914 Sonneck wrote that it was often omitted, because its bitterness toward the English no longer suited two friendly nations [^sonneck]. The 1919 songbook we sing from leaves it out too [^twice55].
 
@@ -144,13 +144,9 @@ It opens public ceremonies, school events and ball games. A Navy band's playing 
 
 John Stafford Smith, an English composer (1750 to 1836), wrote the tune in about 1775 for the Anacreontic Society, a music club in London [^sonneck][^nmahmel]. Its first words, by Ralph Tomlinson, began "To Anacreon in Heaven". Francis Scott Key wrote new words to it in 1814. Some old books name Samuel Arnold as the composer, but the Library of Congress credits Smith [^dann][^locprint].
 
-### When did The Star-Spangled Banner become the national anthem?
-
-On 3 March 1931, when President Herbert Hoover signed the law that Congress had passed [^house][^hoover]. The Navy and the Army had been using it at ceremonies for years before that [^nmahanth]. The law today is one short sentence in the United States Code: the words and music known as the Star-Spangled Banner are the national anthem [^usc].
-
 ### Why is The Star-Spangled Banner so hard to sing?
 
-Because the tune spans a twelfth, an octave and a half, and it reaches its lowest note within the first two words [^npsanthem][^twice55]. In B-flat it runs from the B-flat below middle C to the F an octave and a half above. Start too high and "the land of the free" is out of reach. It helps to share it: in our four parts only the soprano sings the whole range.
+Because the tune spans a twelfth, an octave and a half, and it reaches its lowest note within the first two words [^twice55]. People already called it too difficult to sing before it was the anthem [^npsanthem]. In B-flat it runs from the B-flat below middle C to the F an octave and a half above. Start too high and "the land of the free" is out of reach. It helps to share it: in our four parts only the soprano sings the whole range.
 
 ### What does the third verse of The Star-Spangled Banner mean?
 
@@ -158,7 +154,7 @@ It mocks the defeated British and says that nothing could save "the hireling and
 
 ### What key is The Star-Spangled Banner in?
 
-Most often B-flat, the key of the 1919 Service Version and of the school songbooks before it that we checked [^twice55][^dann][^songsnation]. Our arrangement is in B-flat too. The earliest sheet music, of 1814, is in C [^carr1814]. No key is set by law [^usc].
+B-flat in the 1919 Service Version and in both earlier school songbooks we checked [^twice55][^dann][^songsnation]. Our arrangement is in B-flat too. The earliest sheet music, of 1814, is in C [^carr1814]. No key is set by law [^usc].
 
 ## Sing next
 
