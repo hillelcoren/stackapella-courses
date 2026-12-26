@@ -16,7 +16,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: true
 searches: worthy is the lamb handel | worthy is the lamb letra en español | worthy is the lamb significado | worthy is the lamb el mesías | digno es el cordero handel | worthy is the lamb handel partitura coro | el mesías de handel coro final
-translatedFrom: 4881567b9e43
+translatedFrom: 1c1fae046566
 listen: Internet Archive, grabación de 1926 en el Royal Albert Hall | https://archive.org/details/78_worthy-is-the-lamb-messiah_royal-choral-society-greir-arnold-royal-albert-hall-o || Internet Archive, disco de 78 rpm sin fecha, del Sheffield Choir | https://archive.org/details/78_the-messiah-worthy-is-the-lamb_sheffield-choir-the
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 123 a 128 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 53, p. 306, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n332/mode/1up
 ---
@@ -30,6 +30,8 @@ Worthy Is the Lamb ("Digno es el Cordero") es el último gran coro de El Mesías
 **La música.** Handel terminó la segunda parte el 6 de septiembre de 1741 y fechó el final de la tercera el 12 de septiembre, así que lo más probable es que este coro sea de los días intermedios [^grove1880][^vickers2023][^autograph]. En su propia partitura ocupa los folios 123 a 128, y el Amén empieza en el reverso del folio 128 [^autograph]. Tras el último compás del Amén escribió "Fine dell'Oratorio", fin del oratorio, con su nombre y "Septembr 12 1741", y debajo, en alemán, una nota que dice que la partitura estaba completada el día 14 [^autograph][^grove1880]. El Mesías se estrenó en Dublín el 13 de abril de 1742 [^grove1880][^dnb-handel].
 
 **La abadía de Westminster, 1784.** Charles Burney describió este coro en su libro sobre el festival de Handel celebrado en la abadía en 1784, donde El Mesías se interpretó el 29 de mayo y otra vez el 5 de junio [^burney1785]. Contó tres coros al final de El Mesías: "Worthy is the Lamb", "Blessing and honour" y el Amén. Era difícil, escribió, decir cuál era el mejor [^burney1785]. En el concierto de junio se añadieron trombones a este coro. El rey, con el libreto impreso en la mano derecha, la movió suavemente como señal para que se repitiera el Aleluya, y más tarde también lo que Burney llama "the final Chorus" (el coro final) [^burney1785].
+
+![[1]]
 
 **Trompetas perdidas y recuperadas.** Las trompetas de Handel tocan en este coro [^vickers2023][^prout1902]. Mozart reorquestó El Mesías en 1789, y Ebenezer Prout comprobó que en su versión estaban "cut out altogether" (suprimidas del todo) al comienzo de este coro [^prout1902][^grove1880]. Prout las repuso en su edición de 1902, cambiando solo unas pocas notas agudas. Su efecto en los compases 56 y 57, donde el coro exclama "blessing, honour, glory", le parecía razón suficiente [^prout1902].
 

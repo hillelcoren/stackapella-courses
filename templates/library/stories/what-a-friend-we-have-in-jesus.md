@@ -29,6 +29,8 @@ What a Friend We Have in Jesus is a hymn about prayer: whatever the trouble, "ta
 
 **Joseph Scriven.** Scriven was born in 1819 in Banbridge, County Down, now in Northern Ireland (older books say Dublin), and took his degree at Trinity College, Dublin. He joined the Plymouth Brethren, a Protestant group, and moved to Canada in 1845. He taught at Woodstock and Brantford. From about 1857 he was a private tutor near Rice Lake, Ontario, and later he lived in the nearby town of Port Hope [^dcb]. He nursed the sick, gave away his clothes, and for years ran a small dairy to support a widow [^cleland][^dcb].
 
+![[1]]
+
 **Writing the hymn.** Nobody recorded the day. Scriven's friend James Sackville wrote in 1887 that Scriven sent one copy to his mother and gave another to Sackville's mother "about the year 1855" [^meth1911]. Sackville may be a little out: Scriven seems to have met the family only in about 1857 [^harchive]. What seems to be an earlier draft, in Scriven's own hand, was written inside the cover of a little book of his poems. He gave the book to John Charles Benett of Brantford in the early 1850s [^caswell]. That draft is eight lines shorter than the hymn we know [^caswell], and is headed "Pray without ceasing" [^harchive][^dcb].
 
 **Getting into print.** Scriven printed a book of 115 hymns and verses of his own in 1869, and this one is not in it [^dcb][^scriven1869]. By then it was already in print elsewhere. H. L. Hastings had put it, without a name, in Social Hymns (Boston, 1865) [^harchive][^dcb]. Nobody knows how it reached him.

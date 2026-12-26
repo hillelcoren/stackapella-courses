@@ -21,7 +21,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: true
 searches: oh qué amigo nos es cristo historia del himno | quién escribió oh qué amigo nos es cristo | what a friend we have in jesus letra en español | what a friend we have in jesus significado | what a friend we have in jesus historia | what a friend we have in jesus versículo bíblico
-translatedFrom: da08a9e1bdc4
+translatedFrom: 04b7e9bbc7e1
 ---
 
 What a Friend We Have in Jesus ("O qué amigo nos es Cristo" en español) es un himno sobre la oración: sea cual sea el problema, "take it to the Lord in prayer" (llévalo al Señor en oración). La letra es de Joseph Scriven, un irlandés que enseñó y predicó en Canadá. En la década de 1850 regaló copias a mano a amigos y familiares, y dejó el himno fuera de su propio libro [^dcb][^cleland]. Se imprimió sin su nombre en 1865 [^harchive][^dcb]. La melodía es de Charles Crozat Converse, abogado y compositor estadounidense. Su primera impresión conocida está en Silver Wings, un cancionero de escuela dominical de 1870 [^wings][^harchive]. Hymnary.org encuentra hoy el himno en más de 2000 himnarios [^hymnary].
@@ -29,6 +29,8 @@ What a Friend We Have in Jesus ("O qué amigo nos es Cristo" en español) es un 
 ## De dónde viene
 
 **Joseph Scriven.** Scriven nació en 1819 en Banbridge, en el condado de Down, hoy Irlanda del Norte (los libros antiguos dicen Dublín), y se graduó en el Trinity College de Dublín. Se unió a los Hermanos de Plymouth (Plymouth Brethren), un grupo protestante, y se mudó a Canadá en 1845. Enseñó en Woodstock y en Brantford. Desde alrededor de 1857 fue profesor particular cerca de Rice Lake, en Ontario, y más tarde vivió en la cercana ciudad de Port Hope [^dcb]. Cuidaba a los enfermos, regalaba su ropa y durante años llevó una pequeña lechería para mantener a una viuda [^cleland][^dcb].
+
+![[1]]
 
 **Cómo nació el himno.** Nadie anotó el día. James Sackville, amigo de Scriven, escribió en 1887 que Scriven envió una copia a su madre y dio otra a la madre de Sackville "about the year 1855" (hacia el año 1855) [^meth1911]. Puede que Sackville se equivoque un poco: parece que Scriven no conoció a la familia hasta hacia 1857 [^harchive]. Lo que parece un borrador anterior, de puño y letra de Scriven, estaba escrito en el interior de la cubierta de un librito con sus poemas. Scriven le dio el libro a John Charles Benett, de Brantford, a principios de la década de 1850 [^caswell]. Ese borrador tiene ocho versos menos que el himno que conocemos [^caswell], y lleva el título "Pray without ceasing" (orad sin cesar) [^harchive][^dcb].
 

@@ -20,7 +20,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: true
 searches: himno de estados unidos letra en español | himno nacional de estados unidos historia | quién escribió el himno de estados unidos | the star spangled banner significado | the star spangled banner letra y traducción | himno de estados unidos tercera estrofa | la bandera tachonada de estrellas
-translatedFrom: dce91a56d2f8
+translatedFrom: 084d912d9e7c
 ---
 
 The Star-Spangled Banner, "La bandera tachonada de estrellas", que mucha gente busca por sus primeras palabras, "O say can you see", es el himno nacional de los Estados Unidos. Francis Scott Key, abogado, escribió la letra en septiembre de 1814, después de ver cómo los barcos británicos bombardeaban el fuerte McHenry, en Baltimore, durante un día y una noche [^sonneck][^npskey]. La melodía es más antigua, y es inglesa: John Stafford Smith la escribió para un club musical de Londres hacia 1775 [^sonneck][^nmahmel]. El Congreso convirtió la canción en himno nacional en 1931 [^house][^usc]. Key escribió cuatro estrofas, pero la que se canta es la primera. La melodía abarca una duodécima, es decir, una octava y media [^twice55], y por eso tiene fama de ser difícil de cantar [^npsanthem].
@@ -30,6 +30,8 @@ The Star-Spangled Banner, "La bandera tachonada de estrellas", que mucha gente b
 **Por qué estaba allí Key.** En agosto de 1814, durante la guerra de 1812, los británicos tomaron Washington y detuvieron a un médico de Maryland, William Beanes [^sonneck][^npskey]. Sus amigos pidieron a Key, abogado en Georgetown, que consiguiera su libertad. Key navegó hasta la flota británica con John Skinner, el agente estadounidense encargado de los prisioneros, y los británicos aceptaron soltar al médico. Pero estaban a punto de atacar Baltimore, así que no quisieron dejar marchar a los estadounidenses hasta que todo terminara [^sonneck][^npskey].
 
 **La noche del 13 de septiembre.** El bombardeo del fuerte McHenry empezó en la mañana del 13 de septiembre y duró unas 25 horas [^sonneck][^npsfomc]. Key se lo contó después a su cuñado, Roger Taney, que lo puso por escrito más de cuarenta años más tarde. Según ese relato, Key y Skinner pasaron la noche en cubierta, mirando los proyectiles. Mientras seguían cayendo, sabían que el fuerte no se había rendido. Entonces, antes del amanecer, cesó el fuego; no sabían por qué, y caminaron por la cubierta de un lado a otro hasta la mañana. Cuando llegó la luz, vieron que la bandera estadounidense seguía ondeando [^sonneck].
+
+![[1]]
 
 **La letra.** Key le contó a Taney que empezó la canción en cubierta, tomando notas en el dorso de una carta, que la terminó en el bote camino de la orilla y que la pasó en limpio esa noche en un hotel de Baltimore [^sonneck]. A los pocos días se imprimió en una hoja suelta, con el título "Defence of Fort M'Henry" (Defensa del fuerte McHenry). Es la primera impresión conocida, y la Library of Congress la fecha hacia el 17 de septiembre [^locprint][^nmah]. El Baltimore Patriot publicó la letra el 20 de septiembre, y el Baltimore American, al día siguiente. Los dos indicaban la melodía, "Anacreon in Heaven", y ninguno nombraba a Key [^sonneck].
 

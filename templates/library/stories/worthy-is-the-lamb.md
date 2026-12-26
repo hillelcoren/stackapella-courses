@@ -30,6 +30,8 @@ Worthy Is the Lamb is the last great chorus of Messiah, George Frideric Handel's
 
 **Westminster Abbey, 1784.** Charles Burney described this chorus in his book on the Handel festival held in the Abbey in 1784, where Messiah was given on 29 May and again on 5 June [^burney1785]. He counted three choruses at the end of Messiah: "Worthy is the Lamb", "Blessing and honour" and the Amen. It was hard, he wrote, to say which was best [^burney1785]. At the June performance trombones were added to this chorus. The King, holding the printed book of the words, moved his right hand gently as the sign to repeat the Hallelujah, and later what Burney calls "the final Chorus" too [^burney1785].
 
+![[1]]
+
 **Trumpets lost and found.** Handel's trumpets play in this chorus [^vickers2023][^prout1902]. Mozart rescored Messiah in 1789, and Ebenezer Prout found that in his version they were "cut out altogether" at the opening of this chorus [^prout1902][^grove1880]. Prout put them back in his edition of 1902, changing only a few high notes. He thought their effect in bars 56 and 57, where the choir calls "blessing, honour, glory", was reason enough [^prout1902].
 
 ### Timeline
