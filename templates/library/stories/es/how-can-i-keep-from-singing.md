@@ -1,7 +1,7 @@
 ---
 title: How Can I Keep from Singing: la historia, el significado y la letra del himno
 description: Letra firmada "Pauline T." en 1868, con música de Robert Lowry en Bright Jewels en 1869. Su historia, el mito cuáquero y las tres estrofas en español.
-lead: How Can I Keep from Singing?, también cantado como My Life Flows On in Endless Song: la melodía de Robert Lowry de 1869 con una letra firmada "Pauline T." en 1868. Cantamos las tres estrofas con sus voces, ligeramente adaptadas.
+lead: How Can I Keep from Singing?, también cantado como My Life Flows On in Endless Song: la melodía de Robert Lowry de 1869 con letra firmada "Pauline T." en 1868. Cantamos las tres estrofas con sus voces, ligeramente adaptadas.
 words: Pauline T. (fechas desconocidas), The New York Observer, 1868; sin firma en Bright Jewels, 1869
 tune: Robert Lowry (1826 a 1899)
 tuneName: HOW CAN I KEEP FROM SINGING, también ENDLESS SONG

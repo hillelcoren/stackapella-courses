@@ -1,7 +1,7 @@
 ---
 title: Panis angelicus: el Pan de los ángeles de Franck, su historia y el latín explicado
 description: Franck incluyó Panis angelicus en su Misa a tres voces al imprimirse en París en 1872. Su historia, el latín de Tomás de Aquino y cada verso en español.
-lead: Panis angelicus, de César Franck, un solo lento que añadió a su Misa a tres voces en 1872, pone música al final de un himno latino de Tomás de Aquino. Cantamos su melodía en una versión nuestra a cuatro voces.
+lead: Panis angelicus, de César Franck, un solo lento que añadió a su Misa a tres voces en 1872, pone música al final de un himno latino de Tomás de Aquino. Cantamos su melodía a cuatro voces, en versión nuestra.
 words: Tomás de Aquino (1225 o 1227 a 1274), la sexta estrofa de Sacris solemniis, escrito para la fiesta del Corpus Christi
 tune: César Franck (1822 a 1890), 1872, n.º 5 de la Messe à trois voix, Op. 12
 earliestPrinting: 1872 (sin fecha), en la Messe à trois voix de Franck (París: E. Repos), plancha N.R. 12
