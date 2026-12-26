@@ -11,14 +11,14 @@ earliestPrintingSource: hymnarchive
 language: inglés
 origin: Londres (primera publicación)
 occasion: Pascua, la Ascensión y cualquier época del año
-alsoKnownAs: Crown Him; Diademata; Awake, my soul, and sing; Crown Him the Lord of Life
+alsoKnownAs: A Cristo coronad; Crown Him; Diademata; Awake, my soul, and sing; Crown Him the Lord of Life
 quote: Hark, how the heavenly anthem drowns All music but its own
 quoteSource: ham1868
 updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
-searches: crown him with many crowns letra en español | crown him with many crowns historia | quién escribió crown him with many crowns | crown him with many crowns significado | crown him with many crowns satb | crown him with many crowns letra | diademata himno
-translatedFrom: 185410fc6282
+searches: a cristo coronad | a cristo coronad himno historia | crown him with many crowns letra en español | crown him with many crowns historia | quién escribió crown him with many crowns | crown him with many crowns significado | crown him with many crowns satb | crown him with many crowns letra | diademata himno
+translatedFrom: 3ef937aa44c1
 original: Hymns Ancient and Modern con su apéndice (1868), himno 318, Internet Archive | https://archive.org/details/hymnsancientmode00unse_0 || Hymns of the Heart, la edición de 1848, todavía sin este himno, Internet Archive | https://archive.org/details/hymnsheartforus00bridgoog
 ---
 
@@ -193,13 +193,13 @@ desde aquel trono trino.
 
 Los libros de 1868 y 1871 lo ponen entre sus "General Hymns" (himnos generales), para cualquier época del año [^ham1868][^hymnarchive]. La versión propia de Thring, de 1874, está bajo el encabezado "Christ Ascended" (Cristo ascendido), y los metodistas estadounidenses de 1905 pusieron el himno de Bridges bajo "Ascension and Reign" (ascensión y reinado) [^thring1874][^methodist1905]. La estrofa del Señor de la vida hace que también vaya muy bien en Pascua. La melodía es DIADEMATA, en metro corto doble: versos de 6, 6, 8 y 6 sílabas, dos veces [^ham1868].
 
-**Por qué difieren los himnarios.** Bridges escribió seis estrofas, y el trabajo de Thring añade otras. Ningún himnario tiene sitio para todas. El Dictionary of Hymnology de John Julian, publicado por primera vez en 1892, contaba cuatro himnos distintos de uso corriente que empiezan con esta misma primera estrofa [^julian]. Un himnario metodista estadounidense de 1905 tiene cuatro estrofas, todas de Bridges [^methodist1905]. Así que mira en el libro de tu coro qué estrofas trae, y en qué orden.
+**Por qué difieren los himnarios.** Bridges escribió seis estrofas, y el trabajo de Thring añade otras. Ningún himnario tiene sitio para todas. El Dictionary of Hymnology de John Julian, publicado por primera vez en 1892, contaba cuatro himnos distintos de uso corriente que empiezan con esta misma primera estrofa [^julian]. Un himnario metodista estadounidense de 1905 tiene cuatro estrofas, todas de Bridges [^methodist1905]. Así que mira en el libro de tu coro qué estrofas trae, y en qué orden. También hay una versión en español, "A Cristo coronad", traducida por E. A. Strange, en un himnario de 1964 [^singpraises].
 
 **Cómo funciona la melodía.** Ningún verso repite la música de otro. Empieza en el Mi grave y al final del primer verso ya ha saltado hasta el Do sostenido. En el tercer verso se inclina hacia Si mayor, y el cuarto empieza en su nota más aguda, Mi, una octava por encima de donde empezó. La segunda mitad vuelve a subir por escalones, verso a verso: al Do sostenido en "sing", al Re sostenido en "thee" y otra vez al Mi agudo en "hail".
 
 **Nuestra versión.** Son las cuatro voces de Elvey de 1868, nota por nota: cinco estrofas con la misma música, sin el Amén que el libro imprime al final [^ham1868]. Cantamos a 100 pulsos por minuto, el tempo que marca la edición de 1875 [^ham1875], y dura poco más de tres minutos. Esa edición posterior cambia además la contralto en "for thee", así que la partitura de un coro puede diferir de la nuestra en las voces inferiores [^ham1875]. El libro estadounidense de 1905 conserva las notas de 1868 [^methodist1905]. Las marcas de respiración son nuestras, una al final de cada verso. Dos cantantes son soprano y contralto; con el bajo son tres, y con el tenor, cuatro.
 
-**Cómo ensayarlo.** Las voces se mueven juntas casi siempre, así que aprende los dos lugares donde no lo hacen. En "hail Him" la melodía mantiene "hail" durante un pulso y medio, mientras las otras tres cantan pulsos iguales y llegan antes a "Him". En "eternity" el tenor mantiene un poco más "-ter-" y desliza "-ni-" justo antes de la última nota. En la mitad del himno, en "Of Him Who died for thee", está la armonía más rica. Canta ese verso despacio, por acordes, antes de unirlo al siguiente.
+**Cómo ensayarlo.** Las voces se mueven juntas casi siempre, así que aprende los dos lugares donde no lo hacen. En "hail Him" la melodía mantiene "hail" durante un pulso y medio, mientras las otras tres cantan pulsos iguales y llegan antes a "Him". En "eternity" el tenor mantiene un poco más "-ter-" y desliza "-ni-" justo antes de la última nota. En la segunda mitad de cada estrofa, en "Of Him Who died for thee" en la estrofa 1, está la armonía más rica. Canta ese verso despacio, por acordes, antes de unirlo al siguiente.
 
 ## ¿Sabías que...?
 
@@ -253,4 +253,5 @@ La soprano lleva la melodía de principio a fin, y las otras tres voces cantan c
 - [^church1874]: *Church Hymns with Tunes*, edición de Arthur Sullivan (Londres: S.P.C.K., 1874), n.º 354, imagen 320 del escaneado, siete estrofas con otra melodía. https://archive.org/details/churchhymnswitht00sulluoft
 - [^methodist1905]: *The Methodist Hymnal* (1905), n.º 179, p. 133, imagen 143 del escaneado. https://archive.org/details/methodisthymnalo0000meth_g1p5
 - [^nutter1911]: Charles S. Nutter y Wilbur F. Tillett, *The Hymns and Hymn Writers of the Church* (1911), nota sobre Matthew Bridges. https://archive.org/details/hymnshymnwriters00meth
+- [^singpraises]: SingPraises.net, *Crown Him with Many Crowns* (lista de impresiones), "A Cristo coronad", traducción de E. A. Strange, en el Himnario (RLDS) de 1964, n.º 64. https://singpraises.net/texts/es/1995/crown-him-with-many-crowns
 - [^kjv]: The Holy Bible, King James Version: Apocalipsis 19:11 a 16 y 5:8 a 13, y Juan 20:27, en Bible Gateway; las citas en español, de la Reina-Valera de 1909. https://www.biblegateway.com/passage/?search=Revelation+19%3A11-16%3B+Revelation+5%3A8-13%3B+John+20%3A27&version=KJV

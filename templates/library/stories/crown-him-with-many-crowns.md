@@ -11,13 +11,13 @@ earliestPrintingSource: hymnarchive
 language: English
 origin: London (first published)
 occasion: Easter, Ascension and any time of year
-alsoKnownAs: Crown Him; Diademata; Awake, my soul, and sing; Crown Him the Lord of Life
+alsoKnownAs: Crown Him; Diademata; Awake, my soul, and sing; Crown Him the Lord of Life; A Cristo coronad
 quote: Hark, how the heavenly anthem drowns All music but its own
 quoteSource: ham1868
 updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
-searches: crown him with many crowns lyrics | crown him with many crowns history | who wrote crown him with many crowns | crown him with many crowns satb | crown him with many crowns alto | crown him with many crowns meaning | crown him with many crowns all verses | diademata hymn tune | crown him the lord of life
+searches: crown him with many crowns lyrics | crown him with many crowns history | who wrote crown him with many crowns | crown him with many crowns satb | crown him with many crowns alto | crown him with many crowns meaning | crown him with many crowns all verses | diademata hymn tune | crown him the lord of life | a cristo coronad | crown him with many crowns in spanish
 original: Hymns Ancient and Modern with Appendix (1868), Hymn 318, Internet Archive | https://archive.org/details/hymnsancientmode00unse_0 || Hymns of the Heart, the edition of 1848, without this hymn, Internet Archive | https://archive.org/details/hymnsheartforus00bridgoog
 ---
 
@@ -136,13 +136,13 @@ From yonder triune Throne!
 
 The books of 1868 and 1871 both put it among their "General Hymns", for any time of year [^ham1868][^hymnarchive]. Thring's own version of 1874 stands under the heading "Christ Ascended", and the American Methodists of 1905 put Bridges's hymn under "Ascension and Reign" [^thring1874][^methodist1905]. The Lord of Life verse makes it a natural choice for Easter too. The tune is DIADEMATA, in double short meter: lines of 6, 6, 8 and 6 syllables, twice over [^ham1868].
 
-**Why hymnals differ.** Bridges wrote six verses, and Thring's work adds others. No editor has room for them all. John Julian's Dictionary of Hymnology, first published in 1892, counted four different hymns in common use that open with this same first verse [^julian]. An American Methodist hymnal of 1905 has four verses, all of them Bridges's [^methodist1905]. So check your choir's book for which verses it has, and in what order.
+**Why hymnals differ.** Bridges wrote six verses, and Thring's work adds others. No editor has room for them all. John Julian's Dictionary of Hymnology, first published in 1892, counted four different hymns in common use that open with this same first verse [^julian]. An American Methodist hymnal of 1905 has four verses, all of them Bridges's [^methodist1905]. So check your choir's book for which verses it has, and in what order. There is a Spanish version too, "A Cristo coronad", translated by E. A. Strange, in a hymnal of 1964 [^singpraises].
 
 **How the tune works.** No line of the tune is repeated. It starts on the low E and springs up to C-sharp by the end of the first line. In the third line it leans toward B major, and the fourth begins on its top note, E, an octave above where it started. The second half climbs again by steps, a line at a time: to C-sharp on "sing", to D-sharp on "thee", and to the top E once more on "hail".
 
 **Our version.** These are Elvey's four parts of 1868, note for note, five verses to the same music, without the Amen the book prints at the end [^ham1868]. We sing at 100 beats a minute, the speed the 1875 edition marks [^ham1875], and it takes a little over three minutes. That later edition also changes the alto at "for thee", so a choir's copy may differ from ours in the lower parts [^ham1875]. The American book of 1905 keeps the notes of 1868 [^methodist1905]. The breath marks are ours, one at the end of each line. Two singers take soprano and alto, a third adds the bass, and the tenor makes four.
 
-**Practicing it.** The parts move together almost everywhere, so learn the two places where they don't. On "hail Him" the tune holds "hail" for a beat and a half, while the other three sing plain even beats and reach "Him" first. On "eternity" the tenor holds "-ter-" a little longer and slips in "-ni-" just before the last note. In the middle of the hymn, "Of Him Who died for thee", the harmony is at its richest. Sing that line slowly in chords before you join it to the next.
+**Practicing it.** The parts move together almost everywhere, so learn the two places where they don't. On "hail Him" the tune holds "hail" for a beat and a half, while the other three sing plain even beats and reach "Him" first. On "eternity" the tenor holds "-ter-" a little longer and slips in "-ni-" just before the last note. In the second half of each verse, at "Of Him Who died for thee" in verse 1, the harmony is at its richest. Sing that line slowly in chords before you join it to the next.
 
 ## Did you know?
 
@@ -196,4 +196,5 @@ The soprano has the tune from beginning to end, and the other three parts sing t
 - [^church1874]: *Church Hymns with Tunes*, edited by Arthur Sullivan (London: S.P.C.K., 1874), No. 354, scan image 320, seven verses to another tune. https://archive.org/details/churchhymnswitht00sulluoft
 - [^methodist1905]: *The Methodist Hymnal* (1905), No. 179, p. 133, scan image 143. https://archive.org/details/methodisthymnalo0000meth_g1p5
 - [^nutter1911]: Charles S. Nutter and Wilbur F. Tillett, *The Hymns and Hymn Writers of the Church* (1911), note on Matthew Bridges. https://archive.org/details/hymnshymnwriters00meth
+- [^singpraises]: SingPraises.net, *Crown Him with Many Crowns* (list of printings), "A Cristo coronad", E. A. Strange, translator, in the Himnario (RLDS) of 1964, No. 64. https://singpraises.net/texts/es/1995/crown-him-with-many-crowns
 - [^kjv]: The Holy Bible, King James Version: Revelation 19:11 to 16 and 5:8 to 13, and John 20:27, at Bible Gateway. https://www.biblegateway.com/passage/?search=Revelation+19%3A11-16%3B+Revelation+5%3A8-13%3B+John+20%3A27&version=KJV
