@@ -1,7 +1,7 @@
 ---
 title: Guide Me, O Thou Great Redeemer: voces SATB e historia
-description: Guide Me, O Thou Great Redeemer con Cwm Rhondda, a cuatro voces (SATB): ensaya la tuya, lee la letra y cómo un himno galés de 1762 halló su melodía de 1907.
-lead: Himno galés de William Williams, impreso en 1762 y en inglés en 1771, que se canta con CWM RHONDDA, la melodía que John Hughes escribió para la fiesta de una capilla en 1907. Tres estrofas a cuatro voces.
+description: Guide Me, O Thou Great Redeemer con Cwm Rhondda, a cuatro voces (SATB): ensaya la tuya, lee la letra y mira cómo un himno galés de 1762 halló melodía en 1907.
+lead: Himno galés de William Williams, impreso en 1762 y ya en inglés en 1771, que se canta con CWM RHONDDA, la melodía que John Hughes escribió para el festival de una capilla en 1907. Tres estrofas a cuatro voces.
 words: William Williams (1717 a 1791), en galés, 1762; en inglés, Peter Williams (1723 a 1796), 1771, y una versión sin firma de hacia 1772
 tune: John Hughes (1873 a 1932), 1907
 tuneName: CWM RHONDDA
@@ -22,21 +22,21 @@ translatedFrom: d795e6c029aa
 original: Cân a Mawl (1918), n.º 45, la fuente de nuestras notas, Internet Archive | https://archive.org/details/anmawlsongprai00prot || The English Hymnal (1906), n.º 397, la fuente de nuestra letra, Internet Archive | https://archive.org/details/englishhymnal00unse
 ---
 
-Guide Me, O Thou Great Redeemer ("Guíame, oh gran Redentor") es un himno galés que mucha gente conoce simplemente como "Bread of Heaven", pan del cielo [^nation]. Es la oración de quien va de camino: guíame, dame de comer, llévame a salvo al otro lado del río. William Williams, de Pantycelyn, lo imprimió en galés en 1762, y en 1771 ya estaba en inglés [^hymnarchive]. La melodía que más se canta con la letra inglesa es mucho más joven [^hymnarchive]. John Hughes, un empleado de oficina que había empezado a trabajar en una mina a los doce años, escribió CWM RHONDDA para una capilla cercana a Pontypridd en 1907 [^dwb-hughes][^booklet1907]. Casi al final, la melodía sube a una nota aguda y se queda en ella, mientras las voces inferiores trepan por debajo con "want no more". Cantamos tres estrofas, con las cuatro voces de un himnario de 1918 [^canamawl].
+Guide Me, O Thou Great Redeemer ("Guíame, oh gran Redentor") es un himno galés que mucha gente conoce simplemente como "Bread of Heaven", pan del cielo [^nation]. Es la oración de quien va de camino: guíame, dame de comer, llévame a salvo al otro lado del río. William Williams, de Pantycelyn, lo imprimió en galés en 1762, y en 1771 ya estaba en inglés [^hymnarchive]. La melodía que más se canta con la letra inglesa es mucho más joven [^hymnarchive]. John Hughes, un empleado de oficina que había empezado a trabajar en una mina a los doce años, escribió CWM RHONDDA para una capilla cercana a Pontypridd en 1907 [^dwb-hughes][^booklet1907]. Casi al final, la melodía sube a una nota aguda y se queda en ella, mientras las voces inferiores suben por debajo con "want no more". Cantamos tres estrofas, con las cuatro voces de un himnario de 1918 [^canamawl].
 
 ## De dónde viene
 
 **William Williams.** Williams nació en 1717 en Cefn-coed, en Carmarthenshire. Pensaba ser médico, hasta que oyó predicar a Howel Harris en el cementerio de la iglesia de Talgarth. Llegó a ser uno de los dirigentes del movimiento metodista en Gales, y viajó y predicó de una punta a otra del país. Después de casarse vivió en Pantycelyn, la antigua casa de su madre, y en Gales se le conoce por ese nombre [^dwb-ww].
 
-**La letra galesa.** El himno se imprimió en Carmarthen en 1762, en un libro cuyo título significa "Cantos de los que están sobre el mar de vidrio". Tiene seis estrofas, bajo un encabezado que quiere decir "Una oración por fuerzas para atravesar el desierto del mundo" [^hymnarchive]. El primer verso es "Arglwydd arwain trwy'r anialwch": Señor, guía a través del desierto. Algunos libros dan como fecha 1745, pero el Hymnology Archive, cuyo artículo se escribió con dos especialistas galeses, dice que es un error [^hymnarchive].
+**La letra galesa.** El himno se imprimió en Carmarthen en 1762, en un libro cuyo título significa "Cantos de los que están sobre el mar de vidrio". Tiene seis estrofas, bajo un encabezado que quiere decir "Una oración por fuerzas para atravesar el desierto del mundo" [^hymnarchive]. El primer verso es "Arglwydd arwain trwy'r anialwch": Señor, guía a través del desierto. Algunos libros indican la fecha de 1745, pero el Hymnology Archive, cuyo artículo se escribió con dos especialistas galeses, dice que es un error [^hymnarchive].
 
 **La letra inglesa.** Peter Williams, también metodista y también de Carmarthenshire, imprimió tres estrofas en inglés en 1771 [^hymnarchive][^dwb-pw]. La primera es la nuestra casi palabra por palabra: "Guide me, O thou great Jehovah, Pilgrim thro' this barren land". Su segunda y su tercera estrofa cayeron en desuso [^hymnarchive]. Las que cantamos, "Open now the crystal fountain" y "When I tread the verge of Jordan", vienen de otra versión, impresa hacia 1772 en una nueva edición del himnario de George Whitefield y en otro hecho para las capillas de la condesa de Huntingdon. No lleva ningún nombre al lado [^hymnarchive]. El Dictionary of Hymnology de John Julian la atribuyó al propio William Williams [^julian]. Puede que sea cierto, pero el Hymnology Archive no encuentra ninguna impresión antigua que lo diga [^hymnarchive].
 
-**La melodía.** John Hughes nació en Dowlais en 1873 y creció en Llantwit Fardre, cerca de Pontypridd. Bajó a la mina a los doce años, más tarde pasó a la oficina, y tuvo un cargo en la mina Great Western. Como su padre antes que él, fue diácono de la capilla bautista de Salem y dirigió allí el canto [^dwb-hughes]. En 1907 Capel Rhondda, una capilla bautista de Hopkinstown, celebró una fiesta de canto de alabanza, y Hughes escribió una melodía para ella [^dwb-hughes][^hymnarchive]. El librito impreso para la fiesta se conserva. Trae la melodía en la página 2, en letras de tonic sol-fa, con el nombre "Rhondda" y con otro himno galés, "Wele'n sefyll rhwng y myrtwydd", de Ann Griffiths [^booklet1907]. Ya existía una melodía Rhondda, de M. O. Jones, así que esta pasó a llamarse Cwm Rhondda, "valle del Rhondda" [^hymnarchive].
+**La melodía.** John Hughes nació en Dowlais en 1873 y creció en Llantwit Fardre, cerca de Pontypridd. Bajó a la mina a los doce años, más tarde pasó a la oficina, y tuvo un cargo en la mina Great Western. Como su padre antes que él, fue diácono de la capilla bautista de Salem y dirigió allí el canto [^dwb-hughes]. En 1907 Capel Rhondda, una capilla bautista de Hopkinstown, celebró un festival de alabanza, y Hughes escribió una melodía para ella [^dwb-hughes][^hymnarchive]. El librito impreso para el festival se conserva. Trae la melodía en la página 2, en las letras del sistema tonic sol-fa, con el nombre "Rhondda" y con otro himno galés, "Wele'n sefyll rhwng y myrtwydd", de Ann Griffiths [^booklet1907]. Ya existía una melodía Rhondda, de M. O. Jones, así que esta pasó a llamarse Cwm Rhondda, "valle del Rhondda" [^hymnarchive].
 
 **¿Qué día fue?** La cubierta del librito dice domingo, 1 de noviembre de 1907 [^booklet1907]. Ese día era viernes. El Hymnology Archive cuenta que los periódicos situaron el oficio en el domingo 17 de noviembre, y toma la cubierta por una errata [^hymnarchive]. Las personas que en 2025 se propusieron salvar la capilla celebran el aniversario el 1 de noviembre [^nation].
 
-**La letra y la melodía se encuentran.** El himnario más antiguo en que se conoce Cwm Rhondda es estadounidense: Cân a Mawl, hecho para iglesias de habla galesa y publicado en Chicago en 1918. También allí lleva otra letra [^hymnarchive][^canamawl]. La primera impresión conocida de la melodía con "Guide me" está en una revista musical del Ejército de Salvación, The Musical Salvationist, de abril de 1920. Ya la llama "Popular Welsh Tune" (melodía galesa popular) [^salvationist]. Los metodistas de Gran Bretaña y los presbiterianos de Estados Unidos incluyeron la pareja en sus nuevos himnarios de 1933 [^hymnarchive].
+**La letra y la melodía se encuentran.** El himnario más antiguo que se conoce con Cwm Rhondda es estadounidense: Cân a Mawl, hecho para iglesias de habla galesa y publicado en Chicago en 1918. También allí lleva otra letra [^hymnarchive][^canamawl]. La primera impresión conocida de la melodía con "Guide me" está en una revista musical del Ejército de Salvación, The Musical Salvationist, de abril de 1920. Ya la llama "Popular Welsh Tune" (melodía galesa popular) [^salvationist]. Los metodistas de Gran Bretaña y los presbiterianos de Estados Unidos incluyeron juntas la letra y la melodía en himnarios nuevos de 1933 [^hymnarchive].
 
 ### Cronología
 
@@ -67,7 +67,7 @@ peregrino por esta tierra yerma;
 > I am weak, but thou art mighty,
 yo soy débil, pero tú eres poderoso,
 > Hold me with thy powerful hand:
-sostenme con tu mano fuerte.
+sostenme con tu mano poderosa.
 > Bread of heaven,
 Pan del cielo,
 > Feed me till I want no more.
@@ -107,17 +107,17 @@ The English Hymnal lo pone entre los "General Hymns" (himnos generales), para cu
 
 **Cómo funciona la melodía.** Los versos primero y tercero tienen la misma música. El segundo y el cuarto vuelven los dos a La, pero el cuarto sube antes a la nota más aguda, por primera vez. Luego el verso corto llega dos veces, la segunda un grado más arriba, como quien vuelve a pedir. Todo eso conduce al Mi agudo de "more", que se mantiene cuatro pulsos.
 
-**Nuestra versión.** Las notas son las cuatro voces de Cân a Mawl, en su tonalidad, La, a los 88 pulsos por minuto que marca, sin su Amén [^canamawl]. La letra viene del libro inglés, así que la ajustamos a las notas nosotros. También son nuestras las respiraciones. Las tres estrofas duran algo menos de dos minutos. Dos cantantes hacen soprano y contralto, el bajo se une como tercera voz y el tenor completa los acordes.
+**Nuestra versión.** Las notas son las cuatro voces de Cân a Mawl, en su tonalidad, La, a los 88 pulsos por minuto que marca, sin su Amén [^canamawl]. La letra viene del libro inglés, así que la ajustamos a las notas nosotros. También son nuestras las respiraciones. Las tres estrofas duran algo menos de dos minutos. Dos cantantes son soprano y contralto, el bajo se une como tercera voz y el tenor completa los acordes.
 
-**¿Quién mantiene la nota aguda?** Las copias impresas no coinciden, y las dos maneras vienen de lejos. En el librito de 1907 las sopranos se quedan en el Mi agudo durante todo el verso en que cantamos por primera vez "Feed me till I want no more", mientras los tenores bajan por la escala [^booklet1907]. En 1918 es al revés: los tenores se quedan y las sopranos bajan, y luego saltan otra vez hacia arriba en "more" [^canamawl]. Eso es lo que cantamos. La copia de 1920 lo dice con claridad: "Treble and Tenor may be reversed" (tiple y tenor pueden intercambiarse) [^salvationist].
+**¿Quién mantiene la nota aguda?** Las partituras impresas no coinciden, y las dos maneras vienen de lejos. En el librito de 1907 las sopranos se quedan en el Mi agudo durante todo el verso en que cantamos por primera vez "Feed me till I want no more", mientras los tenores bajan por la escala [^booklet1907]. En 1918 es al revés: los tenores se quedan y las sopranos bajan, y luego saltan otra vez hacia arriba en "more" [^canamawl]. Eso es lo que cantamos. La partitura de 1920 lo dice con claridad: "Treble and Tenor may be reversed" (tiple y tenor pueden intercambiarse) [^salvationist].
 
-**El eco.** En el "more" largo, soprano y tenor se quedan quietos. Contralto y bajo vuelven a cantar "want no more" por debajo, hacia arriba, y el bajo termina en un Re que choca con suavidad contra el Mi que tiene encima. Ese Re quiere bajar, y baja, en el siguiente "Feed". No corras en el eco. Está escrito en corcheas iguales, y tiene sitio.
+**El eco.** En el "more" largo, soprano y tenor se quedan quietos. Contralto y bajo vuelven a cantar "want no more" por debajo, subiendo, y el bajo termina en un Re que choca con suavidad contra el Mi que tiene encima. Ese Re quiere bajar, y baja, en el siguiente "Feed". No corras en el eco. Está escrito en corcheas iguales, y tiene sitio.
 
 ## Versiones y otras letras
 
-**Redeemer o Jehovah.** El inglés de 1771 dice "Jehovah" donde el galés dice "Arglwydd", Señor. El Hymnology Archive ha encontrado "Redeemer" (Redentor) ya en 1778, y Hymns Ancient and Modern lo usó en 1868 [^hymnarchive][^ham1868]. El himnario metodista estadounidense de 1905 dice "Jehovah" [^nutter1911]. Si la partitura de tu coro dice "Jehovah", las notas no cambian.
+**Redeemer o Jehovah.** La versión inglesa de 1771 dice "Jehovah" donde el galés dice "Arglwydd", Señor. El Hymnology Archive ha encontrado "Redeemer" (Redentor) ya en 1778, y Hymns Ancient and Modern lo usó en 1868 [^hymnarchive][^ham1868]. El himnario metodista estadounidense de 1905 dice "Jehovah" [^nutter1911]. Si la partitura de tu coro dice "Jehovah", las notas no cambian.
 
-**Otros cambios pequeños.** Una versión de hacia 1774 dice "Feed me now and evermore" (aliméntame ahora y siempre), y también el libro de 1868 [^hymnarchive][^ham1868]. La impresión de hacia 1772 dice "healing streams do flow" (manan corrientes que sanan) y "fiery cloudy pillar" (columna de fuego y nube) [^hymnarchive]. El inglés conserva la debilidad del peregrino, pero deja fuera una imagen de la primera estrofa galesa: no hay en él fuerza ni vida, como si yaciera en la tumba, y es el Todopoderoso quien lo levantará [^hymnarchive].
+**Otros cambios pequeños.** Una versión de hacia 1774 dice "Feed me now and evermore" (aliméntame ahora y siempre), y también el libro de 1868 [^hymnarchive][^ham1868]. La impresión de hacia 1772 dice "healing streams do flow" (manan corrientes que sanan) y "fiery cloudy pillar" (columna de fuego y nube) [^hymnarchive]. La versión inglesa conserva la debilidad del peregrino, pero deja fuera una imagen de la primera estrofa galesa: no hay en él fuerza ni vida, como si yaciera en la tumba, y es el Todopoderoso quien lo levantará [^hymnarchive].
 
 ## Cómo cantarla
 
@@ -130,11 +130,11 @@ The English Hymnal lo pone entre los "General Hymns" (himnos generales), para cu
 
 ### ¿Es "Guide Me, O Thou Great Redeemer" o "Jehovah"?
 
-Las dos formas son antiguas, y las dos están bien. El inglés impreso en 1771 empieza "Guide me, O thou great Jehovah" [^hymnarchive]. "Redeemer" consta desde 1778, y lo eligieron tanto Hymns Ancient and Modern en 1868 como The English Hymnal en 1906 [^hymnarchive][^ham1868][^eh1906]. Cantamos "Redeemer" porque nuestra letra viene de The English Hymnal. Las dos palabras tienen el mismo número de sílabas, así que la música es la misma.
+Las dos formas son antiguas, y las dos están bien. La versión inglesa impresa en 1771 empieza "Guide me, O thou great Jehovah" [^hymnarchive]. "Redeemer" consta desde 1778, y lo eligieron tanto Hymns Ancient and Modern en 1868 como The English Hymnal en 1906 [^hymnarchive][^ham1868][^eh1906]. Cantamos "Redeemer" porque nuestra letra viene de The English Hymnal. Las dos palabras tienen el mismo número de sílabas, así que la música es la misma.
 
 ### ¿Quién escribió Cwm Rhondda?
 
-John Hughes, un galés que trabajaba en la oficina de una mina y vivía cerca de Pontypridd. La escribió en 1907 para una fiesta de Capel Rhondda, una capilla bautista de Hopkinstown [^dwb-hughes][^booklet1907]. La letra es mucho más antigua. William Williams la escribió en galés, y se imprimió en 1762 [^hymnarchive]. Las dos aparecen juntas en papel desde 1920 [^salvationist].
+John Hughes, un galés que trabajaba en la oficina de una mina y vivía cerca de Pontypridd. La escribió en 1907 para un festival de Capel Rhondda, una capilla bautista de Hopkinstown [^dwb-hughes][^booklet1907]. La letra es mucho más antigua. William Williams la escribió en galés, y se imprimió en 1762 [^hymnarchive]. Las dos aparecen impresas juntas desde 1920 [^salvationist].
 
 ### ¿Qué significa "Feed me till I want no more"?
 
