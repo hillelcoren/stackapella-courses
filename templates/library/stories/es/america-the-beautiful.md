@@ -53,7 +53,7 @@ En español: "Fue allí y en ese momento, mientras contemplaba aquella extensió
 
 ## Qué dice la letra
 
-Cada estrofa tiene dos mitades. Los cuatro primeros versos miran algo hermoso. Después de "America! America!" viene una oración.
+Cada estrofa tiene dos mitades. Los cuatro primeros versos miran algo hermoso. Después de "America! America!" viene una oración. En toda la canción, "America" quiere decir Estados Unidos, no el continente.
 
 1. **La vista.** Los cielos, el grano y las montañas son lo que Bates vio desde Colorado, y en el largo viaje por las llanuras para llegar allí [^baxter1918]. La oración pide que todo ese bien se corone con la fraternidad, de un océano al otro.
 2. **El camino.** La estrofa recuerda a los colonos que cruzaron el país en busca de libertad. "Stress" es aquí la fuerza de sus pasos, y "thoroughfare", un camino abierto. Esa "wilderness", la tierra agreste, era ya el hogar de muchas naciones indígenas. Algunos himnarios modernos omiten esta estrofa, porque pasa por alto el daño que se les hizo [^hymnarchive]. La oración que sigue es la más franca de la canción: "God mend thine every flaw" (que Dios repare cada una de tus faltas).
