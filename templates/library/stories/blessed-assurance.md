@@ -30,6 +30,8 @@ Blessed Assurance, also known by its first line, "Blessed assurance, Jesus is mi
 
 **Phoebe Knapp.** Phoebe Palmer Knapp was born in New York City in 1839. Her parents, Walter and Phoebe Palmer, were active in the Methodist Holiness movement, and she married Joseph Fairchild Knapp, a wealthy insurance man [^canterburyknapp][^harchiveknapp]. She wrote about five hundred gospel songs, and this is one of the best known [^harchiveknapp][^bakers]. Hymnals often print her as "Mrs. Joseph F. Knapp" [^gh5][^hymnal1905].
 
+![[1]]
+
 **What does it say to you?** Crosby told the story in Memories of Eighty Years (1906). Knapp "played it over once or twice on the piano and then asked me what it said to me", and Crosby says she replied with the first verse and the first two lines of the chorus. She added that the hymn "seemed to express the experience of both Mrs. Knapp and myself" [^memories].
 
 **In print.** The hymn was printed three times in 1873: in the July issue of the Guide to Holiness, a monthly magazine Knapp's parents edited [^guide1873]; in John R. Sweney's Gems of Praise; and in Bible School Songs, which Knapp edited with J. H. Vincent [^harchive][^canterbury]. We have read the magazine page. It is headed "For the Guide", names both women, and gives three verses and the chorus in four parts, in D [^guide1873]. We found no earlier printing. We cannot say which of the three came out first.

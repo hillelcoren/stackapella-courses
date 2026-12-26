@@ -20,7 +20,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
 searches: en jesucristo mártir de paz historia del himno | en jesucristo puerto de paz himno | blessed assurance letra en español | blessed assurance significado | quién escribió blessed assurance | blessed assurance versículo bíblico
-translatedFrom: 945ced18be86
+translatedFrom: 779122a905af
 ---
 
 Blessed Assurance, conocido también por su primer verso, "Blessed assurance, Jesus is mine", y por su estribillo, "This is my story, this is my song", es un himno evangélico estadounidense sobre la certeza del amor de Dios. Fanny Crosby escribió la letra en 1873, y su amiga Phoebe Palmer Knapp, la melodía [^guide1873][^memories]. La melodía fue lo primero: Knapp la tocó, y Crosby puso en palabras lo que oía en ella [^memories]. Se imprimió ese mismo año [^guide1873][^harchive]. La versión que más se conoce hoy es un poco distinta y viene del cancionero Gospel Hymns No. 5, de 1887 [^gh5][^harchive]. Hymnary.org encuentra hoy el himno en más de 1300 himnarios [^hymnary].
@@ -30,6 +30,8 @@ Blessed Assurance, conocido también por su primer verso, "Blessed assurance, Je
 **Fanny Crosby.** Frances Jane Crosby nació en Putnam County, en el estado de Nueva York, en 1820 [^canterburycrosby][^encyclopedia]. Perdió la vista de bebé. Escribió que a las seis semanas tuvo una inflamación en los ojos, y que las cataplasmas calientes que le recetó un desconocido le destruyeron la vista [^memories]. En marzo de 1835, unas semanas antes de cumplir 15 años, entró en la New York Institution for the Blind, la escuela para ciegos de Nueva York, donde más tarde fue maestra [^memories][^encyclopedia]. En 1858 se casó con Alexander Van Alstyne, un músico al que había conocido en la escuela [^memories][^canterburycrosby]. Empezó a escribir himnos hacia 1864, y ya mayor calculaba que había escrito quizá ocho mil, tantos que no siempre reconocía los suyos [^memories][^canterburycrosby].
 
 **Phoebe Knapp.** Phoebe Palmer Knapp nació en la ciudad de Nueva York en 1839. Sus padres, Walter y Phoebe Palmer, participaban activamente en el movimiento metodista de santidad, y ella se casó con Joseph Fairchild Knapp, un rico empresario de seguros [^canterburyknapp][^harchiveknapp]. Escribió unas quinientas canciones evangélicas, y esta es una de las más conocidas [^harchiveknapp][^bakers]. Los himnarios la nombran a menudo como "Mrs. Joseph F. Knapp" [^gh5][^hymnal1905].
+
+![[1]]
 
 **¿Qué te dice?** Crosby contó la historia en Memories of Eighty Years (1906). Knapp "la tocó una o dos veces al piano y luego me preguntó qué me decía", y Crosby cuenta que respondió con la primera estrofa y los dos primeros versos del estribillo. Añadió que el himno "parecía expresar tanto la experiencia de la señora Knapp como la mía" [^memories].
 
