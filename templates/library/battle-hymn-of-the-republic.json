@@ -28,7 +28,7 @@
  "licence": {
   "words": "public domain: Julia Ward Howe died 1910 (library catalogue heading \"Howe, Julia Ward, 1819-1910\"); first published in the Atlantic Monthly, February 1862 (Florence Howe Hall, The Story of the Battle Hymn of the Republic, 1916, archive.org/details/storybattlehymnr00halliala). All five verses, as Ditson's sheet of 1862 prints them, \"let us die to make men free\" included, its spelling and capitals kept, except \"lillies\", a misprint, and a closing quotation mark added at the end of verse 3, where the sheet opens one and never closes it. The sixth verse, in Howe's manuscript only, is not here",
   "tune": "public domain, author not known: the 1862 sheet names nobody, only \"the favorite Melody of Glory, Hallelujah\". It is the tune of the soldiers' song John Brown's Body (in print 1861) and of the camp-meeting hymn \"Say, brothers, will you meet us\". William Steffe and Thomas Brigham Bishop are both credited with it in later books; neither claim is proved, and we name neither. The verse is every pitch and length of the 1862 sheet's first page, for all five verses: where p. 5, with verses 2 to 5, prints C for the second note of the second bar (beat 5.25 of the verse), we sing the first page's D. The chorus is the sheet's too, except its second line: the sheet has \"Glory! Glory! Glory Hallelujah\" there with an extra \"Glory\" and other lengths, and we give the line as it is sung today and as Heart Songs prints it (1909)",
-  "arrangement": "The alto, tenor and bass are ours. The sheet gives the verse to one voice with piano and the chorus to three voices; our alto and bass start from those chorus parts (the same thirds and sixths under the tune, the same held B flat and E flat), the verse follows the chorus, and the tenor is new. Our changes to the sheet's chords: a passing A in the bass under the quick E flat and C of the tune, G minor at the last word before \"His truth\" in the verses, and B flat over D at \"His\". In B flat, the sheet's key. The tempo is ours: 96 beats a minute; the sheet marks none. Breathe in the printed rests, which every voice shares. Accepted exceptions (singable.py, app:templates:check): the quick pairs of syllables in every part are the song's own (rule 3); lines start after an eighth rest or a quarter rest (rule 1); verses 2 to 5 follow the chorus after a rest of a beat and a half; the third is missing at a few short chords for 2 singers, and at \"swift\" for 3",
+  "arrangement": "The alto, tenor and bass are ours. The sheet gives the verse to one voice with piano and the chorus to three voices; our alto and bass start from those chorus parts (the same thirds and sixths under the tune, the same held B flat and E flat), the verse follows the chorus, and the tenor is new: it steps from B flat through G to F under the held \"lu\" of the first and third lines of the chorus, a G that isn't in the sheet's chord there. Our changes to the sheet's chords: a passing A in the bass under the quick E flat and C of the tune, G minor at the last word before \"His truth\" in the verses, and B flat over D at \"His\". In B flat, the sheet's key. The tempo is ours: 96 beats a minute; the sheet marks none. Breathe in the printed rests, which every voice shares. Accepted exceptions (singable.py, app:templates:check): the quick pairs of syllables in every part are the song's own (rule 3); lines start after an eighth rest or a quarter rest (rule 1); verses 2 to 5 follow the chorus after a rest of a beat and a half; the third is missing at a few short chords for 2 singers, and at \"swift\" for 3; and the tenor's fourths between F and B flat, and its two slurred notes on \"lu\" in the chorus (rule 5)",
   "recordings": "synthesized guides",
   "checked": null,
   "source": "\"Battle Hymn of the Republic, Adapted to the favorite Melody of Glory, Hallelujah, written by Mrs. Dr. S. G. Howe for the Atlantic Monthly\" (Boston: Oliver Ditson & Co., 1862; plate 21454; the Library of Congress copy is marked deposited 9 April 1862), pp. 3 to 5, in B flat, common time, read from loc.gov/item/2023782802 at archive.org/details/loc-civil-war-sheet-mu-2023782802-battle-hymn-of-the-republic (images 2 to 4). Compared with Songs of the Nation (Silver, Burdett, 1896), p. 39 (archive.org/details/songsofnationcol00john, leaf 49), and Heart Songs (1909), p. 312 (archive.org/details/heartsongsdeart00chapgoog, leaf 330), both in four parts; none of their inner parts is used"
@@ -6427,13 +6427,13 @@
      {
       "beat": 10.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "vin-"
      },
      {
       "beat": 11.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "tage"
      },
      {
@@ -6518,13 +6518,13 @@
      {
       "beat": 18.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "light-"
      },
      {
       "beat": 19.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ning"
      },
      {
@@ -6622,13 +6622,13 @@
      {
       "beat": 34.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 35.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -6645,20 +6645,25 @@
      },
      {
       "beat": 36.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 37.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 38.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
       "beat": 40.5,
       "length": 1.5,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Glo-",
       "br": true
      },
@@ -6683,13 +6688,13 @@
      {
       "beat": 43.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Hal-"
      },
      {
       "beat": 44.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "le-"
      },
      {
@@ -6720,13 +6725,13 @@
      {
       "beat": 50.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 51.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -6743,14 +6748,19 @@
      },
      {
       "beat": 52.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 53.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 54.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
@@ -6921,13 +6931,13 @@
      {
       "beat": 74.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "al-"
      },
      {
       "beat": 75.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "tar"
      },
      {
@@ -7012,13 +7022,13 @@
      {
       "beat": 82.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "sen-"
      },
      {
       "beat": 83.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "tence"
      },
      {
@@ -7116,13 +7126,13 @@
      {
       "beat": 98.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 99.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -7139,20 +7149,25 @@
      },
      {
       "beat": 100.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 101.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 102.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
       "beat": 104.5,
       "length": 1.5,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Glo-",
       "br": true
      },
@@ -7177,13 +7192,13 @@
      {
       "beat": 107.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Hal-"
      },
      {
       "beat": 108.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "le-"
      },
      {
@@ -7214,13 +7229,13 @@
      {
       "beat": 114.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 115.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -7237,14 +7252,19 @@
      },
      {
       "beat": 116.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 117.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 118.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
@@ -7415,13 +7435,13 @@
      {
       "beat": 138.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "tem-"
      },
      {
       "beat": 139.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "ners,"
      },
      {
@@ -7506,13 +7526,13 @@
      {
       "beat": 146.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "wo-"
      },
      {
       "beat": 147.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "man"
      },
      {
@@ -7610,13 +7630,13 @@
      {
       "beat": 162.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 163.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -7633,20 +7653,25 @@
      },
      {
       "beat": 164.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 165.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 166.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
       "beat": 168.5,
       "length": 1.5,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Glo-",
       "br": true
      },
@@ -7671,13 +7696,13 @@
      {
       "beat": 171.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Hal-"
      },
      {
       "beat": 172.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "le-"
      },
      {
@@ -7708,13 +7733,13 @@
      {
       "beat": 178.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 179.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -7731,14 +7756,19 @@
      },
      {
       "beat": 180.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 181.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 182.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
@@ -7909,13 +7939,13 @@
      {
       "beat": 202.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "hearts"
      },
      {
       "beat": 203.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "of"
      },
      {
@@ -8000,13 +8030,13 @@
      {
       "beat": 210.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "an-"
      },
      {
       "beat": 211.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "swer"
      },
      {
@@ -8104,13 +8134,13 @@
      {
       "beat": 226.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 227.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -8127,20 +8157,25 @@
      },
      {
       "beat": 228.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 229.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 230.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
       "beat": 232.5,
       "length": 1.5,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Glo-",
       "br": true
      },
@@ -8165,13 +8200,13 @@
      {
       "beat": 235.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Hal-"
      },
      {
       "beat": 236.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "le-"
      },
      {
@@ -8202,13 +8237,13 @@
      {
       "beat": 242.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 243.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -8225,14 +8260,19 @@
      },
      {
       "beat": 244.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 245.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 246.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
@@ -8403,13 +8443,13 @@
      {
       "beat": 266.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "bo-"
      },
      {
       "beat": 267.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "som"
      },
      {
@@ -8494,13 +8534,13 @@
      {
       "beat": 274.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ho-"
      },
      {
       "beat": 275.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ly,"
      },
      {
@@ -8598,13 +8638,13 @@
      {
       "beat": 290.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 291.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -8621,20 +8661,25 @@
      },
      {
       "beat": 292.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 293.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 294.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
       "beat": 296.5,
       "length": 1.5,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Glo-",
       "br": true
      },
@@ -8659,13 +8704,13 @@
      {
       "beat": 299.5,
       "length": 0.75,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "Hal-"
      },
      {
       "beat": 300.25,
       "length": 0.25,
-      "pitch": 58,
+      "pitch": 55,
       "lyric": "le-"
      },
      {
@@ -8696,13 +8741,13 @@
      {
       "beat": 306.5,
       "length": 0.75,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "Glo-"
      },
      {
       "beat": 307.25,
       "length": 0.25,
-      "pitch": 53,
+      "pitch": 58,
       "lyric": "ry!"
      },
      {
@@ -8719,14 +8764,19 @@
      },
      {
       "beat": 308.5,
-      "length": 2,
+      "length": 1,
       "pitch": 58,
       "lyric": "lu-"
      },
      {
+      "beat": 309.5,
+      "length": 1,
+      "pitch": 55
+     },
+     {
       "beat": 310.5,
       "length": 1,
-      "pitch": 58,
+      "pitch": 53,
       "lyric": "jah!"
      },
      {
