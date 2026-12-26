@@ -22,7 +22,7 @@ FORMAT = json.loads((ROOT / "course" / "format" / "steps.json").read_text())
 SONG_DIRS = [ROOT / "templates" / "free", ROOT / "templates" / "library"]
 _experiments = ROOT / "course" / "format" / "experiments.json"
 EXPERIMENTS = set(json.loads(_experiments.read_text())["experiments"]) if _experiments.exists() else set()
-STARS = re.compile(r"\b(stars?|estrellas?|sterne?)\b", re.IGNORECASE)  # only game mode shows stars (docs/decisions.md), in any language
+STARS = re.compile(r"\b(stars?(?!-spangled)|estrellas?|sterne?)\b", re.IGNORECASE)  # only game mode shows stars (docs/decisions.md), in any language
 KEBAB = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 # A fact told twice: two facts in different courses sharing two names or years ("Beethoven", "1824").
 NAME = re.compile(r"\b[A-Z][\w'’-]*(?:\s+(?:of\s+|de\s+|the\s+)?[A-Z][\w'’-]*)*")

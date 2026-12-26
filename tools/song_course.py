@@ -206,6 +206,10 @@ SONGS = {
     "ach-herr-lass-dein-lieb-engelein": "with the song",
     "herzliebster-jesu": "with the song",
     "ich-bins-ich-sollte-bussen": "with the song",
+    # Messiah's last chorus before the Amen, for Easter and spring concerts; the anthem; a well-known hymn (2026-12-26).
+    "worthy-is-the-lamb": "with the song",
+    "star-spangled-banner": "with the song",
+    "what-a-friend-we-have-in-jesus": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
