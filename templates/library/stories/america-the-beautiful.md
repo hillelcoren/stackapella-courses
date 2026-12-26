@@ -156,7 +156,7 @@ The tune, if you know it already, though it covers a ninth and its high notes ne
 
 - [^bates1911]: Katharine Lee Bates, *America the Beautiful and Other Poems* (New York: Thomas Y. Crowell Company, 1911), pp. 3 and 4. https://archive.org/details/america00bate
 - [^baxter1918]: Sylvester Baxter, "America the Beautiful", from the Boston Herald, in *Journal of Education*, vol. 88, no. 16 (Boston, 31 October 1918), pp. 428 and 429, drawing on a history Bates wrote for the Boston Athenaeum. https://archive.org/details/sim_journal-of-education_1918-10-31_88_16
-- [^hymnarchive]: Chris Fenner, *America the Beautiful*, Hymnology Archive (11 June 2018, revised 27 June 2026), with page images of The Congregationalist (4 July 1895), the Boston Evening Transcript (19 November 1904), and The Parish Choir (12 July 1888). https://www.hymnologyarchive.com/america-the-beautiful
+- [^hymnarchive]: Chris Fenner, *America the Beautiful*, Hymnology Archive (11 June 2018, revised 27 June 2026), with page images of The Congregationalist (4 July 1895), The Buffalo Illustrated Times (9 November 1902), the Boston Evening Transcript (19 November 1904), and The Parish Choir (12 July 1888). https://www.hymnologyarchive.com/america-the-beautiful
 - [^fellowship1910]: Clarence A. Barbour, editor, *Fellowship Hymns* (New York: Young Men's Christian Association Press, 1910), No. 266, scan image 247. https://archive.org/details/fellow00barb
 - [^cdh-ward]: *The Canterbury Dictionary of Hymnology*, "Samuel Augustus Ward" (Canterbury Press), opening section. https://hymnology.hymnsam.co.uk/s/samuel-augustus-ward
 - [^nps]: *Katharine Lee Bates* (National Park Service). https://www.nps.gov/people/katharine-lee-bates.htm
