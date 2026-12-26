@@ -210,6 +210,12 @@ SONGS = {
     "worthy-is-the-lamb": "with the song",
     "star-spangled-banner": "with the song",
     "what-a-friend-we-have-in-jesus": "with the song",
+    # Spring: Easter and patriotic concerts, and two well-known hymns (2026-12-27).
+    "blessed-assurance": "with the song",
+    "crown-him-with-many-crowns": "with the song",
+    "guide-me-o-thou-great-redeemer": "with the song",
+    "battle-hymn-of-the-republic": "with the song",
+    "america-the-beautiful": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
