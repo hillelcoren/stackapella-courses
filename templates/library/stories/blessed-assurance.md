@@ -11,7 +11,7 @@ earliestPrintingSource: guide1873
 language: English
 origin: New York
 occasion: Worship and hymn singing at any time of year
-alsoKnownAs: Blessed Assurance, Jesus Is Mine; This Is My Story, This Is My Song; En Jesucristo, mártir de paz
+alsoKnownAs: Blessed Assurance, Jesus Is Mine; This Is My Story, This Is My Song; En Jesucristo, mártir de paz; En Jesucristo, puerto de paz
 wikidata: Q986617
 quote: This is my story, this is my song, Praising my Saviour all the day long
 quoteSource: gh5
@@ -26,17 +26,17 @@ Blessed Assurance, also known by its first line, "Blessed assurance, Jesus is mi
 
 ## Where it comes from
 
-**Fanny Crosby.** Frances Jane Crosby was born in Putnam County, New York, in 1820 [^canterburycrosby][^encyclopedia]. She lost her sight as a baby. She wrote that at six weeks old she had an eye inflammation, and that the hot poultices a stranger prescribed destroyed her sight [^memories]. At 15 she went to the New York Institution for the Blind, and later she taught there [^memories][^encyclopedia]. In 1858 she married Alexander Van Alstyne, a musician she had met at the school [^memories][^canterburycrosby]. She began writing hymns in about 1864, and guessed in old age that she had written perhaps eight thousand, so many that she did not always recognize her own [^memories][^canterburycrosby].
+**Fanny Crosby.** Frances Jane Crosby was born in Putnam County, New York, in 1820 [^canterburycrosby][^encyclopedia]. She lost her sight as a baby. She wrote that at six weeks old she had an eye inflammation, and that the hot poultices a stranger prescribed destroyed her sight [^memories]. In March 1835, a few weeks before she turned 15, she went to the New York Institution for the Blind, and later she taught there [^memories][^encyclopedia]. In 1858 she married Alexander Van Alstyne, a musician she had met at the school [^memories][^canterburycrosby]. She began writing hymns in about 1864, and guessed in old age that she had written perhaps eight thousand, so many that she did not always recognize her own [^memories][^canterburycrosby].
 
-**Phoebe Knapp.** Phoebe Palmer Knapp was born in New York City in 1839. Her parents, Walter and Phoebe Palmer, were leaders in the Methodist Holiness movement, and she married Joseph Fairchild Knapp, a wealthy insurance man [^canterburyknapp][^harchiveknapp]. She wrote about five hundred gospel songs, and this is the best known [^harchiveknapp][^bakers]. Hymnals often print her as "Mrs. Joseph F. Knapp" [^gh5][^hymnal1905].
+**Phoebe Knapp.** Phoebe Palmer Knapp was born in New York City in 1839. Her parents, Walter and Phoebe Palmer, were active in the Methodist Holiness movement, and she married Joseph Fairchild Knapp, a wealthy insurance man [^canterburyknapp][^harchiveknapp]. She wrote about five hundred gospel songs, and this is one of the best known [^harchiveknapp][^bakers]. Hymnals often print her as "Mrs. Joseph F. Knapp" [^gh5][^hymnal1905].
 
 **What does it say to you?** Crosby told the story in Memories of Eighty Years (1906). Knapp "played it over once or twice on the piano and then asked me what it said to me", and Crosby says she replied with the first verse and the first two lines of the chorus. She added that the hymn "seemed to express the experience of both Mrs. Knapp and myself" [^memories].
 
-**In print.** The hymn was printed three times in 1873: in the July issue of the Guide to Holiness, a monthly magazine Knapp's parents edited; in John R. Sweney's Gems of Praise; and in Bible School Songs, which Knapp edited with J. H. Vincent [^harchive][^canterbury]. We have read the magazine page. It is headed "For the Guide", names both women, and gives three verses and the chorus in four parts, in D [^guide1873]. No earlier printing is known. We cannot say which of the three came out first.
+**In print.** The hymn was printed three times in 1873: in the July issue of the Guide to Holiness, a monthly magazine Knapp's parents edited [^guide1873]; in John R. Sweney's Gems of Praise; and in Bible School Songs, which Knapp edited with J. H. Vincent [^harchive][^canterbury]. We have read the magazine page. It is headed "For the Guide", names both women, and gives three verses and the chorus in four parts, in D [^guide1873]. We found no earlier printing. We cannot say which of the three came out first.
 
 **From 1873 to 1887.** Ira D. Sankey, James McGranahan and George C. Stebbins put the hymn in Gospel Hymns No. 5, with a few small changes [^gh5][^harchive]. That version became the usual one in hymnals [^harchive], and it is the one we sing. The changes are set out under Versions and other words.
 
-**Myth and record.** Often told: Knapp played the tune while a great organ was being put into her house, and Crosby knelt to pray before she answered. What the record shows: in her 1906 book Crosby says only that Knapp played it on the piano and asked what it said [^memories]. The Knapps' Brooklyn house did have a pipe organ [^canterburyknapp], but we found no early source that puts it in this story.
+**Myth and record.** Often told: Knapp played the tune on the piano because a great organ was still being put into her house. What the record shows: in her 1906 book Crosby says only that Knapp played it on the piano and asked what it said [^memories], and a life story of 1903, written for her by a friend, says only that Knapp asked her for a hymn to it [^harchive]. The Knapps' Brooklyn house did have a pipe organ [^canterburyknapp], but we found no early source that puts it in this story.
 
 ### Timeline
 
@@ -52,9 +52,9 @@ Blessed Assurance, also known by its first line, "Blessed assurance, Jesus is mi
 
 "Assurance" here means being certain: the settled confidence of a believer that God has accepted them. The King James Bible speaks of drawing near to God "in full assurance of faith" [^kjv]. The hymn says what that feels like, and nearly every phrase leans on the Bible.
 
-**Verse 1.** Jesus is mine, and this certainty is a "foretaste", a first small taste, of the glory of heaven. The next lines say who the singer now is. An "heir of salvation" will inherit it, as Paul calls believers "heirs of God". "Purchase of God" means bought by God, as the Book of Acts says the church was "purchased with his own blood". "Born of His Spirit, wash'd in His blood" is the Bible's language for a new life and for sins forgiven [^kjv].
+**Verse 1.** Jesus is mine, and this certainty is a "foretaste", a first small taste, of the glory of heaven. The next lines say who the singer now is. An "heir of salvation" will inherit it: the Letter to the Hebrews speaks of "heirs of salvation", and Paul calls believers "heirs of God". "Purchase of God" means bought by God, as the Book of Acts says the church was "purchased with his own blood". "Born of His Spirit, wash'd in His blood" is the Bible's language for a new life and for sins forgiven [^kjv].
 
-**Verse 2.** "Perfect submission" is a whole and willing trust in God, not defeat, and it brings delight. "Rapture" is overwhelming joy. The angels coming down with "echoes of mercy, whispers of love" recall the Gospel of John, where angels go up and come down between heaven and earth [^kjv].
+**Verse 2.** "Perfect submission" is a whole and willing trust in God, not defeat, and it brings delight. "Rapture" is overwhelming joy. The angels coming down with "echoes of mercy, whispers of love" recall the Gospel of John, where heaven opens and angels go up and come down upon Christ [^kjv].
 
 **Verse 3.** The joy grows quiet. All is at rest, and the singer watches and waits for Christ, "looking above". To be "lost in His love" is to be so filled with it that self is forgotten.
 
@@ -90,9 +90,9 @@ Filled with His goodness, lost in His love.
 
 ## How it is sung
 
-It is a gospel hymn: three short verses, each followed by a chorus everyone can join. It began among American Methodists, and is now sung by churches of many kinds [^guide1873][^hymnal1905][^hymnary]. Hymnals call the tune ASSURANCE or BLESSED ASSURANCE, and its meter is 9.10.9.9 with a refrain [^harchive][^hymnary]. In Spanish it is sung as "En Jesucristo, mártir de paz" [^hymnary].
+It is a gospel hymn: three short verses, each followed by a chorus everyone can join. It began among American Methodists [^harchive][^canterburyknapp], and is now sung by churches of many kinds [^hymnary]. Hymnals call the tune ASSURANCE or BLESSED ASSURANCE, and its meter is 9.10.9.9 with a refrain [^harchive][^hymnary]. In Spanish it is sung as "En Jesucristo, mártir de paz" or "En Jesucristo, puerto de paz" [^hymnary].
 
-**What we sing.** All three verses, each with its chorus, in the four parts Gospel Hymns No. 5 prints, every note, in its key, D [^gh5]. The songbook is in 9/8. We write the same rhythm in 3/4 with each beat split in three, as the 1873 page does [^guide1873], and it sounds the same. The speed is ours, 60 beats a minute, since neither page gives one. Two singers sing the soprano and alto, three add the bass, and the tenor makes four. The printed tenor often has the note that makes a chord sound major, so the song is fullest with all four.
+**What we sing.** All three verses, each with its chorus, in the four parts Gospel Hymns No. 5 prints, every note, in its key, D, and its time, 9/8 [^gh5]. The 1873 page writes the same rhythm in 3/4, with triplets [^guide1873]. The speed is ours, 60 beats a minute, since neither page gives one. Two singers sing the soprano and alto, three add the bass, and the tenor makes four. The printed tenor often has the note that makes a chord sound major, so the song is fullest with all four.
 
 ## Versions and other words
 
@@ -101,7 +101,7 @@ It is a gospel hymn: three short verses, each followed by a chorus everyone can 
 - **"Purchased of God"** in 1873 became **"purchase of God"**.
 - **"Visions of rapture burst on my sight"** became **"Visions of rapture now burst on my sight"**. The old line is a syllable short for the tune, and "now" fills the gap.
 - On **"foretaste of"**, 1873 has two even notes for "-taste of". The 1887 book has a long note and a short one, as people sing it today.
-- **In the harmony**, a few alto, tenor and bass notes differ. The clearest place is the first "all the day long" of the chorus. In 1873 the bass stays on one note, A. In 1887 the bass moves down to E for these words, and the alto has a bright G-sharp on "day".
+- **In the harmony**, a few alto, tenor and bass notes differ. The clearest place is the first "all the day long" of the chorus. In 1873 the bass stays on one note, A. In 1887 the bass drops to E on "all the day" and comes back up to A on "long", and the alto has a bright G-sharp on "day".
 
 Neither book says who made the changes. The Methodist Hymnal of 1905 mixes the two: it has "purchase of God", but keeps the older "Visions of rapture burst on my sight" [^hymnal1905]. So if your hymnal differs from ours by a word or a note, it may be following the older page.
 
@@ -115,14 +115,10 @@ Neither book says who made the changes. The Methodist Hymnal of 1905 mixes the t
 
 - [Soprano](/songs/blessed-assurance/soprano): you have Knapp's tune. It sits mostly on A, and climbs to its top E just once in each chorus, on "my" in the second "This is my story". Its lowest note, C-sharp, comes just before the last word of each verse and each chorus, so save some breath for it.
 - [Alto](/songs/blessed-assurance/alto): you often stay on one note while the tune moves above you. "Blessed assurance, Jesus is mine" is all on D except for the F-sharp on "-ance". Your moment is the first "all the day long" of the chorus: you sing A, with a G-sharp on "day".
-- [Tenor](/songs/blessed-assurance/tenor): you move most in the verse, often stepping A, G, F-sharp. In the chorus you sit high, on D for "This is my", and up to your top E on the first "all the day long". Sing those repeated notes lightly.
-- [Bass](/songs/blessed-assurance/bass): you hold a low D under most of the song: the whole first line is on that one note. Listen for where you leave it, down to the low G on "Spirit" in verse 1, and up to a high A on the last word of the first "all the day long".
+- [Tenor](/songs/blessed-assurance/tenor): your line moves more in the verse than in the chorus, often stepping A, G, F-sharp. In the chorus you sit high, on D for the first "This is my", and up to your top E on the first "all the day long". The second "This is my" climbs, A, B, C-sharp. Sing the repeated notes lightly.
+- [Bass](/songs/blessed-assurance/bass): you hold D, the one below middle C, under most of the song: the whole first line is on that one note. Listen for where you leave it, down to the low G on "Spirit" in verse 1, and up to a high A on the last word of the first "all the day long".
 
 ## Questions
-
-### Who wrote Blessed Assurance?
-
-Fanny Crosby wrote the words and Phoebe Palmer Knapp the tune, in 1873 [^guide1873][^memories]. Crosby, who had been blind since she was a baby, wrote thousands of hymns [^memories][^canterburycrosby]. Knapp was a friend and a composer of gospel songs. Hymnals often give her married name, Mrs. Joseph F. Knapp [^gh5].
 
 ### What Bible verse is Blessed Assurance based on?
 
@@ -134,7 +130,7 @@ It means a happy certainty. The singer is sure that they belong to Christ, that 
 
 ### Which part sings the tune in Blessed Assurance?
 
-The soprano sings the tune in every verse and chorus. The alto sings just below it and often repeats one note, the tenor fills the middle, and the bass holds a low D for much of the song. All four sing the same words at the same time, which makes it a friendly song for learning to hold a part.
+The soprano sings the tune in every verse and chorus. The alto sings just below it and often repeats one note, the tenor fills the middle, and the bass holds one note, D, for much of the song. All four sing the same words at the same time, which makes it a friendly song for learning to hold a part.
 
 ## Sing next
 
@@ -146,7 +142,7 @@ The soprano sings the tune in every verse and chorus. The alto sings just below 
 
 - [^guide1873]: *Guide to Holiness*, edited by Dr. W. C. and Mrs. Phoebe Palmer (New York: Walter C. Palmer, Jr., 1873), July 1873, p. 36, "Blessed Assurance", "Words by Fanny Crosby. Music by Mrs. J. F. Knapp", in the volume for July 1873 to January 1874, scan leaf 237; facsimile. https://archive.org/details/guide-to-holiness-63-64
 - [^gh5]: Ira D. Sankey, James McGranahan and George C. Stebbins, *Gospel Hymns No. 5* (New York: Biglow & Main; Cincinnati: John Church Co., 1887; this copy with copyright lines of 1887 and 1890), No. 38, p. 40; facsimile. https://archive.org/details/gospelhymnsno50000irad
-- [^memories]: Fanny J. Crosby, *Memories of Eighty Years* (Boston: James H. Earle & Co., 1906), pp. 19, 167 to 169 and 180 to 181; Cornell University Library copy, facsimile. https://archive.org/details/cu31924022206878
+- [^memories]: Fanny J. Crosby, *Memories of Eighty Years* (Boston: James H. Earle & Co., 1906), pp. 19, 39, 113 to 115, 167 to 169 and 180 to 181; Cornell University Library copy, facsimile. https://archive.org/details/cu31924022206878
 - [^harchive]: Chris Fenner, "Blessed assurance, Jesus is mine", *Hymnology Archive* (23 January 2019). https://www.hymnologyarchive.com/blessed-assurance
 - [^harchiveknapp]: "Phoebe Palmer Knapp", *Hymnology Archive*, reprinting *A Woman of the Century* (1893) and A. J. Showalter, *The Best Gospel Songs and Their Composers* (1904). https://www.hymnologyarchive.com/phoebe-palmer-knapp
 - [^canterbury]: *The Canterbury Dictionary of Hymnology*, "Blessed assurance, Jesus is mine" (Canterbury Press, 2013), opening section. https://hymnology.hymnsam.co.uk/b/blessed-assurance,-jesus-is-mine
@@ -157,4 +153,4 @@ The soprano sings the tune in every verse and chorus. The alto sings just below 
 - [^hymnal1905]: *The Methodist Hymnal* (1905), No. 548, p. 387; facsimile. https://archive.org/details/methodisthymnal00churgoog
 - [^hymnary]: Hymnary.org, "Blessed assurance, Jesus is mine" (text), with the Psalter Hymnal Handbook notes. https://hymnary.org/text/blessed_assurance_jesus_is_mine
 - [^sankey]: Ira D. Sankey, *My Life and the Story of the Gospel Hymns and of Sacred Songs and Solos* (Philadelphia: The Sunday School Times Company, 1907; first published 1906), "Blessed Assurance"; Cornell University Library copy, facsimile. https://archive.org/details/cu31924021638014
-- [^kjv]: The Bible, King James Version: Psalm 35:28; John 1:51; John 3:5; John 6:47; Acts 20:28; Romans 8:17; Hebrews 10:22; Revelation 1:5. https://www.biblegateway.com/passage/?search=Psalm%2035%3A28%3B%20John%201%3A51%3B%20John%203%3A5%3B%20John%206%3A47%3B%20Acts%2020%3A28%3B%20Romans%208%3A17%3B%20Hebrews%2010%3A22%3B%20Revelation%201%3A5&version=KJV
+- [^kjv]: The Bible, King James Version: Psalm 35:28; John 1:51; John 3:5; John 6:47; Acts 20:28; Romans 8:17; Hebrews 1:14; Hebrews 10:22; Revelation 1:5. https://www.biblegateway.com/passage/?search=Psalm%2035%3A28%3B%20John%201%3A51%3B%20John%203%3A5%3B%20John%206%3A47%3B%20Acts%2020%3A28%3B%20Romans%208%3A17%3B%20Hebrews%201%3A14%3B%20Hebrews%2010%3A22%3B%20Revelation%201%3A5&version=KJV
