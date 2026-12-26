@@ -28,23 +28,23 @@ What a Friend We Have in Jesus ("O qué amigo nos es Cristo" en español) es un 
 
 ## De dónde viene
 
-**Joseph Scriven.** Scriven nació en 1819 en Banbridge, en el condado de Down, hoy Irlanda del Norte (los libros antiguos dicen Dublín), y se graduó en el Trinity College de Dublín. Se unió a los Hermanos de Plymouth (Plymouth Brethren), un grupo protestante, y se mudó a Canadá en 1845. Enseñó en Woodstock y en Brantford. Desde hacia 1857 fue profesor particular cerca de Rice Lake, en Ontario, y más tarde vivió en la cercana ciudad de Port Hope [^dcb]. Cuidaba a los enfermos, regalaba su ropa y durante años llevó una pequeña lechería para mantener a una viuda [^cleland][^dcb].
+**Joseph Scriven.** Scriven nació en 1819 en Banbridge, en el condado de Down, hoy Irlanda del Norte (los libros antiguos dicen Dublín), y se graduó en el Trinity College de Dublín. Se unió a los Hermanos de Plymouth (Plymouth Brethren), un grupo protestante, y se mudó a Canadá en 1845. Enseñó en Woodstock y en Brantford. Desde alrededor de 1857 fue profesor particular cerca de Rice Lake, en Ontario, y más tarde vivió en la cercana ciudad de Port Hope [^dcb]. Cuidaba a los enfermos, regalaba su ropa y durante años llevó una pequeña lechería para mantener a una viuda [^cleland][^dcb].
 
-**Cómo nació el himno.** Nadie anotó el día. James Sackville, amigo de Scriven, escribió en 1887 que Scriven envió una copia a su madre y dio otra a la madre de Sackville "about the year 1855" (hacia el año 1855) [^meth1911]. Puede que Sackville se equivoque un poco: parece que Scriven no conoció a la familia hasta hacia 1857 [^harchive]. Lo que parece un borrador anterior, de puño y letra de Scriven, estaba escrito en el interior de la cubierta de un librito con sus poemas. Le regaló el libro a John Charles Benett, de Brantford, a principios de la década de 1850 [^caswell]. Ese borrador tiene ocho versos menos que el himno que conocemos [^caswell], y lleva el título "Pray without ceasing" (orad sin cesar) [^harchive][^dcb].
+**Cómo nació el himno.** Nadie anotó el día. James Sackville, amigo de Scriven, escribió en 1887 que Scriven envió una copia a su madre y dio otra a la madre de Sackville "about the year 1855" (hacia el año 1855) [^meth1911]. Puede que Sackville se equivoque un poco: parece que Scriven no conoció a la familia hasta hacia 1857 [^harchive]. Lo que parece un borrador anterior, de puño y letra de Scriven, estaba escrito en el interior de la cubierta de un librito con sus poemas. Scriven le dio el libro a John Charles Benett, de Brantford, a principios de la década de 1850 [^caswell]. Ese borrador tiene ocho versos menos que el himno que conocemos [^caswell], y lleva el título "Pray without ceasing" (orad sin cesar) [^harchive][^dcb].
 
-**Cómo llegó a la imprenta.** En 1869 Scriven imprimió un libro con 115 himnos y versos suyos, y este no está en él [^dcb][^scriven1869]. Para entonces ya se había impreso en otro lugar. H. L. Hastings lo había incluido, sin nombre, en Social Hymns (Boston, 1865) [^harchive][^dcb]. Nadie sabe cómo le llegó.
+**Cómo llegó a la imprenta.** En 1869 Scriven imprimió un libro con 115 himnos y poemas suyos, y este no está en él [^dcb][^scriven1869]. Para entonces ya se había impreso en otro lugar. H. L. Hastings lo había incluido, sin nombre, en Social Hymns (Boston, 1865) [^harchive][^dcb]. Nadie sabe cómo le llegó.
 
 **La melodía.** Charles Crozat Converse era un abogado nacido en 1832 en Warren, Massachusetts, que había estudiado música en Alemania [^meth1911][^locname]. En Silver Wings la melodía está firmada por "Karl Reden". Era su seudónimo, su propio nombre pasado al alemán [^wings][^harchive]. La página dice que la letra venía de la colección de una iglesia presbiteriana de Brooklyn. No se sabe que se conserve ningún ejemplar de esa colección [^harchive].
 
 **Cómo se difundió.** En 1875 Ira D. Sankey y P. P. Bliss ya habían terminado su nuevo cancionero, Gospel Hymns and Sacred Songs, cuando Sankey encontró el himno en un librito de escuela dominical. Quitó otra canción de Converse para hacerle sitio [^sankey]. El libro nuevo nombraba a un autor equivocado, el pastor escocés Horatius Bonar, que más tarde dijo que no lo había escrito [^gh1875][^sankey].
 
-**Sus últimos años.** Scriven murió el 10 de agosto de 1886, a los 66 años [^dcb][^cleland]. Estaba enfermo y muy abatido, y se alojaba en casa de Sackville. Una noche dejó la cama, y lo encontraron muerto en el agua del molino, muy cerca. El Dictionary of Canadian Biography dice que probablemente había ido a beber a un manantial, y que se supone que se desmayó o se cayó. Nadie vio lo que ocurrió [^dcb][^cleland]. Ese mismo año Hastings imprimió el himno con el nombre de Scriven [^dcb][^harchive].
+**Sus últimos años.** Scriven murió el 10 de agosto de 1886, a los 66 años [^dcb][^cleland]. Estaba enfermo y muy abatido, y se alojaba en casa de Sackville. Una noche dejó la cama, y lo encontraron muerto en el agua del molino, cerca de allí. El Dictionary of Canadian Biography dice que probablemente había ido a beber a un manantial, y que cabe suponer que se desmayó o se cayó. Nadie vio lo que ocurrió [^dcb][^cleland]. Ese mismo año Hastings imprimió el himno con el nombre de Scriven [^dcb][^harchive].
 
 **Mito y documentos.** Se suelen contar tres cosas.
 
 - Que la prometida de Scriven se ahogó en la víspera de la boda. Sankey lo contó en 1906, sin fuente y sin decir dónde [^sankey]. Autores posteriores lo sitúan en Irlanda, y algunos lo dan como un hecho [^harchive][^hymnary]. James Cleland, que escribió una vida breve de Scriven en 1895, no lo menciona, y tampoco el Dictionary of Canadian Biography [^cleland][^dcb]. Lo que sí consta es una pérdida posterior: en Canadá estuvo prometido con Eliza Catherine Roach, que enfermó y murió en agosto de 1860 [^dcb].
-- Que escribió el himno para consolar a su madre. Es verdad que le envió una copia [^cleland][^meth1911]. El motivo viene de lo que cuenta Sankey, de un vecino que encontró el himno mientras acompañaba a Scriven en su última enfermedad [^sankey]. Puede ser cierto, pero es solo algo que se cuenta.
-- Que la melodía es de 1868. Los manuales de himnarios dicen que se escribió entonces y se imprimió dos años después [^hymnary]. No encontramos ningún documento de 1868, ni ninguna impresión anterior a 1870.
+- Que escribió el himno para consolar a su madre. Es verdad que le envió una copia [^cleland][^meth1911]. El motivo sale de una historia que cuenta Sankey, la de un vecino que encontró el himno mientras velaba a Scriven en su última enfermedad [^sankey]. Puede ser cierto, pero es solo algo que se cuenta.
+- Que la melodía es de 1868. Los manuales de himnarios dicen que se escribió entonces y se imprimió dos años después [^hymnary]. No hemos encontrado ningún documento de 1868, ni ninguna impresión anterior a 1870.
 
 ### Cronología
 
@@ -66,7 +66,7 @@ Los dos primeros versos hablan de la amistad, y el resto, de la oración. El him
 
 **Estrofa 3.** "Heavy laden", muy cargados, es del Evangelio de Mateo: "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar" [^kjv]. "Cumbered" significa agobiado por un peso. Si tus amigos te desprecian ("despise") o te abandonan ("forsake"), este amigo no lo hará. "Solace" es consuelo.
 
-El cancionero de 1875 imprime sobre el himno una línea de la Biblia, "There is a Friend that sticketh closer than a brother", de los Proverbios; en la Reina-Valera de 1909, "amigo hay más conjunto que el hermano" [^gh1875][^kjv].
+El cancionero de 1875 imprime sobre el himno una frase de la Biblia, "There is a Friend that sticketh closer than a brother", del libro de los Proverbios; en la Reina-Valera de 1909, "amigo hay más conjunto que el hermano" [^gh1875][^kjv].
 
 ### La letra completa
 
@@ -114,7 +114,7 @@ llévalo al Señor en oración.
 > Cumbered with a load of care;
 agobiados por el peso de las preocupaciones?
 > Precious Saviour, still our refuge,
-Amado Salvador, que sigues siendo nuestro refugio:
+El amado Salvador sigue siendo nuestro refugio:
 > Take it to the Lord in prayer.
 llévalo al Señor en oración.
 > Do thy friends despise, forsake thee,
@@ -132,7 +132,7 @@ Con la melodía de Converse empezó como canción de escuela dominical, y hoy la
 
 **Una melodía fácil de aprender.** Los versos 3 y 4 de cada estrofa tienen la misma música que los versos 7 y 8, así que apréndelos primero y tendrás media canción. El verso 1 tiene la misma música que el 3. Solo quedan los versos 2, 5 y 6.
 
-**Lo que cantamos.** Las tres estrofas, con las cuatro voces impresas en Silver Wings, nota por nota, en su tonalidad, Fa [^wings]. Esa página repite la segunda mitad de cada estrofa. Nosotros la cantamos una vez, como hace Gospel Hymns and Sacred Songs [^gh1875]. La página de 1870 dice solo "Cheerfully" (con alegría). La velocidad, 80 pulsos por minuto, es decisión nuestra. Dos cantantes son soprano y contralto; con el bajo son tres, y con el tenor, cuatro.
+**Lo que cantamos.** Las tres estrofas, con las cuatro voces impresas en Silver Wings, nota por nota, en su tonalidad, Fa [^wings]. Esa página repite la segunda mitad de cada estrofa. Nosotros la cantamos una vez, como hace Gospel Hymns and Sacred Songs [^gh1875]. La página de 1870 dice solo "Cheerfully" (con alegría). El tempo, 80 pulsos por minuto, es elección nuestra. Dos cantantes son soprano y contralto; con el bajo son tres, y con el tenor, cuatro.
 
 **Si tu himnario es distinto.** El libro de 1875 ya cambió unas pocas notas. La contralto canta Do, y no La, en el "our" de "All our sins". En "Every", la contralto, el tenor y el bajo empiezan cada uno en una nota más grave [^gh1875]. Nuestras voces son las de 1870.
 
@@ -142,7 +142,7 @@ Con la melodía de Converse empezó como canción de escuela dominical, y hoy la
 
 **Una cuarta estrofa.** El himnario de Hastings Songs of Pilgrimage tiene una estrofa más. Empieza "Blessed Jesus, thou hast promised / Thou wilt all our burdens bear" (Bendito Jesús, has prometido llevar todas nuestras cargas) y mira hacia el cielo, donde "there will be no need for prayer" (no hará falta la oración) [^pilgrimage]. Hastings puso el nombre de Scriven debajo de todo el himno. No se conoce la estrofa impresa antes de 1886, y hoy no se encuentran las copias a mano de Scriven, así que nadie puede confirmar que la escribiera él [^harchive]. Nosotros no la incluimos.
 
-**Una fecha anterior.** The Canterbury Dictionary of Hymnology dice que la letra se imprimió en 1857, en Spirit Minstrel, de J. B. Packard [^canterbury]. Hymnology Archive lo considera un error y da 1865 como la primera impresión confirmada [^harchive].
+**Una fecha anterior.** The Canterbury Dictionary of Hymnology dice que la letra se imprimió en 1857, en Spirit Minstrel, de J. B. Packard [^canterbury]. Hymnology Archive lo considera un error y sitúa en 1865 la primera impresión confirmada [^harchive].
 
 **Otras melodías.** Algunos himnarios, sobre todo en Inglaterra e Irlanda, usan MANOR HOUSE, que Frederick G. Carter escribió para el Irish Church Hymnal de 1960 [^harchive]. El Psalter Hymnal usa BEACH SPRING, una melodía mucho más triste [^hymnary].
 
@@ -162,11 +162,11 @@ Con la melodía de Converse empezó como canción de escuela dominical, y hoy la
 
 ### ¿Quién escribió What a Friend We Have in Jesus, y por qué?
 
-Joseph Scriven, un maestro y predicador irlandés en Canadá, escribió la letra hacia 1855 o un poco antes [^dcb][^meth1911]. Charles Crozat Converse escribió la melodía, impresa en 1870 [^wings]. Scriven envió una copia a su madre, en Irlanda, y se cuenta que la escribió para consolarla [^cleland][^sankey]. El título de su primer borrador, "Pray without ceasing" (orad sin cesar), da su tema [^harchive].
+Joseph Scriven, un maestro y predicador irlandés en Canadá, escribió la letra hacia 1855 o un poco antes [^dcb][^meth1911]. Charles Crozat Converse escribió la melodía, impresa en 1870 [^wings]. Scriven envió una copia a su madre, en Irlanda, y se cuenta que la escribió para consolarla [^cleland][^sankey]. El título de un borrador antiguo suyo, "Pray without ceasing" (orad sin cesar), indica su tema [^harchive].
 
 ### ¿En qué versículo de la Biblia se basa What a Friend We Have in Jesus?
 
-No sigue un solo versículo. El primer borrador de Scriven lleva el título "Pray without ceasing", de 1 Tesalonicenses 5:17; en la Reina-Valera de 1909, "Orad sin cesar" [^harchive][^kjv]. El cancionero de 1875 imprime una línea de Proverbios 18:24, sobre un amigo "that sticketh closer than a brother", más unido que un hermano [^gh1875]. "Heavy laden" es de Mateo 11:28 [^kjv].
+No sigue un solo versículo. El borrador antiguo de Scriven lleva el título "Pray without ceasing", de 1 Tesalonicenses 5:17; en la Reina-Valera de 1909, "Orad sin cesar" [^harchive][^kjv]. El cancionero de 1875 imprime una frase de Proverbios 18:24, sobre un amigo "that sticketh closer than a brother", más unido que un hermano [^gh1875]. "Heavy laden" es de Mateo 11:28 [^kjv].
 
 ### ¿Es What a Friend We Have in Jesus una buena canción para empezar a cantar a voces?
 
@@ -188,8 +188,8 @@ Sí. Las cuatro voces cantan las mismas palabras a la vez, y la mitad de la mús
 - [^meth1911]: Charles S. Nutter y Wilbur F. Tillett, *The Hymns and Hymn Writers of the Church* (Nueva York: Eaton & Mains, 1911), himno 551, pp. 289 y 290, con la carta de James Sackville del 8 de enero de 1887, y la nota sobre Converse; facsímil. https://archive.org/details/hymnshymnwriters00meth
 - [^caswell]: Edward S. Caswell, ed., *Canadian Singers and Their Songs* (Toronto: McClelland & Stewart, 1919), pp. 9, 10 y 129; facsímil. https://archive.org/details/canadiansingerst00casw
 - [^scriven1869]: Joseph Scriven, *Hymns and Other Verses* (Peterborough, Ontario, 1869); facsímil, en cuyo texto buscamos. https://archive.org/details/cihm_24372
-- [^sankey]: Ira D. Sankey, *My Life and the Story of the Gospel Hymns and of Sacred Songs and Solos* (Filadelfia: The Sunday School Times Company, 1907; publicado en 1906), pp. 333 a 335; ejemplar de la Cornell University Library, facsímil. https://archive.org/details/cu31924021638014
-- [^pilgrimage]: H. L. Hastings, *Songs of Pilgrimage: A Hymnal for the Churches of Christ* (Boston, impresión de 1888; publicado en 1886), n.º 1291; facsímil. https://archive.org/details/songsofpilgrimag00hast
+- [^sankey]: Ira D. Sankey, *My Life and the Story of the Gospel Hymns and of Sacred Songs and Solos* (Filadelfia: The Sunday School Times Company, 1907; primera edición, 1906), pp. 333 a 335; ejemplar de la Cornell University Library, facsímil. https://archive.org/details/cu31924021638014
+- [^pilgrimage]: H. L. Hastings, *Songs of Pilgrimage: A Hymnal for the Churches of Christ* (Boston, impresión de 1888; primera edición, 1886), n.º 1291; facsímil. https://archive.org/details/songsofpilgrimag00hast
 - [^canterbury]: *The Canterbury Dictionary of Hymnology*, "What a friend we have in Jesus" (Canterbury Press, 2013), sección inicial. https://hymnology.hymnsam.co.uk/w/what-a-friend-we-have-in-jesus
 - [^hymnary]: Hymnary.org, "What a friend we have in Jesus" (letra), con notas de varios manuales de himnarios. https://hymnary.org/text/what_a_friend_we_have_in_jesus_all_our_s
 - [^locname]: Library of Congress Name Authority File, "Converse, Charles C. (Charles Crozat), 1832-1918". https://id.loc.gov/authorities/names/no93005702.html
