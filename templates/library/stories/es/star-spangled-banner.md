@@ -171,7 +171,7 @@ Abre ceremonias públicas, actos escolares y partidos deportivos. En la Serie Mu
 - [Soprano](/songs/star-spangled-banner/soprano): llevas la melodía, con toda su extensión, desde un Si bemol grave hasta un Fa agudo. La nota grave llega cuatro veces: en "say", en "stripes" y al final de "gleaming" y de "streaming". El Fa agudo llega en "red glare" y en "free". Empieza en un grave cómodo, sin cantar fuerte, para que te quede margen al subir, y toma aire a fondo antes de "And the rocket's".
 - [Contralto](/songs/star-spangled-banner/alto): te quedas por debajo de la melodía, sobre todo en Re, Fa y Si bemol, y te encuentras con ella en sus Si bemoles graves. Escucha el Fa sostenido de "by the", antes de "dawn's", y de "thro' the", antes de "perilous", que se inclina hacia la palabra siguiente. En "glare" y en "free" cantas tu Si bemol agudo, bajo el Fa agudo de la soprano.
 - [Tenor](/songs/star-spangled-banner/tenor): llenas el centro del acorde, sobre todo en Si bemol y Fa. Tu Re agudo llega en "glare", al comienzo de "wave" y en "free", los grandes momentos de la canción. Es la nota que hace brillar esos acordes, así que cántala con claridad.
-- [Bajo](/songs/star-spangled-banner/bass): cantas casi siempre las fundamentales de los acordes, sobre todo Si bemol, Fa y Sol. Atención al Si natural de la última sílaba de "spangled": es el único de tu voz, y te lleva al Do de "Banner".
+- [Bajo](/songs/star-spangled-banner/bass): cantas casi siempre las fundamentales de los acordes, sobre todo Si bemol, Fa y Sol. Atención al Si becuadro de la última sílaba de "spangled": es el único de tu voz, y te lleva al Do de "Banner".
 
 ## Preguntas
 
