@@ -107,7 +107,7 @@ The soprano, alone. The sopranos sing the opening phrase alone; the tenors enter
 
 - [And the Glory of the Lord](/songs/and-the-glory-of-the-lord): the first chorus of Messiah, also on words of Isaiah, also in Handel's own four parts.
 - [Hallelujah Chorus](/songs/hallelujah-chorus): the chorus that ends Part Two, with its "King of Kings, and Lord of Lords".
-- [O Come, All Ye Faithful](/songs/o-come-all-ye-faithful): a Christmas hymn first known from copies made in the 1740s, the decade of Messiah, in four parts.
+- [Worthy Is the Lamb](/songs/worthy-is-the-lamb): the last chorus of Messiah before its Amen, slow and grand at first, then a fugue, in Handel's own four parts.
 
 ## Sources
 

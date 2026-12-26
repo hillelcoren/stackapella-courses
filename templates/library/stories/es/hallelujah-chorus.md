@@ -17,7 +17,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: aleluya de handel historia | quién escribió el aleluya de handel | coro aleluya el mesías | por qué se ponen de pie en el aleluya | aleluya de handel letra en español | aleluya de handel significado | aleluya de handel versículo de la biblia | cuándo se escribió el aleluya de handel
-translatedFrom: 660a5426b440
+translatedFrom: 7b41c2610b82
 listen: Internet Archive, grabación de 1909 | https://archive.org/details/loc-jukebox-128280-hallelujah-chorus || Internet Archive, grabación de 1916 | https://archive.org/details/loc-jukebox-751572-hallelujah-chorus
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; el Aleluya termina en el folio 106 | https://searcharchives.bl.uk/catalog/040-001948673
 ---
@@ -128,7 +128,7 @@ No hay una sola melodía. La soprano tiene las notas largas de "King of Kings, a
 
 - [And the Glory of the Lord](/songs/and-the-glory-of-the-lord): el primer coro de El Mesías, con las cuatro voces del propio Handel, más ligero, una danza en compás de tres.
 - [For Unto Us a Child Is Born](/songs/for-unto-us-a-child-is-born): el coro de Navidad de la primera parte de El Mesías, con sus carreras y sus gritos de "Wonderful, Counsellor".
-- [Ave Verum Corpus](/songs/ave-verum-corpus): otra obra maestra sacra con las cuatro voces de su compositor, Mozart, que reorquestó El Mesías en 1789.
+- [Worthy Is the Lamb](/songs/worthy-is-the-lamb): el último coro de El Mesías antes de su Amén, también en Re y también con letra del Apocalipsis.
 
 ## Fuentes
 

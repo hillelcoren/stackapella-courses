@@ -16,7 +16,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: and the glory of the lord handel | and the glory of the lord letra en español | and the glory of the lord significado | y la gloria del señor handel | and the glory of the lord el mesías | and the glory of the lord versículo | and the glory of the lord historia
-translatedFrom: 8a003721ef17
+translatedFrom: bdd566f53b9b
 listen: Internet Archive, grabación de 1926 | https://archive.org/details/78_and-the-glory-of-the-lord-messiah_royal-choral-society-royal-albert-hall-orchestr || Internet Archive, grabación de 1927 | https://archive.org/details/messiah_sheffield
 original: La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 4, p. 19, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n44/mode/1up
 ---
@@ -106,7 +106,7 @@ La contralto, sola. Después de la introducción de la orquesta, las contraltos 
 
 - [For Unto Us a Child Is Born](/songs/for-unto-us-a-child-is-born): el siguiente coro de la primera parte que canta a Isaías, con carreras y cuatro grandes gritos de "Wonderful, Counsellor".
 - [Hallelujah Chorus](/songs/hallelujah-chorus): el coro que cierra la segunda parte de El Mesías, con las mismas cuatro voces.
-- [Joy to the World](/songs/joy-to-the-world): un himno de Navidad cuya melodía se imprimió en 1836 como "arreglada a partir de Handel"; su propia página se pregunta si la escribió él.
+- [Worthy Is the Lamb](/songs/worthy-is-the-lamb): el último coro de El Mesías antes de su Amén, donde Handel une "glory and" en una nota igual que aquí une "glory of".
 
 ## Fuentes
 

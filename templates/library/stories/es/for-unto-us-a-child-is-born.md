@@ -16,7 +16,7 @@ updated: 2026-11-18
 checked: 2026-11-18
 reviewed: true
 searches: for unto us a child is born handel | for unto us a child is born letra en español | porque un niño nos es nacido handel | for unto us a child is born significado | for unto us a child is born el mesías | for unto us a child is born versículo | admirable consejero handel
-translatedFrom: 7d8ffa9a50a6
+translatedFrom: 51d1bfa11e5c
 listen: Internet Archive, grabación antigua del Sheffield Choir | https://archive.org/details/78_messiah-for-unto-us-a-child-is-born_sheffield-choir-the || Internet Archive, grabación de banda de 1912 | https://archive.org/details/78_for-unto-us-a-child-is-born_the-black-diamonds-band-handel_gbia3036765a
 original: La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 12, p. 93, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n118/mode/1up
 ---
@@ -114,7 +114,7 @@ La soprano, sola. Las sopranos cantan solas la frase inicial; entran los tenores
 
 - [And the Glory of the Lord](/songs/and-the-glory-of-the-lord): el primer coro de El Mesías, también con palabras de Isaías y también con las cuatro voces del propio Handel.
 - [Hallelujah Chorus](/songs/hallelujah-chorus): el coro que cierra la segunda parte, con su "King of Kings, and Lord of Lords".
-- [O Come, All Ye Faithful](/songs/o-come-all-ye-faithful): un himno de Navidad que se conoce por primera vez en copias hechas en la década de 1740, la de El Mesías, a cuatro voces.
+- [Worthy Is the Lamb](/songs/worthy-is-the-lamb): el último coro de El Mesías antes de su Amén, primero lento y grandioso y luego una fuga, con las cuatro voces del propio Handel.
 
 ## Fuentes
 

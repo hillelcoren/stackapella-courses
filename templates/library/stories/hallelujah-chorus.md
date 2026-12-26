@@ -121,7 +121,7 @@ There is no single tune. The soprano has the long notes of "King of Kings, and L
 
 - [And the Glory of the Lord](/songs/and-the-glory-of-the-lord): the first chorus of Messiah, in Handel's own four parts, lighter and dancing in three time.
 - [For Unto Us a Child Is Born](/songs/for-unto-us-a-child-is-born): the Christmas chorus from Part One of Messiah, with its runs and its shouts of "Wonderful, Counsellor".
-- [Ave Verum Corpus](/songs/ave-verum-corpus): another sacred masterpiece in its composer's own four parts, by Mozart, who rescored Messiah in 1789.
+- [Worthy Is the Lamb](/songs/worthy-is-the-lamb): the last chorus of Messiah before its Amen, also in D and also on words from Revelation.
 
 ## Sources
 

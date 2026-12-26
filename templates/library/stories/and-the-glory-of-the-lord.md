@@ -102,7 +102,7 @@ The alto, alone. After the orchestra's introduction the altos sing "And the glor
 
 - [For Unto Us a Child Is Born](/songs/for-unto-us-a-child-is-born): the next chorus of Part One that sings Isaiah, with runs and four great shouts of "Wonderful, Counsellor".
 - [Hallelujah Chorus](/songs/hallelujah-chorus): the chorus that ends Part Two of Messiah, in the same four parts.
-- [Joy to the World](/songs/joy-to-the-world): a Christmas hymn whose tune was printed in 1836 as "arranged from Handel"; its own page asks whether he wrote it.
+- [Worthy Is the Lamb](/songs/worthy-is-the-lamb): the last chorus of Messiah before its Amen, where Handel joins "glory and" on one note just as he joins "glory of" here.
 
 ## Sources
 
