@@ -3,12 +3,12 @@ title: Battle Hymn of the Republic: voces SATB, letra e historia
 description: Battle Hymn of the Republic a cuatro voces (SATB): ensaya la tuya, lee las cinco estrofas y cómo Julia Ward Howe las escribió un amanecer de 1861.
 lead: Julia Ward Howe escribió esta letra antes del amanecer, en un hotel de Washington, en noviembre de 1861, para la melodía que los soldados cantaban como John Brown's Body. Cinco estrofas y estribillo, para 2 a 4 cantantes.
 words: Julia Ward Howe (1819 a 1910), 1861, impresa en 1862
-tune: Autor desconocido; una melodía de reuniones religiosas de campamento, impresa con la letra de John Brown's Body en julio de 1861
+tune: Autor desconocido; una melodía de reuniones religiosas de campamento, ya impresa con la letra de John Brown's Body en julio de 1861
 earliestPrinting: febrero de 1862, The Atlantic Monthly, Boston; con música, Boston: Oliver Ditson and Co., depositada el 9 de abril de 1862
 earliestPrintingSource: hall1916
 language: inglés
 origin: Washington, D.C.
-occasion: conciertos patrióticos, actos en memoria de los caídos y canto comunitario
+occasion: conciertos patrióticos, actos conmemorativos y canto comunitario
 alsoKnownAs: Mine Eyes Have Seen the Glory; Glory, Glory, Hallelujah
 quote: Mine eyes have seen the glory of the coming of the Lord
 quoteSource: ditson1862
@@ -21,11 +21,11 @@ listen: National Jukebox, grabación de 1912 | https://archive.org/details/loc-j
 original: La partitura de 1862, ejemplar de la Library of Congress, Internet Archive | https://archive.org/details/loc-civil-war-sheet-mu-2023782802-battle-hymn-of-the-republic || Las Reminiscences de Howe (1899), con un facsímil de su primer borrador después de la página 276, Internet Archive | https://archive.org/details/reminiscences18100howe
 ---
 
-The Battle Hymn of the Republic ("Himno de batalla de la República") es el poema de Julia Ward Howe sobre la Guerra Civil estadounidense, cantado con una melodía que los soldados ya conocían. Howe estaba de visita en Washington en noviembre de 1861, oyó a las tropas del camino unirse a "John Brown's body" y despertó antes del amanecer siguiente con una letra nueva para ella en la cabeza [^howe1899][^hall1916]. The Atlantic Monthly imprimió el poema en febrero de 1862, y en abril ya había salido como partitura [^hall1916][^ditson1862]. Nadie puede decir con certeza quién hizo la melodía. Desde entonces la ha cantado gente que está de acuerdo en muy pocas cosas, en iglesias, en marchas y en los funerales de presidentes [^stauffer]. Cantamos las cinco estrofas de la partitura de 1862, cada una con su "Glory, glory, hallelujah".
+The Battle Hymn of the Republic ("Himno de batalla de la República") es el poema de Julia Ward Howe sobre la guerra civil estadounidense, cantado con una melodía que los soldados ya conocían. Howe estaba de visita en Washington en noviembre de 1861, oyó a las tropas del camino unirse a "John Brown's body" y despertó antes del amanecer siguiente con una letra nueva para ella en la cabeza [^howe1899][^hall1916]. The Atlantic Monthly imprimió el poema en febrero de 1862, y en abril ya había salido como partitura [^hall1916][^ditson1862]. Nadie puede decir con certeza quién hizo la melodía. Desde entonces la ha cantado gente que está de acuerdo en muy pocas cosas, en iglesias, en marchas y en los funerales de presidentes [^stauffer]. Cantamos las cinco estrofas de la partitura de 1862, cada una con su "Glory, glory, hallelujah".
 
 ## De dónde viene
 
-**La noche en que la escribió.** Howe contó la historia muchas veces, y la puso por escrito en sus Reminiscences (recuerdos) de 1899. Había llegado a Washington con su marido y unos amigos, y estaba desanimada, porque no tenía manera de ayudar. Un día el grupo salió en coche de caballos a ver una revista de tropas. Un movimiento repentino de los confederados la interrumpió, y volvieron despacio por un camino lleno de soldados. Para pasar el rato cantaron canciones del ejército, entre ellas "John Brown's body lies a-mouldering in the ground" (el cuerpo de John Brown se deshace en la tierra). Los soldados gritaron: "Good for you!" (¡bien por ustedes!) [^howe1899]. Su pastor, James Freeman Clarke, le preguntó por qué no escribía "some good words for that stirring tune" (una buena letra para esa melodía tan vibrante). Ella respondió que muchas veces lo había deseado [^howe1899].
+**La noche en que la escribió.** Howe contó la historia muchas veces, y la puso por escrito en sus Reminiscences (recuerdos) de 1899. Había llegado a Washington con su marido y unos amigos, y estaba desanimada, porque no tenía manera de ayudar. Un día el grupo salió en carruaje a ver una revista de tropas. Un movimiento repentino de los confederados la interrumpió, y volvieron despacio por un camino lleno de soldados. Para pasar el rato cantaron canciones del ejército, entre ellas "John Brown's body lies a-mouldering in the ground" (el cuerpo de John Brown se deshace en la tierra). Los soldados gritaron: "Good for you!" (¡bien por ustedes!) [^howe1899]. Su pastor, James Freeman Clarke, le preguntó por qué no escribía "some good words for that stirring tune" (una buena letra para esa melodía tan vibrante). Ella respondió que muchas veces lo había deseado [^howe1899].
 
 Esto es lo que pasó después, en sus propias palabras:
 
@@ -39,9 +39,9 @@ Encontró "an old stump of a pen" (un viejo cabo de pluma) y garabateó los vers
 
 **A la imprenta.** The Atlantic Monthly puso el poema en su primera página en febrero de 1862, sin el nombre de Howe, como era su costumbre. Su hija, Florence Howe Hall, dice que le pagaron cinco dólares, y cree que fue el director, James T. Fields, quien dio al poema su título [^hall1916]. Después llegó la partitura de Oliver Ditson, en Boston, depositada para el registro de derechos el 9 de abril de 1862. Su cubierta sí la nombra, a la manera de la época, como "Mrs. Dr. S. G. Howe", es decir, por el nombre de su marido [^ditson1862].
 
-**La melodía antes de Howe.** La partitura solo dice "Adapted to the favorite Melody of 'Glory, Hallelujah'" (adaptado a la popular melodía de "Glory, Hallelujah") [^ditson1862]. El historiador John Stauffer, que escribió un libro sobre la canción con Benjamin Soskis, la hace remontar a las "camp meetings" (reuniones religiosas de campamento) del Sur a principios del siglo XIX. Eran oficios al aire libre donde cantaban juntas personas negras y blancas, esclavizadas y libres [^stauffer][^shreve]. El himno que se cantaba allí era "Say, brothers, will you meet us" (decid, hermanos, ¿os encontraréis con nosotros?). Su letra está en un himnario de Virginia de 1807, dispuesta en pregunta y respuesta, y quienes estuvieron presentes describieron a fieles esclavizados que la cantaban en un "ring shout", un canto que se hace moviéndose en círculo. Stauffer cree que su origen fue probablemente tan africano como estadounidense blanco [^stauffer].
+**La melodía antes de Howe.** La partitura solo dice "Adapted to the favorite Melody of 'Glory, Hallelujah'" (adaptado a la popular melodía de "Glory, Hallelujah") [^ditson1862]. El historiador John Stauffer, que escribió un libro sobre la canción con Benjamin Soskis, remonta el origen de la melodía a las "camp meetings" (reuniones religiosas de campamento) del Sur a principios del siglo XIX. Eran oficios al aire libre donde cantaban juntas personas negras y blancas, esclavizadas y libres [^stauffer][^shreve]. El himno que se cantaba allí era "Say, brothers, will you meet us" (digan, hermanos, ¿se encontrarán con nosotros?). Su letra está en un himnario de Virginia de 1807, dispuesta en pregunta y respuesta, y quienes estuvieron presentes describieron a fieles esclavizados que la cantaban en un "ring shout", una forma de culto en que se canta mientras se avanza en círculo. Stauffer cree que su origen fue probablemente tan africano como estadounidense blanco [^stauffer].
 
-**John Brown's Body.** John Brown fue un abolicionista ahorcado en diciembre de 1859 por su asalto al arsenal de Harpers Ferry. La canción sobre él empezó, dice Stauffer, como una broma. Los soldados de Fort Warren, en el puerto de Boston, tenían en 1861 un compañero que se llamaba igual, y le tomaban el pelo diciéndole que John Brown estaba muerto. Ajustaron sus versos a "Say, brothers", y la canción viajó al sur con el ejército aquel verano [^stauffer]. Frank Sanborn, que escribió una vida de John Brown, recordaba haberle comprado la letra a un niño en una acera de Boston mientras pasaba un regimiento cantándola [^hall1916]. El 24 de julio de 1861 la melodía ya había salido como partitura en Boston, en la misma tonalidad que la nuestra y sin nombrar a ningún compositor [^ditson1861].
+**John Brown's Body.** John Brown fue un abolicionista ahorcado en diciembre de 1859 por su asalto al arsenal de Harpers Ferry. La canción sobre él empezó, dice Stauffer, como una broma. Los soldados de Fort Warren, en el puerto de Boston, tenían en 1861 un compañero que se llamaba igual, y le tomaban el pelo diciéndole que John Brown estaba muerto. Ajustaron sus versos a "Say, brothers", y la canción marchó al sur con el ejército aquel verano [^stauffer]. Frank Sanborn, que escribió una vida de John Brown, recordaba haberle comprado la letra a un niño en una acera de Boston mientras pasaba un regimiento cantándola [^hall1916]. El 24 de julio de 1861 la melodía ya había salido como partitura en Boston, en la misma tonalidad que la nuestra y sin nombrar a ningún compositor [^ditson1861].
 
 **Mito y documentos.** Algunas partituras todavía nombran a un compositor, William Steffe. Stauffer cuenta que Steffe lo afirmó décadas después y que no dio ninguna prueba [^stauffer]. Un folleto de 1916 afirma lo mismo de otro autor de canciones, Thomas Brigham Bishop [^macintyre1916]. Nosotros dejamos la melodía como de autor desconocido.
 
@@ -55,12 +55,12 @@ Encontró "an old stump of a pen" (un viejo cabo de pluma) y garabateó los vers
 
 ## Qué dice la letra
 
-Howe escribió en el primer otoño de la guerra. John Brown había sido una vez su invitado en casa, y su marido había ayudado a reunir el dinero para el asalto [^stauffer]. En Washington miró a los soldados y sus hogueras y vio las imágenes bíblicas del día en que Dios viene a juzgar al mundo.
+Howe escribió en el primer otoño de la guerra. Una vez había tenido a John Brown como invitado en su casa, y su marido había ayudado a reunir el dinero para el asalto [^stauffer]. En Washington miró a los soldados y sus hogueras y vio las imágenes bíblicas del día en que Dios viene a juzgar al mundo.
 
 1. **Las uvas de la ira.** En Apocalipsis 14 un ángel vendimia las uvas y las echa "en el grande lagar de la ira de Dios" [^kjv]. "Vintage" es una vendimia. El borrador de Howe decía "wine press" (lagar), y ella lo cambió [^hall1916].
 2. **Los campamentos.** De camino a Washington, Howe vio "the blaze of fires along the road" (el resplandor de las hogueras a lo largo del camino), donde estaban los centinelas. Su hija creía que en el poema entraron escenas de ese viaje, aunque Howe nunca lo dijo [^hall1916]. En el poema cada hoguera se convierte en un altar.
 3. **El evangelio en acero.** Las "burnished rows of steel" (bruñidas filas de acero) son hileras de bayonetas, dice su hija [^hall1916]. "Contemners" son quienes desprecian. El héroe que aplasta a la serpiente viene de Génesis 3 [^kjv].
-4. **La trompeta.** El toque solo llama a avanzar, y se pone a prueba el corazón de quien lo oye. Quien canta le responde: "be jubilant, my feet!" (¡alegraos, pies míos!). Howe relacionaba el primer verso de esta estrofa con su marido. Cuando su hija lo quiso para el monumento de otro hombre, le dijo: "No, that is for your father" (no, ese es para tu padre). [^hall1916]
+4. **La trompeta.** El toque solo llama a avanzar, y se pone a prueba el corazón de quien lo oye. Quien canta le responde: "be jubilant, my feet!" (¡alégrense, pies míos!). Howe relacionaba el primer verso de esta estrofa con su marido. Cuando su hija lo quiso para honrar la memoria de otro hombre, le dijo: "No, that is for your father" (no, ese es para tu padre). [^hall1916]
 5. **Los lirios.** La última estrofa se vuelve serena. Florence Howe Hall relaciona los lirios con los cuadros en que un ángel se los lleva a María [^hall1916]. "Transfigures" significa que transforma en algo resplandeciente. Luego viene el verso que dice para qué esperaba Howe que sirviera la guerra: "let us die to make men free" (muramos para hacer libres a los hombres).
 
 ### La letra completa
@@ -91,7 +91,7 @@ Su verdad sigue en marcha.
 > I have seen Him in the watch-fires of a hundred circling camps,
 Lo he visto en las hogueras de guardia de cien campamentos en círculo,
 > They have builded Him an altar in the evening dews and damps;
-le han levantado un altar entre el rocío y la humedad de la tarde;
+le han levantado un altar entre el rocío y la humedad del anochecer;
 > I can read His righteous sentence by the dim and flaring lamps:
 puedo leer su justa sentencia a la luz tenue y vacilante de las lámparas:
 > His day is marching on.
@@ -101,7 +101,7 @@ su día sigue en marcha.
 > I have read a fiery gospel writ in burnished rows of steel:
 He leído un evangelio de fuego escrito en bruñidas filas de acero:
 > "As ye deal with my contemners, so with you my grace shall deal;
-"Como tratéis a quienes me desprecian, así os tratará mi gracia;
+"Como traten a quienes me desprecian, así los tratará mi gracia;
 > Let the Hero born of woman crush the serpent with his heel,
 que el Héroe nacido de mujer aplaste a la serpiente con su talón,
 > Since God is marching on."
@@ -113,7 +113,7 @@ Ha hecho sonar la trompeta que nunca tocará a retirada;
 > He is sifting out the hearts of men before His judgment seat:
 está cribando los corazones de los hombres ante su tribunal:
 > Oh, be swift, my soul, to answer Him! be jubilant, my feet!
-¡oh, alma mía, corre a responderle! ¡alegraos, pies míos!
+¡oh, alma mía, corre a responderle! ¡alégrense, pies míos!
 > Our God is marching on.
 Nuestro Dios sigue en marcha.
 
@@ -131,9 +131,9 @@ mientras Dios sigue en marcha.
 
 Durante la guerra, escribe Stauffer, John Brown's Body fue siempre la más popular de las dos, porque era más fácil de recordar en marcha [^stauffer]. El Battle Hymn tuvo su propio defensor en Charles McCabe, un capellán de Ohio con buena voz. Estaba prisionero en Richmond en julio de 1863 cuando llegó la noticia de que la Unión había vencido en Gettysburg, y dirigió a unos quinientos hombres en el estribillo [^hall1916][^howe1899]. Más tarde llegó a ser una canción de casi todos. Stauffer la encuentra en reuniones de avivamiento, en el movimiento por los derechos civiles, como himno de la University of Georgia y en los funerales de presidentes de los dos partidos [^stauffer].
 
-**Cómo funciona la melodía.** Estrofa y estribillo son la misma melodía. El estribillo la da sencilla, con notas largas, y la estrofa la llena de sílabas. Por eso llegar a "Glory!" se siente como soltar el aire. La melodía empieza en Fa, baja a Re y sube hasta el Re de arriba. El segundo verso vuelve a descender, el tercero sube otra vez y el último regresa a casa paso a paso.
+**Cómo funciona la melodía.** Estrofa y estribillo son la misma melodía. El estribillo la da sencilla, con notas largas, y la estrofa la llena de sílabas. Por eso llegar a "Glory!" da una sensación de liberación. La melodía empieza en Fa, baja a Re y sube hasta el Re de arriba. El segundo verso vuelve a descender, el tercero sube otra vez y el último vuelve paso a paso a la tónica.
 
-**Nuestra versión.** La melodía y la letra son las de la partitura de Ditson de 1862, en su tonalidad, Si bemol [^ditson1862]. La partitura da una voz a la estrofa y tres al estribillo, sobre un piano. Nuestra contralto y nuestro bajo nacen de las dos voces inferiores de ese estribillo, y los continuamos por las estrofas. El tenor es nuestro. Puedes cantarla sin ningún instrumento. Cambiamos un lugar de la melodía. En el segundo verso del estribillo la partitura tiene un "Glory!" de más y termina volviendo a subir, y nosotros damos la forma que se canta hoy. La partitura imprime además una nota rápida de otra manera en las estrofas 2 a 5, y nosotros usamos siempre la de la estrofa 1. La velocidad es de 96 pulsos por minuto, un paso cómodo, y las cinco estrofas duran unos tres minutos y veinte segundos.
+**Nuestra versión.** La melodía y la letra son las de la partitura de Ditson de 1862, en su tonalidad, Si bemol [^ditson1862]. La partitura da una voz a la estrofa y tres al estribillo, sobre un piano. Nuestra contralto y nuestro bajo nacen de las dos voces inferiores de ese estribillo, y los continuamos por las estrofas. El tenor es obra nuestra. Puedes cantarla sin ningún instrumento. Cambiamos un lugar de la melodía. En el segundo verso del estribillo la partitura tiene un "Glory!" de más y termina volviendo a subir, y nosotros cantamos la forma que se canta hoy. La partitura imprime además una nota rápida de otra manera en las estrofas 2 a 5, y nosotros usamos siempre la de la estrofa 1. El tempo es de 96 pulsos por minuto, el de un paseo cómodo, y las cinco estrofas duran unos tres minutos y veinte segundos.
 
 **Cómo ensayarla.** La estrofa mete muchas palabras en notas breves y desiguales, larga y corta, como quien va a saltitos. Di cada estrofa con su ritmo antes de cantarla. Pon las consonantes en las notas cortas y mantén la vocal en las largas. En el estribillo haz lo contrario: deja que el primer "Glo-" de cada verso suene su pulso y medio completo.
 
@@ -158,11 +158,11 @@ Julia Ward Howe escribió la letra en Washington en noviembre de 1861, y The Atl
 
 ### ¿Es "let us die to make men free" o "let us live"?
 
-Howe escribió "die". Puedes leerlo en el facsímil de su primer borrador y en la partitura de 1862 [^howe1899][^ditson1862]. Escribía en tiempo de guerra, sobre soldados que tal vez no volverían a casa. Si tu grupo canta "live", cabe en la misma nota. Decídanlo antes de empezar, para que todas las voces digan la misma palabra.
+Howe escribió "die". Puedes leerlo en el facsímil de su primer borrador y en la partitura de 1862 [^howe1899][^ditson1862]. Escribía en tiempo de guerra, sobre soldados que tal vez no volverían a casa. Si tu grupo canta "live", cabe en la misma nota. Conviene decidirlo antes de empezar, para que todas las voces digan la misma palabra.
 
 ### ¿Qué son las uvas de la ira?
 
-Vienen de la Biblia. En el Apocalipsis un ángel vendimia la viña de la tierra y echa la uva "en el grande lagar de la ira de Dios" [^kjv]. Es una imagen del juicio. Mucha gente en los Estados Unidos de Howe entendía la guerra a través de ese libro, como el fin de una época y el comienzo de otra mejor [^stauffer]. "Trampling out the vintage" significa pisar las uvas con los pies.
+Vienen de la Biblia. En el Apocalipsis un ángel vendimia la viña de la tierra y echa la uva "en el grande lagar de la ira de Dios" [^kjv]. Es una imagen del juicio. En tiempos de Howe, mucha gente en los Estados Unidos entendía la guerra a través de ese libro, como el fin de una época y el comienzo de otra mejor [^stauffer]. "Trampling out the vintage" significa pisar las uvas con los pies.
 
 ### ¿Qué voz debería aprender alguien que empieza?
 
