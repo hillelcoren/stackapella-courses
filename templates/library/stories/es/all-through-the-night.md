@@ -20,7 +20,7 @@ updated: 2026-11-13
 checked: 2026-11-12
 reviewed: true
 searches: all through the night significado | all through the night historia | ar hyd y nos significado | ar hyd y nos traducción | quién escribió all through the night | all through the night letra en español
-translatedFrom: 437fce82e63c
+translatedFrom: bd6fe1f9f681
 original: Edward Jones, Musical and Poetical Relicks of the Welsh Bards (1784), Internet Archive | https://archive.org/details/bib_fict_4103341
 ---
 
@@ -226,7 +226,7 @@ La soprano canta la melodía, desde el Re por encima del Do central hasta el Mi 
 ## Canta después
 
 - [Skye Boat Song](/songs/skye-boat-song): más letra de Harold Boulton, escrita para un aire escocés.
-- [Loch Lomond](/songs/loch-lomond): de Songs of the North, el libro escocés que Boulton ayudó a editar antes de Songs of the Four Nations.
+- [Guide Me, O Thou Great Redeemer](/songs/guide-me-o-thou-great-redeemer): otra canción de Gales, un himno con una melodía amplia y fuerte de 1907.
 - [Brahms's Lullaby](/songs/brahms-lullaby): otra canción de cuna, que aquí se canta en inglés aunque se escribió primero con letra alemana.
 
 ## Fuentes

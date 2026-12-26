@@ -201,7 +201,7 @@ The soprano sings the tune, from the D above middle C up to the E a ninth higher
 ## Sing next
 
 - [Skye Boat Song](/songs/skye-boat-song): more of Harold Boulton's words, written for a Scottish air.
-- [Loch Lomond](/songs/loch-lomond): from Songs of the North, the Scottish book Boulton helped edit before Songs of the Four Nations.
+- [Guide Me, O Thou Great Redeemer](/songs/guide-me-o-thou-great-redeemer): another song from Wales, a hymn with a big, strong tune of 1907.
 - [Brahms's Lullaby](/songs/brahms-lullaby): another cradle song, sung here in English though it was first written to German words.
 
 ## Sources
