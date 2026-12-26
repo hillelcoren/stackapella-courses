@@ -1,0 +1,8 @@
+# The Star-Spangled Banner: rights evidence for each image
+
+## 1.jpg: the song's card and its watercolor (2026-12-26)
+
+- Fort McHenry, Baltimore, Md., lithograph drawn and printed by E. Sachse & Co., 104 S. Charles St., Baltimore; cropped to the picture. Library of Congress, Prints and Photographs Division, Popular Graphic Arts (via Wikimedia Commons). LC-DIG-pga-08134; LCCN 2004670388; PGA - Sachse--Fort McHenry, Baltimore, Md (B size). Date: 1861.
+- Page: https://www.loc.gov/pictures/item/2004670388/. Downloaded from https://commons.wikimedia.org/wiki/File:Fort_McHenry,_Baltimore,_Md_LCCN2004670388.jpg (the 1,920 px copy)
+- Licence: PD-old. The Library of Congress record (www.loc.gov/pictures/item/2004670388/, read on 2026-12-26 through the Wayback Machine, capture of 2018-05-31): 1 print, LC-DIG-pga-08134, associated name Sachse (E.) & Co., "No known restrictions on publication." Published in Baltimore in 1861, so out of copyright everywhere by age. The date is the print's own: "Entered according to an Act of Congress in the year 1861 by E. Sachse & Co." and, by hand, "No 22 Copyright secured October 29 1861". The Library's record gives "c1862 July 12" and no. 10, which belong to its other Sachse print of the fort (LCCN 2003656652, whose record has the 1861 date): the two records' notes are crossed.
+- 1-wc-*: a watercolor painted from it, colored from black and cream, with an early morning sky; it shows the left four fifths of the print, and leaves out its people: the man by the lighthouse, the rowers, and the soldiers of 1861 with most of their tents, which are meadow in the painting. The flagpole over the fort is the print's own, and nothing is added to it.
