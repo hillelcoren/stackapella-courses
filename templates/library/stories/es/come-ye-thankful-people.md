@@ -20,7 +20,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: quién escribió come ye thankful people come | come ye thankful people come historia | come ye thankful people come significado | cuándo se escribió come ye thankful people come | come ye thankful people come letra original | come ye thankful people come himno melodía
-translatedFrom: 99989d798aee
+translatedFrom: dbfa8e674344
 ---
 
 Come, Ye Thankful People, Come es un himno de la cosecha. Henry Alford, vicario del pueblo de Wymeswold, en Leicestershire, lo publicó por primera vez en 1844, en el himnario que preparó para su parroquia, con el encabezamiento "After Harvest" (después de la cosecha) [^ph1844][^life1873]. Su primera estrofa da gracias a Dios por una cosecha recogida antes del invierno. Las otras tres pasan a la parábola de Jesús del trigo y la cizaña, y a la cosecha del fin de los tiempos [^ph1844][^kjv]. En 1861, Hymns Ancient and Modern lo unió a la melodía con la que aún se canta, ST. GEORGE'S WINDSOR, de George Elvey, organista de la capilla de San Jorge de Windsor [^ham1861][^hymnary-tune]. En Inglaterra pertenece a la fiesta de la cosecha [^life1873][^hymnarchive]. Los himnarios episcopales estadounidenses lo imprimieron para el Día de Acción de Gracias al menos desde 1871 [^pe1871][^pe1892].
@@ -192,6 +192,7 @@ La original es el texto de Alford de 1844: cuatro estrofas, con el encabezamient
 
 - [Abide with Me](/songs/abide-with-me): otro himno al que el primer Hymns Ancient and Modern, de 1861, unió la melodía con la que aún se canta.
 - [Holy, Holy, Holy](/songs/holy-holy-holy): su melodía, NICAEA, era nueva en el mismo libro de 1861 que dio a este himno la melodía de Elvey.
+- [Crown Him with Many Crowns](/songs/crown-him-with-many-crowns): otro himno con melodía de George Elvey, a las cuatro voces que él mismo escribió en 1868.
 
 ## Fuentes
 

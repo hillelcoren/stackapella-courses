@@ -159,6 +159,7 @@ The original is Alford's text of 1844: four verses, headed "After Harvest" [^ph1
 
 - [Abide with Me](/songs/abide-with-me): another hymn the first Hymns Ancient and Modern of 1861 matched with the tune it is still sung to.
 - [Holy, Holy, Holy](/songs/holy-holy-holy): its tune, NICAEA, was new in the same 1861 book that gave this hymn Elvey's tune.
+- [Crown Him with Many Crowns](/songs/crown-him-with-many-crowns): another hymn to a tune by George Elvey, in his own four parts of 1868.
 
 ## Sources
 
