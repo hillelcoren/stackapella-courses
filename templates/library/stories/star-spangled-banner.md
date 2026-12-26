@@ -18,7 +18,7 @@ original: Carr's sheet music (Baltimore, 1814), Library of Congress | https://ww
 listen: National Jukebox, 1917 recording | https://archive.org/details/loc-jukebox-24209-the-star-spangled-banner
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: who wrote the star spangled banner | star spangled banner who wrote the music | star spangled banner meaning line by line | star spangled banner third verse meaning | when did the star spangled banner become the national anthem | why is star spangled banner so hard to sing | what key is the star spangled banner in | star spangled banner satb | star spangled banner alto part
 ---
 

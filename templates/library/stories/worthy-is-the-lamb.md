@@ -14,7 +14,7 @@ quote: Blessing and Honour, Glory and Power be unto him that sitteth upon the Th
 quoteSource: wordbook1750
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: worthy is the lamb handel | worthy is the lamb handel messiah | worthy is the lamb handel messiah lyrics | worthy is the lamb messiah alto | worthy is the lamb messiah soprano | worthy is the lamb handel satb | worthy is the lamb that was slain handel | handel messiah worthy is the lamb amen
 listen: Internet Archive, 1926 recording at the Royal Albert Hall | https://archive.org/details/78_worthy-is-the-lamb-messiah_royal-choral-society-greir-arnold-royal-albert-hall-o || Internet Archive, undated 78 by the Sheffield Choir | https://archive.org/details/78_the-messiah-worthy-is-the-lamb_sheffield-choir-the
 original: Handel's own score of Messiah (1741), British Library, R.M.20.f.2; this chorus is on folios 123 to 128 | https://searcharchives.bl.uk/catalog/040-001948673 || Ebenezer Prout's full score of Messiah (Novello, 1902), No. 53, p. 306, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n332/mode/1up

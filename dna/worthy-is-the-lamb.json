@@ -1,0 +1,99 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "worthy-is-the-lamb",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 62,
+    "high": 81,
+    "semitones": 19
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 335,
+    "scotchSnaps": 0,
+    "dottedPairs": 11,
+    "syncopations": 4
+  },
+  "phraseEndHold": 2.42,
+  "climaxAt": 0.45,
+  "opening": [
+    "do",
+    "sol",
+    "do",
+    "sol"
+  ],
+  "ending": [
+    "re",
+    "do",
+    "ti"
+  ],
+  "difficulty": {
+    "melody": 48,
+    "parts": {
+      "soprano": 48,
+      "alto": 49,
+      "tenor": 46,
+      "bass": 51
+    }
+  },
+  "kin": [
+    {
+      "id": "hallelujah-chorus",
+      "kind": "sharedRun",
+      "notes": 11,
+      "solfa": [
+        "ti",
+        "do",
+        "ti",
+        "do",
+        "sol",
+        "do",
+        "sol",
+        "do",
+        "sol",
+        "do",
+        "sol"
+      ],
+      "beat": 209.0,
+      "theirBeat": 304.0
+    },
+    {
+      "id": "it-is-well",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "do",
+        "ti",
+        "la",
+        "re",
+        "do",
+        "ti",
+        "la",
+        "sol",
+        "do"
+      ],
+      "beat": 248.5,
+      "theirBeat": 29.0
+    }
+  ]
+}

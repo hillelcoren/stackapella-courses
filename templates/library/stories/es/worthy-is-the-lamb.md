@@ -14,9 +14,9 @@ quote: Blessing and Honour, Glory and Power be unto him that sitteth upon the Th
 quoteSource: wordbook1750
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: worthy is the lamb handel | worthy is the lamb letra en español | worthy is the lamb significado | worthy is the lamb el mesías | digno es el cordero handel | worthy is the lamb handel partitura coro | el mesías de handel coro final
-translatedFrom: 7dcdf9483e50
+translatedFrom: 4881567b9e43
 listen: Internet Archive, grabación de 1926 en el Royal Albert Hall | https://archive.org/details/78_worthy-is-the-lamb-messiah_royal-choral-society-greir-arnold-royal-albert-hall-o || Internet Archive, disco de 78 rpm sin fecha, del Sheffield Choir | https://archive.org/details/78_the-messiah-worthy-is-the-lamb_sheffield-choir-the
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 123 a 128 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 53, p. 306, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n332/mode/1up
 ---

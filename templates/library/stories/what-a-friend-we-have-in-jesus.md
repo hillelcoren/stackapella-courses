@@ -19,7 +19,7 @@ original: Silver Wings (1870), Internet Archive | https://archive.org/details/si
 listen: Henry Burr, recorded 22 October 1915, Internet Archive | https://archive.org/details/loc-jukebox-652434-what-a-friend-we-have-in-jesus
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: who wrote what a friend we have in jesus | who wrote what a friend we have in jesus and why | story behind the hymn what a friend we have in jesus | what a friend we have in jesus meaning | what a friend we have in jesus bible verse | what a friend we have in jesus satb | what a friend we have in jesus words
 ---
 

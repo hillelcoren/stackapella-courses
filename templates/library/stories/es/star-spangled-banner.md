@@ -18,9 +18,9 @@ original: La partitura de Carr (Baltimore, 1814), Library of Congress | https://
 listen: National Jukebox, grabación de 1917 | https://archive.org/details/loc-jukebox-24209-the-star-spangled-banner
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: himno de estados unidos letra en español | himno nacional de estados unidos historia | quién escribió el himno de estados unidos | the star spangled banner significado | the star spangled banner letra y traducción | himno de estados unidos tercera estrofa | la bandera tachonada de estrellas
-translatedFrom: 4e282d5f7f9a
+translatedFrom: dce91a56d2f8
 ---
 
 The Star-Spangled Banner, "La bandera tachonada de estrellas", que mucha gente busca por sus primeras palabras, "O say can you see", es el himno nacional de los Estados Unidos. Francis Scott Key, abogado, escribió la letra en septiembre de 1814, después de ver cómo los barcos británicos bombardeaban el fuerte McHenry, en Baltimore, durante un día y una noche [^sonneck][^npskey]. La melodía es más antigua, y es inglesa: John Stafford Smith la escribió para un club musical de Londres hacia 1775 [^sonneck][^nmahmel]. El Congreso convirtió la canción en himno nacional en 1931 [^house][^usc]. Key escribió cuatro estrofas, pero la que se canta es la primera. La melodía abarca una duodécima, es decir, una octava y media [^twice55], y por eso tiene fama de ser difícil de cantar [^npsanthem].

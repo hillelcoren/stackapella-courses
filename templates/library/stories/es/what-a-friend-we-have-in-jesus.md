@@ -19,9 +19,9 @@ original: Silver Wings (1870), Internet Archive | https://archive.org/details/si
 listen: Henry Burr, grabado el 22 de octubre de 1915, Internet Archive | https://archive.org/details/loc-jukebox-652434-what-a-friend-we-have-in-jesus
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: oh qué amigo nos es cristo historia del himno | quién escribió oh qué amigo nos es cristo | what a friend we have in jesus letra en español | what a friend we have in jesus significado | what a friend we have in jesus historia | what a friend we have in jesus versículo bíblico
-translatedFrom: 9addf80f4b90
+translatedFrom: da08a9e1bdc4
 ---
 
 What a Friend We Have in Jesus ("O qué amigo nos es Cristo" en español) es un himno sobre la oración: sea cual sea el problema, "take it to the Lord in prayer" (llévalo al Señor en oración). La letra es de Joseph Scriven, un irlandés que enseñó y predicó en Canadá. En la década de 1850 regaló copias a mano a amigos y familiares, y dejó el himno fuera de su propio libro [^dcb][^cleland]. Se imprimió sin su nombre en 1865 [^harchive][^dcb]. La melodía es de Charles Crozat Converse, abogado y compositor estadounidense. Su primera impresión conocida está en Silver Wings, un cancionero de escuela dominical de 1870 [^wings][^harchive]. Hymnary.org encuentra hoy el himno en más de 2000 himnarios [^hymnary].

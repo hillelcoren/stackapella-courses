@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "what-a-friend-we-have-in-jesus",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 60,
+    "high": 74,
+    "semitones": 14
+  },
+  "scale": {
+    "notes": 5,
+    "kind": "pentatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "sol",
+      "la"
+    ],
+    "missing": [
+      "fa",
+      "ti"
+    ]
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 120,
+    "scotchSnaps": 0,
+    "dottedPairs": 16,
+    "syncopations": 0
+  },
+  "phraseEndHold": 4.25,
+  "climaxAt": 0.02,
+  "opening": [
+    "sol",
+    "la",
+    "sol",
+    "mi"
+  ],
+  "ending": [
+    "do",
+    "ti",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 33,
+    "parts": {
+      "soprano": 33,
+      "alto": 24,
+      "tenor": 16,
+      "bass": 34
+    }
+  },
+  "kin": [
+    {
+      "id": "swing-low",
+      "kind": "sharedRun",
+      "notes": 11,
+      "solfa": [
+        "sol",
+        "la",
+        "sol",
+        "mi",
+        "do",
+        "la",
+        "sol",
+        "do",
+        "mi",
+        "re",
+        "do"
+      ],
+      "beat": 16.0,
+      "theirBeat": 43.0
+    },
+    {
+      "id": "we-gather-together",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "la",
+        "sol",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "blow-the-man-down",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "la",
+        "sol",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

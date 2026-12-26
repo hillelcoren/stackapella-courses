@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "star-spangled-banner",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 58,
+    "high": 77,
+    "semitones": 19
+  },
+  "scale": {
+    "notes": 8,
+    "kind": "chromatic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "fi",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "3/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 101,
+    "scotchSnaps": 0,
+    "dottedPairs": 9,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.1,
+  "climaxAt": 0.54,
+  "opening": [
+    "sol",
+    "mi",
+    "do",
+    "mi"
+  ],
+  "ending": [
+    "fa",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 53,
+    "parts": {
+      "soprano": 53,
+      "alto": 35,
+      "tenor": 24,
+      "bass": 44
+    }
+  },
+  "kin": [
+    {
+      "id": "wie-lieblich-sind-deine-wohnungen",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "sol",
+        "mi",
+        "re",
+        "do",
+        "ti",
+        "la",
+        "ti",
+        "do",
+        "sol"
+      ],
+      "beat": 10.0,
+      "theirBeat": 340.0
+    }
+  ]
+}

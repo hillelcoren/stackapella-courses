@@ -61,6 +61,24 @@
   },
   "kin": [
     {
+      "id": "star-spangled-banner",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "sol",
+        "mi",
+        "re",
+        "do",
+        "ti",
+        "la",
+        "ti",
+        "do",
+        "sol"
+      ],
+      "beat": 340.0,
+      "theirBeat": 10.0
+    },
+    {
       "id": "ki-lo-naeh",
       "kind": "sameOpening",
       "notes": 4,
@@ -75,19 +93,6 @@
     },
     {
       "id": "good-christian-men-rejoice",
-      "kind": "sameOpening",
-      "notes": 4,
-      "solfa": [
-        "do",
-        "mi",
-        "fa",
-        "sol"
-      ],
-      "beat": 0.0,
-      "theirBeat": 0.0
-    },
-    {
-      "id": "in-dulci-jubilo",
       "kind": "sameOpening",
       "notes": 4,
       "solfa": [
