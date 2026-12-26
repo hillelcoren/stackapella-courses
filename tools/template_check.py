@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SATB = {"soprano", "alto", "tenor", "bass"}
 BARBERSHOP = {"tenor", "lead", "baritone", "bass"}
 NEEDS = ["id", "version", "title", "tempo", "key", "timeSignature", "parts"]
-PER_BAR = {"4/4": 4, "3/4": 3, "2/4": 2, "6/8": 2, "12/8": 4}
+PER_BAR = {"4/4": 4, "3/4": 3, "2/4": 2, "6/8": 2, "9/8": 3, "12/8": 4}
 problems = []
 
 
@@ -148,7 +148,8 @@ def check_respelling(song, where, parts):
 
 def check_meters(song, where):
     """The optional metre changes (frontend's rules, 2026-11-13): after the pickup, strictly increasing, each a known
-    metre different from the one before, each on a bar line of the metre before it (bars of 4, 3, 2 and, for 6/8, 2 beats)."""
+    metre different from the one before, each on a bar line of the metre before it (bars of 4, 3 and 2 beats, and 6/8's, 9/8's and 12/8's
+    of 2, 3 and 4 dotted-quarter beats)."""
     meters = song.get("meters")
     if meters is None:
         return
