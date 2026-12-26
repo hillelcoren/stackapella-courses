@@ -21,7 +21,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
 searches: oh qué amigo nos es cristo historia del himno | quién escribió oh qué amigo nos es cristo | what a friend we have in jesus letra en español | what a friend we have in jesus significado | what a friend we have in jesus historia | what a friend we have in jesus versículo bíblico
-translatedFrom: b75a5a244f19
+translatedFrom: 9addf80f4b90
 ---
 
 What a Friend We Have in Jesus ("O qué amigo nos es Cristo" en español) es un himno sobre la oración: sea cual sea el problema, "take it to the Lord in prayer" (llévalo al Señor en oración). La letra es de Joseph Scriven, un irlandés que enseñó y predicó en Canadá. En la década de 1850 regaló copias a mano a amigos y familiares, y dejó el himno fuera de su propio libro [^dcb][^cleland]. Se imprimió sin su nombre en 1865 [^harchive][^dcb]. La melodía es de Charles Crozat Converse, abogado y compositor estadounidense. Su primera impresión conocida está en Silver Wings, un cancionero de escuela dominical de 1870 [^wings][^harchive]. Hymnary.org encuentra hoy el himno en más de 2000 himnarios [^hymnary].
@@ -144,7 +144,7 @@ Con la melodía de Converse empezó como canción de escuela dominical, y hoy la
 
 **Una fecha anterior.** The Canterbury Dictionary of Hymnology dice que la letra se imprimió en 1857, en Spirit Minstrel, de J. B. Packard [^canterbury]. Hymnology Archive lo considera un error y sitúa en 1865 la primera impresión confirmada [^harchive].
 
-**Otras melodías.** Algunos himnarios, sobre todo en Inglaterra e Irlanda, usan MANOR HOUSE, que Frederick G. Carter escribió para el Irish Church Hymnal de 1960 [^harchive]. El Psalter Hymnal usa BEACH SPRING, una melodía mucho más triste [^hymnary].
+**Otras melodías.** Algunos himnarios, sobre todo en Inglaterra e Irlanda, usan MANOR HOUSE, que Frederick G. Carter escribió para el Irish Church Hymnal de 1960 [^harchive]. El Psalter Hymnal usa BEACH SPRING, que Hymnary.org llama "una melodía mucho más melancólica" [^hymnary].
 
 ## ¿Sabías que...?
 
@@ -176,7 +176,7 @@ Sí. Las cuatro voces cantan las mismas palabras a la vez, y la mitad de la mús
 
 - [It Is Well with My Soul](/songs/it-is-well): otro himno de confianza en tiempos difíciles, de Gospel Hymns No. 2, el siguiente libro de la serie de Sankey y Bliss.
 - [Abide with Me](/songs/abide-with-me): una oración para pedir compañía en horas oscuras, con letra de 1847.
-- [Blessed Assurance](/songs/blessed-assurance): un himno evangélico con estribillo, impreso tres años después de la melodía de Converse.
+- [Shall We Gather at the River](/songs/shall-we-gather): otro himno evangélico que nació como canción de escuela dominical, con estribillo, a las cuatro voces que Robert Lowry imprimió en 1869.
 
 ## Fuentes
 

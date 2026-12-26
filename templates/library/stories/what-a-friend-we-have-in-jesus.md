@@ -119,7 +119,7 @@ With Converse's tune it began as a Sunday school song, and churches of many kind
 
 **An earlier date.** The Canterbury Dictionary of Hymnology says the words were printed in 1857, in J. B. Packard's Spirit Minstrel [^canterbury]. Hymnology Archive calls that a mistake and gives 1865 as the first confirmed printing [^harchive].
 
-**Other tunes.** Some hymnals, mostly in England and Ireland, use MANOR HOUSE, written by Frederick G. Carter for the Irish Church Hymnal of 1960 [^harchive]. The Psalter Hymnal uses BEACH SPRING, a much sadder tune [^hymnary].
+**Other tunes.** Some hymnals, mostly in England and Ireland, use MANOR HOUSE, written by Frederick G. Carter for the Irish Church Hymnal of 1960 [^harchive]. The Psalter Hymnal uses BEACH SPRING, which Hymnary.org calls "a far more melancholy tune" [^hymnary].
 
 ## Did you know?
 
@@ -151,7 +151,7 @@ Yes. All four parts sing the same words at the same time, and half of the music 
 
 - [It Is Well with My Soul](/songs/it-is-well): another hymn of trust in hard times, from Gospel Hymns No. 2, the next book in Sankey and Bliss's series.
 - [Abide with Me](/songs/abide-with-me): a prayer for company in dark times, with words from 1847.
-- [Blessed Assurance](/songs/blessed-assurance): a gospel hymn with a chorus, printed three years after Converse's tune.
+- [Shall We Gather at the River](/songs/shall-we-gather): another gospel hymn that began as a Sunday school song, with a chorus, in the four parts Robert Lowry printed in 1869.
 
 ## Sources
 
