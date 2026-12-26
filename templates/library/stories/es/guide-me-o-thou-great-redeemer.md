@@ -11,14 +11,14 @@ earliestPrintingSource: hymnarchive
 language: inglés, a partir del galés
 origin: Gales
 occasion: cualquier época del año
-alsoKnownAs: Guide Me, O Thou Great Jehovah; Cwm Rhondda; Bread of Heaven; Arglwydd, arwain trwy'r anialwch
+alsoKnownAs: Guide Me, O Thou Great Jehovah; Cwm Rhondda; Bread of Heaven; Arglwydd, arwain trwy'r anialwch; Peregrinos en desierto
 quote: I am weak, but thou art mighty, Hold me with thy powerful hand
 quoteSource: eh1906
 updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
-searches: guide me o thou great redeemer letra en español | guide me o thou great jehovah letra | bread of heaven himno galés | cwm rhondda historia | cwm rhondda satb | guide me o thou great redeemer significado | quién escribió cwm rhondda
-translatedFrom: d795e6c029aa
+searches: peregrinos en desierto himno | guide me o thou great redeemer letra en español | guide me o thou great jehovah letra | bread of heaven himno galés | cwm rhondda historia | cwm rhondda satb | guide me o thou great redeemer significado | quién escribió cwm rhondda
+translatedFrom: 7aeba33369c7
 original: Cân a Mawl (1918), n.º 45, la fuente de nuestras notas, Internet Archive | https://archive.org/details/anmawlsongprai00prot || The English Hymnal (1906), n.º 397, la fuente de nuestra letra, Internet Archive | https://archive.org/details/englishhymnal00unse
 ---
 
@@ -119,6 +119,8 @@ The English Hymnal lo pone entre los "General Hymns" (himnos generales), para cu
 
 **Otros cambios pequeños.** Una versión de hacia 1774 dice "Feed me now and evermore" (aliméntame ahora y siempre), y también el libro de 1868 [^hymnarchive][^ham1868]. La impresión de hacia 1772 dice "healing streams do flow" (manan corrientes que sanan) y "fiery cloudy pillar" (columna de fuego y nube) [^hymnarchive]. La versión inglesa conserva la debilidad del peregrino, pero deja fuera una imagen de la primera estrofa galesa: no hay en él fuerza ni vida, como si yaciera en la tumba, y es el Todopoderoso quien lo levantará [^hymnarchive].
 
+**En español.** Un himnario impreso en la Ciudad de México en 1881 trae el himno como "Peregrinos en desierto", y nombra a W. Williams como su autor. El Himnario evangélico, de 1893, también lo imprime, y nombra a quien lo tradujo, T. M. Westrup [^metodista1881][^evangelico1893]. Los dos libros lo ponen con otras melodías.
+
 ## Cómo cantarla
 
 - [Soprano](/songs/guide-me-o-thou-great-redeemer/soprano): llevas la melodía, en una octava exacta, de Mi a Mi. El Mi agudo llega siete veces en cada estrofa, y cinco de ellas están en los dos últimos versos. Ahorra aire en el comienzo, que es grave, y toma una buena respiración antes de "Feed me". En el salto al "more" largo, piensa en la vocal antes de saltar.
@@ -164,4 +166,6 @@ La contralto y el bajo, en las notas de 1918 que usamos [^canamawl]. Soprano y t
 - [^dwb-hughes]: R. T. Jenkins, "Hughes, John (1873 to 1932)", *Dictionary of Welsh Biography* (National Library of Wales, 1959). https://biography.wales/article/s1-HUGH-JOH-1873
 - [^nation]: "Bread of Heaven: Rhondda chapel saved by community marks anniversary of hymn's first recital", *Nation.Cymru* (2025). https://nation.cymru/news/bread-of-heaven-rhondda-chapel-saved-by-community-marks-anniversary-of-hymns-first-recital
 - [^nutter1911]: Charles S. Nutter y Wilbur F. Tillett, *The Hymns and Hymn Writers of the Church* (1911), n.º 91, el texto del Methodist Hymnal de 1905. https://archive.org/details/hymnshymnwriters00meth
+- [^metodista1881]: *Himnario de la Iglesia Metodista Episcopal*, edición con música (Ciudad de México: Imprenta de la Iglesia Metodista Episcopal, 1881), n.º 154, p. 103, imagen 117 del escaneado. https://archive.org/details/himnariodelaigl00churgoog
+- [^evangelico1893]: *El Himnario evangélico, para el uso de todas las iglesias* (Nueva York: Sociedad Americana de Tratados, 1893), n.º 189, p. 133, imagen 139 del escaneado. https://archive.org/details/elrioevangl00amer
 - [^kjv]: The Holy Bible, King James Version: Éxodo 13:21 y 22, 16:4 y 17:6, Josué 3:17, Juan 6:32 a 35 y Oseas 13:14, en Bible Gateway; las citas en español, de la Reina-Valera de 1909. https://www.biblegateway.com/passage/?search=Exodus+13%3A21-22%3B+Exodus+16%3A4%3B+Exodus+17%3A6%3B+Joshua+3%3A17%3B+John+6%3A32-35%3B+Hosea+13%3A14&version=KJV

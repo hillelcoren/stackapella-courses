@@ -11,13 +11,13 @@ earliestPrintingSource: hymnarchive
 language: English, from Welsh
 origin: Wales
 occasion: Any time of year
-alsoKnownAs: Guide Me, O Thou Great Jehovah; Cwm Rhondda; Bread of Heaven; Arglwydd, arwain trwy'r anialwch
+alsoKnownAs: Guide Me, O Thou Great Jehovah; Cwm Rhondda; Bread of Heaven; Arglwydd, arwain trwy'r anialwch; Peregrinos en desierto
 quote: I am weak, but thou art mighty, Hold me with thy powerful hand
 quoteSource: eh1906
 updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
-searches: guide me o thou great redeemer lyrics | guide me o thou great jehovah lyrics | bread of heaven hymn | cwm rhondda satb | cwm rhondda history | guide me o thou great redeemer parts | cwm rhondda alto part | cwm rhondda tenor part | guide me o thou great redeemer meaning | who wrote cwm rhondda
+searches: guide me o thou great redeemer lyrics | guide me o thou great jehovah lyrics | bread of heaven hymn | cwm rhondda satb | cwm rhondda history | guide me o thou great redeemer parts | cwm rhondda alto part | cwm rhondda tenor part | guide me o thou great redeemer meaning | who wrote cwm rhondda | peregrinos en desierto
 original: Cân a Mawl (1918), No. 45, the source of our notes, Internet Archive | https://archive.org/details/anmawlsongprai00prot || The English Hymnal (1906), No. 397, the source of our words, Internet Archive | https://archive.org/details/englishhymnal00unse
 ---
 
@@ -100,6 +100,8 @@ The English Hymnal has it among the "General Hymns", for any time of year [^eh19
 
 **Other small changes.** A version of about 1774 has "Feed me now and evermore", and so does the book of 1868 [^hymnarchive][^ham1868]. The printing of about 1772 has "healing streams do flow" and "fiery cloudy pillar" [^hymnarchive]. The English keeps the pilgrim's weakness but leaves out a picture from the first Welsh verse: he has neither strength nor life in him, as though he were lying in the grave, and it is the Almighty who will raise him up [^hymnarchive].
 
+**In Spanish.** A hymnal printed in Mexico City in 1881 has the hymn as "Peregrinos en desierto", with W. Williams named as its author. El Himnario evangélico of 1893 prints it too, and names the translator, T. M. Westrup [^metodista1881][^evangelico1893]. Both books set it to other tunes.
+
 ## Singing it
 
 - [Soprano](/songs/guide-me-o-thou-great-redeemer/soprano): you carry the tune, over exactly one octave, E to E. The top E comes seven times in every verse, and five of those are in the last two lines. Save your breath in the opening, which sits low, and take a full one before "Feed me". In the leap up to the long "more", think of the vowel before you jump.
@@ -145,4 +147,6 @@ The alto and the bass, in the notes of 1918 that we use [^canamawl]. The soprano
 - [^dwb-hughes]: R. T. Jenkins, "Hughes, John (1873 to 1932)", *Dictionary of Welsh Biography* (National Library of Wales, 1959). https://biography.wales/article/s1-HUGH-JOH-1873
 - [^nation]: "Bread of Heaven: Rhondda chapel saved by community marks anniversary of hymn's first recital", *Nation.Cymru* (2025). https://nation.cymru/news/bread-of-heaven-rhondda-chapel-saved-by-community-marks-anniversary-of-hymns-first-recital
 - [^nutter1911]: Charles S. Nutter and Wilbur F. Tillett, *The Hymns and Hymn Writers of the Church* (1911), No. 91, the text of the Methodist Hymnal of 1905. https://archive.org/details/hymnshymnwriters00meth
+- [^metodista1881]: *Himnario de la Iglesia Metodista Episcopal*, edition with music (Mexico City: Imprenta de la Iglesia Metodista Episcopal, 1881), No. 154, p. 103, scan image 117. https://archive.org/details/himnariodelaigl00churgoog
+- [^evangelico1893]: *El Himnario evangélico, para el uso de todas las iglesias* (New York: Sociedad Americana de Tratados, 1893), No. 189, p. 133, scan image 139. https://archive.org/details/elrioevangl00amer
 - [^kjv]: The Holy Bible, King James Version: Exodus 13:21 and 22, 16:4 and 17:6, Joshua 3:17, John 6:32 to 35 and Hosea 13:14, at Bible Gateway. https://www.biblegateway.com/passage/?search=Exodus+13%3A21-22%3B+Exodus+16%3A4%3B+Exodus+17%3A6%3B+Joshua+3%3A17%3B+John+6%3A32-35%3B+Hosea+13%3A14&version=KJV
