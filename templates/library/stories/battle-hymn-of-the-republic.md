@@ -120,7 +120,7 @@ In the war itself, Stauffer writes, John Brown's Body was always the more popula
 
 - [Soprano](/songs/battle-hymn-of-the-republic/soprano): you have the tune, over one octave, from the D just above middle C to the D above that. Each chorus climbs to the top D twice, on the long "-lu-" of the first and third "Hallelujah". The verse gets there on quick notes, on "coming of" in verse 1, so keep it light there and save the big sound for the chorus.
 - [Alto](/songs/battle-hymn-of-the-republic/alto): you follow the tune from just below, and nearly half your notes are D. Your lowest note, B flat, comes on quick or closing notes at the end of a line, such as "are" in "are stored". Your top note is only G, so this is a kind part to learn the words on.
-- [Tenor](/songs/battle-hymn-of-the-republic/tenor): you have just four different notes in the whole song: F, G, A and B flat. Almost all are F or B flat. Your work is the rhythm and the words. G comes only on "truth is" and at the same place in each verse and chorus, and it gives the last line its color.
+- [Tenor](/songs/battle-hymn-of-the-republic/tenor): you have just four different notes in the whole song: F, G, A and B flat. Most are F or B flat, so your work is the rhythm and the words. You have one small tune of your own. In the first and third "Hallelujah" of each chorus the soprano holds the top D, and you step down underneath it, B flat, G, F. Let that be heard.
 - [Bass](/songs/battle-hymn-of-the-republic/bass): you are the drum. More than half your notes are B flat, and in the second line you move up to E flat and stay there. Look for the one G in each verse, on its third line's last word, "sword" in verse 1. It is your highest note, and it turns the harmony toward the ending.
 
 ## Questions
