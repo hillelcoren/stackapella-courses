@@ -161,8 +161,8 @@ B-flat in the 1919 Service Version and in both earlier school songbooks we check
 ## Sing next
 
 - [Lift Every Voice and Sing](/songs/lift-every-voice): the song long called the Black national anthem, in four parts.
-- [Shenandoah](/songs/shenandoah): another American song with a wide, rolling tune, sung more gently.
-- [Home on the Range](/songs/home-on-the-range): an easier American song in three, whose tune spans one octave.
+- [America the Beautiful](/songs/america-the-beautiful): another song for the Fourth of July, with a tune that spans a ninth instead of a twelfth.
+- [Battle Hymn of the Republic](/songs/battle-hymn-of-the-republic): another American song born in wartime, with a chorus everyone can join.
 
 ## Sources
 
