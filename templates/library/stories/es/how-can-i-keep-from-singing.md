@@ -17,7 +17,7 @@ quoteSource: brightjewels1869
 original: Bright Jewels (1869), Internet Archive | https://archive.org/details/brightjewelsfors00lowr/page/n19
 updated: 2026-12-03
 checked: 2026-12-03
-reviewed: false
+reviewed: true
 searches: how can i keep from singing letra en español | how can i keep from singing significado | how can i keep from singing traducción | how can i keep from singing historia | quién escribió how can i keep from singing | how can i keep from singing es un himno cuáquero | my life flows on in endless song letra
 translatedFrom: 0aed2e55ba26
 ---

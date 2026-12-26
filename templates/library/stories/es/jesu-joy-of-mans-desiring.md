@@ -18,7 +18,7 @@ quoteSource: stjames1930
 original: Edición de la Bach-Gesellschaft, vol. 30 (1884), pp. 213 y 229, Internet Archive | https://archive.org/details/bach-gesellschaft-ausgabe || Iglesia de St. James, Filadelfia, hoja del culto del 9 de febrero de 1930, Internet Archive | https://archive.org/details/st-james-phila-service-leaflets
 updated: 2026-12-03
 checked: 2026-12-03
-reviewed: false
+reviewed: true
 searches: jesús alegría de los hombres letra | jesús alegría de los hombres bach | jesús alegría de los hombres significado | jesu joy of man's desiring letra en español | jesus bleibet meine freude traducción | quién compuso jesús alegría de los hombres | jesús alegría de los hombres historia | es navideña jesús alegría de los hombres
 translatedFrom: 7ede021fc129
 ---

@@ -9,13 +9,13 @@ earliestPrintingSource: imslp
 language: latín
 origin: París, para la iglesia de Santa Clotilde
 occasion: la elevación en la misa, entre el Sanctus y el Agnus Dei; el Corpus Christi y la Bendición con el Santísimo
-alsoKnownAs: Pan de los ángeles; Panis Angelicus (Franck); Bread of Angels; O Lord Most Holy; Panis angelicus, Op. 12 No. 5; Panis angelicus, FWV 61 No. 5
+alsoKnownAs: Panis Angelicus (Franck); Bread of Angels; O Lord Most Holy; Panis angelicus, Op. 12 No. 5; Panis angelicus, FWV 61 No. 5
 wikidata: Q124997285
 quote: Panis angelicus fit panis hominum
 quoteSource: bornemann1891
 updated: 2026-12-03
 checked: 2026-12-03
-reviewed: false
+reviewed: true
 searches: panis angelicus significado | panis angelicus letra | panis angelicus letra en español | panis angelicus traducción | panis angelicus latín | panis angelicus césar franck | qué significa panis angelicus | en qué idioma está panis angelicus | en qué tonalidad está panis angelicus | panis angelicus a cuatro voces
 original: Edición suelta de Franck (París: Bornemann, 1891), Universidad Brigham Young | https://archive.org/details/panisangelicuspo112fran
 listen: Internet Archive, grabación de 1917 | https://archive.org/details/78_panis-angelicus_jacques-urlus-csar-franck_gbia0300545a

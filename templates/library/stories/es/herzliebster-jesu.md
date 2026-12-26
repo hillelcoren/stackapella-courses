@@ -18,9 +18,9 @@ quoteSource: bga1854
 original: Edición de la Bach-Gesellschaft, vol. 4 (1854), p. 23, Internet Archive | https://archive.org/details/bach-gesellschaft-ausgabe || Johann Crüger, Geistliche Kirchen-Melodien (Leipzig, 1649), Cantus, n.º 56, University of Pennsylvania Libraries | https://digitalcollections.library.upenn.edu/items/50d349dd-6345-4a52-8fdc-c707d4045201
 updated: 2026-12-14
 checked: 2026-12-14
-reviewed: false
+reviewed: true
 searches: herzliebster jesu | herzliebster jesu traducción | herzliebster jesu letra | herzliebster jesu significado | herzliebster jesu was hast du verbrochen | herzliebster jesu was hast du verbrochen traducción | herzliebster jesu bach | pasión según san mateo primer coral | herzliebster jesu johann crüger
-translatedFrom: f81b07e78e5b
+translatedFrom: 5c848d20d59f
 ---
 
 "Herzliebster Jesu, was hast du verbrochen", amadísimo Jesús, ¿qué mal has hecho?, es el primer número con el encabezado "Choral" en la partitura impresa de la Pasión según san Mateo de Johann Sebastian Bach, el n.º 3 [^bga1854][^bachdigital-244-3]. Los dos coros lo cantan justo después de que Jesús anuncia que será entregado para ser crucificado [^bga1854][^kjv]. Su letra es la primera estrofa de un himno de la Pasión de Johann Heermann, pastor luterano en Silesia, impreso en 1630, en plena guerra de los Treinta Años [^julian][^canterbury-hymn][^winkworth1869]. La melodía es de Johann Crüger, impresa en Berlín en 1640 [^zahn1889][^julian][^bachdigital-244-3]. En inglés el himno se conoce como "Ah, Holy Jesus", por la versión de Robert Bridges en el *Yattendon Hymnal* de 1899 [^julian1907][^yattendon1899]. Aquí cantas las cuatro voces de Bach, en alemán, en su tonalidad de Si menor [^bga1854].

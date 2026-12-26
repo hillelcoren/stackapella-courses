@@ -15,7 +15,7 @@ quote: Sicut cervus desiderat ad fontes aquarum, ita desiderat anima mea ad te, 
 quoteSource: proske1855
 updated: 2026-12-03
 checked: 2026-12-03
-reviewed: false
+reviewed: true
 searches: sicut cervus traducción | sicut cervus significado | sicut cervus letra en español | sicut cervus palestrina | qué salmo es sicut cervus | cuándo se compuso sicut cervus | cuándo se canta sicut cervus | sicut cervus es polifonía | sicut cervus palestrina tenor
 translatedFrom: 259ea9a610ab
 ---

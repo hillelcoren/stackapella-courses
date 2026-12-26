@@ -17,7 +17,7 @@ quoteSource: bga1863
 original: Edición de la Bach-Gesellschaft, vol. 12.1 (1863), pp. 131 y 132, Internet Archive | https://archive.org/details/bach-gesellschaft-ausgabe || Bernhard Schmid, Zwey Bücher einer neüen kunstlichen Tabulatur (Estrasburgo, 1577), fol. 67, Bayerische Staatsbibliothek | https://www.digitale-sammlungen.de/en/view/bsb00083823?page=137
 updated: 2026-12-14
 checked: 2026-12-14
-reviewed: false
+reviewed: true
 searches: ach herr lass dein lieb engelein | ach herr lass dein lieb engelein traducción | ach herr lass dein lieb engelein letra | ach herr lass dein lieb engelein significado | ach herr lass dein lieb engelein bach | pasión según san juan coral final | último coral de la pasión según san juan | herzlich lieb hab ich dich o herr traducción
 translatedFrom: fb19ce59827c
 ---
@@ -110,7 +110,7 @@ y en provecho y servicio de mi prójimo,
 > Behüt mich, Herr, vor falscher lehr,
 Guárdame, Señor, de la falsa doctrina,
 > des Sathans mord vnd lügen wehr,
-aparta los crímenes y las mentiras de Satanás,
+aparta el asesinato y las mentiras de Satanás,
 > inn allem creutz erhalte mich,
 sostenme en toda cruz,
 > auff das ichs trag gedultigklich!

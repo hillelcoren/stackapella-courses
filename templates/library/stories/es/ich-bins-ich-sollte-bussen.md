@@ -17,7 +17,7 @@ quoteSource: bga1854
 original: Edición de la Bach-Gesellschaft, vol. 4 (1854), pp. 41 y 42, Internet Archive | https://archive.org/details/bach-gesellschaft-ausgabe || Partitura de la Pasión según san Mateo de mano de Bach (1736), Staatsbibliothek zu Berlin, Mus.ms. Bach P 25, página 32 | https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN845642332 || Georg Forster, Ein außzug guter alter vñ newer Teutscher liedlein (Núremberg, 1539), n.º 36, Bayerische Staatsbibliothek | https://www.digitale-sammlungen.de/en/view/bsb00031637?page=44
 updated: 2026-12-14
 checked: 2026-12-14
-reviewed: false
+reviewed: true
 searches: ich bin's ich sollte büßen | ich bin's ich sollte büßen traducción | ich bin's ich sollte büßen letra | ich bin's ich sollte büßen bach | o welt sieh hier dein leben traducción | o welt sieh hier dein leben paul gerhardt | herr bin ich's bach pasión según san mateo | innsbruck ich muss dich lassen significado | innsbruck ich muss dich lassen traducción
 translatedFrom: 0c2b93eda917
 ---

@@ -15,9 +15,9 @@ quote: If ye love me, keep my commandments.
 quoteSource: mt1862
 updated: 2026-12-03
 checked: 2026-12-03
-reviewed: false
+reviewed: true
 searches: if ye love me tallis | if ye love me letra en español | if ye love me significado | if ye love me traducción | quién escribió if ye love me | cuándo escribió tallis if ye love me | if ye love me tallis satb | if ye love me contralto
-translatedFrom: 52c33b32a5f9
+translatedFrom: bbea6f93b4c2
 ---
 
 If ye love me, también llamado If ye love me, keep my commandments, es un breve himno coral en inglés para cuatro voces de Thomas Tallis, cantor y compositor de la Capilla Real de los Tudor, que murió en 1585 [^canterbury-tallis][^rimbault1872]. Su letra son tres versículos del Evangelio de san Juan en los que Jesús promete a sus discípulos un "comforter", un consolador, y con ellos empieza el Evangelio del Domingo de Pentecostés en el primer Book of Common Prayer, el Libro de Oración Común de Inglaterra, de 1549 [^fpb1549][^cardwell1841]. Las copias más antiguas son más o menos de esa época, la primera impresión conocida es la de John Day, impresa a partir de 1560 y publicada en 1565, y los coros lo siguieron copiando mucho después: los catálogos recogen más de una docena de copias manuscritas [^eecm-wanley][^diamm][^eecm-day][^eecm-work]. Cantamos las cuatro voces tal como las imprimió The Musical Times el 1 de mayo de 1862 [^mt1862].
@@ -32,7 +32,7 @@ If ye love me, también llamado If ye love me, keep my commandments, es un breve
 
 **A la imprenta.** En tiempos de Isabel I, el impresor londinense John Day sacó un juego de libros de partes de música de iglesia en inglés, Certaine notes set forthe in foure and three partes, publicado más tarde como Mornyng and Euenyng Prayer and Communion [^canterbury-day][^eecm-day][^ecu-day1565]. If ye love me es uno de los himnos de Tallis que contiene [^eecm-day][^imslp]. Day empezó a imprimirlo en 1560 y lo publicó completo en 1565, por eso los autores lo fechan en un año o en el otro; no se sabe en qué año se imprimieron las páginas de este himno, y los libros de Day son su primera impresión conocida [^rimbault1872][^eecm-day][^canterbury-day][^ecu-day1565].
 
-**La edición que cantamos.** El 1 de mayo de 1862, The Musical Times, que Novello publicaba en Londres, lo imprimió en tres páginas como "If ye love me, keep my Commandments. Full Anthem for Whitsunday. Composed by Thomas Tallis" [^mt1862]. Está dispuesto para Treble, Alto, Tenor ("8ve. lower", una octava más grave) y Bass, en fa mayor, con un acompañamiento de teclado, marcado "Accomp.", debajo de las voces, y no nombra a ningún editor [^mt1862]. La última página añade: "A Folio Edition is published by Novello & Co., price 6d." (Novello & Co. publica una edición en folio, a 6 peniques) [^mt1862].
+**La edición que cantamos.** El 1 de mayo de 1862, The Musical Times, que Novello publicaba en Londres, lo imprimió en tres páginas como "If ye love me, keep my Commandments. Full Anthem for Whitsunday. Composed by Thomas Tallis" [^mt1862]. Está dispuesto para Treble, Alto, Tenor ("8ve. lower", una octava más grave) y Bass, en fa mayor, con un acompañamiento de teclado, marcado "Accomp.", debajo de las voces, y no dice quién preparó la edición [^mt1862]. La última página añade: "A Folio Edition is published by Novello & Co., price 6d." (Novello & Co. publica una edición en folio, a 6 peniques) [^mt1862].
 
 ### Cronología
 

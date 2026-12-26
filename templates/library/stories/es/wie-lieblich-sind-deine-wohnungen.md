@@ -81,7 +81,7 @@ Dichosos los que habitan en tu casa,
 
 ## Cómo se canta
 
-Ein deutsches Requiem es una obra de concierto en siete movimientos para soprano y barítono solistas, coro y orquesta, con órgano opcional [^firsted][^imslp][^henle]. Este movimiento no tiene solista: pertenece al coro y la orquesta [^firsted]. En los primeros conciertos a veces se daba solo una selección: en Breslau, en marzo de 1872, la Singakademie cantó los números 1, 2, 4 y 7 [^bw3]. Una página de conciertos de Radio New Zealand de 2022 dice que "el cuarto movimiento, 'How lovely is thy dwelling place', es el que con más frecuencia se oye fuera del réquiem" [^rnz], y se imprime por separado, en alemán y en inglés, para coro y órgano [^musicanet].
+Ein deutsches Requiem es una obra de concierto en siete movimientos para soprano y barítono solistas, coro y orquesta, con órgano opcional [^firsted][^imslp][^henle]. Este movimiento no tiene solista: pertenece al coro y la orquesta [^firsted]. En los primeros conciertos a veces se daba solo una selección: en Breslavia, en marzo de 1872, la Singakademie cantó los números 1, 2, 4 y 7 [^bw3]. Una página de conciertos de Radio New Zealand de 2022 dice que "el cuarto movimiento, 'How lovely is thy dwelling place', es el que con más frecuencia se oye fuera del réquiem" [^rnz], y se imprime por separado, en alemán y en inglés, para coro y órgano [^musicanet].
 
 ![[3]]
 
