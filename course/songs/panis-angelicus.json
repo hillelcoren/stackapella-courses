@@ -2,7 +2,7 @@
     "id": "song-panis-angelicus",
     "version": 1,
     "reviewed": false,
-    "title": {"en": "Panis angelicus"},
+    "title": {"en": "Panis angelicus", "es": "Panis angelicus"},
     "units": [
         {
             "id": "song-panis-angelicus-soprano",
@@ -16,7 +16,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "Panis angelicus: hear the whole song first, then the tune on its own."},
+                            "headline": {"en": "Panis angelicus: hear the whole song first, then the tune on its own.", "es": "Panis angelicus: escucha primero la canción entera y luego la melodía sola."},
                             "steps": [
                                 {"title": {"en": "Listen before you sing", "es": "Escucha antes de cantar"}, "detail": {"en": "The whole song, every part together", "es": "La canción entera, con todas las voces"}},
                                 {"title": {"en": "Then the tune", "es": "Luego, la melodía"}, "detail": {"en": "The guide sings it, line by line", "es": "La guía la canta frase a frase"}},
@@ -314,7 +314,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Line 14 is the tune of line 1 again, with new words. Sing it with the guide."},
+                            "text": {"en": "Line 14 is the tune of line 1 again, with new words. Sing it with the guide.", "es": "La frase 14 repite la melodía de la frase 1, con otra letra. Cántala con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -589,7 +589,7 @@
                     "steps": [
                         {
                             "kind": "play",
-                            "text": {"en": "Panis angelicus start to end, with the guide."},
+                            "text": {"en": "Panis angelicus start to end, with the guide.", "es": "\"Panis angelicus\", de principio a fin, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -602,7 +602,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Panis angelicus, again start to end, with the guide."},
+                            "text": {"en": "Panis angelicus, again start to end, with the guide.", "es": "\"Panis angelicus\", otra vez de principio a fin, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -690,7 +690,7 @@
                     "id": "song-panis-angelicus-soprano-15",
                     "title": {"en": "Record it", "es": "Grabar"},
                     "steps": [
-                        {"kind": "record", "text": {"en": "Record the tune of Panis angelicus in Sing, with the other parts playing."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "panis-angelicus", "singers": 4, "part": "soprano"}
+                        {"kind": "record", "text": {"en": "Record the tune of Panis angelicus in Sing, with the other parts playing.", "es": "Graba la melodía de Panis angelicus en Cantar, con las demás voces sonando."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "panis-angelicus", "singers": 4, "part": "soprano"}
                     ],
                     "challenge": true
                 }
@@ -708,7 +708,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "Panis angelicus: hear the whole song first, then the alto part on its own."},
+                            "headline": {"en": "Panis angelicus: hear the whole song first, then the alto part on its own.", "es": "Panis angelicus: escucha primero la canción entera y luego la voz de contralto sola."},
                             "steps": [
                                 {"title": {"en": "Listen before you sing", "es": "Escucha antes de cantar"}, "detail": {"en": "The whole song, every part together", "es": "La canción entera, con todas las voces"}},
                                 {"title": {"en": "Then the alto part", "es": "Luego, la contralto"}, "detail": {"en": "The guide sings it, line by line", "es": "La guía la canta frase a frase"}},
@@ -1321,7 +1321,7 @@
                     "steps": [
                         {
                             "kind": "play",
-                            "text": {"en": "Panis angelicus start to end, with the guide."},
+                            "text": {"en": "Panis angelicus start to end, with the guide.", "es": "\"Panis angelicus\", de principio a fin, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -1334,7 +1334,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Panis angelicus, again start to end, with the guide."},
+                            "text": {"en": "Panis angelicus, again start to end, with the guide.", "es": "\"Panis angelicus\", otra vez de principio a fin, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -1422,7 +1422,7 @@
                     "id": "song-panis-angelicus-alto-17",
                     "title": {"en": "Record it", "es": "Grabar"},
                     "steps": [
-                        {"kind": "record", "text": {"en": "Record the alto part of Panis angelicus in Sing, with the other parts playing."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "panis-angelicus", "singers": 4, "part": "alto"}
+                        {"kind": "record", "text": {"en": "Record the alto part of Panis angelicus in Sing, with the other parts playing.", "es": "Graba la voz de contralto de Panis angelicus en Cantar, con las demás voces sonando."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "panis-angelicus", "singers": 4, "part": "alto"}
                     ],
                     "challenge": true
                 }
@@ -1440,7 +1440,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "Panis angelicus: hear the whole song first, then the bass part on its own."},
+                            "headline": {"en": "Panis angelicus: hear the whole song first, then the bass part on its own.", "es": "Panis angelicus: escucha primero la canción entera y luego la voz de bajo sola."},
                             "steps": [
                                 {"title": {"en": "Listen before you sing", "es": "Escucha antes de cantar"}, "detail": {"en": "The whole song, every part together", "es": "La canción entera, con todas las voces"}},
                                 {"title": {"en": "Then the bass part", "es": "Luego, el bajo"}, "detail": {"en": "The guide sings it, line by line", "es": "La guía la canta frase a frase"}},
@@ -1758,7 +1758,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Line 14 is the tune of line 1 again, with new words. Sing it with the guide."},
+                            "text": {"en": "Line 14 is the tune of line 1 again, with new words. Sing it with the guide.", "es": "La frase 14 repite la melodía de la frase 1, con otra letra. Cántala con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -2033,7 +2033,7 @@
                     "steps": [
                         {
                             "kind": "play",
-                            "text": {"en": "Panis angelicus start to end, with the guide."},
+                            "text": {"en": "Panis angelicus start to end, with the guide.", "es": "\"Panis angelicus\", de principio a fin, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -2046,7 +2046,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Panis angelicus, again start to end, with the guide."},
+                            "text": {"en": "Panis angelicus, again start to end, with the guide.", "es": "\"Panis angelicus\", otra vez de principio a fin, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -2134,7 +2134,7 @@
                     "id": "song-panis-angelicus-bass-16",
                     "title": {"en": "Record it", "es": "Grabar"},
                     "steps": [
-                        {"kind": "record", "text": {"en": "Record the bass part of Panis angelicus in Sing, with the other parts playing."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "panis-angelicus", "singers": 4, "part": "bass"}
+                        {"kind": "record", "text": {"en": "Record the bass part of Panis angelicus in Sing, with the other parts playing.", "es": "Graba la voz de bajo de Panis angelicus en Cantar, con las demás voces sonando."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "panis-angelicus", "singers": 4, "part": "bass"}
                     ],
                     "challenge": true
                 }
@@ -2152,7 +2152,7 @@
                     "steps": [
                         {
                             "kind": "learn",
-                            "headline": {"en": "Panis angelicus: hear the whole song first, then the tenor part on its own."},
+                            "headline": {"en": "Panis angelicus: hear the whole song first, then the tenor part on its own.", "es": "Panis angelicus: escucha primero la canción entera y luego la voz de tenor sola."},
                             "steps": [
                                 {"title": {"en": "Listen before you sing", "es": "Escucha antes de cantar"}, "detail": {"en": "The whole song, every part together", "es": "La canción entera, con todas las voces"}},
                                 {"title": {"en": "Then the tenor part", "es": "Luego, el tenor"}, "detail": {"en": "The guide sings it, line by line", "es": "La guía la canta frase a frase"}},
@@ -2765,7 +2765,7 @@
                     "steps": [
                         {
                             "kind": "play",
-                            "text": {"en": "Panis angelicus start to end, with the guide."},
+                            "text": {"en": "Panis angelicus start to end, with the guide.", "es": "\"Panis angelicus\", de principio a fin, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -2778,7 +2778,7 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Panis angelicus, again start to end, with the guide."},
+                            "text": {"en": "Panis angelicus, again start to end, with the guide.", "es": "\"Panis angelicus\", otra vez de principio a fin, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "panis-angelicus",
@@ -2866,7 +2866,7 @@
                     "id": "song-panis-angelicus-tenor-17",
                     "title": {"en": "Record it", "es": "Grabar"},
                     "steps": [
-                        {"kind": "record", "text": {"en": "Record the tenor part of Panis angelicus in Sing, with the other parts playing."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "panis-angelicus", "singers": 4, "part": "tenor"}
+                        {"kind": "record", "text": {"en": "Record the tenor part of Panis angelicus in Sing, with the other parts playing.", "es": "Graba la voz de tenor de Panis angelicus en Cantar, con las demás voces sonando."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "panis-angelicus", "singers": 4, "part": "tenor"}
                     ],
                     "challenge": true
                 }
