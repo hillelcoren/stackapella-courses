@@ -177,7 +177,7 @@ Reflejado en un mar de luz,
 > Where everlasting waves
 donde olas eternas
 > Reflect His Throne, the Infinite!
-reflejan su trono, ¡el Infinito!
+reflejan su trono, el del Infinito,
 > Who lives, and loves, and saves.
 que vive, y ama, y salva.
 
@@ -201,7 +201,7 @@ Los libros de 1868 y 1871 lo ponen entre sus "General Hymns" (himnos generales),
 
 **Nuestra versión.** Son las cuatro voces de Elvey de 1868, nota por nota: cinco estrofas con la misma música, sin el Amén que el libro imprime al final [^ham1868]. Cantamos a 100 pulsos por minuto, el tempo que marca la edición de 1875 [^ham1875], y dura poco más de tres minutos. Esa edición posterior cambia además la contralto en "for thee", así que la partitura de un coro puede diferir de la nuestra en las voces inferiores [^ham1875]. El libro estadounidense de 1905 conserva las notas de 1868 [^methodist1905]. Las marcas de respiración son nuestras, una al final de cada verso. Dos cantantes son soprano y contralto; con el bajo son tres, y con el tenor, cuatro.
 
-**Cómo ensayarlo.** Las voces se mueven juntas casi siempre, así que aprende los dos lugares donde no lo hacen. En "hail Him" la melodía mantiene "hail" durante un pulso y medio, mientras las otras tres cantan pulsos iguales y llegan antes a "Him". En "eternity" el tenor mantiene un poco más "-ter-" y desliza "-ni-" justo antes de la última nota. En la segunda mitad de cada estrofa, en "Of Him Who died for thee" en la estrofa 1, está la armonía más rica. Canta ese verso despacio, por acordes, antes de unirlo al siguiente.
+**Cómo ensayarlo.** Las voces se mueven juntas casi siempre, así que aprende los dos lugares donde no lo hacen. En "hail Him" la melodía mantiene "hail" durante un pulso y medio, mientras las otras tres cantan pulsos iguales y llegan antes a "Him". En "eternity" el tenor mantiene un poco más "-ter-" y desliza "-ni-" justo antes de la última nota. La armonía llega a su punto más rico en la segunda mitad de cada estrofa: en la estrofa 1, en "Of Him Who died for thee". Canta ese verso despacio, por acordes, antes de unirlo al siguiente.
 
 ## ¿Sabías que...?
 

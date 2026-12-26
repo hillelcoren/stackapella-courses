@@ -18,7 +18,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
 searches: america the beautiful letra en español | america the beautiful letra | america the beautiful historia | america the beautiful significado | quién escribió america the beautiful | america the beautiful satb | o beautiful for spacious skies letra
-translatedFrom: dc49ba8c2fa7
+translatedFrom: 0c8f2eb879bc
 listen: National Jukebox, grabación de 1923 por un cuarteto vocal | https://archive.org/details/loc-jukebox-68183-america-the-beautiful
 original: The Church Hymnal (1894), n.º 403, la fuente de nuestras notas, Internet Archive | https://archive.org/details/chuevi00hutc || America the Beautiful and Other Poems (1911), páginas 3 y 4, Internet Archive | https://archive.org/details/america00bate || Fellowship Hymns (1910), n.º 266, letra y melodía juntas, Internet Archive | https://archive.org/details/fellow00barb
 ---
@@ -39,16 +39,16 @@ En español: "Fue allí y en ese momento, mientras contemplaba aquella extensió
 
 **El poema.** Escribió a lápiz cuatro estrofas en su cuaderno, en Colorado Springs, y allí las dejó casi dos años. The Congregationalist, un periódico religioso de Boston, las imprimió el 4 de julio de 1895 con el título "America" [^baxter1918][^hymnarchive]. La gente empezó a pedir el poema y a ponerle música [^baxter1918]. Bates lo reescribió, dice Baxter, para que la expresión fuera "more simple and direct" (más sencilla y directa), e indica como fecha de la nueva versión el 19 de noviembre de 1904, en el Boston Evening Transcript [^baxter1918]. La mayor parte del cambio es anterior. Un periódico de Buffalo de noviembre de 1902 ya trae "spacious skies", "God mend thine every flaw" y "From sea to shining sea" [^hymnarchive]. El texto definitivo está en su libro America the Beautiful and Other Poems, de 1911 [^bates1911].
 
-**La melodía.** Samuel Augustus Ward nació y murió en Newark, Nueva Jersey [^cdh-ward]. Su melodía se imprimió en una revista de música de iglesia, The Parish Choir, el 12 de julio de 1888, con la letra "O mother dear, Jerusalem" (oh madre querida, Jerusalén) [^hymnarchive]. Un himnario de 1891 la llama "The Holy City" (la ciudad santa) [^canticles1891]. El libro de 1894 del mismo editor ya trae el nombre que se usa hoy, MATERNA, "maternal" en latín, algo que encaja bien con ese primer verso [^churchhymnal1894]. Ward murió en septiembre de 1903, antes de la primera impresión que se conoce de su melodía con el poema de Bates [^cdh-ward][^hymnarchive]. Los libros de consulta no coinciden en su nacimiento. The Canterbury Dictionary of Hymnology indica diciembre de 1847, y otros dicen 1848 [^cdh-ward][^hymnarchive].
+**La melodía.** Samuel Augustus Ward nació y murió en Newark, Nueva Jersey [^cdh-ward]. Su melodía se imprimió en una revista de música de iglesia, The Parish Choir, el 12 de julio de 1888, con la letra "O mother dear, Jerusalem" (oh madre querida, Jerusalén) [^hymnarchive]. Un himnario de 1891 la llama "The Holy City" (la ciudad santa) [^canticles1891]. El libro de 1894 del mismo editor ya trae el nombre que se usa hoy, MATERNA, "maternal" en latín, algo que encaja bien con ese primer verso [^churchhymnal1894]. Ward murió en septiembre de 1903, antes de la primera impresión que se conoce de su melodía con el poema de Bates [^cdh-ward][^hymnarchive]. Los libros de consulta no coinciden en la fecha de su nacimiento. The Canterbury Dictionary of Hymnology indica diciembre de 1847, y otros dicen 1848 [^cdh-ward][^hymnarchive].
 
-**Cómo se encontraron.** No hemos encontrado ningún documento que diga quién probó primero el poema con esta melodía. El Hymnology Archive cuenta que, según algunos relatos, ocurrió ya en 1910, y que el primer himnario que la trae parece ser uno de 1913 [^hymnarchive]. Fellowship Hymns respalda la fecha más temprana. Su portada y su línea de copyright dicen las dos 1910, y trae el poema con la melodía de Ward, "used by permission of Mrs. S. A. Ward, owner of copyright" (usada con permiso de la señora de S. A. Ward, titular de los derechos), todavía con la letra antigua [^fellowship1910]. La unión aún no estaba decidida. En 1918 Baxter contaba más de cincuenta músicas distintas, y decía que todavía no se identificaba con el poema ninguna música propia [^baxter1918].
+**Cómo se encontraron.** No hemos encontrado ningún documento que diga quién probó primero el poema con esta melodía. El Hymnology Archive cuenta que, según algunos relatos, ocurrió ya en 1910, y que el primer himnario que la trae parece ser uno de 1913 [^hymnarchive]. Fellowship Hymns respalda la fecha más temprana. Su portada y su línea de copyright dicen las dos 1910, y trae el poema con la melodía de Ward, "used by permission of Mrs. S. A. Ward, owner of copyright" (usada con permiso de la señora de S. A. Ward, titular de los derechos), todavía con el texto anterior del poema [^fellowship1910]. La unión aún no estaba decidida. En 1918 Baxter contaba más de cincuenta músicas distintas, y decía que todavía no se identificaba con el poema ninguna música propia [^baxter1918].
 
 ### Cronología
 
 - 1888: La melodía de Samuel Ward se imprime con "O mother dear, Jerusalem" [^hymnarchive]
 - 1893: Bates sube a Pikes Peak y hace el borrador del poema en Colorado Springs [^baxter1918]
 - 1894: The Church Hymnal imprime la melodía con las cuatro voces que cantamos [^churchhymnal1894]
-- 1895: The Congregationalist lo imprime el 4 de julio [^hymnarchive][^baxter1918]
+- 1895: The Congregationalist imprime el poema el 4 de julio [^hymnarchive][^baxter1918]
 - 1902: Un periódico de Buffalo imprime la mayor parte del poema reescrito [^hymnarchive]
 - 1904: El Boston Evening Transcript imprime el poema reescrito [^hymnarchive][^baxter1918]
 - 1910: Fellowship Hymns trae el poema con la melodía de Ward [^fellowship1910]
@@ -164,13 +164,13 @@ En 1918 Bates daba permiso con generosidad, con una condición: que se imprimier
 - [Soprano](/songs/america-the-beautiful/soprano): tienes la melodía, desde el Do central hasta el Re, una novena más arriba. El Re agudo llega tres veces en cada estrofa: una cerca del final de la primera mitad, en "fruit-" en la estrofa 1, y dos en el primer "America". Respira bien antes de "America", porque se abre con un salto grande, de Fa a Re.
 - [Contralto](/songs/america-the-beautiful/alto): tu línea empieza grave, baja hasta el La por debajo del Do central y se mueve por intervalos pequeños. Fíjate en "plain", donde bajas por Fa, Mi becuadro y Mi bemol mientras la soprano mantiene su nota. En "From sea to shin-" cantas exactamente las mismas notas que la soprano, hasta un Si bemol agudo, así que iguala su sonido.
 - [Tenor](/songs/america-the-beautiful/tenor): nunca pasas del Do central, y tus notas caben en una quinta. Tus notas en movimiento están en "grain", "plain" y "thee". La de "grain", Si bemol, Sol sostenido, La, es la delicada. Tararéala a solas hasta que el semitono de vuelta te resulte fácil.
-- [Bajo](/songs/america-the-beautiful/bass): tienes la extensión más amplia, desde el Fa grave hasta el Si bemol, una octava y una cuarta. Bajo "plain" subes Fa, Sol, La y llevas a todos hacia "America". En "thee" llegas al Si bemol agudo y bajas una octava entera. Mueve el aire, no la barbilla, en esa bajada. Al final hay otra octava, de Fa al Fa grave, en "shining". El himnario de 1910 imprime también ahí el Fa de arriba, así que quédate en él si el grave no te llega [^fellowship1910].
+- [Bajo](/songs/america-the-beautiful/bass): tienes la extensión más amplia, desde el Fa grave hasta el Si bemol, una octava y una cuarta. Bajo "plain" subes Fa, Sol, La y llevas a todos hacia "America". En "thee" llegas al Si bemol agudo y bajas una octava entera. Mueve el aire, no la barbilla, en esa bajada. Al final hay otra octava, de Fa al Fa grave, en "shining". El himnario de 1910 imprime también ahí el Fa de arriba, así que quédate en él si no llegas al grave [^fellowship1910].
 
 ## Preguntas
 
 ### ¿Quién escribió America the Beautiful?
 
-Katharine Lee Bates, profesora de inglés en el Wellesley College, escribió la letra. La empezó en Colorado en 1893 y la imprimió en 1895 [^baxter1918][^hymnarchive]. Samuel A. Ward escribió la melodía para otro himno, y ya estaba impresa en 1888 [^hymnarchive]. Ward murió en 1903, antes de las primeras impresiones conocidas de las dos juntas [^cdh-ward][^fellowship1910].
+Katharine Lee Bates, profesora de literatura inglesa en el Wellesley College, escribió la letra. La empezó en Colorado en 1893 y la imprimió en 1895 [^baxter1918][^hymnarchive]. Samuel A. Ward escribió la melodía para otro himno, y ya estaba impresa en 1888 [^hymnarchive]. Ward murió en 1903, antes de las primeras impresiones conocidas de las dos juntas [^cdh-ward][^fellowship1910].
 
 ### ¿Por qué los libros antiguos traen otra letra?
 

@@ -45,7 +45,7 @@ By 1918 Bates had written down how the poem came about, at the request of the li
 - 1888: Samuel Ward's tune is printed with "O mother dear, Jerusalem" [^hymnarchive]
 - 1893: Bates goes up Pikes Peak and drafts the poem in Colorado Springs [^baxter1918]
 - 1894: The Church Hymnal prints the tune in the four parts we sing [^churchhymnal1894]
-- 1895: The Congregationalist prints it on 4 July [^hymnarchive][^baxter1918]
+- 1895: The Congregationalist prints the poem on 4 July [^hymnarchive][^baxter1918]
 - 1902: A Buffalo newspaper prints most of the rewritten poem [^hymnarchive]
 - 1904: The Boston Evening Transcript prints the rewritten poem [^hymnarchive][^baxter1918]
 - 1910: Fellowship Hymns has the poem with Ward's tune [^fellowship1910]

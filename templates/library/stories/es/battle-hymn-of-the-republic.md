@@ -21,7 +21,7 @@ listen: National Jukebox, grabación de 1912 | https://archive.org/details/loc-j
 original: La partitura de 1862, ejemplar de la Library of Congress, Internet Archive | https://archive.org/details/loc-civil-war-sheet-mu-2023782802-battle-hymn-of-the-republic || Las Reminiscences de Howe (1899), con un facsímil de su primer borrador después de la página 276, Internet Archive | https://archive.org/details/reminiscences18100howe
 ---
 
-The Battle Hymn of the Republic ("Himno de batalla de la República") es el poema de Julia Ward Howe sobre la guerra civil estadounidense, cantado con una melodía que los soldados ya conocían. Howe estaba de visita en Washington en noviembre de 1861, oyó a las tropas del camino unirse a "John Brown's body" y despertó antes del amanecer siguiente con una letra nueva para ella en la cabeza [^howe1899][^hall1916]. The Atlantic Monthly imprimió el poema en febrero de 1862, y en abril ya había salido como partitura [^hall1916][^ditson1862]. Nadie puede decir con certeza quién hizo la melodía. Desde entonces la ha cantado gente que está de acuerdo en muy pocas cosas, en iglesias, en marchas y en los funerales de presidentes [^stauffer]. Cantamos las cinco estrofas de la partitura de 1862, cada una con su "Glory, glory, hallelujah".
+The Battle Hymn of the Republic ("Himno de batalla de la República") es el poema de Julia Ward Howe sobre la guerra civil estadounidense, cantado con una melodía que los soldados ya conocían. Howe estaba de visita en Washington en noviembre de 1861, oyó a las tropas del camino unirse a "John Brown's body" y despertó antes del amanecer siguiente con una letra nueva para esa canción en la cabeza [^howe1899][^hall1916]. The Atlantic Monthly imprimió el poema en febrero de 1862, y en abril ya había salido como partitura [^hall1916][^ditson1862]. Nadie puede decir con certeza quién hizo la melodía. Desde entonces la ha cantado gente que está de acuerdo en muy pocas cosas, en iglesias, en marchas y en los funerales de presidentes [^stauffer]. Cantamos las cinco estrofas de la partitura de 1862, cada una con su "Glory, glory, hallelujah".
 
 ## De dónde viene
 
@@ -45,7 +45,7 @@ Encontró "an old stump of a pen" (un viejo cabo de pluma) y garabateó los vers
 
 ![[1]]
 
-**Mito y documentos.** Algunas partituras todavía nombran a un compositor, William Steffe. Stauffer cuenta que Steffe lo afirmó décadas después y que no dio ninguna prueba [^stauffer]. Un folleto de 1916 afirma lo mismo de otro autor de canciones, Thomas Brigham Bishop [^macintyre1916]. Nosotros dejamos la melodía como de autor desconocido.
+**Mito y documentos.** Algunas partituras todavía nombran a un compositor, William Steffe. Stauffer cuenta que Steffe se atribuyó la melodía décadas después y que no dio ninguna prueba [^stauffer]. Un folleto de 1916 se la atribuye a otro autor de canciones, Thomas Brigham Bishop [^macintyre1916]. Nosotros dejamos la melodía como de autor desconocido.
 
 ### Cronología
 
@@ -135,7 +135,7 @@ Durante la guerra, escribe Stauffer, John Brown's Body fue siempre la más popul
 
 **Cómo funciona la melodía.** Estrofa y estribillo son la misma melodía. El estribillo la da sencilla, con notas largas, y la estrofa la llena de sílabas. Por eso llegar a "Glory!" da una sensación de liberación. La melodía empieza en Fa, baja a Re y sube hasta el Re de arriba. El segundo verso vuelve a descender, el tercero sube otra vez y el último vuelve paso a paso a la tónica.
 
-**Nuestra versión.** La melodía y la letra son las de la partitura de Ditson de 1862, en su tonalidad, Si bemol [^ditson1862]. La partitura da una voz a la estrofa y tres al estribillo, sobre un piano. Nuestra contralto y nuestro bajo nacen de las dos voces inferiores de ese estribillo, y los continuamos por las estrofas. El tenor es obra nuestra. Puedes cantarla sin ningún instrumento. Cambiamos un lugar de la melodía. En el segundo verso del estribillo la partitura tiene un "Glory!" de más y termina volviendo a subir, y nosotros cantamos la forma que se canta hoy. La partitura imprime además una nota rápida de otra manera en las estrofas 2 a 5, y nosotros usamos siempre la de la estrofa 1. El tempo es de 96 pulsos por minuto, el de un paseo cómodo, y las cinco estrofas duran unos tres minutos y veinte segundos.
+**Nuestra versión.** La melodía y la letra son las de la partitura de Ditson de 1862, en su tonalidad, Si bemol [^ditson1862]. La partitura da una voz a la estrofa y tres al estribillo, con acompañamiento de piano. Nuestra contralto y nuestro bajo nacen de las dos voces inferiores de ese estribillo, y los continuamos por las estrofas. El tenor es obra nuestra. Puedes cantarla sin ningún instrumento. Cambiamos un lugar de la melodía. En el segundo verso del estribillo la partitura tiene un "Glory!" de más y termina volviendo a subir, y nosotros cantamos la forma que se canta hoy. La partitura imprime además una nota rápida de otra manera en las estrofas 2 a 5, y nosotros usamos siempre la de la estrofa 1. El tempo es de 96 pulsos por minuto, el de un paseo cómodo, y las cinco estrofas duran unos tres minutos y veinte segundos.
 
 **Cómo ensayarla.** La estrofa mete muchas palabras en notas breves y desiguales, larga y corta, como quien va a saltitos. Di cada estrofa con su ritmo antes de cantarla. Pon las consonantes en las notas cortas y mantén la vocal en las largas. En el estribillo haz lo contrario: deja que el primer "Glo-" de cada verso suene su pulso y medio completo.
 
@@ -156,7 +156,7 @@ Durante la guerra, escribe Stauffer, John Brown's Body fue siempre la más popul
 
 ### ¿Quién escribió The Battle Hymn of the Republic?
 
-Julia Ward Howe escribió la letra en Washington en noviembre de 1861, y The Atlantic Monthly la imprimió en febrero de 1862 [^howe1899][^hall1916]. La melodía es más antigua, y no se sabe quién la compuso. Fue un himno de reuniones religiosas de campamento, "Say, brothers, will you meet us", y después la canción de soldados John Brown's Body [^stauffer]. A menudo se nombra a William Steffe como compositor, pero el historiador John Stauffer comprobó que no ofreció ninguna prueba [^stauffer].
+Julia Ward Howe escribió la letra en Washington en noviembre de 1861, y The Atlantic Monthly la imprimió en febrero de 1862 [^howe1899][^hall1916]. La melodía es más antigua, y no se sabe quién la compuso. Fue un himno de reuniones religiosas de campamento, "Say, brothers, will you meet us", y después la canción de soldados John Brown's Body [^stauffer]. A menudo se nombra a William Steffe como compositor, pero, según el historiador John Stauffer, no ofreció ninguna prueba [^stauffer].
 
 ### ¿Es "let us die to make men free" o "let us live"?
 
@@ -164,11 +164,11 @@ Howe escribió "die". Puedes leerlo en el facsímil de su primer borrador y en l
 
 ### ¿Qué son las uvas de la ira?
 
-Vienen de la Biblia. En el Apocalipsis un ángel vendimia la viña de la tierra y echa la uva "en el grande lagar de la ira de Dios" [^kjv]. Es una imagen del juicio. En tiempos de Howe, mucha gente en los Estados Unidos entendía la guerra a través de ese libro, como el fin de una época y el comienzo de otra mejor [^stauffer]. "Trampling out the vintage" significa pisar las uvas con los pies.
+Vienen de la Biblia. En el Apocalipsis un ángel vendimia la viña de la tierra y echa la uva "en el grande lagar de la ira de Dios" [^kjv]. Es una imagen del juicio. En tiempos de Howe, mucha gente en Estados Unidos entendía la guerra a través de ese libro, como el fin de una época y el comienzo de otra mejor [^stauffer]. "Trampling out the vintage" significa pisar las uvas con los pies.
 
 ### ¿Qué voz debería aprender alguien que empieza?
 
-Empieza por la melodía, aunque vayas a cantar otra voz, porque todas tienen la misma letra casi con el mismo ritmo. Después, el tenor solo tiene cuatro notas, y el bajo casi siempre repite una. Lo difícil de esta canción es la letra. Aprende primero el estribillo y luego añade las estrofas de una en una.
+Empieza por la melodía, aunque vayas a cantar otra voz, porque todas tienen la misma letra casi con el mismo ritmo. Después, el tenor solo tiene cuatro notas, y el bajo repite sobre todo una. Lo difícil de esta canción es la letra. Aprende primero el estribillo y luego añade las estrofas de una en una.
 
 ## Canta después
 
