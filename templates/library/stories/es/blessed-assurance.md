@@ -1,6 +1,6 @@
 ---
 title: Blessed Assurance: historia, significado y la letra explicada
-description: Phoebe Knapp tocó una melodía nueva para Fanny Crosby en 1873 y le preguntó qué decía. La respuesta fue este himno. Historia, letra y cuatro voces.
+description: Phoebe Knapp tocó una melodía nueva para Fanny Crosby en 1873 y le preguntó qué decía. La respuesta fue este himno: historia, significado, letra y voces.
 lead: Fanny Crosby escribió la letra en 1873 para una melodía que su amiga Phoebe Knapp acababa de tocarle al piano. Cantamos las tres estrofas y el estribillo con las cuatro voces de un cancionero de 1887.
 words: Fanny Crosby (1820 a 1915), 1873
 tune: Phoebe Palmer Knapp (1839 a 1908), 1873
@@ -29,15 +29,15 @@ Blessed Assurance, conocido también por su primer verso, "Blessed assurance, Je
 
 **Fanny Crosby.** Frances Jane Crosby nació en Putnam County, en el estado de Nueva York, en 1820 [^canterburycrosby][^encyclopedia]. Perdió la vista de bebé. Escribió que a las seis semanas tuvo una inflamación en los ojos, y que las cataplasmas calientes que le recetó un desconocido le destruyeron la vista [^memories]. En marzo de 1835, unas semanas antes de cumplir 15 años, entró en la New York Institution for the Blind, la escuela para ciegos de Nueva York, donde más tarde fue maestra [^memories][^encyclopedia]. En 1858 se casó con Alexander Van Alstyne, un músico al que había conocido en la escuela [^memories][^canterburycrosby]. Empezó a escribir himnos hacia 1864, y ya mayor calculaba que había escrito quizá ocho mil, tantos que no siempre reconocía los suyos [^memories][^canterburycrosby].
 
-**Phoebe Knapp.** Phoebe Palmer Knapp nació en la ciudad de Nueva York en 1839. Sus padres, Walter y Phoebe Palmer, participaban en el movimiento metodista de santidad, y ella se casó con Joseph Fairchild Knapp, un rico empresario de seguros [^canterburyknapp][^harchiveknapp]. Escribió unas quinientas canciones evangélicas, y esta es una de las más conocidas [^harchiveknapp][^bakers]. Los himnarios la nombran a menudo como "Mrs. Joseph F. Knapp" [^gh5][^hymnal1905].
+**Phoebe Knapp.** Phoebe Palmer Knapp nació en la ciudad de Nueva York en 1839. Sus padres, Walter y Phoebe Palmer, participaban activamente en el movimiento metodista de santidad, y ella se casó con Joseph Fairchild Knapp, un rico empresario de seguros [^canterburyknapp][^harchiveknapp]. Escribió unas quinientas canciones evangélicas, y esta es una de las más conocidas [^harchiveknapp][^bakers]. Los himnarios la nombran a menudo como "Mrs. Joseph F. Knapp" [^gh5][^hymnal1905].
 
-**¿Qué te dice?** Crosby contó la historia en Memories of Eighty Years (1906). Knapp "la tocó una o dos veces al piano y luego me preguntó qué me decía", y Crosby cuenta que respondió con la primera estrofa y los dos primeros versos del estribillo. Añadió que el himno "parecía expresar lo que habíamos vivido tanto la señora Knapp como yo" [^memories].
+**¿Qué te dice?** Crosby contó la historia en Memories of Eighty Years (1906). Knapp "la tocó una o dos veces al piano y luego me preguntó qué me decía", y Crosby cuenta que respondió con la primera estrofa y los dos primeros versos del estribillo. Añadió que el himno "parecía expresar tanto la experiencia de la señora Knapp como la mía" [^memories].
 
-**En la imprenta.** El himno se imprimió tres veces en 1873: en el número de julio de Guide to Holiness, una revista mensual que dirigían los padres de Knapp [^guide1873]; en Gems of Praise, de John R. Sweney; y en Bible School Songs, que Knapp preparó con J. H. Vincent [^harchive][^canterbury]. Hemos leído la página de la revista. Lleva el encabezado "For the Guide" (para la Guide), nombra a las dos mujeres y da tres estrofas y el estribillo a cuatro voces, en Re [^guide1873]. No encontramos ninguna impresión anterior. No podemos decir cuál de las tres salió primero.
+**En la imprenta.** El himno se imprimió tres veces en 1873: en el número de julio de Guide to Holiness, una revista mensual que dirigían los padres de Knapp [^guide1873]; en Gems of Praise, de John R. Sweney; y en Bible School Songs, que Knapp editó con J. H. Vincent [^harchive][^canterbury]. Hemos leído la página de la revista. Lleva el encabezado "For the Guide" (para la Guide), nombra a las dos mujeres y trae tres estrofas y el estribillo a cuatro voces, en Re [^guide1873]. No hemos encontrado ninguna impresión anterior. No podemos decir cuál de las tres salió primero.
 
 **De 1873 a 1887.** Ira D. Sankey, James McGranahan y George C. Stebbins incluyeron el himno en Gospel Hymns No. 5, con unos pocos cambios pequeños [^gh5][^harchive]. Esa versión pasó a ser la habitual en los himnarios [^harchive], y es la que cantamos. Los cambios se explican en "Versiones y otras letras".
 
-**Mito y documentos.** Se suele contar que Knapp tocó la melodía al piano porque todavía le estaban instalando un gran órgano en casa. Lo que muestran los documentos: en su libro de 1906 Crosby dice solo que Knapp la tocó al piano y le preguntó qué decía [^memories], y una biografía de 1903, que un amigo escribió en su nombre, dice solo que Knapp le pidió un himno para ella [^harchive]. Es verdad que la casa de los Knapp en Brooklyn tenía un órgano de tubos [^canterburyknapp], pero no encontramos ninguna fuente antigua que lo ponga en esta historia.
+**Mito y documentos.** Se suele contar que Knapp tocó la melodía al piano porque todavía le estaban instalando un gran órgano en casa. Lo que muestran los documentos: en su libro de 1906 Crosby dice solo que Knapp la tocó al piano y le preguntó qué decía [^memories], y una biografía de 1903, que le escribió un amigo, dice solo que Knapp le pidió un himno para ella [^harchive]. Es verdad que la casa de los Knapp en Brooklyn tenía un órgano de tubos [^canterburyknapp], pero no hemos encontrado ninguna fuente antigua que lo incluya en esta historia.
 
 ### Cronología
 
@@ -51,7 +51,7 @@ Blessed Assurance, conocido también por su primer verso, "Blessed assurance, Je
 
 ## Qué dice la letra
 
-"Assurance" significa aquí certeza: la confianza firme de quien cree que Dios le ha aceptado. La Biblia King James habla de acercarse a Dios "in full assurance of faith"; la Reina-Valera de 1909 dice "en plena certidumbre de fe" [^kjv]. El himno cuenta cómo se siente eso, y casi cada frase se apoya en la Biblia.
+"Assurance" significa aquí certeza: la confianza firme que tiene el creyente en que Dios lo ha aceptado. La Biblia King James habla de acercarse a Dios "in full assurance of faith"; la Reina-Valera de 1909 dice "en plena certidumbre de fe" [^kjv]. El himno cuenta cómo se siente eso, y casi cada frase se apoya en la Biblia.
 
 **Estrofa 1.** Jesús es mío, y esta certeza es un "foretaste", un pequeño anticipo, de la gloria del cielo. Los versos siguientes dicen quién es ahora la persona que canta. Un "heir of salvation", heredero de la salvación, la recibirá en herencia: la Carta a los Hebreos habla de "herederos de salud", es decir, de la salvación, y Pablo llama a los creyentes "herederos de Dios". "Purchase of God" significa comprado por Dios, como el libro de los Hechos dice de la iglesia, "la cual ganó por su sangre". "Born of His Spirit, wash'd in His blood" (nacido de su Espíritu, lavado en su sangre) es la forma en que la Biblia habla de una vida nueva y de los pecados perdonados [^kjv].
 
@@ -109,7 +109,7 @@ lleno de su bondad, perdido en su amor.
 
 Es un himno evangélico: tres estrofas cortas, cada una seguida de un estribillo al que todos pueden unirse. Empezó entre los metodistas estadounidenses [^harchive][^canterburyknapp], y hoy lo cantan iglesias de muchos tipos [^hymnary]. Los himnarios llaman a la melodía ASSURANCE o BLESSED ASSURANCE, y su métrica es 9.10.9.9 con estribillo [^harchive][^hymnary]. En español se canta como "En Jesucristo, mártir de paz" o "En Jesucristo, puerto de paz" [^hymnary].
 
-**Lo que cantamos.** Las tres estrofas, cada una con su estribillo, con las cuatro voces que imprime Gospel Hymns No. 5, todas las notas, en su tonalidad, Re, y en su compás, 9/8 [^gh5]. La página de 1873 escribe el mismo ritmo en 3/4, con tresillos [^guide1873]. La velocidad es nuestra, 60 pulsos por minuto, porque ninguna de las dos páginas da una. Dos cantantes son soprano y contralto; con el bajo son tres, y con el tenor, cuatro. El tenor impreso tiene a menudo la nota que hace que un acorde suene mayor, así que la canción suena más llena con las cuatro voces.
+**Lo que cantamos.** Las tres estrofas, cada una con su estribillo, con las cuatro voces que imprime Gospel Hymns No. 5, con todas sus notas, en su tonalidad, Re, y en su compás, 9/8 [^gh5]. La página de 1873 escribe el mismo ritmo en 3/4, con tresillos [^guide1873]. El tempo, 60 pulsos por minuto, es elección nuestra, porque ninguna de las dos páginas indica uno. Dos cantantes son soprano y contralto; con el bajo son tres, y con el tenor, cuatro. El tenor impreso tiene a menudo la nota que hace que un acorde suene mayor, así que la canción suena más llena con las cuatro voces.
 
 ## Versiones y otras letras
 
@@ -120,7 +120,7 @@ Es un himno evangélico: tres estrofas cortas, cada una seguida de un estribillo
 - En **"foretaste of"**, 1873 tiene dos notas iguales para "-taste of". El libro de 1887 tiene una larga y una corta, como se canta hoy.
 - **En la armonía** cambian unas pocas notas de la contralto, el tenor y el bajo. Donde más se nota es en el primer "all the day long" del estribillo. En 1873 el bajo se queda en una sola nota, La. En 1887 baja a Mi en "all the day" y vuelve a subir a La en "long", y la contralto tiene un luminoso Sol sostenido en "day".
 
-Ninguno de los dos libros dice quién hizo los cambios. The Methodist Hymnal, de 1905, mezcla los dos: tiene "purchase of God", pero conserva el antiguo "Visions of rapture burst on my sight" [^hymnal1905]. Así que si tu himnario se aparta del nuestro en una palabra o una nota, puede que siga la página más antigua.
+Ninguno de los dos libros dice quién hizo los cambios. The Methodist Hymnal, de 1905, mezcla los dos: tiene "purchase of God", pero conserva el antiguo "Visions of rapture burst on my sight" [^hymnal1905]. Así que si tu himnario se aparta de nuestra versión en una palabra o una nota, puede que siga la página más antigua.
 
 **Otra segunda estrofa.** El Psalter Hymnal conserva las estrofas 1 y 3 de Crosby, pero pone una de Marie J. Post en lugar de la segunda [^hymnary].
 
@@ -143,11 +143,11 @@ En ninguno en particular. Gospel Hymns No. 5 lo encabeza con Juan 6:47, "He that
 
 ### ¿Qué significa "blessed assurance"?
 
-Significa una certeza feliz. Quien canta está seguro de que pertenece a Cristo, de que sus pecados están perdonados y de que le espera el cielo. El himno lo llama un "foretaste of glory divine": un poco de cielo que se siente ya [^gh5]. La frase es la respuesta de Crosby a la pregunta de qué le decía la melodía de Knapp [^memories].
+Significa una certeza feliz. Quien canta tiene la seguridad de que pertenece a Cristo, de que sus pecados están perdonados y de que le espera el cielo. El himno lo llama un "foretaste of glory divine": un poco de cielo que se siente ya [^gh5]. La frase es la respuesta de Crosby a la pregunta de qué le decía la melodía de Knapp [^memories].
 
 ### ¿Qué voz canta la melodía en Blessed Assurance?
 
-La soprano canta la melodía en todas las estrofas y estribillos. La contralto canta justo por debajo y repite a menudo una nota, el tenor llena el centro y el bajo sostiene una sola nota, Re, en buena parte de la canción. Las cuatro voces cantan las mismas palabras a la vez, y por eso es una canción amable para aprender a mantener una voz.
+La soprano canta la melodía en todas las estrofas y estribillos. La contralto canta justo por debajo y repite a menudo una nota, el tenor llena el centro y el bajo sostiene una sola nota, Re, en buena parte de la canción. Las cuatro voces cantan las mismas palabras a la vez, y por eso es una canción amable para aprender a mantener tu voz.
 
 ## Canta después
 
@@ -169,5 +169,5 @@ La soprano canta la melodía en todas las estrofas y estribillos. La contralto c
 - [^bakers]: Nicolas Slonimsky, Laura Kuhn y Dennis McIntire, "Knapp, Phebe (Phoebe) Palmer", *Baker's Biographical Dictionary of Musicians*, en Encyclopedia.com. https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/knapp-phebe-phoebe-palmer
 - [^hymnal1905]: *The Methodist Hymnal* (1905), n.º 548, p. 387; facsímil. https://archive.org/details/methodisthymnal00churgoog
 - [^hymnary]: Hymnary.org, "Blessed assurance, Jesus is mine" (letra), con las notas del Psalter Hymnal Handbook. https://hymnary.org/text/blessed_assurance_jesus_is_mine
-- [^sankey]: Ira D. Sankey, *My Life and the Story of the Gospel Hymns and of Sacred Songs and Solos* (Filadelfia: The Sunday School Times Company, 1907; publicado en 1906), "Blessed Assurance"; ejemplar de la Cornell University Library, facsímil. https://archive.org/details/cu31924021638014
+- [^sankey]: Ira D. Sankey, *My Life and the Story of the Gospel Hymns and of Sacred Songs and Solos* (Filadelfia: The Sunday School Times Company, 1907; primera edición, 1906), "Blessed Assurance"; ejemplar de la Cornell University Library, facsímil. https://archive.org/details/cu31924021638014
 - [^kjv]: The Holy Bible, King James Version: Salmo 35:28; Juan 1:51; Juan 3:5; Juan 6:47; Hechos 20:28; Romanos 8:17; Hebreos 1:14; Hebreos 10:22; Apocalipsis 1:5; las citas en español, de la Reina-Valera de 1909. https://www.biblegateway.com/passage/?search=Psalm%2035%3A28%3B%20John%201%3A51%3B%20John%203%3A5%3B%20John%206%3A47%3B%20Acts%2020%3A28%3B%20Romans%208%3A17%3B%20Hebrews%201%3A14%3B%20Hebrews%2010%3A22%3B%20Revelation%201%3A5&version=KJV
