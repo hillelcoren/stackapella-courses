@@ -21,7 +21,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: true
 searches: oh qué amigo nos es cristo historia del himno | quién escribió oh qué amigo nos es cristo | what a friend we have in jesus letra en español | what a friend we have in jesus significado | what a friend we have in jesus historia | what a friend we have in jesus versículo bíblico
-translatedFrom: 04b7e9bbc7e1
+translatedFrom: 1d8776c0c940
 ---
 
 What a Friend We Have in Jesus ("O qué amigo nos es Cristo" en español) es un himno sobre la oración: sea cual sea el problema, "take it to the Lord in prayer" (llévalo al Señor en oración). La letra es de Joseph Scriven, un irlandés que enseñó y predicó en Canadá. En la década de 1850 regaló copias a mano a amigos y familiares, y dejó el himno fuera de su propio libro [^dcb][^cleland]. Se imprimió sin su nombre en 1865 [^harchive][^dcb]. La melodía es de Charles Crozat Converse, abogado y compositor estadounidense. Su primera impresión conocida está en Silver Wings, un cancionero de escuela dominical de 1870 [^wings][^harchive]. Hymnary.org encuentra hoy el himno en más de 2000 himnarios [^hymnary].
@@ -178,7 +178,7 @@ Sí. Las cuatro voces cantan las mismas palabras a la vez, y la mitad de la mús
 
 - [It Is Well with My Soul](/songs/it-is-well): otro himno de confianza en tiempos difíciles, de Gospel Hymns No. 2, el siguiente libro de la serie de Sankey y Bliss.
 - [Abide with Me](/songs/abide-with-me): una oración para pedir compañía en horas oscuras, con letra de 1847.
-- [Shall We Gather at the River](/songs/shall-we-gather): otro himno evangélico que nació como canción de escuela dominical, con estribillo, a las cuatro voces que Robert Lowry imprimió en 1869.
+- [Blessed Assurance](/songs/blessed-assurance): un himno evangélico con estribillo, impreso tres años después de la melodía de Converse.
 
 ## Fuentes
 

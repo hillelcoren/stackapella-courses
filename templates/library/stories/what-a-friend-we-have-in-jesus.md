@@ -153,7 +153,7 @@ Yes. All four parts sing the same words at the same time, and half of the music 
 
 - [It Is Well with My Soul](/songs/it-is-well): another hymn of trust in hard times, from Gospel Hymns No. 2, the next book in Sankey and Bliss's series.
 - [Abide with Me](/songs/abide-with-me): a prayer for company in dark times, with words from 1847.
-- [Shall We Gather at the River](/songs/shall-we-gather): another gospel hymn that began as a Sunday school song, with a chorus, in the four parts Robert Lowry printed in 1869.
+- [Blessed Assurance](/songs/blessed-assurance): a gospel hymn with a chorus, printed three years after Converse's tune.
 
 ## Sources
 
