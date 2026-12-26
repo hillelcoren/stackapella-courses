@@ -40,6 +40,8 @@ She found "an old stump of a pen" and "scrawled the verses almost without lookin
 
 **John Brown's Body.** John Brown was an abolitionist who was hanged in December 1859 for his raid on the arsenal at Harpers Ferry. The song about him began, Stauffer says, as a joke. Soldiers at Fort Warren in Boston Harbor in 1861 had a comrade of the same name, and teased him that John Brown was dead. They fitted their verses to "Say, brothers", and the song went south with the army that summer [^stauffer]. Frank Sanborn, who wrote a life of John Brown, remembered buying the words from a boy on a Boston sidewalk as a regiment marched past singing them [^hall1916]. By 24 July 1861 the tune was out as sheet music in Boston, in the same key as ours, with no composer named [^ditson1861].
 
+![[1]]
+
 **Myth and record.** Some sheet music still names a composer, William Steffe. Stauffer reports that Steffe made the claim decades later and gave no evidence for it [^stauffer]. A booklet of 1916 makes the same claim for another songwriter, Thomas Brigham Bishop [^macintyre1916]. We leave the tune's author as unknown.
 
 ### Timeline

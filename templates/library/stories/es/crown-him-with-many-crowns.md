@@ -18,7 +18,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
 searches: a cristo coronad | a cristo coronad himno historia | crown him with many crowns letra en español | crown him with many crowns historia | quién escribió crown him with many crowns | crown him with many crowns significado | crown him with many crowns satb | crown him with many crowns letra | diademata himno
-translatedFrom: 3ef937aa44c1
+translatedFrom: 84c9a75d7b07
 original: Hymns Ancient and Modern con su apéndice (1868), himno 318, Internet Archive | https://archive.org/details/hymnsancientmode00unse_0 || Hymns of the Heart, la edición de 1848, todavía sin este himno, Internet Archive | https://archive.org/details/hymnsheartforus00bridgoog
 ---
 
@@ -37,6 +37,8 @@ Crown Him with Many Crowns ("Corónenlo con muchas coronas") es un himno de alab
 **De quién es cada estrofa.** El libro de 1868 tiene cinco estrofas, todas de Bridges, con dos cambios que perduraron. Une la primera mitad de su "Lord of Years" (Señor de los años) con la segunda mitad de su última estrofa, "All hail, Redeemer, hail!" (¡salve, Redentor, salve!). Y donde él pedía que cesaran las guerras, "Absorb'd in prayer and praise" (absorbidas en oración y alabanza), pone "And all be prayer and praise" (y todo sea oración y alabanza) [^ham1868][^cdh-crown][^hymnarchive]. Nosotros cantamos cuatro de esas cinco, y como segunda, el Señor de la vida de Thring.
 
 **Dónde murió Bridges.** Los libros no coinciden. Vivió algunos años en la provincia de Quebec, en Canadá, y un manual metodista de 1911 dice que murió allí el 6 de octubre de 1894 [^nutter1911]. The Canterbury Dictionary of Hymnology indica el mismo día, pero dice que había vuelto a Inglaterra y que murió en Sidmouth, en Devon, en la casa de huéspedes de un convento [^cdh-bridges].
+
+![[1]]
 
 ### Cronología
 

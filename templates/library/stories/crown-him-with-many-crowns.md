@@ -37,6 +37,8 @@ Crown Him with Many Crowns is a hymn of praise to Christ as king, sung at Easter
 
 **Where Bridges died.** Books disagree. He lived for some years in the province of Quebec, in Canada, and a Methodist handbook of 1911 says he died there on 6 October 1894 [^nutter1911]. The Canterbury Dictionary of Hymnology gives the same day but says he had come home, and died at Sidmouth in Devon, in the guest house of a convent [^cdh-bridges].
 
+![[1]]
+
 ### Timeline
 
 - 1848: Matthew Bridges publishes the first Hymns of the Heart, without this hymn [^hymns1848]

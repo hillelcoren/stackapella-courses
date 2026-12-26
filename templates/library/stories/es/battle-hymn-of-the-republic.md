@@ -16,7 +16,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
 searches: battle hymn of the republic letra en español | himno de batalla de la república | glory glory hallelujah letra | mine eyes have seen the glory letra | battle hymn of the republic historia | battle hymn of the republic significado | quién escribió battle hymn of the republic | battle hymn of the republic satb
-translatedFrom: 8b97c2ba0c58
+translatedFrom: cab2226bb226
 listen: National Jukebox, grabación de 1912 | https://archive.org/details/loc-jukebox-646804-battle-hymn-of-the-republic || National Jukebox, grabación de 1917 | https://archive.org/details/loc-jukebox-22323-battle-hymn-of-the-republic
 original: La partitura de 1862, ejemplar de la Library of Congress, Internet Archive | https://archive.org/details/loc-civil-war-sheet-mu-2023782802-battle-hymn-of-the-republic || Las Reminiscences de Howe (1899), con un facsímil de su primer borrador después de la página 276, Internet Archive | https://archive.org/details/reminiscences18100howe
 ---
@@ -42,6 +42,8 @@ Encontró "an old stump of a pen" (un viejo cabo de pluma) y garabateó los vers
 **La melodía antes de Howe.** La partitura solo dice "Adapted to the favorite Melody of 'Glory, Hallelujah'" (adaptado a la popular melodía de "Glory, Hallelujah") [^ditson1862]. El historiador John Stauffer, que escribió un libro sobre la canción con Benjamin Soskis, remonta el origen de la melodía a las "camp meetings" (reuniones religiosas de campamento) del Sur a principios del siglo XIX. Eran oficios al aire libre donde cantaban juntas personas negras y blancas, esclavizadas y libres [^stauffer][^shreve]. El himno que se cantaba allí era "Say, brothers, will you meet us" (digan, hermanos, ¿se encontrarán con nosotros?). Su letra está en un himnario de Virginia de 1807, dispuesta en pregunta y respuesta, y quienes estuvieron presentes describieron a fieles esclavizados que la cantaban en un "ring shout", una forma de culto en que se cantaba y se bailaba en círculo. Stauffer cree que su origen fue probablemente tan africano como estadounidense blanco [^stauffer].
 
 **John Brown's Body.** John Brown fue un abolicionista ahorcado en diciembre de 1859 por su asalto al arsenal de Harpers Ferry. La canción sobre él empezó, dice Stauffer, como una broma. Los soldados de Fort Warren, en el puerto de Boston, tenían en 1861 un compañero que se llamaba igual, y le tomaban el pelo diciéndole que John Brown estaba muerto. Ajustaron sus versos a "Say, brothers", y la canción marchó al sur con el ejército aquel verano [^stauffer]. Frank Sanborn, que escribió una vida de John Brown, recordaba haberle comprado la letra a un niño en una acera de Boston mientras pasaba un regimiento cantándola [^hall1916]. El 24 de julio de 1861 la melodía ya había salido como partitura en Boston, en la misma tonalidad que la nuestra y sin nombrar a ningún compositor [^ditson1861].
+
+![[1]]
 
 **Mito y documentos.** Algunas partituras todavía nombran a un compositor, William Steffe. Stauffer cuenta que Steffe lo afirmó décadas después y que no dio ninguna prueba [^stauffer]. Un folleto de 1916 afirma lo mismo de otro autor de canciones, Thomas Brigham Bishop [^macintyre1916]. Nosotros dejamos la melodía como de autor desconocido.
 

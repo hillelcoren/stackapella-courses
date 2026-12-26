@@ -33,6 +33,8 @@ Guide Me, O Thou Great Redeemer is a Welsh hymn, known to many people simply as 
 
 **The tune.** John Hughes was born at Dowlais in 1873 and grew up at Llantwit Fardre, near Pontypridd. He went down the mine at twelve, later became a clerk, and was an official of the Great Western Colliery. Like his father before him, he was a deacon at Salem Baptist chapel and led its singing [^dwb-hughes]. In 1907 Capel Rhondda, a Baptist chapel at Hopkinstown, held a festival of praise, and Hughes wrote a tune for it [^dwb-hughes][^hymnarchive]. The festival's printed booklet survives. It has the tune on page 2 in sol-fa letters, under the name "Rhondda", with a different Welsh hymn, Ann Griffiths's "Wele'n sefyll rhwng y myrtwydd" [^booklet1907]. There was already a Rhondda by M. O. Jones, so the tune became Cwm Rhondda, "Rhondda Valley" [^hymnarchive].
 
+![[1]]
+
 **Which day?** The booklet's cover says Sunday, 1 November 1907 [^booklet1907]. That day was a Friday. The Hymnology Archive reports that newspaper accounts put the service on Sunday, 17 November, and takes the cover for a misprint [^hymnarchive]. The people who set out in 2025 to save the chapel mark the anniversary on 1 November [^nation].
 
 **The words and the tune meet.** The earliest hymnal known to have Cwm Rhondda is an American one: Cân a Mawl, made for Welsh-speaking churches and published in Chicago in 1918. It has other words there too [^hymnarchive][^canamawl]. The earliest known printing of the tune with "Guide me" is in a Salvation Army music paper, The Musical Salvationist, in April 1920. It already calls it a "Popular Welsh Tune" [^salvationist]. Methodists in Britain and Presbyterians in the United States both had the pair in new hymnals in 1933 [^hymnarchive].

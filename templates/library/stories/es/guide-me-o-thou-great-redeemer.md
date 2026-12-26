@@ -18,7 +18,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
 searches: peregrinos en desierto himno | guide me o thou great redeemer letra en español | guide me o thou great jehovah letra | bread of heaven himno galés | cwm rhondda historia | cwm rhondda satb | guide me o thou great redeemer significado | quién escribió cwm rhondda
-translatedFrom: 7aeba33369c7
+translatedFrom: 5b10fd07af33
 original: Cân a Mawl (1918), n.º 45, la fuente de nuestras notas, Internet Archive | https://archive.org/details/anmawlsongprai00prot || The English Hymnal (1906), n.º 397, la fuente de nuestra letra, Internet Archive | https://archive.org/details/englishhymnal00unse
 ---
 
@@ -33,6 +33,8 @@ Guide Me, O Thou Great Redeemer ("Guíame, oh gran Redentor") es un himno galés
 **La letra inglesa.** Peter Williams, también metodista y también de Carmarthenshire, imprimió tres estrofas en inglés en 1771 [^hymnarchive][^dwb-pw]. La primera es la nuestra casi palabra por palabra: "Guide me, O thou great Jehovah, Pilgrim thro' this barren land". Su segunda y su tercera estrofa cayeron en desuso [^hymnarchive]. Las que cantamos, "Open now the crystal fountain" y "When I tread the verge of Jordan", vienen de otra versión, impresa hacia 1772 en una nueva edición del himnario de George Whitefield y en otro hecho para las capillas de la condesa de Huntingdon. No lleva ningún nombre al lado [^hymnarchive]. El Dictionary of Hymnology de John Julian la atribuyó al propio William Williams [^julian]. Puede que sea cierto, pero el Hymnology Archive no encuentra ninguna impresión antigua que lo diga [^hymnarchive].
 
 **La melodía.** John Hughes nació en Dowlais en 1873 y creció en Llantwit Fardre, cerca de Pontypridd. Bajó a la mina a los doce años, más tarde pasó a la oficina, y tuvo un cargo en la mina Great Western. Como su padre antes que él, fue diácono de la capilla bautista de Salem y dirigió allí el canto [^dwb-hughes]. En 1907 Capel Rhondda, una capilla bautista de Hopkinstown, celebró un festival de alabanza, y Hughes escribió una melodía para ella [^dwb-hughes][^hymnarchive]. El librito impreso para el festival se conserva. Trae la melodía en la página 2, en las letras del sistema tonic sol-fa, con el nombre "Rhondda" y con otro himno galés, "Wele'n sefyll rhwng y myrtwydd", de Ann Griffiths [^booklet1907]. Ya existía una melodía Rhondda, de M. O. Jones, así que esta pasó a llamarse Cwm Rhondda, "valle del Rhondda" [^hymnarchive].
+
+![[1]]
 
 **¿Qué día fue?** La cubierta del librito dice domingo, 1 de noviembre de 1907 [^booklet1907]. Ese día era viernes. El Hymnology Archive cuenta que los periódicos situaron el oficio en el domingo 17 de noviembre, y toma la cubierta por una errata [^hymnarchive]. Las personas que en 2025 se propusieron salvar la capilla celebran el aniversario el 1 de noviembre [^nation].
 

@@ -18,7 +18,7 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: false
 searches: america the beautiful letra en español | america the beautiful letra | america the beautiful historia | america the beautiful significado | quién escribió america the beautiful | america the beautiful satb | o beautiful for spacious skies letra
-translatedFrom: f2acdc3906b6
+translatedFrom: dc49ba8c2fa7
 listen: National Jukebox, grabación de 1923 por un cuarteto vocal | https://archive.org/details/loc-jukebox-68183-america-the-beautiful
 original: The Church Hymnal (1894), n.º 403, la fuente de nuestras notas, Internet Archive | https://archive.org/details/chuevi00hutc || America the Beautiful and Other Poems (1911), páginas 3 y 4, Internet Archive | https://archive.org/details/america00bate || Fellowship Hymns (1910), n.º 266, letra y melodía juntas, Internet Archive | https://archive.org/details/fellow00barb
 ---
@@ -34,6 +34,8 @@ En 1918 Bates ya había puesto por escrito cómo nació el poema, a petición de
 > It was then and there, as I was looking out over the sea-like expanse of fertile country spreading away so far under those ample skies, that the opening lines of the hymn floated into my mind. [^baxter1918]
 
 En español: "Fue allí y en ese momento, mientras contemplaba aquella extensión de tierra fértil, parecida a un mar, que se alejaba tanto bajo aquellos cielos inmensos, cuando los primeros versos del himno me vinieron flotando a la mente".
+
+![[1]]
 
 **El poema.** Escribió a lápiz cuatro estrofas en su cuaderno, en Colorado Springs, y allí las dejó casi dos años. The Congregationalist, un periódico religioso de Boston, las imprimió el 4 de julio de 1895 con el título "America" [^baxter1918][^hymnarchive]. La gente empezó a pedir el poema y a ponerle música [^baxter1918]. Bates lo reescribió, dice Baxter, para que la expresión fuera "more simple and direct" (más sencilla y directa), e indica como fecha de la nueva versión el 19 de noviembre de 1904, en el Boston Evening Transcript [^baxter1918]. La mayor parte del cambio es anterior. Un periódico de Buffalo de noviembre de 1902 ya trae "spacious skies", "God mend thine every flaw" y "From sea to shining sea" [^hymnarchive]. El texto definitivo está en su libro America the Beautiful and Other Poems, de 1911 [^bates1911].
 

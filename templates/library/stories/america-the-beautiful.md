@@ -32,6 +32,8 @@ By 1918 Bates had written down how the poem came about, at the request of the li
 
 > It was then and there, as I was looking out over the sea-like expanse of fertile country spreading away so far under those ample skies, that the opening lines of the hymn floated into my mind. [^baxter1918]
 
+![[1]]
+
 **The poem.** She penciled four verses in her notebook at Colorado Springs and left them there for nearly two years. The Congregationalist, a church paper in Boston, printed them on 4 July 1895 under the title "America" [^baxter1918][^hymnarchive]. People began to ask for the poem, and to set it to music [^baxter1918]. Bates rewrote it, Baxter says, to make the wording "more simple and direct", and he gives the new version's date as 19 November 1904, in the Boston Evening Transcript [^baxter1918]. Most of the change is older than that. A Buffalo newspaper of November 1902 already has "spacious skies", "God mend thine every flaw" and "From sea to shining sea" [^hymnarchive]. The final wording is in her book America the Beautiful and Other Poems, of 1911 [^bates1911].
 
 **The tune.** Samuel Augustus Ward was born and died in Newark, New Jersey [^cdh-ward]. His tune was printed in a church music paper, The Parish Choir, on 12 July 1888, with the words "O mother dear, Jerusalem" [^hymnarchive]. A hymnal of 1891 calls it "The Holy City" [^canticles1891]. The same editor's book of 1894 has the name used today, MATERNA, Latin for "motherly", which suits that first line [^churchhymnal1894]. Ward died in September 1903, before anyone is known to have printed it with Bates's poem [^cdh-ward][^hymnarchive]. Reference books differ on his birth. The Canterbury Dictionary of Hymnology has December 1847, and others say 1848 [^cdh-ward][^hymnarchive].
