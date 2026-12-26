@@ -1,13 +1,13 @@
 ---
 title: What a Friend We Have in Jesus: history, meaning and full words
-description: Joseph Scriven gave this hymn away in handwritten copies, and few knew it was his. Its true story, what the words mean, all three verses and the four parts.
-lead: Joseph Scriven, an Irish teacher in Canada, wrote these words for his family and friends, not for a book. We sing all three verses in the four parts Charles Converse printed with his tune in 1870.
+description: Joseph Scriven gave this hymn away in handwritten copies, and few knew it was his. Its story, what the words mean, all three verses and the four parts.
+lead: Joseph Scriven, an Irish teacher in Canada, gave these words away in handwritten copies and left them out of his own book. We sing all three verses in the four parts Charles Converse printed with his tune in 1870.
 words: Joseph Scriven (1819 to 1886), about 1855
 tune: Charles Crozat Converse (1832 to 1918), printed in 1870
 tuneName: CONVERSE, also ERIE or FRIENDSHIP
 meter: 8.7.8.7 D
 earliestPrinting: The words in Social Hymns, Boston, 1865, without a name; the tune in Silver Wings, Boston, 1870
-earliestPrintingSource: wings
+earliestPrintingSource: harchive
 language: English
 origin: Ontario, Canada (words); United States (tune)
 occasion: Worship and hymn singing at any time of year, and times of trouble or grief
@@ -29,21 +29,21 @@ What a Friend We Have in Jesus is a hymn about prayer: whatever the trouble, "ta
 
 **Joseph Scriven.** Scriven was born in 1819 in Banbridge, County Down, now in Northern Ireland (older books say Dublin), and took his degree at Trinity College, Dublin. He joined the Plymouth Brethren, a Protestant group, and moved to Canada in 1845. He taught at Woodstock and Brantford. From about 1857 he was a private tutor near Rice Lake, Ontario, and later he lived in the nearby town of Port Hope [^dcb]. He nursed the sick, gave away his clothes, and for years ran a small dairy to support a widow [^cleland][^dcb].
 
-**Writing the hymn.** Nobody recorded the day. Scriven's friend James Sackville wrote in 1887 that Scriven sent one copy to his mother and gave another to Sackville's mother "about the year 1855" [^meth1911]. What seems to be an earlier draft, in Scriven's own hand, was written inside the cover of a little book of his poems. He gave the book to John Charles Benett of Brantford in the early 1850s [^caswell]. That draft is eight lines shorter than the hymn we know [^caswell], and is headed "Pray without ceasing" [^harchive][^dcb].
+**Writing the hymn.** Nobody recorded the day. Scriven's friend James Sackville wrote in 1887 that Scriven sent one copy to his mother and gave another to Sackville's mother "about the year 1855" [^meth1911]. Sackville may be a little out: Scriven seems to have met the family only in about 1857 [^harchive]. What seems to be an earlier draft, in Scriven's own hand, was written inside the cover of a little book of his poems. He gave the book to John Charles Benett of Brantford in the early 1850s [^caswell]. That draft is eight lines shorter than the hymn we know [^caswell], and is headed "Pray without ceasing" [^harchive][^dcb].
 
-**Getting into print.** Scriven printed a book of 115 hymns of his own in 1869, and this one is not in it [^dcb][^scriven1869]. By then it was already in print elsewhere. H. L. Hastings had put it, without a name, in Social Hymns (Boston, 1865) [^harchive][^dcb]. Nobody knows how it reached him.
+**Getting into print.** Scriven printed a book of 115 hymns and verses of his own in 1869, and this one is not in it [^dcb][^scriven1869]. By then it was already in print elsewhere. H. L. Hastings had put it, without a name, in Social Hymns (Boston, 1865) [^harchive][^dcb]. Nobody knows how it reached him.
 
-**The tune.** Charles Crozat Converse was a lawyer from Warren, Massachusetts, who had studied music in Germany [^meth1911]. In Silver Wings the tune is signed "Karl Reden". That was his pen name, his own name put into German [^wings][^harchive]. The page says the words came from the collection of a Presbyterian church in Brooklyn. No copy of that collection is known to survive [^harchive].
+**The tune.** Charles Crozat Converse was a lawyer, born in 1832 in Warren, Massachusetts, who had studied music in Germany [^meth1911][^locname]. In Silver Wings the tune is signed "Karl Reden". That was his pen name, his own name put into German [^wings][^harchive]. The page says the words came from the collection of a Presbyterian church in Brooklyn. No copy of that collection is known to survive [^harchive].
 
 **How it spread.** In 1875 Ira D. Sankey and P. P. Bliss had finished their new songbook, Gospel Hymns and Sacred Songs, when Sankey came across the hymn in a small Sunday school book. He took out another of Converse's songs to make room for it [^sankey]. The new book named the wrong author, the Scottish minister Horatius Bonar, who later said he had not written it [^gh1875][^sankey].
 
-**His last years.** Scriven died on 10 August 1886, aged 66 [^dcb][^cleland]. He was ill and very low in spirits, and was staying with Sackville. He left his bed one night and was found dead in the mill water close by. The Dictionary of Canadian Biography thinks he had gone to drink at a spring, and fainted or fell. Nobody saw what happened [^dcb][^cleland]. That same year Hastings printed the hymn with Scriven's name [^dcb][^harchive].
+**His last years.** Scriven died on 10 August 1886, aged 66 [^dcb][^cleland]. He was ill and very low in spirits, and was staying with Sackville. He left his bed one night and was found dead in the mill water close by. The Dictionary of Canadian Biography says he had probably gone to drink at a spring, and presumably fainted or fell. Nobody saw what happened [^dcb][^cleland]. That same year Hastings printed the hymn with Scriven's name [^dcb][^harchive].
 
 **Myth and record.** Three things are often told.
 
-- That Scriven's bride drowned the day before their wedding in Ireland. Sankey told this in 1906 and gave no source [^sankey]. James Cleland, who wrote a short life of Scriven in 1895, does not mention it, and nor does the Dictionary of Canadian Biography [^cleland][^dcb]. What is recorded is a later loss: he was engaged in Canada to Eliza Catherine Roach, who fell ill and died in August 1860 [^dcb].
+- That Scriven's bride drowned on the eve of their wedding. Sankey told this in 1906, with no source and no place [^sankey]. Later writers set it in Ireland, and some state it as fact [^harchive][^hymnary]. James Cleland, who wrote a short life of Scriven in 1895, does not mention it, and nor does the Dictionary of Canadian Biography [^cleland][^dcb]. What is recorded is a later loss: he was engaged in Canada to Eliza Catherine Roach, who fell ill and died in August 1860 [^dcb].
 - That he wrote the hymn to comfort his mother. He did send her a copy [^cleland][^meth1911]. The reason comes from Sankey's story of a neighbor who found the hymn while sitting up with Scriven in his last illness [^sankey]. It may be true, but it is only told.
-- That the tune dates from 1868. Hymnals often give that year [^hymnary]. We found no printing before 1870, and no document from 1868.
+- That the tune dates from 1868. Hymnal handbooks say it was written then and printed two years later [^hymnary]. We found no document from 1868, and no printing before 1870.
 
 ### Timeline
 
@@ -61,7 +61,7 @@ The first two lines are about friendship, and the rest is about prayer. The hymn
 
 **Verse 1.** Jesus is called a friend because he carries what hurts us, both our wrongs and our sorrows. The Book of Isaiah says, "Surely he hath borne our griefs, and carried our sorrows" [^kjv]. To "forfeit" is to lose something you could have kept. The verse says people lose their peace, and carry pain they need not carry, because they do not pray about it.
 
-**Verse 2.** Trouble comes to everyone, the verse says, so do not be discouraged. The friend here is one who knows "our ev'ry weakness" and shares the sorrow all the same.
+**Verse 2.** When trials and trouble come, the verse says, do not be discouraged. The friend here is one who knows "our ev'ry weakness" and shares the sorrow all the same.
 
 **Verse 3.** "Heavy laden" is from the Gospel of Matthew: "Come unto me, all ye that labour and are heavy laden, and I will give you rest" [^kjv]. "Cumbered" means weighed down. If friends "despise" you, or look down on you, and "forsake" you, or leave, this friend will not. "Solace" is comfort.
 
@@ -103,7 +103,7 @@ Thou wilt find a solace there.
 
 ## How it is sung
 
-It began as a Sunday school song, and churches of many kinds now sing it [^wings][^hymnary]. The tune is called CONVERSE after its composer, and some books call it ERIE or FRIENDSHIP [^harchive][^hymnary]. Its meter is 8.7.8.7 doubled [^hymnary]. In Spanish it is sung as "O qué amigo nos es Cristo" [^hymnary].
+With Converse's tune it began as a Sunday school song, and churches of many kinds now sing it [^wings][^hymnary]. The tune is usually called CONVERSE after its composer [^harchive], and some books call it ERIE or FRIENDSHIP [^hymnary]. Its meter is 8.7.8.7 doubled [^hymnary]. In Spanish it is sung as "O qué amigo nos es Cristo" [^hymnary].
 
 **An easy tune to learn.** Lines 3 and 4 of each verse have the same music as lines 7 and 8, so learn those first and you have half the song. Line 1 has the same music as line 3. That leaves only lines 2, 5 and 6.
 
@@ -117,9 +117,9 @@ It began as a Sunday school song, and churches of many kinds now sing it [^wings
 
 **A fourth verse.** Hastings's hymnal Songs of Pilgrimage has one more verse. It begins "Blessed Jesus, thou hast promised / Thou wilt all our burdens bear", and looks ahead to heaven, where "there will be no need for prayer" [^pilgrimage]. Hastings put Scriven's name under the whole hymn. The verse is not known in print before 1886, and Scriven's handwritten copies cannot now be found, so nobody can confirm that he wrote it [^harchive]. We leave it out.
 
-**An earlier date.** Some reference books say the words were printed in 1857, in J. B. Packard's Spirit Minstrel [^canterbury]. Hymnology Archive calls that a mistake and gives 1865 as the first confirmed printing [^harchive].
+**An earlier date.** The Canterbury Dictionary of Hymnology says the words were printed in 1857, in J. B. Packard's Spirit Minstrel [^canterbury]. Hymnology Archive calls that a mistake and gives 1865 as the first confirmed printing [^harchive].
 
-**Other tunes.** Some hymnals, mostly in England and Ireland, use MANOR HOUSE, written by Frederick G. Carter for the Irish Church Hymnal of 1960 [^harchive]. The Psalter Hymnal uses BEACH SPRING, a quieter and sadder tune [^hymnary].
+**Other tunes.** Some hymnals, mostly in England and Ireland, use MANOR HOUSE, written by Frederick G. Carter for the Irish Church Hymnal of 1960 [^harchive]. The Psalter Hymnal uses BEACH SPRING, a much sadder tune [^hymnary].
 
 ## Did you know?
 
@@ -130,7 +130,7 @@ It began as a Sunday school song, and churches of many kinds now sing it [^wings
 
 - [Soprano](/songs/what-a-friend-we-have-in-jesus/soprano): you have Converse's tune. It starts high, touches its top D on "friend", and falls to its low C on "All". On "O, what peace", dip just a half step, to F-sharp, for "what", and come straight back.
 - [Alto](/songs/what-a-friend-we-have-in-jesus/alto): you sing mostly F and C. On "All" and on "Ev'rything" you start on the same note as the soprano, then part. Your lowest note, A, comes right away on "our". On "O, what peace" you dip a half step with the soprano, to D-sharp.
-- [Tenor](/songs/what-a-friend-we-have-in-jesus/tenor): you sing mostly three neighbors, A, B-flat and C. Your easiest line is "O, what peace we often forfeit": repeat C all the way to the last syllable, then step down to A. Your lowest note, F, comes at the end of "Jesus" and of "carry".
+- [Tenor](/songs/what-a-friend-we-have-in-jesus/tenor): you sing mostly three neighbors, A, B-flat and C. Your easiest line is "O, what peace we often forfeit": repeat C all the way to the last syllable, then drop to A. Your lowest note, F, comes at the end of "Jesus" and of "carry".
 - [Bass](/songs/what-a-friend-we-have-in-jesus/bass): you repeat F through most of the first line, then drop to your lowest note, B-flat, on "Jesus". It happens again on "carry". The surprise is the second "O, what", where you jump to a high B-flat.
 
 ## Questions
@@ -142,10 +142,6 @@ Joseph Scriven, an Irish teacher and preacher in Canada, wrote the words, in abo
 ### What Bible verse is What a Friend We Have in Jesus based on?
 
 It does not follow one verse. Scriven's early draft is headed "Pray without ceasing", from 1 Thessalonians 5:17 [^harchive][^kjv]. The songbook of 1875 prints a line from Proverbs 18:24, about a friend "that sticketh closer than a brother" [^gh1875]. "Heavy laden" is from Matthew 11:28 [^kjv].
-
-### What is the meaning of What a Friend We Have in Jesus?
-
-It says that nobody has to carry trouble alone. Jesus is a friend who knows our weakness and shares our sorrow, and prayer is how we bring it to him. The hymn adds a gentle warning: we lose peace and bear "needless pain" when we do not pray [^wings].
 
 ### Is What a Friend We Have in Jesus good for beginners in harmony?
 
