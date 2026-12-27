@@ -24,7 +24,7 @@ Method (from the 2026-11-12 pilot, docs in the Stackapella repository):
   (repeated notes merged, so different words still match), at least KIN_RUN notes long and with
   at least KIN_LEAPS leaps of a 3rd or more (two tunes that only walk the scale are not kin). A
   run over SAME_TUNE of the shorter melody makes them the same tune (a translation or another
-  setting). Only open songs are kin.
+  setting). Only open songs are kin, and never a pair in APART (below), which are left off both pages.
   A shared opening of KIN_OPENING notes counts too, ranked after every run.
 
 Standard library only.
@@ -50,6 +50,12 @@ KIN_MAX = 3
 KIN_LEAPS = 2
 SAME_TUNE = 0.6
 PHRASE_REACH = 1.5
+
+# Songs never named as kin on each other's pages, however true the notes are, and why.
+APART = {
+    frozenset({'battle-hymn-of-the-republic', 'lecha-dodi'}):
+        "a Shabbat song's page doesn't send people to a hymn about Christ's coming",
+}
 
 NOTE_PC = {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}
 # Semitones above do. 8 is si in a minor key (the raised 7th) and le in a major one.
@@ -305,6 +311,8 @@ def kin(dna: dict[str, dict]) -> None:
                     pairs.add((a, b))
     found: dict[str, list] = defaultdict(list)
     for a, b in sorted(pairs):
+        if frozenset({a, b}) in APART:
+            continue
         ta, tb = dna[a]['_tokens'], dna[b]['_tokens']
         n, i, j = longest_run(ta, tb)
         same = n >= SAME_TUNE * min(len(ta), len(tb))
@@ -324,7 +332,7 @@ def kin(dna: dict[str, dict]) -> None:
     for ids in openings.values():
         for a in ids:
             for b in ids:
-                if a != b and not any(k['id'] == b for k in found[a]):
+                if a != b and frozenset({a, b}) not in APART and not any(k['id'] == b for k in found[a]):
                     found[a].append({'id': b, 'kind': 'sameOpening', 'notes': KIN_OPENING,
                                      'solfa': [x[0] for x in dna[a]['_tokens'][:KIN_OPENING]], 'beat': 0.0, 'theirBeat': 0.0})
     for sid, d in dna.items():
