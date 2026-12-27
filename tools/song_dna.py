@@ -24,7 +24,7 @@ Method (from the 2026-11-12 pilot, docs in the Stackapella repository):
   (repeated notes merged, so different words still match), at least KIN_RUN notes long and with
   at least KIN_LEAPS leaps of a 3rd or more (two tunes that only walk the scale are not kin). A
   run over SAME_TUNE of the shorter melody makes them the same tune (a translation or another
-  setting). Only open songs are kin, and never a pair in APART (below), which are left off both pages.
+  setting). Only open songs are kin, and never a Jewish song with a Christian one (apart, below).
   A shared opening of KIN_OPENING notes counts too, ranked after every run.
 
 Standard library only.
@@ -51,11 +51,10 @@ KIN_LEAPS = 2
 SAME_TUNE = 0.6
 PHRASE_REACH = 1.5
 
-# Songs never named as kin on each other's pages, however true the notes are, and why.
-APART = {
-    frozenset({'battle-hymn-of-the-republic', 'lecha-dodi'}):
-        "a Shabbat song's page doesn't send people to a hymn about Christ's coming",
-}
+# A Jewish prayer or Shabbat song and a Christian hymn are never named as kin on each other's pages, however true the
+# notes are: told by their genres, so a new song is covered as it opens.
+JEWISH = {'jewish'}
+CHRISTIAN = {'carol', 'christmas', 'easter', 'gospel', 'hymn', 'sacred', 'spiritual', 'thanksgiving'}
 
 NOTE_PC = {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}
 # Semitones above do. 8 is si in a minor key (the raised 7th) and le in a major one.
@@ -271,6 +270,7 @@ def analyse(song: dict) -> dict:
         'ending': [t[0] for t in toks[-3:]],
         'difficulty': {'melody': parts[melody['key']], 'parts': parts},
         '_tokens': toks,
+        '_genre': set(song.get('genre') or []),
     }
 
 
@@ -297,6 +297,10 @@ def leaps(run: list[tuple]) -> int:
     return sum(1 for t in run[1:] if abs(t[1]) >= 3)
 
 
+def apart(a: set[str], b: set[str]) -> bool:
+    return bool((a & JEWISH and b & CHRISTIAN) or (b & JEWISH and a & CHRISTIAN))
+
+
 def kin(dna: dict[str, dict]) -> None:
     grams: dict[tuple, set] = defaultdict(set)
     for sid, d in dna.items():
@@ -311,7 +315,7 @@ def kin(dna: dict[str, dict]) -> None:
                     pairs.add((a, b))
     found: dict[str, list] = defaultdict(list)
     for a, b in sorted(pairs):
-        if frozenset({a, b}) in APART:
+        if apart(dna[a]['_genre'], dna[b]['_genre']):
             continue
         ta, tb = dna[a]['_tokens'], dna[b]['_tokens']
         n, i, j = longest_run(ta, tb)
@@ -332,7 +336,7 @@ def kin(dna: dict[str, dict]) -> None:
     for ids in openings.values():
         for a in ids:
             for b in ids:
-                if a != b and frozenset({a, b}) not in APART and not any(k['id'] == b for k in found[a]):
+                if a != b and not apart(dna[a]['_genre'], dna[b]['_genre']) and not any(k['id'] == b for k in found[a]):
                     found[a].append({'id': b, 'kind': 'sameOpening', 'notes': KIN_OPENING,
                                      'solfa': [x[0] for x in dna[a]['_tokens'][:KIN_OPENING]], 'beat': 0.0, 'theirBeat': 0.0})
     for sid, d in dna.items():
@@ -362,6 +366,7 @@ def build(songs: list[dict]) -> dict[str, str]:
     out = {}
     for sid, d in sorted(dna.items()):
         d.pop('_tokens')
+        d.pop('_genre')
         doc = {'format': FORMAT, 'generatedBy': 'tools/song_dna.py', **d}
         out[sid] = json.dumps(doc, ensure_ascii=False, indent=2) + '\n'
     return out
