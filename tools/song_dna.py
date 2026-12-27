@@ -55,6 +55,9 @@ PHRASE_REACH = 1.5
 # notes are: told by their genres, so a new song is covered as it opens.
 JEWISH = {'jewish'}
 CHRISTIAN = {'carol', 'christmas', 'easter', 'gospel', 'hymn', 'sacred', 'spiritual', 'thanksgiving'}
+# Songs that name no Jewish or Christian song as kin, and are named by none: a toddler's song about chicks shares only
+# the first four notes of the scale with a few carols, which tells a singer nothing about either.
+SECULAR_KIN = {'los-pollitos-dicen'}
 
 NOTE_PC = {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}
 # Semitones above do. 8 is si in a minor key (the raised 7th) and le in a major one.
@@ -301,6 +304,12 @@ def apart(a: set[str], b: set[str]) -> bool:
     return bool((a & JEWISH and b & CHRISTIAN) or (b & JEWISH and a & CHRISTIAN))
 
 
+def never_kin(dna: dict[str, dict], a: str, b: str) -> bool:
+    if apart(dna[a]['_genre'], dna[b]['_genre']):
+        return True
+    return any(x in SECULAR_KIN and dna[y]['_genre'] & (JEWISH | CHRISTIAN) for x, y in ((a, b), (b, a)))
+
+
 def kin(dna: dict[str, dict]) -> None:
     grams: dict[tuple, set] = defaultdict(set)
     for sid, d in dna.items():
@@ -315,7 +324,7 @@ def kin(dna: dict[str, dict]) -> None:
                     pairs.add((a, b))
     found: dict[str, list] = defaultdict(list)
     for a, b in sorted(pairs):
-        if apart(dna[a]['_genre'], dna[b]['_genre']):
+        if never_kin(dna, a, b):
             continue
         ta, tb = dna[a]['_tokens'], dna[b]['_tokens']
         n, i, j = longest_run(ta, tb)
@@ -336,7 +345,7 @@ def kin(dna: dict[str, dict]) -> None:
     for ids in openings.values():
         for a in ids:
             for b in ids:
-                if a != b and not apart(dna[a]['_genre'], dna[b]['_genre']) and not any(k['id'] == b for k in found[a]):
+                if a != b and not never_kin(dna, a, b) and not any(k['id'] == b for k in found[a]):
                     found[a].append({'id': b, 'kind': 'sameOpening', 'notes': KIN_OPENING,
                                      'solfa': [x[0] for x in dna[a]['_tokens'][:KIN_OPENING]], 'beat': 0.0, 'theirBeat': 0.0})
     for sid, d in dna.items():

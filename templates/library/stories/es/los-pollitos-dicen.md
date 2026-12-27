@@ -15,7 +15,7 @@ updated: 2026-12-27
 checked: 2026-12-27
 reviewed: false
 searches: quién escribió los pollitos dicen | los pollitos dicen autor | los pollitos dicen origen | los pollitos dicen letra | los pollitos dicen historia | los pollitos dicen significado
-translatedFrom: b30a7237f151
+translatedFrom: ddee3a50da48
 original: Cantos infantiles, 1920, Universidad de Chile | https://libros.uchile.cl/623
 ---
 
@@ -27,7 +27,7 @@ Los pollitos dicen, o simplemente Los pollitos, es una de las canciones infantil
 
 **Un cancionero para acompañarlo.** Maestros y alumnos carecían de colecciones para la clase de canto, dice la introducción de sus Cantos infantiles, y por eso ofrecía sesenta cantos cuyas melodías habían sido "cuidadosamente seleccionadas i arregladas" para los poemas [^cantos1920]. El ejemplar que hemos leído lleva la fecha de 1920, posterior a su muerte. "Los pollitos" es el n.º 2: ocho compases a una voz, con la indicación "Moderato" y una nota que remite a la página 7 de los poemas [^cantos1920]. El índice da incluso la amplitud de cada melodía, para que el maestro supiera qué podían cantar los más pequeños; la de esta es de una octava [^cantos1920].
 
-**La melodía es más antigua.** El cancionero no se la atribuye. Sobre las notas dice "Melodía popular", y el juicio de un profesor de música, impreso al comienzo, dice que las melodías del libro se recopilaron en su mayor parte entre cantos populares [^cantos1920]. Según el Archivo de Música para la Infancia, las notas del propio Parraguez la llaman una tonada tradicional germana [^archivo2026]; no hemos visto esas notas. Se la ha comparado con la canción infantil alemana Alle meine Entchen, "todos mis patitos", que empieza con las mismas cinco notas ascendentes [^bartolomeo2026]. Una rima de patos muy parecida a la de esa canción, "Alle unsre Enten", ya estaba impresa en Leipzig en 1897, sin melodía [^boehme1897].
+**La melodía es más antigua.** El cancionero no se la atribuye. Sobre las notas dice "Melodía popular", y el juicio de un profesor de música, impreso al comienzo, dice que las melodías del libro se recopilaron en su mayor parte entre cantos populares [^cantos1920]. Según el Archivo de Música para la Infancia, las notas del propio Parraguez la llaman una tonada tradicional germana [^archivo2026]; no hemos visto esas notas. Es sin duda pariente de una canción infantil alemana, Alle meine Entchen, "todos mis patitos". Una versión de Núremberg, impresa en 1928 [^boehm1928], hace el mismo recorrido: cinco notas subiendo por la escala, una más, y de vuelta a casa paso a paso. Puestas una junto a otra, verso a verso, las dos melodías se diferencian en tres notas, y la canción alemana canta dos veces su segundo verso [^boehm1928][^cantos1920]. Eso muestra que son parientes, no cuál fue primero. Una rima de patos muy parecida a la de esa canción, "Alle unsre Enten", ya estaba impresa en Leipzig en 1897, sin melodía [^boehme1897].
 
 **Camino de México.** En 1926 los pollitos ya estaban en un libro de primeras letras mexicano, el Método onomatopéyico de Gregorio Torres Quintero, que enseña a leer y escribir a partir de los sonidos [^torres1926]. La página 16 trae las tres estrofas bajo el dibujo de una gallina con sus pollitos. La página no nombra al autor ni imprime música [^torres1926].
 
@@ -80,7 +80,7 @@ Nuestro arreglo conserva la tonalidad del cancionero, Re mayor, y todas las nota
 - [Soprano](/songs/los-pollitos-dicen/soprano): cantas la melodía, de Re al Re de arriba. Sube nota a nota desde tu nota más grave hasta "di-cen", y toca su nota más aguda una vez en cada estrofa: en el segundo "pí-o" en la estrofa 1. Respira en el breve silencio antes del tercer verso de cada estrofa.
 - [Contralto](/songs/los-pollitos-dicen/alto): empiezas en la misma nota que la soprano y luego te quedas muy cerca, por debajo, entre Do sostenido y Sol. Al final de cada estrofa subes a Fa sostenido, por encima de la melodía, en sus dos últimas notas.
 - [Tenor](/songs/los-pollitos-dicen/tenor): un "oo" (una u) suave en la estrofa 1, toda la letra en la 2 y las dos cosas en la 3. Tu voz se mueve entre Fa sostenido y Re. Cada estrofa empieza subiendo de tu nota más grave a la más aguda.
-- [Bajo](/songs/los-pollitos-dicen/bass): casi siempre Re, con Sol cuando la melodía va hacia su nota más aguda y La grave en la segunda mitad de cada estrofa. Justo antes de tus dos últimas notas subes de Do sostenido a Re; escúchalo bien.
+- [Bajo](/songs/los-pollitos-dicen/bass): casi siempre Re, con Sol cuando la melodía va hacia su nota más aguda y La grave en la segunda mitad de cada estrofa. Justo antes del final de cada estrofa subes de Do sostenido a Re; escúchalo bien.
 
 ## Preguntas
 
@@ -116,3 +116,4 @@ La soprano canta la melodía de principio a fin. Con dos cantantes, añade la co
 - [^almarcegui2020]: Francisco Almárcegui, "¿Quién es el autor de Los pollitos dicen?", reseña de Reinaldo Marchant, *Vida y obra de Ismael Parraguez* (Santiago: Subterránis), Proyecto Patrimonio (2020). http://letras.mysite.com/rmar220420.html
 - [^bartolomeo2026]: Laura Bartolomeo, "The Surprising Origin and History of Los Pollitos Dicen", Oodles of Music (29 de julio de 2026). https://oodlesofmusic.com/2026/07/29/the-surprising-origin-and-history-of-los-pollitos-dicen/
 - [^boehme1897]: Franz Magnus Böhme, *Deutsches Kinderlied und Kinderspiel* (Leipzig: Breitkopf und Härtel, 1897), p. 140, n.º 645a, "Enten"; ejemplar de la Universidad de Stanford, facsímil. https://archive.org/details/bub_gb_va1EAQAAIAAJ
+- [^boehm1928]: Max Böhm, *Volkslied, Volkstanz und Kinderlied in Mainfranken* (Núremberg, 1928; tesis doctoral, Erlangen), p. 213, n.º 228, "Alle meine Entchen", de Núremberg, con su melodía; facsímil, imagen n220. https://archive.org/details/IA41533901_0020/page/n220

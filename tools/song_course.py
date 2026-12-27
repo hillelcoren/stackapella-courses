@@ -216,6 +216,8 @@ SONGS = {
     "guide-me-o-thou-great-redeemer": "with the song",
     "battle-hymn-of-the-republic": "with the song",
     "america-the-beautiful": "with the song",
+    # The game's Spanish singers: every song offered to them was in English (2026-12-27).
+    "los-pollitos-dicen": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
