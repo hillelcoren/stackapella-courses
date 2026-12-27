@@ -16,7 +16,7 @@ quote: And crown thy good with brotherhood From sea to shining sea!
 quoteSource: bates1911
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: america the beautiful lyrics | america the beautiful satb | o beautiful for spacious skies lyrics | who wrote america the beautiful | america the beautiful all verses | america the beautiful alto | america the beautiful harmony | america the beautiful meaning | materna hymn tune | america the beautiful original lyrics
 listen: National Jukebox, 1923 recording by a vocal quartet | https://archive.org/details/loc-jukebox-68183-america-the-beautiful
 original: The Church Hymnal (1894), No. 403, the source of our notes, Internet Archive | https://archive.org/details/chuevi00hutc || America the Beautiful and Other Poems (1911), pages 3 and 4, Internet Archive | https://archive.org/details/america00bate || Fellowship Hymns (1910), No. 266, words and tune together, Internet Archive | https://archive.org/details/fellow00barb

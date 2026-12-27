@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "battle-hymn-of-the-republic",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 62,
+    "high": 74,
+    "semitones": 12
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0.5
+  },
+  "rhythm": {
+    "notes": 161,
+    "scotchSnaps": 0,
+    "dottedPairs": 52,
+    "syncopations": 88
+  },
+  "phraseEndHold": 2.81,
+  "climaxAt": 0.06,
+  "opening": [
+    "sol",
+    "fa",
+    "mi",
+    "sol"
+  ],
+  "ending": [
+    "do",
+    "ti",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 42,
+    "parts": {
+      "soprano": 42,
+      "alto": 36,
+      "tenor": 40,
+      "bass": 44
+    }
+  },
+  "kin": [
+    {
+      "id": "come-thou-fount",
+      "kind": "sharedRun",
+      "notes": 10,
+      "solfa": [
+        "la",
+        "ti",
+        "do",
+        "ti",
+        "la",
+        "sol",
+        "la",
+        "sol",
+        "mi",
+        "sol"
+      ],
+      "beat": 8.5,
+      "theirBeat": 24.5
+    },
+    {
+      "id": "lecha-dodi",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "do",
+        "re",
+        "mi",
+        "do",
+        "re",
+        "do",
+        "ti",
+        "do",
+        "sol"
+      ],
+      "beat": 51.5,
+      "theirBeat": 38.0
+    }
+  ]
+}

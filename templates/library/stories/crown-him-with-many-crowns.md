@@ -16,7 +16,7 @@ quote: Hark, how the heavenly anthem drowns All music but its own
 quoteSource: ham1868
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: crown him with many crowns lyrics | crown him with many crowns history | who wrote crown him with many crowns | crown him with many crowns satb | crown him with many crowns alto | crown him with many crowns meaning | crown him with many crowns all verses | diademata hymn tune | crown him the lord of life | a cristo coronad | crown him with many crowns in spanish
 original: Hymns Ancient and Modern with Appendix (1868), Hymn 318, Internet Archive | https://archive.org/details/hymnsancientmode00unse_0 || Hymns of the Heart, the edition of 1848, without this hymn, Internet Archive | https://archive.org/details/hymnsheartforus00bridgoog
 ---

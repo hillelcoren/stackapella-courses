@@ -16,7 +16,7 @@ quote: I am weak, but thou art mighty, Hold me with thy powerful hand
 quoteSource: eh1906
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: guide me o thou great redeemer lyrics | guide me o thou great jehovah lyrics | bread of heaven hymn | cwm rhondda satb | cwm rhondda history | guide me o thou great redeemer parts | cwm rhondda alto part | cwm rhondda tenor part | guide me o thou great redeemer meaning | who wrote cwm rhondda | peregrinos en desierto
 original: Cân a Mawl (1918), No. 45, the source of our notes, Internet Archive | https://archive.org/details/anmawlsongprai00prot || The English Hymnal (1906), No. 397, the source of our words, Internet Archive | https://archive.org/details/englishhymnal00unse
 ---

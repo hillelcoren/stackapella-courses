@@ -18,9 +18,9 @@ quoteSource: gh5
 original: Guide to Holiness (julio de 1873), Internet Archive | https://archive.org/details/guide-to-holiness-63-64 || Gospel Hymns No. 5 (1887), Internet Archive | https://archive.org/details/gospelhymnsno50000irad
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: en jesucristo mártir de paz historia del himno | en jesucristo puerto de paz himno | blessed assurance letra en español | blessed assurance significado | quién escribió blessed assurance | blessed assurance versículo bíblico
-translatedFrom: 779122a905af
+translatedFrom: eebdfd9dbc3a
 ---
 
 Blessed Assurance, conocido también por su primer verso, "Blessed assurance, Jesus is mine", y por su estribillo, "This is my story, this is my song", es un himno evangélico estadounidense sobre la certeza del amor de Dios. Fanny Crosby escribió la letra en 1873, y su amiga Phoebe Palmer Knapp, la melodía [^guide1873][^memories]. La melodía fue lo primero: Knapp la tocó, y Crosby puso en palabras lo que oía en ella [^memories]. Se imprimió ese mismo año [^guide1873][^harchive]. La versión que más se conoce hoy es un poco distinta y viene del cancionero Gospel Hymns No. 5, de 1887 [^gh5][^harchive]. Hymnary.org encuentra hoy el himno en más de 1300 himnarios [^hymnary].

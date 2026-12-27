@@ -14,9 +14,9 @@ quote: Mine eyes have seen the glory of the coming of the Lord
 quoteSource: ditson1862
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: battle hymn of the republic letra en español | himno de batalla de la república | glory glory hallelujah letra | mine eyes have seen the glory letra | battle hymn of the republic historia | battle hymn of the republic significado | quién escribió battle hymn of the republic | battle hymn of the republic satb
-translatedFrom: cab2226bb226
+translatedFrom: 7ca0a9aa1666
 listen: National Jukebox, grabación de 1912 | https://archive.org/details/loc-jukebox-646804-battle-hymn-of-the-republic || National Jukebox, grabación de 1917 | https://archive.org/details/loc-jukebox-22323-battle-hymn-of-the-republic
 original: La partitura de 1862, ejemplar de la Library of Congress, Internet Archive | https://archive.org/details/loc-civil-war-sheet-mu-2023782802-battle-hymn-of-the-republic || Las Reminiscences de Howe (1899), con un facsímil de su primer borrador después de la página 276, Internet Archive | https://archive.org/details/reminiscences18100howe
 ---

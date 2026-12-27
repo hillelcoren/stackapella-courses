@@ -16,9 +16,9 @@ quote: Hark, how the heavenly anthem drowns All music but its own
 quoteSource: ham1868
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: a cristo coronad | a cristo coronad himno historia | crown him with many crowns letra en español | crown him with many crowns historia | quién escribió crown him with many crowns | crown him with many crowns significado | crown him with many crowns satb | crown him with many crowns letra | diademata himno
-translatedFrom: 84c9a75d7b07
+translatedFrom: dc7991f148e6
 original: Hymns Ancient and Modern con su apéndice (1868), himno 318, Internet Archive | https://archive.org/details/hymnsancientmode00unse_0 || Hymns of the Heart, la edición de 1848, todavía sin este himno, Internet Archive | https://archive.org/details/hymnsheartforus00bridgoog
 ---
 

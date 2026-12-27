@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "blessed-assurance",
+  "templateVersion": 2,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 61,
+    "high": 76,
+    "semitones": 15
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "9/8",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 73,
+    "scotchSnaps": 0,
+    "dottedPairs": 7,
+    "syncopations": 0
+  },
+  "phraseEndHold": 3.04,
+  "climaxAt": 0.79,
+  "opening": [
+    "mi",
+    "re",
+    "do",
+    "sol"
+  ],
+  "ending": [
+    "re",
+    "ti",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 33,
+    "parts": {
+      "soprano": 33,
+      "alto": 24,
+      "tenor": 29,
+      "bass": 29
+    }
+  },
+  "kin": [
+    {
+      "id": "abide-with-me",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "mi",
+        "re",
+        "do",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

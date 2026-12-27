@@ -18,7 +18,7 @@ quoteSource: gh5
 original: Guide to Holiness (July 1873), Internet Archive | https://archive.org/details/guide-to-holiness-63-64 || Gospel Hymns No. 5 (1887), Internet Archive | https://archive.org/details/gospelhymnsno50000irad
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: who wrote blessed assurance | blessed assurance hymn story | blessed assurance meaning of the song | what does blessed assurance mean | what scripture is blessed assurance based on | blessed assurance bible verse | blessed assurance satb | what key is blessed assurance in
 ---
 

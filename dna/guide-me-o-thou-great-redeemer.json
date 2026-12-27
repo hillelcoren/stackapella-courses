@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "guide-me-o-thou-great-redeemer",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 64,
+    "high": 76,
+    "semitones": 12
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 59,
+    "scotchSnaps": 0,
+    "dottedPairs": 6,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.11,
+  "climaxAt": 0.5,
+  "opening": [
+    "sol",
+    "la",
+    "sol",
+    "do"
+  ],
+  "ending": [
+    "do",
+    "ti",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 31,
+    "parts": {
+      "soprano": 31,
+      "alto": 25,
+      "tenor": 18,
+      "bass": 41
+    }
+  },
+  "kin": [
+    {
+      "id": "skye-boat-song",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "la",
+        "sol",
+        "do"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "happy-birthday",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "la",
+        "sol",
+        "do"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

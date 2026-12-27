@@ -16,9 +16,9 @@ quote: And crown thy good with brotherhood From sea to shining sea!
 quoteSource: bates1911
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: america the beautiful letra en español | america the beautiful letra | america the beautiful historia | america the beautiful significado | quién escribió america the beautiful | america the beautiful satb | o beautiful for spacious skies letra
-translatedFrom: 0c8f2eb879bc
+translatedFrom: 55e59b4e158f
 listen: National Jukebox, grabación de 1923 por un cuarteto vocal | https://archive.org/details/loc-jukebox-68183-america-the-beautiful
 original: The Church Hymnal (1894), n.º 403, la fuente de nuestras notas, Internet Archive | https://archive.org/details/chuevi00hutc || America the Beautiful and Other Poems (1911), páginas 3 y 4, Internet Archive | https://archive.org/details/america00bate || Fellowship Hymns (1910), n.º 266, letra y melodía juntas, Internet Archive | https://archive.org/details/fellow00barb
 ---

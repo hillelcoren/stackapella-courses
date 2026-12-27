@@ -14,7 +14,7 @@ quote: Mine eyes have seen the glory of the coming of the Lord
 quoteSource: ditson1862
 updated: 2026-12-26
 checked: 2026-12-26
-reviewed: false
+reviewed: true
 searches: battle hymn of the republic lyrics | mine eyes have seen the glory lyrics | glory glory hallelujah song | battle hymn of the republic satb | who wrote battle hymn of the republic | battle hymn of the republic meaning | battle hymn of the republic alto | john brown's body tune | battle hymn of the republic all verses | let us die to make men free
 listen: National Jukebox, 1912 recording | https://archive.org/details/loc-jukebox-646804-battle-hymn-of-the-republic || National Jukebox, 1917 recording | https://archive.org/details/loc-jukebox-22323-battle-hymn-of-the-republic
 original: The sheet music of 1862, Library of Congress copy, Internet Archive | https://archive.org/details/loc-civil-war-sheet-mu-2023782802-battle-hymn-of-the-republic || Howe's Reminiscences (1899), with a facsimile of her first draft after page 276, Internet Archive | https://archive.org/details/reminiscences18100howe
