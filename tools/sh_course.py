@@ -343,7 +343,7 @@ assert [n["lyric"] for n in J_ANSWER] == ["Way,", "haul", "a-", "way,", "haul", 
 
 B_CALL1, B_ANSWER1 = BLOW.notes(0, 13), BLOW.notes(13, 24)  # notes() re-times each passage from 0
 B_CALL2, B_ANSWER2 = BLOW.notes(24, 37), BLOW.notes(37, 48)
-assert B_ANSWER1[0]["lyric"] == "Way-" and B_ANSWER2[0]["lyric"] == "Give", (B_ANSWER1, B_ANSWER2)
+assert B_ANSWER1[0]["lyric"] == "Way--" and B_ANSWER2[0]["lyric"] == "Give", (B_ANSWER1, B_ANSWER2)
 
 
 # The song as it goes, for the beat: your answers with the guide's calls as a partner line, chords on the
