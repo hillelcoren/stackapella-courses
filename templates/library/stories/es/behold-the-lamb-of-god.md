@@ -16,8 +16,8 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: behold the lamb of god handel | behold the lamb of god letra en español | behold the lamb of god significado | behold the lamb of god contralto | behold the lamb of god partitura coro | he aquí el cordero de dios handel | el mesías de handel segunda parte | juan 1:29 el mesías handel
-translatedFrom: 92134519804f
-original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 53 a 55 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 22, p. 150, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n176/mode/1up
+translatedFrom: 8b6760798026
+original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 53 a 55 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de Ebenezer Prout, The Messiah (Novello, 1902), n.º 22, p. 150, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n176/mode/1up
 ---
 
 Behold the Lamb of God ("He aquí el Cordero de Dios") es el coro que abre la segunda parte de El Mesías (Messiah), el oratorio que George Frideric Handel (1685 a 1759) escribió en 1741 [^wordbook1750][^grove1880][^dnb-handel]. Es lento, está en Sol menor y tiene una sola frase que cantar: las palabras que dice Juan el Bautista cuando ve a Jesús venir hacia él [^kjv]. Las voces entran una tras otra, casi todas con un salto de octava en "Behold", y luego bajan por grados conjuntos. La segunda parte sigue con el sufrimiento y la muerte de Cristo, así que este coro puede cantarse en Cuaresma y el Viernes Santo tanto como en un Mesías completo [^vickers2023]. Cantamos las cuatro voces de Handel: soprano, contralto, tenor y bajo.
@@ -30,7 +30,7 @@ Behold the Lamb of God ("He aquí el Cordero de Dios") es el coro que abre la se
 
 **Primeras interpretaciones.** El Mesías se cantó por primera vez en el Music Hall de Fishamble Street, en Dublín, el 13 de abril de 1742, y en Londres, en Covent Garden, el 23 de marzo de 1743 [^grove1880][^vickers2023]. Tras una interpretación en la abadía de Westminster el 29 de mayo de 1784, el historiador de la música Charles Burney escribió que este coro "has the single stamp of solemnity", lleva un único sello, el de la solemnidad [^burney1785].
 
-**La edición que cantamos.** Ebenezer Prout (1835 a 1909) publicó una nueva edición de El Mesías en 1902 [^prout1902][^dnb-prout]. Comparó las partituras impresas con el manuscrito de Handel y con copias hechas por Christopher Smith, copista de Handel, y anotó qué cambiaba y por qué [^prout1902]. En este coro cambió varias notas y palabras, y por eso tu partitura puede no coincidir con la nuestra. Están en la lista de "Versiones y otras letras", más abajo.
+**La edición que cantamos.** Ebenezer Prout (1835 a 1909) publicó su edición, The Messiah, en 1902 [^prout1902][^dnb-prout]. Comparó las partituras impresas con el manuscrito de Handel y con copias hechas por Christopher Smith, copista de Handel, y anotó qué cambiaba y por qué [^prout1902]. En este coro cambió varias notas y palabras, y por eso tu partitura puede no coincidir con la nuestra. Están en la lista de "Versiones y otras letras", más abajo.
 
 ### Cronología
 

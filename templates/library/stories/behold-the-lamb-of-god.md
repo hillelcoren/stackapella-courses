@@ -16,7 +16,7 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: behold the lamb of god handel | behold the lamb of god handel satb | behold the lamb of god handel alto | behold the lamb of god handel soprano | behold the lamb of god handel tenor | behold the lamb of god handel bass | behold the lamb of god messiah lyrics | behold the lamb of god messiah part 2 | what does behold the lamb of god mean | john 1:29 handel messiah
-original: Handel's own score of Messiah (1741), British Library, R.M.20.f.2; this chorus is on folios 53 to 55 | https://searcharchives.bl.uk/catalog/040-001948673 || Ebenezer Prout's full score of Messiah (Novello, 1902), No. 22, p. 150, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n176/mode/1up
+original: Handel's own score of Messiah (1741), British Library, R.M.20.f.2; this chorus is on folios 53 to 55 | https://searcharchives.bl.uk/catalog/040-001948673 || Ebenezer Prout's full score, The Messiah (Novello, 1902), No. 22, p. 150, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n176/mode/1up
 ---
 
 Behold the Lamb of God is the chorus that opens Part Two of Messiah, the oratorio George Frideric Handel (1685 to 1759) wrote in 1741 [^wordbook1750][^grove1880][^dnb-handel]. It is slow, in G minor, and has one sentence to sing: the words John the Baptist says when he sees Jesus coming toward him [^kjv]. The voices enter one after another, most of them leaping up an octave on "Behold" and then stepping down. Part Two goes on to tell of Christ's suffering and death, so choirs can sing this chorus in Lent and on Good Friday as well as in a whole Messiah [^vickers2023]. We sing Handel's four voice parts, for soprano, alto, tenor and bass.
@@ -29,7 +29,7 @@ Behold the Lamb of God is the chorus that opens Part Two of Messiah, the oratori
 
 **First performances.** Messiah was first sung in the Music Hall in Fishamble Street, Dublin, on 13 April 1742, and in London at Covent Garden on 23 March 1743 [^grove1880][^vickers2023]. After a performance in Westminster Abbey on 29 May 1784, the music historian Charles Burney wrote that this chorus "has the single stamp of solemnity" [^burney1785].
 
-**The edition we sing from.** Ebenezer Prout (1835 to 1909) published a new edition of Messiah in 1902 [^prout1902][^dnb-prout]. He compared the printed scores with Handel's manuscript and with copies made by Christopher Smith, Handel's copyist, and wrote down what he changed and why [^prout1902]. In this chorus he changed several notes and words, which is why your copy may not match ours. They are listed under "Versions and other words" below.
+**The edition we sing from.** Ebenezer Prout (1835 to 1909) published his edition, The Messiah, in 1902 [^prout1902][^dnb-prout]. He compared the printed scores with Handel's manuscript and with copies made by Christopher Smith, Handel's copyist, and wrote down what he changed and why [^prout1902]. In this chorus he changed several notes and words, which is why your copy may not match ours. They are listed under "Versions and other words" below.
 
 ### Timeline
 

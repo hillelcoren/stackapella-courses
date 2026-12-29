@@ -2,7 +2,7 @@
 title: Ave Maria (Arcadelt) para coro: voces SATB, letra y su verdadera historia
 description: El Ave Maria de Arcadelt para coro a cuatro voces (SATB): escucha y ensaya la voz de soprano, contralto, tenor o bajo, con la letra en latín y en español.
 lead: Una dulce oración latina conocida como la de Arcadelt. La melodía viene de su canción de amor francesa de 1554; Pierre-Louis Dietsch le puso la oración, escribió las cuatro voces y presentó la pieza en 1842 como un hallazgo.
-translatedFrom: 7c34c741f773
+translatedFrom: edd8034ed0f7
 words: la oración latina Ave Maria, abreviada, sobre Lucas 1:28 y 1:42; Pierre-Louis Dietsch la puso a esta melodía
 tune: Jacques Arcadelt (muerto en 1568), de la chanson "Nous voyons que les hommes", París, 1554; adaptada y puesta a cuatro voces por Pierre-Louis Dietsch (1808 a 1865), 1842
 earliestPrinting: 1554, París, Le Roy y Ballard, Tiers livre de chansons, para la canción de amor de la que viene la melodía; no hemos visto la primera impresión del Ave Maria
@@ -28,7 +28,7 @@ Este es el Ave Maria breve y tranquilo que los coros cantan bajo el nombre de Ja
 
 **El hallazgo que no lo era.** Pierre-Louis Dietsch (1808 a 1865) [^russill] había sido maestro de capilla en la iglesia de San Eustaquio de París, y desde 1840 dirigía el coro de la Ópera [^bakerd]. En 1842 presentó este Ave Maria como una obra redescubierta de Arcadelt [^lonnert][^russill]. En realidad había tomado la voz superior de la canción de amor, la había adaptado, le había puesto la oración en latín y había escrito él mismo las voces de contralto, tenor y bajo [^russill][^lonnert].
 
-**Un éxito rápido.** El príncipe de la Moskowa imprimió pronto la pieza en su gran colección de música antigua, 11 volúmenes de piezas cantadas en los conciertos de su sociedad entre 1843 y 1845. Un artículo de la Church Music Society la llama "an immediate 'hit'", un éxito inmediato [^russill]. En 1862 Franz Liszt hizo con ella una pieza para piano, "Ave Maria von Arcadelt", impresa por Peters en Leipzig en 1865 [^lonnert].
+**Un éxito rápido.** El príncipe de la Moskowa imprimió pronto la pieza en su gran colección de música antigua, 11 volúmenes de piezas cantadas en los conciertos de su sociedad entre 1843 y 1845. Fue un éxito inmediato, dice un artículo de la Church Music Society [^russill]. En 1862 Franz Liszt hizo con ella una pieza para piano, "Ave Maria von Arcadelt", impresa por Peters en Leipzig en 1865 [^lonnert].
 
 **Nuestra edición.** S. Austen Pearce la editó para G. Schirmer, de Nueva York, en 1890, con una parte de órgano y una segunda letra en inglés, "Remember not, Lord, our iniquities", "No te acuerdes, Señor, de nuestras iniquidades" [^pearce1890]. Su edición solo nombra a Arcadelt, y le da las fechas de 1490 a 1556, que no coinciden con las fuentes citadas más arriba [^pearce1890][^bakera].
 

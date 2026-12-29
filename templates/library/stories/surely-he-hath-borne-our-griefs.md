@@ -16,7 +16,7 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: surely he hath borne our griefs handel | surely he hath borne our griefs satb | surely he hath borne our griefs alto | surely he hath borne our griefs soprano | surely he hath borne our griefs tenor | surely he hath borne our griefs bass | surely he hath borne our griefs lyrics | surely he hath borne our griefs meaning | what does the chastisement of our peace was upon him mean | isaiah 53 handel messiah
-original: Handel's own score of Messiah (1741), British Library, R.M.20.f.2; this chorus is on folios 58 to 60 | https://searcharchives.bl.uk/catalog/040-001948673 || Ebenezer Prout's full score of Messiah (Novello, 1902), No. 24, p. 162, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n188/mode/1up
+original: Handel's own score of Messiah (1741), British Library, R.M.20.f.2; this chorus is on folios 58 to 60 | https://searcharchives.bl.uk/catalog/040-001948673 || Ebenezer Prout's full score, The Messiah (Novello, 1902), No. 24, p. 162, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n188/mode/1up
 ---
 
 Surely He Hath Borne Our Griefs is a short, stark chorus in F minor from Part Two of Messiah, the oratorio George Frideric Handel (1685 to 1759) wrote in 1741 [^autograph][^grove1880][^dnb-handel]. Its words are two verses of Isaiah 53, about someone who suffers for the wrongs of others [^kjv][^wordbook1750]. The choir calls "Surely" in short, sharp notes, all together, and then sings "He was wounded for our transgressions" in slow notes that lean on each other. Choirs sing it when they sing Messiah, and it suits Good Friday, when many churches read this same chapter [^bcp1662][^singforjoy]. We sing Handel's own soprano, alto, tenor and bass parts, for four singers. It stops where the next chorus, "And with his stripes", begins.
@@ -38,7 +38,7 @@ Surely He Hath Borne Our Griefs is a short, stark chorus in F minor from Part Tw
 - 1750: A London wordbook prints these words and "And with his stripes" as one chorus [^wordbook1750]
 - 1767: The first complete printed score of Messiah, from Randall and Abell in London [^prout1902][^vickers2023]
 - 1784: The chorus is sung in Westminster Abbey on 29 May; Burney prints his praise of it the next year [^burney1785]
-- 1902: The edition we sing from, by Ebenezer Prout (1835 to 1909) [^prout1902][^dnb-prout]
+- 1902: The edition we sing from, The Messiah, by Ebenezer Prout (1835 to 1909) [^prout1902][^dnb-prout]
 
 ## What the words mean
 

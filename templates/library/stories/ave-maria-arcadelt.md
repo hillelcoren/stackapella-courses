@@ -27,7 +27,7 @@ This is the short, quiet Ave Maria that choirs sing under the name of Jacques Ar
 
 **The find that wasn't.** Pierre-Louis Dietsch (1808 to 1865) [^russill] had been choirmaster at the church of St-Eustache in Paris, and from 1840 he was chorus master at the Opéra [^bakerd]. In 1842 he presented this Ave Maria as a rediscovered work by Arcadelt [^lonnert][^russill]. In fact he had taken the top voice of the love song, adapted it, put the Latin prayer to it, and written the alto, tenor and bass himself [^russill][^lonnert].
 
-**A quick success.** The Prince de la Moskowa soon printed the piece in his big collection of old music, 11 volumes of pieces sung at his society's concerts between 1843 and 1845. A Church Music Society paper calls it "an immediate 'hit'" [^russill]. In 1862 Franz Liszt made a piano piece from it, "Ave Maria von Arcadelt", printed by Peters in Leipzig in 1865 [^lonnert].
+**A quick success.** The Prince de la Moskowa soon printed the piece in his big collection of old music, 11 volumes of pieces sung at his society's concerts between 1843 and 1845. It was a success at once, says a paper of the Church Music Society [^russill]. In 1862 Franz Liszt made a piano piece from it, "Ave Maria von Arcadelt", printed by Peters in Leipzig in 1865 [^lonnert].
 
 **Our edition.** S. Austen Pearce edited it for G. Schirmer of New York in 1890, with an organ part and a second set of words in English, "Remember not, Lord, our iniquities" [^pearce1890]. His edition names only Arcadelt, and dates him 1490 to 1556, which doesn't agree with the sources above [^pearce1890][^bakera].
 

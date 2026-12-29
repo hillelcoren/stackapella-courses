@@ -16,8 +16,8 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: surely he hath borne our griefs handel | surely he hath borne our griefs letra en español | surely he hath borne our griefs significado | surely he hath borne our griefs contralto | surely he hath borne our griefs partitura coro | el mesías de handel isaías 53 | ciertamente llevó él nuestras enfermedades handel | coros de el mesías para viernes santo
-translatedFrom: 7e8ac7cade45
-original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 58 a 60 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 24, p. 162, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n188/mode/1up
+translatedFrom: 6387e9b6a6e5
+original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 58 a 60 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de Ebenezer Prout, The Messiah (Novello, 1902), n.º 24, p. 162, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n188/mode/1up
 ---
 
 Surely He Hath Borne Our Griefs ("Ciertamente él ha llevado nuestras penas") es un coro breve y severo en Fa menor de la segunda parte de El Mesías (Messiah), el oratorio que George Frideric Handel (1685 a 1759) escribió en 1741 [^autograph][^grove1880][^dnb-handel]. Su letra son dos versículos de Isaías 53, sobre alguien que sufre por las culpas de otros [^kjv][^wordbook1750]. El coro clama "Surely" en notas cortas y secas, todos a la vez, y luego canta "He was wounded for our transgressions" en notas lentas que se apoyan unas en otras. Se canta dentro de El Mesías, y va bien el Viernes Santo, cuando muchas iglesias leen este capítulo [^bcp1662][^singforjoy]. Cantamos las cuatro voces del propio Handel. Termina donde empieza el coro siguiente, "And with his stripes".
@@ -39,7 +39,7 @@ Surely He Hath Borne Our Griefs ("Ciertamente él ha llevado nuestras penas") es
 - 1750: Un libreto de Londres imprime esta letra y "And with his stripes" como un solo coro [^wordbook1750]
 - 1767: La primera partitura completa impresa de El Mesías, de Randall and Abell, en Londres [^prout1902][^vickers2023]
 - 1784: El coro se canta en la abadía de Westminster el 29 de mayo; Burney publica su elogio al año siguiente [^burney1785]
-- 1902: La edición que cantamos, de Ebenezer Prout (1835 a 1909) [^prout1902][^dnb-prout]
+- 1902: La edición que cantamos, The Messiah, de Ebenezer Prout (1835 a 1909) [^prout1902][^dnb-prout]
 
 ## Qué dice la letra
 
