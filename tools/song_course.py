@@ -218,6 +218,10 @@ SONGS = {
     "america-the-beautiful": "with the song",
     # The game's Spanish singers: every song offered to them was in English (2026-12-27).
     "los-pollitos-dicen": "with the song",
+    # For Easter: two choruses from Messiah's second part, and Mozart's Requiem again (2026-12-29).
+    "surely-he-hath-borne-our-griefs": "with the song",
+    "behold-the-lamb-of-god": "with the song",
+    "confutatis-mozart": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
