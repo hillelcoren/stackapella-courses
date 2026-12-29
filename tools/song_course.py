@@ -225,6 +225,11 @@ SONGS = {
     "rex-tremendae-mozart": "with the song",
     # Sung all year, at weddings and in May (2026-12-29).
     "ave-maria-arcadelt": "with the song",
+    # The rest of the Easter classics (2026-12-29).
+    "since-by-man-came-death": "with the song",
+    "all-we-like-sheep": "with the song",
+    "he-watching-over-israel": "with the song",
+    "how-lovely-are-the-messengers": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
