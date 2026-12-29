@@ -222,6 +222,9 @@ SONGS = {
     "surely-he-hath-borne-our-griefs": "with the song",
     "behold-the-lamb-of-god": "with the song",
     "confutatis-mozart": "with the song",
+    "rex-tremendae-mozart": "with the song",
+    # Sung all year, at weddings and in May (2026-12-29).
+    "ave-maria-arcadelt": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
