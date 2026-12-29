@@ -25,7 +25,7 @@ Surely He Hath Borne Our Griefs is a short, stark chorus in F minor from Part Tw
 
 **The words.** Charles Jennens (1700 to 1773) of Gopsall, in Leicestershire, chose the Bible verses for Messiah [^dnb-jennens][^vickers2023]. In July 1741 he wrote to a friend that he hoped Handel would set his new "Scripture Collection" and perform it "in Passion Week", the days before Easter [^vickers2023]. For this chorus he took the start of Isaiah 53:4 and most of 53:5, and left out what lies between: "yet we did esteem him stricken, smitten of God, and afflicted. But" [^kjv][^wordbook1750]. The end of verse 5 is the next chorus, "And with his stripes we are healed", and verse 6 is the one after, "All we like sheep have gone astray" [^kjv][^prout1902]. So three choruses in a row are made from three verses. The London wordbook of 1750 prints the first two of them as one [^wordbook1750].
 
-**The music.** Handel began Messiah on 22 August 1741, finished Part One on 28 August and Part Two on 6 September, so this chorus was written in the nine or so days between [^grove1880][^vickers2023]. In his own score it starts at the foot of a page, on the staves left empty under the end of the song "He was despised". He headed it "Largo e staccato", slow and detached [^autograph].
+**The music.** Handel began Messiah on 22 August 1741, finished Part One on 28 August and Part Two on 6 September, so this chorus was most likely written in the nine or so days between [^grove1880][^vickers2023]. In his own score it starts at the foot of a page, on the staves left empty under the end of the song "He was despised". He headed it "Largo e staccato", slow and detached [^autograph].
 
 **A change of mind.** In bars 7 and 8 Handel first wrote "he hath born our griefs" a second time under the notes. Then he struck those words out and wrote "and carry'd our sorrows!" above them instead [^autograph].
 
@@ -33,7 +33,7 @@ Surely He Hath Borne Our Griefs is a short, stark chorus in F minor from Part Tw
 
 ### Timeline
 
-- 1741: Handel writes the chorus between 28 August and 6 September [^grove1880][^vickers2023]
+- 1741: Handel writes the chorus, most likely between 28 August and 6 September [^grove1880][^vickers2023]
 - 1742: Messiah is first performed, in Dublin, on 13 April [^grove1880][^vickers2023]
 - 1750: A London wordbook prints these words and "And with his stripes" as one chorus [^wordbook1750]
 - 1767: The first complete printed score of Messiah, from Randall and Abell in London [^prout1902][^vickers2023]

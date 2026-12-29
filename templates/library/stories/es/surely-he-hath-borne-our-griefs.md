@@ -16,7 +16,7 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: surely he hath borne our griefs handel | surely he hath borne our griefs letra en español | surely he hath borne our griefs significado | surely he hath borne our griefs contralto | surely he hath borne our griefs partitura coro | el mesías de handel isaías 53 | ciertamente llevó él nuestras enfermedades handel | coros de el mesías para viernes santo
-translatedFrom: 6387e9b6a6e5
+translatedFrom: 73a709567853
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 58 a 60 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de Ebenezer Prout, The Messiah (Novello, 1902), n.º 24, p. 162, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n188/mode/1up
 ---
 
@@ -26,7 +26,7 @@ Surely He Hath Borne Our Griefs ("Ciertamente él ha llevado nuestras penas") es
 
 **La letra.** Charles Jennens (1700 a 1773), de Gopsall, en Leicestershire, eligió los versículos de la Biblia para El Mesías [^dnb-jennens][^vickers2023]. En julio de 1741 escribió a un amigo que esperaba que Handel pusiera música a su nueva "Scripture Collection" (colección de la Escritura) y la interpretara "in Passion Week", en Semana Santa, los días antes de Pascua [^vickers2023]. Para este coro tomó el comienzo de Isaías 53:4 y casi todo el 53:5, y dejó fuera lo que hay entre los dos: "yet we did esteem him stricken, smitten of God, and afflicted. But" ("y nosotros le tuvimos por azotado, por herido de Dios y abatido. Mas") [^kjv][^wordbook1750]. El final del versículo 5 es el coro siguiente, "And with his stripes we are healed", y el versículo 6 es el que viene después, "All we like sheep have gone astray" [^kjv][^prout1902]. Así, tres coros seguidos salen de tres versículos. El libreto de Londres de 1750 imprime los dos primeros como uno solo [^wordbook1750].
 
-**La música.** Handel empezó El Mesías el 22 de agosto de 1741, terminó la primera parte el 28 de agosto y la segunda el 6 de septiembre, así que este coro se escribió en los nueve días, más o menos, que hay en medio [^grove1880][^vickers2023]. En su propia partitura empieza al pie de una página, en los pentagramas que quedaban vacíos bajo el final del aria "He was despised". Lo encabezó "Largo e staccato", lento y con las notas separadas [^autograph].
+**La música.** Handel empezó El Mesías el 22 de agosto de 1741, terminó la primera parte el 28 de agosto y la segunda el 6 de septiembre, así que lo más probable es que este coro se escribiera en los nueve días, más o menos, que hay en medio [^grove1880][^vickers2023]. En su propia partitura empieza al pie de una página, en los pentagramas que quedaban vacíos bajo el final del aria "He was despised". Lo encabezó "Largo e staccato", lento y con las notas separadas [^autograph].
 
 **Un cambio de idea.** En los compases 7 y 8 Handel escribió primero "he hath born our griefs" por segunda vez bajo las notas. Luego tachó esas palabras y escribió encima "and carry'd our sorrows!" [^autograph].
 
@@ -34,7 +34,7 @@ Surely He Hath Borne Our Griefs ("Ciertamente él ha llevado nuestras penas") es
 
 ### Cronología
 
-- 1741: Handel escribe el coro entre el 28 de agosto y el 6 de septiembre [^grove1880][^vickers2023]
+- 1741: Handel escribe el coro, muy probablemente entre el 28 de agosto y el 6 de septiembre [^grove1880][^vickers2023]
 - 1742: El Mesías se estrena en Dublín el 13 de abril [^grove1880][^vickers2023]
 - 1750: Un libreto de Londres imprime esta letra y "And with his stripes" como un solo coro [^wordbook1750]
 - 1767: La primera partitura completa impresa de El Mesías, de Randall and Abell, en Londres [^prout1902][^vickers2023]

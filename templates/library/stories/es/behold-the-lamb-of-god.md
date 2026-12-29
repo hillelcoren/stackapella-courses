@@ -16,7 +16,7 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: behold the lamb of god handel | behold the lamb of god letra en español | behold the lamb of god significado | behold the lamb of god contralto | behold the lamb of god partitura coro | he aquí el cordero de dios handel | el mesías de handel segunda parte | juan 1:29 el mesías handel
-translatedFrom: 8b6760798026
+translatedFrom: 09d1c08f3674
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 53 a 55 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de Ebenezer Prout, The Messiah (Novello, 1902), n.º 22, p. 150, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n176/mode/1up
 ---
 
@@ -26,7 +26,7 @@ Behold the Lamb of God ("He aquí el Cordero de Dios") es el coro que abre la se
 
 **La letra.** Charles Jennens (1700 a 1773) formó el texto de El Mesías con pasajes de la Biblia [^dnb-jennens][^vickers2023]. Esta frase es Juan 1:29, con un pequeño cambio: la versión King James dice "which taketh away", y Jennens, "that taketh away"; el sentido es el mismo, "que quita" [^kjv][^wordbook1750]. El libreto de Londres de 1750 imprime "the Sins of the World", los pecados del mundo, pero la partitura de Handel dice "sin", pecado, como la Biblia, y "sin" es lo que cantamos [^wordbook1750][^prout1902]. En julio de 1741 Jennens escribió a un amigo que esperaba que Handel interpretara la nueva obra "in Passion Week", en Semana Santa, los días antes de Pascua [^vickers2023].
 
-**La música.** Handel terminó la primera parte de El Mesías el 28 de agosto de 1741 y la segunda el 6 de septiembre, así que este coro es de los días intermedios [^grove1880][^vickers2023]. En su propia partitura la página lleva el encabezamiento "Messiah an Oratorio. Part ye Second." y la indicación "Largo", lento y amplio [^autograph]. La página lo muestra trabajando. Las primeras entradas de las voces agudas están llenas de tachaduras, y justo antes del último "that taketh away" del coro escribió un breve pasaje más, "behold, behold the Lamb of God", y luego lo tachó con una gran cruz [^autograph].
+**La música.** Handel terminó la primera parte de El Mesías el 28 de agosto de 1741 y la segunda el 6 de septiembre, así que lo más probable es que este coro sea de los días intermedios [^grove1880][^vickers2023]. En su propia partitura la página lleva el encabezamiento "Messiah an Oratorio. Part ye Second." y la indicación "Largo", lento y amplio [^autograph]. La página lo muestra trabajando. Las primeras entradas de las voces agudas están llenas de tachaduras, y justo antes del último "that taketh away" del coro escribió un breve pasaje más, "behold, behold the Lamb of God", y luego lo tachó con una gran cruz [^autograph].
 
 **Primeras interpretaciones.** El Mesías se cantó por primera vez en el Music Hall de Fishamble Street, en Dublín, el 13 de abril de 1742, y en Londres, en Covent Garden, el 23 de marzo de 1743 [^grove1880][^vickers2023]. Tras una interpretación en la abadía de Westminster el 29 de mayo de 1784, el historiador de la música Charles Burney escribió que este coro "has the single stamp of solemnity", lleva un único sello, el de la solemnidad [^burney1785].
 
@@ -34,7 +34,7 @@ Behold the Lamb of God ("He aquí el Cordero de Dios") es el coro que abre la se
 
 ### Cronología
 
-- 1741: Handel escribe el coro entre el 28 de agosto y el 6 de septiembre [^grove1880][^vickers2023]
+- 1741: Handel escribe el coro, muy probablemente entre el 28 de agosto y el 6 de septiembre [^grove1880][^vickers2023]
 - 1742: El Mesías se estrena en Dublín el 13 de abril [^grove1880][^vickers2023]
 - 1743: Primera interpretación en Londres, en Covent Garden, el 23 de marzo [^grove1880][^vickers2023]
 - 1767: La primera partitura completa impresa de El Mesías, de Randall and Abell, en Londres [^prout1902][^vickers2023]

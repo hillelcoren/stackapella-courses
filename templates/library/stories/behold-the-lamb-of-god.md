@@ -25,7 +25,7 @@ Behold the Lamb of God is the chorus that opens Part Two of Messiah, the oratori
 
 **The words.** Charles Jennens (1700 to 1773) put the text of Messiah together from the Bible [^dnb-jennens][^vickers2023]. This line is John 1:29, with one small change: the King James Version has "which taketh away", and Jennens has "that taketh away" [^kjv][^wordbook1750]. The London wordbook of 1750 prints "the Sins of the World", but Handel's score has "sin", as the Bible does, and "sin" is what we sing [^wordbook1750][^prout1902]. In July 1741 Jennens wrote to a friend that he hoped Handel would perform the new work "in Passion Week", the days before Easter [^vickers2023].
 
-**The music.** Handel finished Part One of Messiah on 28 August 1741 and Part Two on 6 September, so this chorus dates from the days between [^grove1880][^vickers2023]. In his own score its page is headed "Messiah an Oratorio. Part ye Second." and marked "Largo", slow and broad [^autograph]. The page shows him at work. The first entries of the upper voices are full of crossings-out, and just before the choir's last "that taketh away" he wrote a short extra passage, "behold, behold the Lamb of God", and then struck it out with a large cross [^autograph].
+**The music.** Handel finished Part One of Messiah on 28 August 1741 and Part Two on 6 September, so this chorus most likely dates from the days between [^grove1880][^vickers2023]. In his own score its page is headed "Messiah an Oratorio. Part ye Second." and marked "Largo", slow and broad [^autograph]. The page shows him at work. The first entries of the upper voices are full of crossings-out, and just before the choir's last "that taketh away" he wrote a short extra passage, "behold, behold the Lamb of God", and then struck it out with a large cross [^autograph].
 
 **First performances.** Messiah was first sung in the Music Hall in Fishamble Street, Dublin, on 13 April 1742, and in London at Covent Garden on 23 March 1743 [^grove1880][^vickers2023]. After a performance in Westminster Abbey on 29 May 1784, the music historian Charles Burney wrote that this chorus "has the single stamp of solemnity" [^burney1785].
 
@@ -33,7 +33,7 @@ Behold the Lamb of God is the chorus that opens Part Two of Messiah, the oratori
 
 ### Timeline
 
-- 1741: Handel writes the chorus between 28 August and 6 September [^grove1880][^vickers2023]
+- 1741: Handel writes the chorus, most likely between 28 August and 6 September [^grove1880][^vickers2023]
 - 1742: Messiah is first performed, in Dublin, on 13 April [^grove1880][^vickers2023]
 - 1743: First London performance, at Covent Garden, on 23 March [^grove1880][^vickers2023]
 - 1767: The first complete printed score of Messiah, from Randall and Abell in London [^prout1902][^vickers2023]
