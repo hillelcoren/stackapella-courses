@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "all-we-like-sheep",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 60,
+    "high": 81,
+    "semitones": 21
+  },
+  "scale": {
+    "notes": 10,
+    "kind": "chromatic",
+    "solfa": [
+      "do",
+      "re",
+      "me",
+      "mi",
+      "fa",
+      "fi",
+      "sol",
+      "le",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 323,
+    "scotchSnaps": 0,
+    "dottedPairs": 1,
+    "syncopations": 3
+  },
+  "phraseEndHold": 8.48,
+  "climaxAt": 0.24,
+  "opening": [
+    "sol",
+    "do",
+    "la",
+    "sol"
+  ],
+  "ending": [
+    "me",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 63,
+    "parts": {
+      "soprano": 63,
+      "alto": 49,
+      "tenor": 58,
+      "bass": 63
+    }
+  },
+  "kin": [
+    {
+      "id": "and-the-glory-of-the-lord",
+      "kind": "sharedRun",
+      "notes": 10,
+      "solfa": [
+        "sol",
+        "fa",
+        "la",
+        "sol",
+        "fa",
+        "mi",
+        "sol",
+        "fa",
+        "mi",
+        "re"
+      ],
+      "beat": 272.25,
+      "theirBeat": 289.0
+    },
+    {
+      "id": "ach-herr-lass-dein-lieb-engelein",
+      "kind": "sharedRun",
+      "notes": 10,
+      "solfa": [
+        "la",
+        "sol",
+        "do",
+        "ti",
+        "la",
+        "sol",
+        "fa",
+        "mi",
+        "la",
+        "sol"
+      ],
+      "beat": 228.0,
+      "theirBeat": 5.0
+    },
+    {
+      "id": "god-so-loved-the-world-stainer",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "la",
+        "sol",
+        "do",
+        "ti",
+        "la",
+        "sol",
+        "fa",
+        "mi",
+        "la"
+      ],
+      "beat": 228.0,
+      "theirBeat": 22.0
+    }
+  ]
+}
