@@ -4,7 +4,7 @@ description: Mendelssohn's angels' chorus He, Watching over Israel, from Elijah 
 lead: The angels' chorus from Mendelssohn's Elijah: a soft, rocking tune for the prophet as he sleeps, then a second tune, then both at once. We sing Mendelssohn's own four voice parts, in D major.
 words: William Bartholomew (1793 to 1867), English version, 1846, after Psalm 121:4 and Psalm 138:7
 tune: Felix Mendelssohn (1809 to 1847), Elijah, Op. 70, No. 29, 1846
-earliestPrinting: June 1847, Ewer & Co. in England and Simrock in Bonn
+earliestPrinting: June 1847 (the whole work), Ewer & Co. in England and Simrock in Bonn; the chorus parts were printed for the Birmingham Festival of 1846
 earliestPrintingSource: edwards1896
 language: English
 origin: Leipzig, for Birmingham

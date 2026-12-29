@@ -7,7 +7,7 @@ tune: George Frideric Handel (1685 to 1759), Messiah, Part Two, 1741
 earliestPrinting: 1767, the first complete printed score of Messiah, London: Randall and Abell
 earliestPrintingSource: prout1902
 language: English
-origin: Dublin (first performed)
+origin: London (written); Dublin (first performed)
 occasion: Lent, Holy Week and Good Friday; concerts of Messiah, in Part Two
 alsoKnownAs: Surely; Surely He hath borne our griefs and carried our sorrows; Messiah No. 24
 quote: Surely he hath borne our Griefs, and carry'd our Sorrows.

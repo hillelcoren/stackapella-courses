@@ -2,13 +2,13 @@
 title: All We Like Sheep (El Mesías de Handel): voces SATB, letra e historia
 description: All We Like Sheep, coro de El Mesías de Handel (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con la letra explicada en español.
 lead: El coro rápido en Fa mayor de la segunda parte de El Mesías, donde las voces se dispersan como ovejas y se detienen en un final lento y grave. Cantamos las cuatro voces de Handel.
-translatedFrom: 3ee666ee1c99
+translatedFrom: ff6d547150ed
 words: Isaías 53:6 (King James Version, 1611), elegido por Charles Jennens (1700 a 1773) para El Mesías
 tune: George Frideric Handel (1685 a 1759), El Mesías, 1741, a partir de su dúo italiano No, di voi non vo' fidarmi, de julio de 1741
 earliestPrinting: 1767, Londres, Randall and Abell, la primera partitura completa de El Mesías
 earliestPrintingSource: prout1902
 language: inglés
-origin: Londres
+origin: Londres (escrito); Dublín (estrenado)
 occasion: Cuaresma; Semana Santa; Viernes Santo; conciertos de El Mesías
 alsoKnownAs: All we like sheep have gone astray; We have turned every one to his own way; And the Lord hath laid on Him the iniquity of us all; El Mesías n.º 26
 quote: All we like Sheep have gone astray, we have turned every one to his own way.

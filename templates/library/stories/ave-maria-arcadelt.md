@@ -1,13 +1,13 @@
 ---
 title: Ave Maria (Arcadelt) for Choir: SATB Parts, Words and True Story
 description: Arcadelt's Ave Maria for choir in four parts (SATB): hear and practice the soprano, alto, tenor or bass part, with the Latin in plain English.
-lead: A gentle Latin prayer known as Arcadelt's. The tune comes from his French love song of 1554; Pierre-Louis Dietsch put the prayer to it, wrote the four voice parts, and presented the piece in 1842 as a find.
+lead: A gentle Latin prayer known as Arcadelt's. The tune comes from his French love song of 1554; Pierre-Louis Dietsch put the prayer to it, wrote the four voice parts, and published the piece in 1842 as a find.
 words: the Latin prayer Ave Maria (Hail Mary), shortened, on Luke 1:28 and 1:42; put to this tune by Pierre-Louis Dietsch
 tune: Jacques Arcadelt (died 1568), from the chanson "Nous voyons que les hommes", Paris, 1554; adapted and set for four voices by Pierre-Louis Dietsch (1808 to 1865), 1842
-earliestPrinting: 1554, Paris, Le Roy and Ballard, Tiers livre de chansons, for the love song the tune comes from; we have not seen the first printing of the Ave Maria itself
+earliestPrinting: 1554, Paris, Le Roy and Ballard, Tiers livre de chansons, for the love song the tune comes from; Dietsch published the Ave Maria itself in 1842; we have not seen that printing
 earliestPrintingSource: chanson
 language: Latin
-origin: Paris
+origin: Paris (the love song the tune comes from)
 occasion: feasts of Mary, such as the Annunciation on 25 March; concerts
 alsoKnownAs: Arcadelt's Ave Maria; Ave Maria by Dietsch; Nous voyons que les hommes; Remember not, Lord
 quote: Ave Maria, gratia plena; Dominus tecum.
@@ -19,13 +19,13 @@ searches: ave maria arcadelt | arcadelt ave maria | ave maria arcadelt satb | av
 original: S. Austen Pearce's edition, New York, 1890, p. 3, University of Illinois copy, Internet Archive | https://archive.org/details/avemariaremember00arca || A modern transcription of Arcadelt's three-voice chanson | https://forum.musicasacra.com/forum/uploads/2011/09/archadelt_nous_voyons_que_les_hommes.pdf
 ---
 
-This is the short, quiet Ave Maria that choirs sing under the name of Jacques Arcadelt, a composer who died in 1568 [^bakera][^lonnert]. He never wrote it as we sing it. The tune is his, from a French song about love for three voices, printed in Paris in 1554 [^chanson][^musicanet]. Almost three centuries later Pierre-Louis Dietsch, a Paris choirmaster, put the Latin prayer to it, wrote the four voices, and presented the piece in 1842 as Arcadelt's [^russill][^lonnert]. It lasts under two minutes at our speed. The four voices move together, in short phrases with room to breathe. We sing it in F, from an edition printed in New York in 1890 [^pearce1890].
+This is the short, quiet Ave Maria that choirs sing under the name of Jacques Arcadelt, a composer who died in 1568 [^bakera][^lonnert]. He never wrote it as we sing it. The tune is his, from a French song about love for three voices, printed in Paris in 1554 [^chanson][^musicanet]. Almost three centuries later Pierre-Louis Dietsch, a Paris choirmaster, put the Latin prayer to it, wrote the four voices, and published the piece in 1842 as Arcadelt's [^russill][^lonnert]. It lasts under two minutes at our speed. The four voices move together, in short phrases with room to breathe. We sing it in F, from an edition printed in New York in 1890 [^pearce1890].
 
 ## Where it comes from
 
 **The song.** Arcadelt was in the pope's service from 1540 to 1551, and died in Paris in 1568 [^bakera][^lonnert]. The date of his birth is less certain: some writers say 1507, others about 1505 [^lonnert][^bakera]. In 1554 the Paris printers Le Roy and Ballard included his "Nous voyons que les hommes", for three voices, in their third book of chansons [^chanson][^musicanet]. In it, women complain that men are praised for loving while they are blamed for it [^chanson].
 
-**The find that wasn't.** Pierre-Louis Dietsch (1808 to 1865) [^russill] had been choirmaster at the church of St-Eustache in Paris, and from 1840 he was chorus master at the Opéra [^bakerd]. In 1842 he presented this Ave Maria as a rediscovered work by Arcadelt [^lonnert][^russill]. In fact he had taken the top voice of the love song, adapted it, put the Latin prayer to it, and written the alto, tenor and bass himself [^russill][^lonnert].
+**The find that wasn't.** Pierre-Louis Dietsch (1808 to 1865) [^russill] had been choirmaster at the church of St-Eustache in Paris, and from 1840 he was chorus master at the Opéra [^bakerd]. In 1842 he published this Ave Maria as a rediscovered work by Arcadelt [^lonnert][^russill]. In fact he had taken the top voice of the love song, adapted it, put the Latin prayer to it, and written the alto, tenor and bass himself [^russill][^lonnert].
 
 **A quick success.** The Prince de la Moskowa soon printed the piece in his big collection of old music, 11 volumes of pieces sung at his society's concerts between 1843 and 1845. It was a success at once, says a paper of the Church Music Society [^russill]. In 1862 Franz Liszt made a piano piece from it, "Ave Maria von Arcadelt", printed by Peters in Leipzig in 1865 [^lonnert].
 
@@ -35,7 +35,7 @@ This is the short, quiet Ave Maria that choirs sing under the name of Jacques Ar
 
 - 1554: Arcadelt's "Nous voyons que les hommes" is printed in Paris, for three voices [^chanson][^musicanet]
 - 1568: Arcadelt dies in Paris [^bakera][^lonnert]
-- 1842: Dietsch presents the four-voice Ave Maria as Arcadelt's [^russill][^lonnert]
+- 1842: Dietsch publishes the four-voice Ave Maria as Arcadelt's [^russill][^lonnert]
 - 1862: Franz Liszt writes his piano version, printed in 1865 [^lonnert]
 - 1890: Pearce's edition appears in New York: the one we sing from [^pearce1890]
 
@@ -103,7 +103,7 @@ holy Mary, pray for us. Amen.
 
 ### Who wrote Arcadelt's Ave Maria?
 
-Two people, almost three centuries apart. The tune comes from Jacques Arcadelt's love song "Nous voyons que les hommes", printed in Paris in 1554 [^chanson][^musicanet]. Pierre-Louis Dietsch adapted it, put the Latin prayer to it and wrote the other voices, and in 1842 he presented the piece as Arcadelt's own [^russill][^lonnert]. In a concert program, "Arcadelt, arranged by Dietsch" is fair to both.
+Two people, almost three centuries apart. The tune comes from Jacques Arcadelt's love song "Nous voyons que les hommes", printed in Paris in 1554 [^chanson][^musicanet]. Pierre-Louis Dietsch adapted it, put the Latin prayer to it and wrote the other voices, and in 1842 he published the piece as Arcadelt's own [^russill][^lonnert]. In a concert program, "Arcadelt, arranged by Dietsch" is fair to both.
 
 ### What do the words of Ave Maria mean?
 
@@ -127,7 +127,7 @@ Yes. The organ part of the 1890 edition mostly doubles the voices, so little is 
 
 - [^pearce1890]: "Ave Maria. Remember not, Lord", "Edited and adapted to English words ... by S. Austen Pearce", ascribed to "Jacques Arcadelt (Arkadelt.) 1490-1556" (New York: G. Schirmer, copyright 1890), plate 8624, pp. 3 to 5 (page images 5 to 7); University of Illinois Urbana-Champaign copy. https://archive.org/details/avemariaremember00arca
 - [^chanson]: Jacques Arcadelt, "Nous voyons que les hommes", three voices, "From Tiers livre di Le Roy & Ballard (1554)", modern transcription by Alessandro Simonetto, with the French words. https://forum.musicasacra.com/forum/uploads/2011/09/archadelt_nous_voyons_que_les_hommes.pdf
-- [^musicanet]: Musica International, the choral music database, record 192531, "Nous voyons que les hommes" (Tiers livre de chansons, Paris: A. Le Roy et R. Ballard, 1554), and record 204768, "Ave Maria d'Arcadelt" by Louis Dietsch. https://musicanet.org/bdd/en/score/192531-nous-voyons-que-les-hommes-jacques-arcadelt
+- [^musicanet]: Musica International, the choral music database, record 192531, "Nous voyons que les hommes" (Tiers livre de chansons, Paris: A. Le Roy et R. Ballard, 1554), and record 204768, "Ave Maria d'Arcadelt" by Louis Dietsch ("Liturgical Use: Marian Feasts"). https://musicanet.org/bdd/en/score/192531-nous-voyons-que-les-hommes-jacques-arcadelt https://musicanet.org/bdd/en/score/204768
 - [^russill]: Patrick Russill, "Renaissance 'classics' for SATB: rediscovered or invented in the 19th-century polyphonic revival?" (Church Music Society, 2026), pp. 7 to 9. https://church-music.org.uk/articles/Patrick-Russill_Renaissance-classics-for-SATB.pdf
 - [^lonnert]: Lia Lonnert and Helen Davies, "A newly discovered autographed Franz Liszt transcription for the harp", *Svensk tidskrift för musikforskning* 98 (2016), p. 1, note 1, and pp. 7 to 8. https://publicera.kb.se/stm-sjm/article/download/33646/26866/76825
 - [^bakera]: "Arcadelt, Jacob (or Jacques)", *Baker's Biographical Dictionary of Musicians*, at Encyclopedia.com. https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/arcadelt-jacob-or-jacques

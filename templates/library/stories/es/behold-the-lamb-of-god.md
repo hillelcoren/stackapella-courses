@@ -7,7 +7,7 @@ tune: George Frideric Handel (1685 a 1759), El Mesías (Messiah), segunda parte,
 earliestPrinting: 1767, la primera partitura completa impresa de El Mesías, Londres: Randall and Abell
 earliestPrintingSource: prout1902
 language: inglés
-origin: Dublín (estrenado)
+origin: Londres (escrito); Dublín (estrenado)
 occasion: Cuaresma, Semana Santa y Viernes Santo; conciertos de El Mesías, al comienzo de la segunda parte
 alsoKnownAs: Behold the Lamb of God, that taketh away the sin of the world; Messiah n.º 22
 quote: Behold the Lamb of God, that taketh away the Sins of the World.
@@ -16,7 +16,7 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: behold the lamb of god handel | behold the lamb of god letra en español | behold the lamb of god significado | behold the lamb of god contralto | behold the lamb of god partitura coro | he aquí el cordero de dios handel | el mesías de handel segunda parte | juan 1:29 el mesías handel
-translatedFrom: 09d1c08f3674
+translatedFrom: 334ceb9bb351
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 53 a 55 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de Ebenezer Prout, The Messiah (Novello, 1902), n.º 22, p. 150, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n176/mode/1up
 ---
 
@@ -72,7 +72,7 @@ que quita el pecado del mundo.
 - Compases 17 a 21: las sopranos cantan "that taketh away the sin of the world" en una sola nota, Si bemol, y mantienen "world" ocho tiempos mientras las otras tres voces se mueven por debajo.
 - Compases 21 a 29: otra vez la misma idea, con las sopranos manteniendo un Re agudo durante siete tiempos y medio, y luego un cierre para las cuatro voces.
 
-**El último acorde, desnudo.** Las voces terminan solo en Sol y Re, sin un Si bemol que lo haga menor ni un Si natural que lo haga mayor [^prout1902]. Siguen tres compases de orquesta, que también terminan así. Prout estaba seguro de que Handel lo quiso, y lo comparó con el final del Kyrie del Requiem de Mozart [^prout1902]. Afina esa quinta, de Sol a Re, hasta que quede del todo quieta.
+**El último acorde, desnudo.** Las voces terminan solo en Sol y Re, sin un Si bemol que lo haga menor ni un Si natural que lo haga mayor [^prout1902]. Siguen tres compases de orquesta, que también terminan así. Prout apenas dudaba de que Handel lo quisiera así, y lo comparó con el final del Kyrie del Requiem de Mozart [^prout1902]. Afina esa quinta, de Sol a Re, hasta que quede del todo quieta.
 
 **Nuestra versión.** Parte de la partitura completa de Prout, páginas 150 a 156, sin la orquesta [^prout1902]. En un lugar, el "world" de las contraltos en el compás 27, la voz está impresa sin sostenido, pero los segundos violines, el segundo oboe, el segundo clarinete y el órgano tienen ahí Fa sostenido, así que cantamos Fa sostenido [^prout1902]. Cantamos a la velocidad de Prout, corchea = 80, y las marcas de respiración son nuestras.
 

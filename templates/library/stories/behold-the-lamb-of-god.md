@@ -7,7 +7,7 @@ tune: George Frideric Handel (1685 to 1759), Messiah, Part Two, 1741
 earliestPrinting: 1767, the first complete printed score of Messiah, London: Randall and Abell
 earliestPrintingSource: prout1902
 language: English
-origin: Dublin (first performed)
+origin: London (written); Dublin (first performed)
 occasion: Lent, Holy Week and Good Friday; concerts of Messiah, as the opening of Part Two
 alsoKnownAs: Behold the Lamb of God, that taketh away the sin of the world; Messiah No. 22
 quote: Behold the Lamb of God, that taketh away the Sins of the World.
@@ -69,7 +69,7 @@ that taketh away the sin of the world.
 - Bars 17 to 21: the sopranos sing "that taketh away the sin of the world" on one note, B-flat, and hold "world" for eight beats while the other three move underneath.
 - Bars 21 to 29: the same idea again, with the sopranos holding a high D for seven and a half beats, and then a close for all four.
 
-**The bare last chord.** The voices end on G and D only, with no B-flat to say minor and no B to say major [^prout1902]. Three bars for the orchestra follow, and they end bare too. Prout was sure Handel meant it, and compared it with the end of the Kyrie in Mozart's Requiem [^prout1902]. Tune that fifth, G to D, until it is perfectly still.
+**The bare last chord.** The voices end on G and D only, with no B-flat to say minor and no B to say major [^prout1902]. Three bars for the orchestra follow, and they end bare too. Prout had little doubt that Handel meant it, and compared it with the end of the Kyrie in Mozart's Requiem [^prout1902]. Tune that fifth, G to D, until it is perfectly still.
 
 **Our version.** It is read from Prout's full score, pages 150 to 156, without the orchestra [^prout1902]. In one place, the alto's "world" in bar 27, the voice part is printed without a sharp, but the second violins, the second oboe, the second clarinet and the organ all have F-sharp there, so we sing F-sharp [^prout1902]. We sing at Prout's speed, an eighth note = 80, and the breath marks are ours.
 

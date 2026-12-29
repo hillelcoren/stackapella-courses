@@ -7,7 +7,7 @@ tune: George Frideric Handel (1685 to 1759), Messiah, 1741
 earliestPrinting: 1767, London, Randall and Abell, the first complete score of Messiah
 earliestPrintingSource: prout1902
 language: English
-origin: London
+origin: London (written); Dublin (first performed)
 occasion: Easter; Messiah concerts
 alsoKnownAs: By man came also the resurrection of the dead; For as in Adam all die; Even so in Christ shall all be made alive; Messiah No. 46
 quote: Since by Man came Death, By Man came also the Resurrection of the Dead.

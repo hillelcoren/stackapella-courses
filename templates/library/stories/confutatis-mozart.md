@@ -125,7 +125,7 @@ The voices, yes. His manuscript in Vienna has all four voice parts and the bass 
 
 ### Did Mozart dictate the Confutatis to Salieri?
 
-No. That is a scene in the film Amadeus, from 1984 [^classicfm][^bowl]. Mozart's own manuscript of this chorus survives in Vienna, with the voices and the bass line in his handwriting [^onb][^koechel1862]. The people who worked on the unfinished score after his death were Joseph Eybler and Franz Xaver Süssmayr, not Salieri [^nowak][^jahn].
+No. That is a scene in the film Amadeus, from 1984 [^classicfm][^bowl]. Mozart's own manuscript of this chorus survives in Vienna, with the voices and the bass line in his handwriting [^onb][^koechel1862]. The people who worked on this chorus after his death were Joseph Eybler and Franz Xaver Süssmayr, not Salieri [^nowak][^jahn].
 
 ### Is the Confutatis hard for a choir?
 
@@ -148,7 +148,7 @@ It is a piece for singers with some practice behind them. The men need quick, ex
 - [^koechel1862]: Ludwig Ritter von Köchel, *Chronologisch-thematisches Verzeichniss sämmtlicher Tonwerke Wolfgang Amade Mozart's* (Leipzig: Breitkopf und Härtel, 1862), p. 1 and No. 626, pp. 491 to 494; Harvard University copy. https://archive.org/details/chronologischth01kcgoog
 - [^ndb]: Erich Duda, "Süßmayr, Franz Xaver", *Neue Deutsche Biographie* 25 (2013), pp. 685 to 686. https://www.deutsche-biographie.de/sfz82024.html
 - [^adb]: Max Dietz, "Süßmayer, Franz Xaver", *Allgemeine Deutsche Biographie* 37 (1894), pp. 186 to 188, on Wikisource. https://de.wikisource.org/wiki/ADB:S%C3%BC%C3%9Fmayer,_Franz_Xaver
-- [^imslp]: IMSLP, records for *Requiem in D minor, K.626 (Mozart, Wolfgang Amadeus)*: work record ("Year of First Publication: 1800 (score) ... Leipzig: Breitkopf und Härtel") and file 89746 ("Editor: Johannes Brahms (1833–1897)", "Serie XXIV: Supplemente. Leipzig: Breitkopf & Härtel, 1877. Plate W.A.M. 626"), as mirrored at the Internet Archive. https://archive.org/download/imslp-in-d-minor-k626-mozart-wolfgang-amadeus/imslp-in-d-minor-k626-mozart-wolfgang-amadeus_imslp-files.json
+- [^imslp]: IMSLP, a record for *Requiem in D minor, K.626 (Mozart, Wolfgang Amadeus)*: file 89746 ("Editor: Johannes Brahms (1833–1897)", "Serie XXIV: Supplemente. Leipzig: Breitkopf & Härtel, 1877. Plate W.A.M. 626"), as mirrored at the Internet Archive. https://archive.org/download/imslp-in-d-minor-k626-mozart-wolfgang-amadeus/imslp-in-d-minor-k626-mozart-wolfgang-amadeus_imslp-files.json
 - [^bsb1877]: Deutsche Digitale Bibliothek, record of the Bayerische Staatsbibliothek, *Wolfgang Amadeus Mozart's Werke*, Serie 24, Supplement, Bd. 1, Requiem KV Nr. 626 (Leipzig: Breitkopf & Härtel, 1877), contributor Johannes Brahms, 4 Mus.pr. 2013.5314. https://www.deutsche-digitale-bibliothek.de/item/PVTBTMGGMBOJM264QA7ADE356CIZK4OV
 - [^eb1911]: "Brahms, Johannes", *Encyclopaedia Britannica*, 11th edition (1911), on Wikisource. https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Brahms,_Johannes
 - [^julian]: John Julian, editor, *A Dictionary of Hymnology*, revised edition (London: John Murray, 1907), "Dies irae, dies illa", vol. 1, pp. 295 to 296, https://archive.org/details/dictionaryofhymn01lond, and New Supplement, vol. 2, p. 1629. https://archive.org/details/dictionaryofhymn02lond

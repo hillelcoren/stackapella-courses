@@ -7,7 +7,7 @@ tune: George Frideric Handel (1685 to 1759), Messiah, 1741, reworking his Italia
 earliestPrinting: 1767, London, Randall and Abell, the first complete score of Messiah
 earliestPrintingSource: prout1902
 language: English
-origin: London
+origin: London (written); Dublin (first performed)
 occasion: Lent; Holy Week; Good Friday; Messiah concerts
 alsoKnownAs: All we like sheep have gone astray; We have turned every one to his own way; And the Lord hath laid on Him the iniquity of us all; Messiah No. 26
 quote: All we like Sheep have gone astray, we have turned every one to his own way.

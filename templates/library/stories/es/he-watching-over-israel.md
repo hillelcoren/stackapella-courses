@@ -2,10 +2,10 @@
 title: He, Watching over Israel (Elías de Mendelssohn): voces SATB y letra
 description: He, Watching over Israel, el coro de los ángeles de Elías de Mendelssohn (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con la letra explicada.
 lead: El coro de los ángeles de Elías de Mendelssohn: una melodía suave que mece al profeta dormido, luego otra, y luego las dos a la vez. Cantamos las cuatro voces del propio Mendelssohn, en Re mayor.
-translatedFrom: 99a6dd864dc1
+translatedFrom: 5c961c68f85a
 words: William Bartholomew (1793 a 1867), versión inglesa, 1846, a partir de los salmos 121:4 y 138:7
 tune: Felix Mendelssohn (1809 a 1847), Elijah, Op. 70, n.º 29, 1846
-earliestPrinting: junio de 1847, Ewer & Co. en Inglaterra y Simrock en Bonn
+earliestPrinting: junio de 1847 (la obra completa), Ewer & Co. en Inglaterra y Simrock en Bonn; las partes del coro se imprimieron para el festival de Birmingham de 1846
 earliestPrintingSource: edwards1896
 language: inglés
 origin: Leipzig, para Birmingham

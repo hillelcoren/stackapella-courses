@@ -7,7 +7,7 @@ tune: George Frideric Handel (1685 a 1759), El Mesías (Messiah), segunda parte,
 earliestPrinting: 1767, la primera partitura completa impresa de El Mesías, Londres: Randall and Abell
 earliestPrintingSource: prout1902
 language: inglés
-origin: Dublín (estrenado)
+origin: Londres (escrito); Dublín (estrenado)
 occasion: Cuaresma, Semana Santa y Viernes Santo; conciertos de El Mesías, en la segunda parte
 alsoKnownAs: Surely; Surely He hath borne our griefs and carried our sorrows; Messiah n.º 24
 quote: Surely he hath borne our Griefs, and carry'd our Sorrows.
@@ -16,7 +16,7 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: surely he hath borne our griefs handel | surely he hath borne our griefs letra en español | surely he hath borne our griefs significado | surely he hath borne our griefs contralto | surely he hath borne our griefs partitura coro | el mesías de handel isaías 53 | ciertamente llevó él nuestras enfermedades handel | coros de el mesías para viernes santo
-translatedFrom: 73a709567853
+translatedFrom: 341009ff1799
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 58 a 60 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de Ebenezer Prout, The Messiah (Novello, 1902), n.º 24, p. 162, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n188/mode/1up
 ---
 

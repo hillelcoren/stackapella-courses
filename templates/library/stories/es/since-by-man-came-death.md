@@ -2,13 +2,13 @@
 title: Since by Man Came Death (Handel): voces SATB, letra e historia
 description: Since by Man Came Death, el coro de Pascua de El Mesías de Handel (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con la letra explicada.
 lead: El coro de Pascua de la tercera parte de El Mesías de Handel, sobre 1 Corintios 15. Pasa dos veces de un lamento lento y suave a una respuesta rápida y fuerte. Cantamos las cuatro voces de Handel.
-translatedFrom: 1bfdd9ce00a7
+translatedFrom: 0c05f8b65e72
 words: 1 Corintios 15:21 y 15:22 (King James Version, 1611), elegidos por Charles Jennens (1700 a 1773) para El Mesías
 tune: George Frideric Handel (1685 a 1759), El Mesías, 1741
 earliestPrinting: 1767, Londres, Randall and Abell, la primera partitura completa de El Mesías
 earliestPrintingSource: prout1902
 language: inglés
-origin: Londres
+origin: Londres (escrito); Dublín (estrenado)
 occasion: Pascua; conciertos de El Mesías
 alsoKnownAs: By man came also the resurrection of the dead; For as in Adam all die; Even so in Christ shall all be made alive; El Mesías n.º 46
 quote: Since by Man came Death, By Man came also the Resurrection of the Dead.

@@ -16,7 +16,7 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: confutatis mozart | confutatis mozart letra | confutatis mozart letra en español | confutatis mozart traducción | confutatis maledictis significado | confutatis mozart contralto | confutatis mozart tenor | confutatis mozart partitura coro | voca me cum benedictis significado | oro supplex et acclinis significado | confutatis requiem de mozart | confutatis amadeus película
-translatedFrom: 0ccc633693c1
+translatedFrom: ada06a93a52b
 original: El borrador autógrafo de Mozart de la Secuencia del Réquiem; el Confutatis está en los fol. 83r a 86r, Biblioteca Nacional de Austria | https://data.onb.ac.at/rep/10040BE4 || La edición de 1877 preparada por Johannes Brahms, p. 42, Internet Archive | https://archive.org/details/imslp-in-d-minor-k626-mozart-wolfgang-amadeus
 ---
 
@@ -88,7 +88,7 @@ cuida de mi final.
 - Compases 17 a 25: otra vez las mujeres, durante más tiempo.
 - Compases 26 a 39: todos, "Oro supplex", en tres frases largas. Los bajos empiezan cada una, y las otras tres voces se unen dos tiempos después. La primera reposa en La bemol menor, la segunda en Sol menor y la última en Fa mayor.
 
-Otto Jahn, biógrafo de Mozart del siglo XIX, oyó en los compases de los hombres los tormentos de los condenados, y en los de las mujeres "a low and fervent appeal for redemption", una súplica queda y ferviente de redención. De "Oro supplex" escribió que las voces "unite soft and low in a succession of harmonies such as no mortal ear had ever heard", se unen suaves y graves en una sucesión de armonías como jamás las oyó oído mortal [^jahn].
+Otto Jahn, biógrafo de Mozart del siglo XIX, oyó en los compases de los hombres los tormentos de los condenados, y en los de las mujeres "a low and fervent appeal for redemption", una súplica queda y ferviente de redención. De "Oro supplex" escribió que las voces "unite soft and low in a succession of harmonies such as no mortal ear had ever heard", se unen suaves y quedas en una sucesión de armonías como jamás las oyó oído mortal [^jahn].
 
 **Afinar el final de cada frase.** Cuando las tres frases de "Oro supplex" llegan a reposar, en los compases 29, 33 y 39, las voces solo tienen dos notas distintas, la fundamental del acorde y su quinta. La nota intermedia, la que hace el acorde menor o mayor, está en la orquesta [^mw1877]. Sin la orquesta oirás un sonido desnudo y abierto. Así debe ser: afina la quinta y déjala vacía.
 
@@ -126,7 +126,7 @@ Las voces, sí. Su manuscrito de Viena tiene las cuatro voces y la línea del ba
 
 ### ¿Dictó Mozart el Confutatis a Salieri?
 
-No. Es una escena de la película Amadeus, de 1984 [^classicfm][^bowl]. El manuscrito de este coro se conserva en Viena, con las voces y la línea del bajo de puño y letra de Mozart [^onb][^koechel1862]. Quienes trabajaron en la partitura inacabada después de su muerte fueron Joseph Eybler y Franz Xaver Süssmayr, no Salieri [^nowak][^jahn].
+No. Es una escena de la película Amadeus, de 1984 [^classicfm][^bowl]. El manuscrito de este coro se conserva en Viena, con las voces y la línea del bajo de puño y letra de Mozart [^onb][^koechel1862]. Quienes trabajaron en este coro después de su muerte fueron Joseph Eybler y Franz Xaver Süssmayr, no Salieri [^nowak][^jahn].
 
 ### ¿Es difícil el Confutatis para un coro?
 
@@ -149,7 +149,7 @@ Es una pieza para cantantes con algo de práctica. Los hombres necesitan un ritm
 - [^koechel1862]: Ludwig Ritter von Köchel, *Chronologisch-thematisches Verzeichniss sämmtlicher Tonwerke Wolfgang Amade Mozart's* (Leipzig: Breitkopf und Härtel, 1862), p. 1 y n.º 626, pp. 491 a 494; ejemplar de Harvard University. https://archive.org/details/chronologischth01kcgoog
 - [^ndb]: Erich Duda, "Süßmayr, Franz Xaver", *Neue Deutsche Biographie* 25 (2013), pp. 685 a 686. https://www.deutsche-biographie.de/sfz82024.html
 - [^adb]: Max Dietz, "Süßmayer, Franz Xaver", *Allgemeine Deutsche Biographie* 37 (1894), pp. 186 a 188, en Wikisource. https://de.wikisource.org/wiki/ADB:S%C3%BC%C3%9Fmayer,_Franz_Xaver
-- [^imslp]: IMSLP, registros de *Requiem in D minor, K.626 (Mozart, Wolfgang Amadeus)*: registro de la obra ("Year of First Publication: 1800 (score) ... Leipzig: Breitkopf und Härtel") y archivo 89746 ("Editor: Johannes Brahms (1833–1897)", "Serie XXIV: Supplemente. Leipzig: Breitkopf & Härtel, 1877. Plate W.A.M. 626"), tal como se reproducen en el Internet Archive. https://archive.org/download/imslp-in-d-minor-k626-mozart-wolfgang-amadeus/imslp-in-d-minor-k626-mozart-wolfgang-amadeus_imslp-files.json
+- [^imslp]: IMSLP, registro de *Requiem in D minor, K.626 (Mozart, Wolfgang Amadeus)*: archivo 89746 ("Editor: Johannes Brahms (1833–1897)", "Serie XXIV: Supplemente. Leipzig: Breitkopf & Härtel, 1877. Plate W.A.M. 626"), tal como se reproduce en el Internet Archive. https://archive.org/download/imslp-in-d-minor-k626-mozart-wolfgang-amadeus/imslp-in-d-minor-k626-mozart-wolfgang-amadeus_imslp-files.json
 - [^bsb1877]: Deutsche Digitale Bibliothek, registro de la Bayerische Staatsbibliothek, *Wolfgang Amadeus Mozart's Werke*, Serie 24, Supplement, Bd. 1, Requiem KV Nr. 626 (Leipzig: Breitkopf & Härtel, 1877), colaborador Johannes Brahms, 4 Mus.pr. 2013.5314. https://www.deutsche-digitale-bibliothek.de/item/PVTBTMGGMBOJM264QA7ADE356CIZK4OV
 - [^eb1911]: "Brahms, Johannes", *Encyclopaedia Britannica*, 11.ª edición (1911), en Wikisource. https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Brahms,_Johannes
 - [^julian]: John Julian, ed., *A Dictionary of Hymnology*, edición revisada (Londres: John Murray, 1907), "Dies irae, dies illa", vol. 1, pp. 295 a 296, https://archive.org/details/dictionaryofhymn01lond, y New Supplement, vol. 2, p. 1629. https://archive.org/details/dictionaryofhymn02lond
