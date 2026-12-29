@@ -127,7 +127,7 @@ No hay una sola melodía. La soprano tiene las notas largas de "King of Kings, a
 ## Canta después
 
 - [And the Glory of the Lord](/songs/and-the-glory-of-the-lord): el primer coro de El Mesías, con las cuatro voces del propio Handel, más ligero, una danza en compás de tres.
-- [For Unto Us a Child Is Born](/songs/for-unto-us-a-child-is-born): el coro de Navidad de la primera parte de El Mesías, con sus carreras y sus gritos de "Wonderful, Counsellor".
+- [For Unto Us a Child Is Born](/songs/for-unto-us-a-child-is-born): el coro de Navidad de la primera parte de El Mesías, con sus melismas y sus gritos de "Wonderful, Counsellor".
 - [Worthy Is the Lamb](/songs/worthy-is-the-lamb): el último coro de El Mesías antes de su Amén, también en Re y también con letra del Apocalipsis.
 
 ## Fuentes

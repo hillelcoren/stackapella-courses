@@ -104,7 +104,7 @@ La contralto, sola. Después de la introducción de la orquesta, las contraltos 
 
 ## Canta después
 
-- [For Unto Us a Child Is Born](/songs/for-unto-us-a-child-is-born): el siguiente coro de la primera parte que canta a Isaías, con carreras y cuatro grandes gritos de "Wonderful, Counsellor".
+- [For Unto Us a Child Is Born](/songs/for-unto-us-a-child-is-born): el siguiente coro de la primera parte que canta a Isaías, con melismas y cuatro grandes gritos de "Wonderful, Counsellor".
 - [Hallelujah Chorus](/songs/hallelujah-chorus): el coro que cierra la segunda parte de El Mesías, con las mismas cuatro voces.
 - [Worthy Is the Lamb](/songs/worthy-is-the-lamb): el último coro de El Mesías antes de su Amén, donde Handel une "glory and" en una nota igual que aquí une "glory of".
 
