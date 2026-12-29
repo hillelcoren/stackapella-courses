@@ -212,7 +212,8 @@ def check_aliases(song, where):
 def check_bar_numbers(song, where):
     """The printed score's bar numbers (barNumbers, optional): each entry {beat, bar} says the bar starting at that beat is
     printed bar `bar`, counting on by one from there. Each beat is on a bar line (after the pickup, and as the metre changes),
-    the beats go up, and the bars are whole numbers from 1 that go up."""
+    the beats go up, and the bars are whole numbers from 1 that never go down: a slow printed bar written here as
+    several has its number on each."""
     marks = song.get("barNumbers")
     if marks is None:
         return
@@ -227,8 +228,8 @@ def check_bar_numbers(song, where):
         if not isinstance(m, dict) or set(m) != {"beat", "bar"} or not isinstance(beat, (int, float)) or isinstance(bar, bool) or not isinstance(bar, int):
             problems.append(f"{where}: barNumbers[{i}] is {{beat, bar}}, a beat and a whole bar number")
             return
-        if bar < 1 or bar <= last_bar:
-            problems.append(f"{where}: barNumbers[{i}] bar {bar} must be 1 or more and above the one before")
+        if bar < 1 or bar < last_bar:
+            problems.append(f"{where}: barNumbers[{i}] bar {bar} must be 1 or more and not below the one before")
         if beat < pickup - 1e-6 or (last_beat is not None and beat <= last_beat + 1e-6):
             problems.append(f"{where}: barNumbers[{i}] at beat {beat} must come after the pickup and after the entry before")
         start, sig = max((r for r in runs if isinstance(r[0], (int, float)) and r[0] <= beat + 1e-6), key=lambda r: r[0], default=runs[0])
