@@ -71,7 +71,7 @@ And the Lord hath laid on him the Iniquity of us all.
 
 **One note against the runs.** While one voice runs on "turned", another often sings "ev'ry one to his own way" on a single repeated note, as the sopranos do in bars 13 and 14 [^prout1902]. It is almost a joke for the ear, one going nowhere while another runs in circles. If you have the repeated note, keep it light and exactly in time.
 
-**Our version.** The notes are Handel's four voice parts as Prout's edition prints them, without the orchestra [^prout1902]. Prout marks the quick part 92 beats a minute and the slow end 60. A song here has one speed, 92, so we write the slow notes one and a half times as long, which sounds like 61. That means one slow bar of the printed score is two bars of three here. In the slow part, count three for every half note in your copy.
+**Our version.** The notes are Handel's four voice parts as Prout's edition prints them, without the orchestra [^prout1902]. Only one rhythm is not Prout's: "and the" in the slow end, explained below. Prout marks the quick part 92 beats a minute and the slow end 60. A song here has one speed, 92, so we write the slow notes one and a half times as long, which sounds like 61. That means one slow bar of the printed score is two bars of three here. In the slow part, count three for every half note in your copy.
 
 **Practicing it.** Say "turn-" on the runs slowly, in groups of four notes, and sing each group with a tiny lift on its first note. Practice the end by itself. Everyone has to stop the quick beat at once, in the middle of bar 76, so agree on who gives the new speed.
 
@@ -80,11 +80,11 @@ And the Lord hath laid on him the Iniquity of us all.
 If your copy doesn't match what you hear, look here first. Sing what your conductor asks for.
 
 - **Bar 65, altos, "we have":** the 1902 edition prints two notes for each word, a large one and a small one below it. We sing the large ones, C and B-flat. The small ones, C and G lower down, are "an alternative reading for male voices", Prout says [^prout1902].
-- **The slow end, "and the":** Prout makes "the" very short, just before "Lord". In Handel's own score it is twice as long, an eighth note [^prout1902][^autograph]. Copies that follow Handel's score have the longer one.
+- **The slow end, "and the", bars 76 to 80:** we sing Handel's own rhythm: in his score "the" is an eighth note [^autograph]. Most of the printed scores we looked at have it too, among them Schirmer's of 1912 [^schirmer1912]. Prout's Novello edition holds "and" longer and makes "the" a sixteenth note, half as long [^prout1902]. If you sing from Prout, your "the" comes a little later than ours, so ask your conductor which one your choir uses.
 
 ## Did you know?
 
-- Prout thought the short "the" sounded better, and he trusted it because of where it came from. He took it from Dr. Crotch, who had studied under a Dr. Randall, and Randall had played the viola in Handel's own orchestra [^prout1902].
+- Prout thought the shorter "the" of his edition sounded better, and he trusted it because of where it came from. He took it from Dr. Crotch, who had studied under a Dr. Randall, and Randall had played the viola in Handel's own orchestra [^prout1902].
 
 ## Singing it
 
@@ -120,6 +120,7 @@ Listen to the basses. The quick music stops on a C major chord in the middle of 
 ## Sources
 
 - [^prout1902]: G. F. Handel, *The Messiah*, edited by Ebenezer Prout, full score (London: Novello and Company, copyright 1902), plate 11570, preface (dated London, April 1902), p. iii on the first complete score, p. vii on Dr. Crotch and Dr. Randall and p. xiii on No. 26, and No. 26, Chorus, "All we like sheep", pp. 177 to 192; University of Toronto copy. https://archive.org/details/messiahsacredora00hand_0
+- [^schirmer1912]: G. F. Handel, *The Messiah*, vocal score for four-part chorus of mixed voices, soloists and piano, edited by T. Tertius Noble, "revised according to Handel's original score by Max Spicker" (New York: G. Schirmer, 1912), "All we like sheep", slow end, p. 130; Princeton Theological Seminary copy. https://archive.org/details/messiahoratoriof00hand_0
 - [^autograph]: George Frideric Handel, *Messiah*, autograph score, 1741, British Library, R.M.20.f.2: folios 64r ("allegro moderato", "all we, like sheep") to 69r, with the crossed-out bar on 67r and the slow end, "adag", from 68v, seen in the Library's digitized copy. https://searcharchives.bl.uk/catalog/040-001948673
 - [^wordbook1750]: *Messiah. An Oratorio. As it is Perform'd at the Theatre-Royal in Covent-Garden. Set to Musick by Mr. Handel* (London: J. Watts, sold by B. Dod, [1750]), p. 10; scan at the Internet Archive. https://archive.org/details/bim_eighteenth-century_messiah-an-oratorio-as_jennens-charles_1750
 - [^kjv]: The Holy Bible, King James Version, Isaiah 53:3 to 6, at Bible Gateway. https://www.biblegateway.com/passage/?search=Isaiah+53%3A3-6&version=KJV

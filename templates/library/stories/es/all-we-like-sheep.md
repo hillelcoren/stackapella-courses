@@ -2,7 +2,7 @@
 title: All We Like Sheep (El Mesías de Handel): voces SATB, letra e historia
 description: All We Like Sheep, coro de El Mesías de Handel (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con la letra explicada en español.
 lead: El coro rápido en Fa mayor de la segunda parte de El Mesías, donde las voces se dispersan como ovejas y se detienen en un final lento y grave. Cantamos las cuatro voces de Handel.
-translatedFrom: 519321be2f98
+translatedFrom: 3ee666ee1c99
 words: Isaías 53:6 (King James Version, 1611), elegido por Charles Jennens (1700 a 1773) para El Mesías
 tune: George Frideric Handel (1685 a 1759), El Mesías, 1741, a partir de su dúo italiano No, di voi non vo' fidarmi, de julio de 1741
 earliestPrinting: 1767, Londres, Randall and Abell, la primera partitura completa de El Mesías
@@ -77,7 +77,7 @@ Y el Señor ha cargado sobre él la maldad de todos nosotros.
 
 **Una nota contra los melismas.** Mientras una voz corre en "turned", otra suele cantar "ev'ry one to his own way" sobre una sola nota repetida, como las sopranos en los compases 13 y 14 [^prout1902]. Es casi una broma para el oído: una no va a ninguna parte mientras la otra corre en círculos. Si te toca la nota repetida, cántala ligera y con el ritmo exacto.
 
-**Nuestra versión.** Las notas son las cuatro voces de Handel tal como las imprime la edición de Prout, sin la orquesta [^prout1902]. Prout marca la parte rápida a 92 pulsos por minuto y el final lento a 60. Aquí cada canción tiene una sola velocidad, 92, así que escribimos las notas lentas con una vez y media su duración, lo que equivale a 61. Por eso un compás lento de la partitura impresa son aquí dos compases de tres. En la parte lenta, cuenta tres por cada blanca de tu partitura.
+**Nuestra versión.** Las notas son las cuatro voces de Handel tal como las imprime la edición de Prout, sin la orquesta [^prout1902]. Solo un ritmo no es de Prout: el de "and the" en el final lento, que explicamos más abajo. Prout marca la parte rápida a 92 pulsos por minuto y el final lento a 60. Aquí cada canción tiene una sola velocidad, 92, así que escribimos las notas lentas con una vez y media su duración, lo que equivale a 61. Por eso un compás lento de la partitura impresa son aquí dos compases de tres. En la parte lenta, cuenta tres por cada blanca de tu partitura.
 
 **Cómo ensayarlo.** Di primero los melismas despacio, con la sílaba "turn-", en grupos de cuatro notas, y luego canta cada grupo con un pequeño impulso en la primera. Su vocal no es la "u" española: es la de "bird" o "her". Ensaya el final por separado. Todos tienen que dejar el pulso rápido a la vez, en mitad del compás 76, así que conviene decidir antes quién da la nueva velocidad.
 
@@ -86,11 +86,11 @@ Y el Señor ha cargado sobre él la maldad de todos nosotros.
 Si tu partitura no coincide con lo que oyes, mira primero aquí. Canta lo que pida quien dirige tu coro.
 
 - **Compás 65, contraltos, "we have":** la edición de 1902 imprime dos notas para cada palabra, una grande y otra pequeña más abajo. Cantamos las grandes, Do y Si bemol. Las pequeñas, Do y Sol más graves, son "an alternative reading for male voices", una lectura alternativa para voces masculinas, dice Prout [^prout1902].
-- **El final lento, "and the":** Prout hace "the" muy corto, justo antes de "Lord". En la partitura del propio Handel dura el doble, una corchea [^prout1902][^autograph]. Las partituras que siguen a la de Handel tienen la nota más larga.
+- **El final lento, "and the", compases 76 a 80:** cantamos el ritmo del propio Handel: en su partitura "the" es una corchea [^autograph]. La mayoría de las partituras impresas que miramos llevan ese mismo ritmo, entre ellas la de Schirmer de 1912 [^schirmer1912]. La edición de Prout (Novello) alarga "and" y deja "the" en una semicorchea, que dura la mitad [^prout1902]. Si cantas con la edición de Prout, tu "the" llega un poco más tarde que el nuestro, así que pregunta a quien dirige tu coro cuál de los dos ritmos hay que cantar.
 
 ## ¿Sabías que...?
 
-- A Prout le parecía que el "the" corto sonaba mejor, y se fiaba de él por su origen. Lo tomó del Dr. Crotch, que había estudiado con un tal Dr. Randall, y Randall había tocado la viola en la orquesta del propio Handel [^prout1902].
+- A Prout le parecía que el "the" más corto de su edición sonaba mejor, y se fiaba de él por su origen. Lo tomó del Dr. Crotch, que había estudiado con un tal Dr. Randall, y Randall había tocado la viola en la orquesta del propio Handel [^prout1902].
 
 ## Cómo cantarla
 
@@ -126,6 +126,7 @@ Escucha a los bajos. La música rápida se detiene en un acorde de Do mayor en m
 ## Fuentes
 
 - [^prout1902]: G. F. Handel, *The Messiah*, edición de Ebenezer Prout, partitura completa (Londres: Novello and Company, copyright 1902), plancha 11570, prefacio (fechado en Londres, abril de 1902), p. iii sobre la primera partitura completa, p. vii sobre el Dr. Crotch y el Dr. Randall y p. xiii sobre el n.º 26, y n.º 26, coro "All we like sheep", pp. 177 a 192; ejemplar de la University of Toronto. https://archive.org/details/messiahsacredora00hand_0
+- [^schirmer1912]: G. F. Handel, *The Messiah*, partitura vocal para coro mixto a cuatro voces, solistas y piano, edición de T. Tertius Noble, "revised according to Handel's original score by Max Spicker" (Nueva York: G. Schirmer, 1912), "All we like sheep", final lento, p. 130; ejemplar del Princeton Theological Seminary. https://archive.org/details/messiahoratoriof00hand_0
 - [^autograph]: George Frideric Handel, *Messiah*, partitura autógrafa, 1741, British Library, R.M.20.f.2: folios 64r ("allegro moderato", "all we, like sheep") a 69r, con el compás tachado en el 67r y el final lento, "adag", desde el 68v, vistos en la copia digital de la biblioteca. https://searcharchives.bl.uk/catalog/040-001948673
 - [^wordbook1750]: *Messiah. An Oratorio. As it is Perform'd at the Theatre-Royal in Covent-Garden. Set to Musick by Mr. Handel* (Londres: J. Watts, vendido por B. Dod, [1750]), p. 10; escaneado en el Internet Archive. https://archive.org/details/bim_eighteenth-century_messiah-an-oratorio-as_jennens-charles_1750
 - [^kjv]: The Holy Bible, King James Version, Isaías 53:3 a 6, en Bible Gateway; las citas en español, de la Reina-Valera de 1909 (en el mismo sitio, versión RVA). https://www.biblegateway.com/passage/?search=Isaiah+53%3A3-6&version=KJV
