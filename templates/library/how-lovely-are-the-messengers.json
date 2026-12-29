@@ -28,7 +28,7 @@
  "licence": {
   "words": "public domain: the English words of St. Paul are by William Ball, \"an English litterateur, who died in London on May 14, 1869, aged 85, and deserves a place in a Dictionary of Music for having adapted to English words the librettos of various great musical compositions ... and especially Mendelssohn's 'St. Paul.'\" (Grove, A Dictionary of Music and Musicians, \"Ball, William\"). The words are after Romans 10:15 and 10:18, as the edition's book of words says (p. vi); above the music it has \"Rom. ix. 15, 18\", a misprint",
   "tune": "public domain: Felix Mendelssohn died 4 November 1847; St. Paul was first performed at Düsseldorf on 22 May 1836 (Wikipedia, \"St. Paul (oratorio)\") and first published in 1836 by Simrock in Bonn and J. A. Novello in London (IMSLP; Yale's library dates that edition 1837)",
-  "arrangement": "Mendelssohn's own four voice parts exactly as Novello's pocket edition prints them (No. 26, pp. 124 to 129; plate 8016; undated; it names no editor; public domain), read from the page images: every pitch, tie, rest and word of the singing, bars 1 to 74, with the printed punctuation, in Mendelssohn's key and at the print's tempo, Andante con moto, quaver = 132, which is 44 of the beats we count, a dotted crotchet each. The print has no bar numbers, so ours are counted from its first bar; the altos come in on the last quaver of bar 1. The orchestra is left out: it plays alone before that, and in bars 75 to 78, after the voices. The tenor staff is written an octave higher than it sounds. One slip of the print is put right: in bar 33 the tenor's first note, on \"peace\", has lost its dot, so the bar is a quaver short; the alto has the same rhythm there with its dot. No note is cut, moved or left out. Breaths are breath marks only, at the start of a word: after each rest, and after a printed comma, full stop or exclamation mark where the voice goes straight on, but not before two quick repeats of \"the\" (the bass in bar 33, the tenor in bar 36). Ours: the chords, read from the four voices, and from the piano part where fewer than four sing. For 4 singers only: no voice part divides anywhere. Accepted exceptions (singable.py --choir), all Mendelssohn's own writing: every note outside the beginner ranges (the soprano's F sharp 5 (bars 25, 28, 34 and 35, 52 and 53), G5 (bars 24 and 25, 28 and 29, 34, 49, 53), A5 (bar 54); the alto's D5 (bar 53), E5 (bar 53); the tenor's F sharp 4 (bars 27 and 28, 31, 36, 53), G4 (bars 31, 35, 50, 53); the bass's B3 (bars 12, 17, 20 and 21, 23, 25, 27, 34, 46 to 48, 52 to 56), C4 (bars 12, 16, 21, 54, 56), C sharp 4 (bar 27), D4 (bars 21, 27, 56)); the long lines, which choirs breathe as they need, dropping out one at a time; and the octave leaps and melismas as printed.",
+  "arrangement": "Mendelssohn's own four voice parts exactly as Novello's pocket edition prints them (No. 26, pp. 124 to 129; plate 8016; undated; it names no editor; public domain), read from the page images: every pitch, tie, rest and word of the singing, bars 1 to 74, with the printed punctuation, in Mendelssohn's key and at the print's tempo, Andante con moto, quaver = 132, which is 44 of the beats we count, a dotted crotchet each. The print has no bar numbers, so ours are counted from its first bar; the altos come in on the last quaver of bar 1. The orchestra is left out: it plays alone before that, and in bars 75 to 78, after the voices. The tenor staff is written an octave higher than it sounds. Two slips of the print are put right: in bar 32 the alto's first rest has a dot too many, so the bar is a quaver long; and in bar 33 the tenor's first note, on \"peace\", has lost its dot, so the bar is a quaver short; the alto has the same rhythm there with its dot. No note is cut, moved or left out. Breaths are breath marks only, at the start of a word: after each rest, and after a printed comma, full stop or exclamation mark where the voice goes straight on, but not before one quick repeat of \"the\" (the tenor in bar 36). Ours: the chords, read from the four voices, and from the piano part where fewer than four sing. For 4 singers only: no voice part divides anywhere. Accepted exceptions (singable.py --choir), all Mendelssohn's own writing: every note outside the beginner ranges (the soprano's F sharp 5 (bars 25, 28, 34 and 35, 52 and 53), G5 (bars 24 and 25, 28 and 29, 34, 49, 53), A5 (bar 54); the alto's D5 (bar 53), E5 (bar 53); the tenor's F sharp 4 (bars 27 and 28, 31, 36, 53), G4 (bars 31, 35, 50, 53); the bass's B3 (bars 12, 17, 20 and 21, 23, 25, 27, 34, 46 to 48, 52 to 56), C4 (bars 12, 16, 21, 54, 56), C sharp 4 (bar 27), D4 (bars 21, 27, 56)); the long lines, which choirs breathe as they need, dropping out one at a time; and the octave leaps and melismas as printed.",
   "recordings": "synthesized guides",
   "checked": null,
   "source": "Saint Paul, an Oratorio in Vocal Score, composed by F. Mendelssohn Bartholdy, \"The pianoforte accompaniment arranged by the composer\", \"Novello's Pocket Edition\" (London: Novello and Company, Limited; plate 8016), No. 26, Chorus, How lovely are the messengers, pp. 124 to 129; University of Toronto, Faculty of Music copy, archive.org/details/saintpauloratori00mend_0 (page images n142 to n147; title page n11; the words with their Bible references, p. vi, at n16)"
@@ -144,10 +144,10 @@
     ],
     [
      106,
-     113.666667
+     113.333333
     ],
     [
-     113.666667,
+     113.333333,
      122
     ]
    ]
@@ -423,7 +423,7 @@
    "beat": 30.333333,
    "root": 7,
    "quality": "maj",
-   "bass": 11
+   "bass": 2
   },
   {
    "beat": 31.333333,
@@ -843,7 +843,7 @@
    "beat": 82.333333,
    "root": 4,
    "quality": "dom7",
-   "bass": null
+   "bass": 2
   },
   {
    "beat": 83.666667,
@@ -885,7 +885,7 @@
    "beat": 90.333333,
    "root": 11,
    "quality": "dom7",
-   "bass": null
+   "bass": 9
   },
   {
    "beat": 91.666667,
@@ -4852,7 +4852,8 @@
       "beat": 64,
       "length": 0.333333,
       "pitch": 54,
-      "lyric": "the"
+      "lyric": "the",
+      "br": true
      },
      {
       "beat": 64.333333,
