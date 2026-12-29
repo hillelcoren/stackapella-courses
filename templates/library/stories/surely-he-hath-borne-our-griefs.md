@@ -27,7 +27,7 @@ Surely He Hath Borne Our Griefs is a short, stark chorus in F minor from Part Tw
 
 **The music.** Handel began Messiah on 22 August 1741, finished Part One on 28 August and Part Two on 6 September, so this chorus was written in the nine or so days between [^grove1880][^vickers2023]. In his own score it starts at the foot of a page, on the staves left empty under the end of the song "He was despised". He headed it "Largo e staccato", slow and detached [^autograph].
 
-**A change of mind.** In bars 7 and 8 Handel first wrote "hath born our griefs" a second time under the notes. Then he struck those words out and wrote "and carry'd our sorrows!" above them instead [^autograph].
+**A change of mind.** In bars 7 and 8 Handel first wrote "he hath born our griefs" a second time under the notes. Then he struck those words out and wrote "and carry'd our sorrows!" above them instead [^autograph].
 
 **First performances.** Messiah was first sung in the Music Hall in Fishamble Street, Dublin, on 13 April 1742, and in London at Covent Garden on 23 March 1743 [^grove1880][^vickers2023]. When it was given in Westminster Abbey on 29 May 1784, the music historian Charles Burney called this chorus "an admirable piece of learned counterpoint and modulation, and very expressive of the words" [^burney1785].
 

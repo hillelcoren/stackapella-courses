@@ -91,16 +91,16 @@ Otto Jahn, Mozart's 19th-century biographer, heard in the men's bars the torment
 
 **Tuning the end of each phrase.** When the three phrases of "Oro supplex" come to rest, in bars 29, 33 and 39, the voices have only two different notes, the root of the chord and its fifth. The note between them, which makes the chord minor or major, is in the orchestra [^mw1877]. Without the orchestra you will hear a bare, open sound. That is right: tune the fifth and leave it empty.
 
-**Our version.** Every note of the four voices is as the 1877 edition prints it [^mw1877]. The orchestra is left out, and where it plays alone we keep the rests, so count them. The score says only "Andante", at a walking pace, with no number [^mw1877]. Our speed, 60 beats a minute, is our own choice. Vincent Novello's old vocal score suggests an eighth note = 88, which is slower, 44 beats a minute [^novello].
+**Our version.** The four voices are as the 1877 edition prints them, except one note: the end of the sopranos' "benedictis" in bar 25, which we sing as Mozart's manuscript has it [^mw1877][^onb]. The orchestra is left out, and where it plays alone we keep the rests, so count them. The score says only "Andante", at a walking pace, with no number [^mw1877]. Our speed, 60 beats a minute, is our own choice. Vincent Novello's old vocal score suggests an eighth note = 88, which is slower, 44 beats a minute [^novello].
 
 **Practicing it.** Men: speak the words in rhythm first, long and short, with the short notes late and crisp. Women: sing your first "Voca" on one breath, with no swelling. Everyone: learn "Oro supplex" from the bass up, one voice at a time, and stop on every chord until you can hear it.
 
 ## Versions and other words
 
-The three old printings we compared differ in two places. If your copy has other notes than ours, sing what is in your copy, or ask your conductor.
+The three old printings we compared differ in two places. If your copy has other notes than ours, ask your conductor which to sing.
 
-- **Bar 8, the alto's "voca me":** C, B, B, C here, as in the 1877 edition and the first edition of 1800. Novello's vocal score has D, D, C [^mw1877][^bh1800][^novello].
-- **Bar 25, the soprano's last note of "benedictis":** C here, as in the 1877 edition. The 1800 edition and Novello's vocal score have A [^mw1877][^bh1800][^novello].
+- **Bar 8, the alto's "voca me":** if you sing from Novello's vocal score, you will see D, D, C. We sing C, B, B, C. That is what Mozart wrote in his manuscript, on fol. 83v, and what the 1800 and 1877 scores print [^novello][^onb][^bh1800][^mw1877].
+- **Bar 25, the soprano's last note of "benedictis":** we sing A, the same note as the altos, and so do Novello's vocal score and the 1800 edition. If your copy has C, it follows the 1877 edition. We chose A because Mozart's manuscript has it, on fol. 85r [^novello][^bh1800][^mw1877][^onb].
 
 ## Did you know?
 
@@ -121,7 +121,7 @@ It means "when the cursed have been silenced". The whole sentence is "Confutatis
 
 ### Did Mozart write the Confutatis himself?
 
-The voices, yes. His manuscript in Vienna has all four voice parts and the bass line in his own hand [^onb][^koechel1862]. He died before he could finish the orchestra. Joseph Eybler added some instruments, and Franz Xaver Süssmayr completed it [^jahn][^nowak]. What you practice here is the four voice parts only, as the 1877 edition prints them [^mw1877].
+The voices, yes. His manuscript in Vienna has all four voice parts and the bass line in his own hand [^onb][^koechel1862]. He died before he could finish the orchestra. Joseph Eybler added some instruments, and Franz Xaver Süssmayr completed it [^jahn][^nowak]. What you practice here is the four voice parts only, from the 1877 edition, with one note taken from his manuscript [^mw1877][^onb].
 
 ### Did Mozart dictate the Confutatis to Salieri?
 

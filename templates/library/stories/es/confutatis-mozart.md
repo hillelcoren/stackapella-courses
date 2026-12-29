@@ -16,7 +16,7 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: confutatis mozart | confutatis mozart letra | confutatis mozart letra en español | confutatis mozart traducción | confutatis maledictis significado | confutatis mozart contralto | confutatis mozart tenor | confutatis mozart partitura coro | voca me cum benedictis significado | oro supplex et acclinis significado | confutatis requiem de mozart | confutatis amadeus película
-translatedFrom: 091d30799fc2
+translatedFrom: 0ccc633693c1
 original: El borrador autógrafo de Mozart de la Secuencia del Réquiem; el Confutatis está en los fol. 83r a 86r, Biblioteca Nacional de Austria | https://data.onb.ac.at/rep/10040BE4 || La edición de 1877 preparada por Johannes Brahms, p. 42, Internet Archive | https://archive.org/details/imslp-in-d-minor-k626-mozart-wolfgang-amadeus
 ---
 
@@ -92,16 +92,16 @@ Otto Jahn, biógrafo de Mozart del siglo XIX, oyó en los compases de los hombre
 
 **Afinar el final de cada frase.** Cuando las tres frases de "Oro supplex" llegan a reposar, en los compases 29, 33 y 39, las voces solo tienen dos notas distintas, la fundamental del acorde y su quinta. La nota intermedia, la que hace el acorde menor o mayor, está en la orquesta [^mw1877]. Sin la orquesta oirás un sonido desnudo y abierto. Así debe ser: afina la quinta y déjala vacía.
 
-**Nuestra versión.** Cada nota de las cuatro voces es la que imprime la edición de 1877 [^mw1877]. Se omite la orquesta, y donde toca sola dejamos los silencios, así que cuéntalos. La partitura solo dice "Andante", al paso, sin ninguna cifra [^mw1877]. Nuestra velocidad, 60 tiempos por minuto, es elección nuestra. La antigua partitura vocal de Vincent Novello propone corchea = 88, que es más lento, 44 tiempos por minuto [^novello].
+**Nuestra versión.** Las cuatro voces son las que imprime la edición de 1877, salvo una nota: el final de "benedictis" de las sopranos en el compás 25, que cantamos como está en el manuscrito de Mozart [^mw1877][^onb]. Se omite la orquesta, y donde toca sola dejamos los silencios, así que cuéntalos. La partitura solo dice "Andante", al paso, sin ninguna cifra [^mw1877]. Nuestra velocidad, 60 tiempos por minuto, es elección nuestra. La antigua partitura vocal de Vincent Novello propone corchea = 88, que es más lento, 44 tiempos por minuto [^novello].
 
 **Cómo ensayarlo.** Si eres tenor o bajo, di primero la letra con su ritmo, larga y corta, con las notas cortas tarde y precisas. Si eres soprano o contralto, canta el primer "Voca" en una sola respiración, sin crecer. Sea cual sea tu voz, aprende "Oro supplex" desde los bajos hacia arriba, una voz tras otra, y detente en cada acorde hasta que lo oigas.
 
 ## Versiones y otras letras
 
-Las tres impresiones antiguas que hemos comparado difieren en dos lugares. Si las notas de tu partitura no son las nuestras, canta lo que hay en ella, o pregunta a quien dirige.
+Las tres impresiones antiguas que hemos comparado difieren en dos lugares. Si las notas de tu partitura no son las nuestras, pregunta a quien dirige cuáles cantar.
 
-- **Compás 8, el "voca me" de las contraltos:** aquí Do, Si, Si, Do, como en la edición de 1877 y en la primera, de 1800. La partitura vocal de Novello tiene Re, Re, Do [^mw1877][^bh1800][^novello].
-- **Compás 25, la última nota de "benedictis" de las sopranos:** aquí Do, como en la edición de 1877. La de 1800 y la partitura vocal de Novello tienen La [^mw1877][^bh1800][^novello].
+- **Compás 8, el "voca me" de las contraltos:** si cantas con la partitura vocal de Novello, en ella leerás Re, Re, Do. Nosotros cantamos Do, Si, Si, Do. Es lo que Mozart escribió en su manuscrito, en el fol. 83v, y lo que imprimen las partituras de 1800 y 1877 [^novello][^onb][^bh1800][^mw1877].
+- **Compás 25, la última nota de "benedictis" de las sopranos:** cantamos La, la misma nota que las contraltos, igual que la partitura vocal de Novello y la edición de 1800. Si tu partitura tiene Do, es porque sigue la edición de 1877. Elegimos La porque es lo que tiene el manuscrito de Mozart, en el fol. 85r [^novello][^bh1800][^mw1877][^onb].
 
 ## ¿Sabías que...?
 
@@ -122,7 +122,7 @@ Significa "cuando los malditos hayan sido reducidos al silencio". La frase enter
 
 ### ¿Escribió Mozart el Confutatis?
 
-Las voces, sí. Su manuscrito de Viena tiene las cuatro voces y la línea del bajo de su puño y letra [^onb][^koechel1862]. Murió antes de poder terminar la orquesta. Joseph Eybler añadió algunos instrumentos, y Franz Xaver Süssmayr la completó [^jahn][^nowak]. Lo que ensayas aquí son solo las cuatro voces, tal como las imprime la edición de 1877 [^mw1877].
+Las voces, sí. Su manuscrito de Viena tiene las cuatro voces y la línea del bajo de su puño y letra [^onb][^koechel1862]. Murió antes de poder terminar la orquesta. Joseph Eybler añadió algunos instrumentos, y Franz Xaver Süssmayr la completó [^jahn][^nowak]. Lo que ensayas aquí son solo las cuatro voces, de la edición de 1877, con una nota tomada de su manuscrito [^mw1877][^onb].
 
 ### ¿Dictó Mozart el Confutatis a Salieri?
 

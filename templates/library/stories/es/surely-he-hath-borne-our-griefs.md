@@ -16,7 +16,7 @@ updated: 2026-12-29
 checked: 2026-12-29
 reviewed: true
 searches: surely he hath borne our griefs handel | surely he hath borne our griefs letra en español | surely he hath borne our griefs significado | surely he hath borne our griefs contralto | surely he hath borne our griefs partitura coro | el mesías de handel isaías 53 | ciertamente llevó él nuestras enfermedades handel | coros de el mesías para viernes santo
-translatedFrom: 69f7c82201fa
+translatedFrom: 7e8ac7cade45
 original: La partitura autógrafa de El Mesías (1741), British Library, R.M.20.f.2; este coro está en los folios 58 a 60 | https://searcharchives.bl.uk/catalog/040-001948673 || La partitura completa de El Mesías de Ebenezer Prout (Novello, 1902), n.º 24, p. 162, Internet Archive | https://archive.org/details/messiahsacredora00hand_0/page/n188/mode/1up
 ---
 
@@ -28,7 +28,7 @@ Surely He Hath Borne Our Griefs ("Ciertamente él ha llevado nuestras penas") es
 
 **La música.** Handel empezó El Mesías el 22 de agosto de 1741, terminó la primera parte el 28 de agosto y la segunda el 6 de septiembre, así que este coro se escribió en los nueve días, más o menos, que hay en medio [^grove1880][^vickers2023]. En su propia partitura empieza al pie de una página, en los pentagramas que quedaban vacíos bajo el final del aria "He was despised". Lo encabezó "Largo e staccato", lento y con las notas separadas [^autograph].
 
-**Un cambio de idea.** En los compases 7 y 8 Handel escribió primero "hath born our griefs" por segunda vez bajo las notas. Luego tachó esas palabras y escribió encima "and carry'd our sorrows!" [^autograph].
+**Un cambio de idea.** En los compases 7 y 8 Handel escribió primero "he hath born our griefs" por segunda vez bajo las notas. Luego tachó esas palabras y escribió encima "and carry'd our sorrows!" [^autograph].
 
 **Primeras interpretaciones.** El Mesías se cantó por primera vez en el Music Hall de Fishamble Street, en Dublín, el 13 de abril de 1742, y en Londres, en Covent Garden, el 23 de marzo de 1743 [^grove1880][^vickers2023]. Cuando se interpretó en la abadía de Westminster el 29 de mayo de 1784, el historiador de la música Charles Burney llamó a este coro "an admirable piece of learned counterpoint and modulation, and very expressive of the words", una pieza admirable de contrapunto y modulación sabios, y muy expresiva de la letra [^burney1785].
 
