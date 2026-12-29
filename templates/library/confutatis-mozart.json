@@ -1,0 +1,2681 @@
+{
+ "id": "confutatis-mozart",
+ "version": 1,
+ "reviewed": false,
+ "title": "Confutatis (Mozart Requiem)",
+ "aliases": [
+  "Confutatis maledictis",
+  "Voca me cum benedictis",
+  "Oro supplex et acclinis"
+ ],
+ "description": "The Confutatis from Mozart's Requiem, in Latin, for 4 singers, in the four voice parts Mozart wrote, as the 1877 Breitkopf & Härtel complete edition prints them. The basses and tenors hurl \"Confutatis maledictis\" back and forth; the sopranos and altos answer almost in a whisper, \"Voca me\"; then all four sink through strange, sliding chords on \"Oro supplex\" and come to rest in F major. The orchestra is left out, and its bars alone are kept as rests.",
+ "language": "la",
+ "difficulty": "advanced",
+ "genre": [
+  "classical",
+  "sacred",
+  "choral"
+ ],
+ "style": "straight",
+ "tempo": 60,
+ "key": "Am",
+ "timeSignature": "4/4",
+ "pickupBeats": 0,
+ "credits": {
+  "words": "the Latin sequence Dies irae, its stanzas \"Confutatis maledictis\" and \"Oro supplex\", from the Requiem Mass",
+  "tune": "Wolfgang Amadeus Mozart, Requiem K. 626 (1791), completed by Franz Xaver Süssmayr",
+  "arrangement": "Mozart's own four voice parts (Mozarts Werke, Serie XXIV, Breitkopf & Härtel, 1877)"
+ },
+ "licence": {
+  "words": "public domain: the medieval Latin sequence Dies irae (13th century or earlier), sung as the 1877 edition prints it under the notes. From bar 26 the print gives the alto no words of its own; the alto sings the words the other parts sing there.",
+  "tune": "public domain: Mozart died 1791, Süssmayr died 1803",
+  "arrangement": "Mozart's own four voice parts (his draft of the Sequence has the voice parts and the bass in full; Süssmayr completed the orchestra; both public domain) as Mozarts Werke, Serie XXIV, No. 1 prints them (Leipzig: Breitkopf & Härtel, plate W.A.M. 626; edited by Johannes Brahms, died 1897, public domain), pp. 42 to 50: every pitch, rhythm, tie, rest and syllable of bars 1 to 39, with the Latin words and punctuation as printed. This print marks Mozart's own hand (M.) and Süssmayr's (S.), and the voices are marked (M.). No note is cut or shortened. Ours: the orchestra is left out, and the bars where it plays alone are kept as rests, so our bars are the print's. The print ends with a 40th bar of rests before the Lacrimosa; ours ends on the choir's last \"nis!\" in bar 39. One place where printings differ: in bar 8 the alto sings C, B, B, C on \"voca me\" as this edition prints it; Vincent Novello's vocal score has D, D, C. The tempo is ours, 60 to a crotchet: the print says only \"Andante\"; Novello's vocal score marks it slower, quaver = 88. Breaths are breath marks only, at the start of a word: before each line of words, after each rest, and after a comma where the voices go straight on. The chords are ours, read from the four voices, and from the strings where the voices rest. For 4 singers only, as written: no voice part divides anywhere; the men sing alone in bars 1 to 6 and 11 to 16 and the women in bars 7 to 10 and 17 to 25, but for the basses' first \"Con-fu\" of bar 10. Accepted exceptions (singable.py --choir), all Mozart's own writing: every note outside the beginner ranges (the soprano's F5 (bars 8, 10, 19 to 21), G5 (bar 20); the alto's C sharp 5 (bar 20), D5 (bars 19 and 20); the tenor's F sharp 4 (bar 11), G4 (bars 11, 13), G sharp 4 (bar 12), A4 (bar 12); the bass's B3 (bars 2 and 3, 11 and 12, 14 and 15), C4 (bars 1, 3, 5, 10, 13 to 15), C sharp 4 (bars 12, 14), D4 (bars 2 to 5, 11, 13, 15), E4 (bars 3, 12 and 13)); the long lines, which choirs breathe as they need, dropping out one at a time; and the octave leaps and melismas as printed.",
+  "recordings": "synthesized guides",
+  "checked": null,
+  "source": "Wolfgang Amadeus Mozart's Werke, Serie 24, No. 1, Requiem, Partitur (Leipzig: Breitkopf & Härtel; plate W.A.M. 626; 1877 and Brahms as editor by IMSLP's record of the same file), Confutatis, pp. 42 to 50, read from archive.org/details/imslp-in-d-minor-k626-mozart-wolfgang-amadeus (page images 34 to 42); compared with Vincent Novello's vocal score (Boston: Oliver Ditson & Co., undated), pp. 30 to 33, archive.org/details/mozartscelebrate00moza_0 (page images 36 to 39)"
+ },
+ "verified": {
+  "date": "2026-12-29",
+  "source": "Mozarts Werke, Serie XXIV, No. 1 (Leipzig: Breitkopf & Härtel, 1877), Confutatis"
+ },
+ "makers": [
+  {
+   "name": "Wolfgang Amadeus Mozart",
+   "role": "music",
+   "died": 1791,
+   "nationality": "AT"
+  },
+  {
+   "name": "Franz Xaver Süssmayr",
+   "role": "music",
+   "died": 1803,
+   "nationality": "AT"
+  },
+  {
+   "name": "Johannes Brahms",
+   "role": "edition",
+   "died": 1897,
+   "nationality": "DE"
+  }
+ ],
+ "firstPublished": {
+  "year": 1800,
+  "country": "DE"
+ },
+ "order": [
+  "soprano",
+  "alto",
+  "bass",
+  "tenor"
+ ],
+ "voicings": {
+  "4": [
+   "soprano",
+   "alto",
+   "tenor",
+   "bass"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Confutatis maledictis",
+   "startBeat": 1,
+   "endBeat": 22,
+   "phrases": [
+    [
+     1,
+     9
+    ],
+    [
+     9,
+     17
+    ],
+    [
+     17,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Voca me",
+   "startBeat": 24,
+   "endBeat": 39,
+   "phrases": [
+    [
+     24,
+     32
+    ],
+    [
+     32,
+     39
+    ]
+   ]
+  },
+  {
+   "name": "Confutatis, again",
+   "startBeat": 39,
+   "endBeat": 62,
+   "phrases": [
+    [
+     39,
+     47
+    ],
+    [
+     47,
+     57
+    ],
+    [
+     57,
+     62
+    ]
+   ]
+  },
+  {
+   "name": "Voca me, again",
+   "startBeat": 64,
+   "endBeat": 97,
+   "phrases": [
+    [
+     64,
+     73.5
+    ],
+    [
+     73.5,
+     79
+    ],
+    [
+     79,
+     84
+    ],
+    [
+     84,
+     88
+    ],
+    [
+     88,
+     97
+    ]
+   ]
+  },
+  {
+   "name": "Oro supplex",
+   "startBeat": 100,
+   "endBeat": 113,
+   "phrases": [
+    [
+     100,
+     113
+    ]
+   ]
+  },
+  {
+   "name": "Cor contritum",
+   "startBeat": 116,
+   "endBeat": 129,
+   "phrases": [
+    [
+     116,
+     129
+    ]
+   ]
+  },
+  {
+   "name": "Gere curam",
+   "startBeat": 132,
+   "endBeat": 153,
+   "phrases": [
+    [
+     132,
+     140
+    ],
+    [
+     140,
+     153
+    ]
+   ]
+  }
+ ],
+ "chords": [
+  {
+   "beat": 0,
+   "root": 9,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 4,
+   "root": 4,
+   "quality": "dom7",
+   "bass": 11
+  },
+  {
+   "beat": 8,
+   "root": 9,
+   "quality": "min",
+   "bass": 0
+  },
+  {
+   "beat": 12,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 16,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 18,
+   "root": 9,
+   "quality": "min",
+   "bass": 4
+  },
+  {
+   "beat": 20,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 24,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28,
+   "root": 7,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 30,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 36,
+   "root": 7,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 38,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 39,
+   "root": 0,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 40,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 41,
+   "root": 7,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 42,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 43,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 44,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 45,
+   "root": 9,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 46,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 47,
+   "root": 4,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 48,
+   "root": 5,
+   "quality": "maj7",
+   "bass": 9
+  },
+  {
+   "beat": 49,
+   "root": 7,
+   "quality": "dom7",
+   "bass": 11
+  },
+  {
+   "beat": 50,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 51,
+   "root": 0,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 52,
+   "root": 2,
+   "quality": "dom7",
+   "bass": 6
+  },
+  {
+   "beat": 53,
+   "root": 4,
+   "quality": "dom7",
+   "bass": 8
+  },
+  {
+   "beat": 54,
+   "root": 9,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 55,
+   "root": 1,
+   "quality": "dim7",
+   "bass": 7
+  },
+  {
+   "beat": 56,
+   "root": 2,
+   "quality": "maj",
+   "bass": 6
+  },
+  {
+   "beat": 58,
+   "root": 5,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 60,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 64,
+   "root": 9,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 68,
+   "root": 11,
+   "quality": "hdim7",
+   "bass": null
+  },
+  {
+   "beat": 69,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 70,
+   "root": 9,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 70.5,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 71,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 74,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 76,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 78,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 80,
+   "root": 7,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 82,
+   "root": 0,
+   "quality": "maj7",
+   "bass": null
+  },
+  {
+   "beat": 84,
+   "root": 5,
+   "quality": "maj7",
+   "bass": null
+  },
+  {
+   "beat": 86,
+   "root": 11,
+   "quality": "hdim7",
+   "bass": null
+  },
+  {
+   "beat": 88,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 90,
+   "root": 9,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 91,
+   "root": 11,
+   "quality": "hdim7",
+   "bass": null
+  },
+  {
+   "beat": 92,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 93,
+   "root": 9,
+   "quality": "min",
+   "bass": 4
+  },
+  {
+   "beat": 94,
+   "root": 4,
+   "quality": "sus4",
+   "bass": null
+  },
+  {
+   "beat": 95,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 96,
+   "root": 9,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 100,
+   "root": 3,
+   "quality": "dim7",
+   "bass": null
+  },
+  {
+   "beat": 104,
+   "root": 3,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 108,
+   "root": 8,
+   "quality": "min",
+   "bass": 3
+  },
+  {
+   "beat": 110,
+   "root": 3,
+   "quality": "sus4",
+   "bass": null
+  },
+  {
+   "beat": 111,
+   "root": 3,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 112,
+   "root": 8,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 116,
+   "root": 2,
+   "quality": "dim7",
+   "bass": null
+  },
+  {
+   "beat": 120,
+   "root": 2,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 124,
+   "root": 7,
+   "quality": "min",
+   "bass": 2
+  },
+  {
+   "beat": 126,
+   "root": 2,
+   "quality": "sus4",
+   "bass": null
+  },
+  {
+   "beat": 127,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 128,
+   "root": 7,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 132,
+   "root": 1,
+   "quality": "dim7",
+   "bass": null
+  },
+  {
+   "beat": 136,
+   "root": 1,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 138,
+   "root": 6,
+   "quality": "min",
+   "bass": 1
+  },
+  {
+   "beat": 140,
+   "root": 0,
+   "quality": "dim7",
+   "bass": null
+  },
+  {
+   "beat": 144,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 146,
+   "root": 5,
+   "quality": "min",
+   "bass": 0
+  },
+  {
+   "beat": 148,
+   "root": 0,
+   "quality": "sus4",
+   "bass": null
+  },
+  {
+   "beat": 150,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 152,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "parts": [
+  {
+   "key": "soprano",
+   "name": "Soprano",
+   "melody": true,
+   "range": {
+    "low": 64,
+    "high": 79
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 24,
+      "length": 3.5,
+      "pitch": 76,
+      "lyric": "Vo-",
+      "br": true
+     },
+     {
+      "beat": 27.5,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "ca,"
+     },
+     {
+      "beat": 28,
+      "length": 1.5,
+      "pitch": 77,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 29.5,
+      "length": 0.5,
+      "pitch": 77,
+      "lyric": "ca"
+     },
+     {
+      "beat": 30,
+      "length": 1,
+      "pitch": 76,
+      "lyric": "me,"
+     },
+     {
+      "beat": 32,
+      "length": 1.5,
+      "pitch": 76,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 33.5,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "ca"
+     },
+     {
+      "beat": 34,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "me"
+     },
+     {
+      "beat": 34.5,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "cum"
+     },
+     {
+      "beat": 35,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "be-"
+     },
+     {
+      "beat": 35.5,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "ne-"
+     },
+     {
+      "beat": 36,
+      "length": 2,
+      "pitch": 77,
+      "lyric": "di-"
+     },
+     {
+      "beat": 38,
+      "length": 1,
+      "pitch": 76,
+      "lyric": "ctis."
+     },
+     {
+      "beat": 64,
+      "length": 3.5,
+      "pitch": 72,
+      "lyric": "Vo-",
+      "br": true
+     },
+     {
+      "beat": 67.5,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "ca,"
+     },
+     {
+      "beat": 68,
+      "length": 1.5,
+      "pitch": 74,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 69.5,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "ca"
+     },
+     {
+      "beat": 70,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "me"
+     },
+     {
+      "beat": 70.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "cum"
+     },
+     {
+      "beat": 71,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "be-"
+     },
+     {
+      "beat": 71.5,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "ne-"
+     },
+     {
+      "beat": 72,
+      "length": 1,
+      "pitch": 77,
+      "lyric": "di-"
+     },
+     {
+      "beat": 73,
+      "length": 0.5,
+      "pitch": 77,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 73.5,
+      "length": 0.5,
+      "pitch": 77,
+      "lyric": "cum",
+      "br": true
+     },
+     {
+      "beat": 74,
+      "length": 1,
+      "pitch": 77,
+      "lyric": "be-"
+     },
+     {
+      "beat": 75,
+      "length": 1,
+      "pitch": 77,
+      "lyric": "ne-"
+     },
+     {
+      "beat": 76,
+      "length": 2,
+      "pitch": 79,
+      "lyric": "di-"
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 77,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 79,
+      "length": 2.5,
+      "pitch": 77,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 81.5,
+      "length": 0.5,
+      "pitch": 77,
+      "lyric": "ca"
+     },
+     {
+      "beat": 82,
+      "length": 1,
+      "pitch": 76,
+      "lyric": "me,"
+     },
+     {
+      "beat": 84,
+      "length": 1.5,
+      "pitch": 76,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 85.5,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "ca"
+     },
+     {
+      "beat": 86,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "me,"
+     },
+     {
+      "beat": 88,
+      "length": 1.5,
+      "pitch": 74,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 89.5,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "ca"
+     },
+     {
+      "beat": 90,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "me"
+     },
+     {
+      "beat": 90.5,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "cum"
+     },
+     {
+      "beat": 91,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "be-"
+     },
+     {
+      "beat": 91.5,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "ne-"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "di-"
+     },
+     {
+      "beat": 93,
+      "length": 1,
+      "pitch": 72
+     },
+     {
+      "beat": 94,
+      "length": 2,
+      "pitch": 71
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "ctis."
+     },
+     {
+      "beat": 102,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "O-",
+      "br": true
+     },
+     {
+      "beat": 103,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ro"
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "sup-"
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "plex"
+     },
+     {
+      "beat": 106,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "et"
+     },
+     {
+      "beat": 107,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "ac-"
+     },
+     {
+      "beat": 108,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "cli-"
+     },
+     {
+      "beat": 109,
+      "length": 2,
+      "pitch": 68
+     },
+     {
+      "beat": 111,
+      "length": 1,
+      "pitch": 67
+     },
+     {
+      "beat": 112,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "nis,"
+     },
+     {
+      "beat": 118,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "cor",
+      "br": true
+     },
+     {
+      "beat": 119,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "con-"
+     },
+     {
+      "beat": 120,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "tri-"
+     },
+     {
+      "beat": 121,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "tum"
+     },
+     {
+      "beat": 122,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "qua-"
+     },
+     {
+      "beat": 123,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "si"
+     },
+     {
+      "beat": 124,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ci-"
+     },
+     {
+      "beat": 125,
+      "length": 2,
+      "pitch": 67
+     },
+     {
+      "beat": 127,
+      "length": 1,
+      "pitch": 66
+     },
+     {
+      "beat": 128,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "nis."
+     },
+     {
+      "beat": 134,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "Ge-",
+      "br": true
+     },
+     {
+      "beat": 135,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "re"
+     },
+     {
+      "beat": 136,
+      "length": 2,
+      "pitch": 68,
+      "lyric": "cu-"
+     },
+     {
+      "beat": 138,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "ram,"
+     },
+     {
+      "beat": 142,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "ge-",
+      "br": true
+     },
+     {
+      "beat": 143,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "re"
+     },
+     {
+      "beat": 144,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "cu-"
+     },
+     {
+      "beat": 145,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "ram"
+     },
+     {
+      "beat": 146,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "me-"
+     },
+     {
+      "beat": 147,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "i"
+     },
+     {
+      "beat": 148,
+      "length": 2,
+      "pitch": 65,
+      "lyric": "fi-"
+     },
+     {
+      "beat": 150,
+      "length": 2,
+      "pitch": 64
+     },
+     {
+      "beat": 152,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "nis!"
+     }
+    ]
+   }
+  },
+  {
+   "key": "alto",
+   "name": "Alto",
+   "range": {
+    "low": 60,
+    "high": 74
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 24,
+      "length": 3.5,
+      "pitch": 72,
+      "lyric": "Vo-",
+      "br": true
+     },
+     {
+      "beat": 27.5,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "ca,"
+     },
+     {
+      "beat": 28,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 29,
+      "length": 0.5,
+      "pitch": 71
+     },
+     {
+      "beat": 29.5,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "ca"
+     },
+     {
+      "beat": 30,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "me,"
+     },
+     {
+      "beat": 32,
+      "length": 1.5,
+      "pitch": 72,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 33.5,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "ca"
+     },
+     {
+      "beat": 34,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "me"
+     },
+     {
+      "beat": 34.5,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "cum"
+     },
+     {
+      "beat": 35,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "be-"
+     },
+     {
+      "beat": 35.5,
+      "length": 0.5,
+      "pitch": 72,
+      "lyric": "ne-"
+     },
+     {
+      "beat": 36,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "di-"
+     },
+     {
+      "beat": 37,
+      "length": 1,
+      "pitch": 71
+     },
+     {
+      "beat": 38,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "ctis."
+     },
+     {
+      "beat": 64,
+      "length": 3.5,
+      "pitch": 69,
+      "lyric": "Vo-",
+      "br": true
+     },
+     {
+      "beat": 67.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "ca,"
+     },
+     {
+      "beat": 68,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 69,
+      "length": 0.5,
+      "pitch": 68
+     },
+     {
+      "beat": 69.5,
+      "length": 0.5,
+      "pitch": 68,
+      "lyric": "ca"
+     },
+     {
+      "beat": 70,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "me,"
+     },
+     {
+      "beat": 72,
+      "length": 1.5,
+      "pitch": 69,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 73.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "ca"
+     },
+     {
+      "beat": 74,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "me"
+     },
+     {
+      "beat": 74.5,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "cum"
+     },
+     {
+      "beat": 75,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "be-"
+     },
+     {
+      "beat": 75.5,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "ne-"
+     },
+     {
+      "beat": 76,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "di-"
+     },
+     {
+      "beat": 77,
+      "length": 1,
+      "pitch": 73
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 81,
+      "length": 2.5,
+      "pitch": 71,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 83.5,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "ca"
+     },
+     {
+      "beat": 84,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "me,"
+     },
+     {
+      "beat": 86,
+      "length": 1.5,
+      "pitch": 69,
+      "lyric": "vo-",
+      "br": true
+     },
+     {
+      "beat": 87.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "ca"
+     },
+     {
+      "beat": 88,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "me"
+     },
+     {
+      "beat": 89,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "cum"
+     },
+     {
+      "beat": 90,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "be-"
+     },
+     {
+      "beat": 91,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ne-"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "di-"
+     },
+     {
+      "beat": 93,
+      "length": 2,
+      "pitch": 69
+     },
+     {
+      "beat": 95,
+      "length": 1,
+      "pitch": 68
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ctis."
+     },
+     {
+      "beat": 102,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "O-",
+      "br": true
+     },
+     {
+      "beat": 103,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "ro"
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "sup-"
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "plex"
+     },
+     {
+      "beat": 106,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "et"
+     },
+     {
+      "beat": 107,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "ac-"
+     },
+     {
+      "beat": 108,
+      "length": 4,
+      "pitch": 63,
+      "lyric": "cli-"
+     },
+     {
+      "beat": 112,
+      "length": 1,
+      "pitch": 63,
+      "lyric": "nis,"
+     },
+     {
+      "beat": 118,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "cor",
+      "br": true
+     },
+     {
+      "beat": 119,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "con-"
+     },
+     {
+      "beat": 120,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "tri-"
+     },
+     {
+      "beat": 121,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "tum"
+     },
+     {
+      "beat": 122,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "qua-"
+     },
+     {
+      "beat": 123,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "si"
+     },
+     {
+      "beat": 124,
+      "length": 4,
+      "pitch": 62,
+      "lyric": "ci-"
+     },
+     {
+      "beat": 128,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "nis."
+     },
+     {
+      "beat": 134,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Ge-",
+      "br": true
+     },
+     {
+      "beat": 135,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "re"
+     },
+     {
+      "beat": 136,
+      "length": 2,
+      "pitch": 65,
+      "lyric": "cu-"
+     },
+     {
+      "beat": 138,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "ram,"
+     },
+     {
+      "beat": 142,
+      "length": 1,
+      "pitch": 63,
+      "lyric": "ge-",
+      "br": true
+     },
+     {
+      "beat": 143,
+      "length": 1,
+      "pitch": 63,
+      "lyric": "re"
+     },
+     {
+      "beat": 144,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "cu-"
+     },
+     {
+      "beat": 145,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "ram"
+     },
+     {
+      "beat": 146,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "me-"
+     },
+     {
+      "beat": 147,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "i"
+     },
+     {
+      "beat": 148,
+      "length": 4,
+      "pitch": 60,
+      "lyric": "fi-"
+     },
+     {
+      "beat": 152,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "nis!"
+     }
+    ]
+   }
+  },
+  {
+   "key": "tenor",
+   "name": "Tenor",
+   "range": {
+    "low": 52,
+    "high": 69
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 3,
+      "length": 0.75,
+      "pitch": 60,
+      "lyric": "Con-",
+      "br": true
+     },
+     {
+      "beat": 3.75,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "fu-"
+     },
+     {
+      "beat": 4,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "ta-"
+     },
+     {
+      "beat": 5,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "tis"
+     },
+     {
+      "beat": 7,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "ma-",
+      "br": true
+     },
+     {
+      "beat": 7.75,
+      "length": 0.25,
+      "pitch": 59,
+      "lyric": "le-"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "di-"
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 13,
+      "length": 0.75,
+      "pitch": 65,
+      "lyric": "flam-",
+      "br": true
+     },
+     {
+      "beat": 13.75,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "mis"
+     },
+     {
+      "beat": 14,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "a-"
+     },
+     {
+      "beat": 14.75,
+      "length": 0.25,
+      "pitch": 60,
+      "lyric": "cri-"
+     },
+     {
+      "beat": 15,
+      "length": 0.75,
+      "pitch": 59,
+      "lyric": "bus"
+     },
+     {
+      "beat": 15.75,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "ad-"
+     },
+     {
+      "beat": 16,
+      "length": 0.75,
+      "pitch": 56,
+      "lyric": "di-"
+     },
+     {
+      "beat": 16.75,
+      "length": 0.25,
+      "pitch": 52,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 17,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "flam-",
+      "br": true
+     },
+     {
+      "beat": 17.75,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "mis"
+     },
+     {
+      "beat": 18,
+      "length": 0.75,
+      "pitch": 63,
+      "lyric": "a-"
+     },
+     {
+      "beat": 18.75,
+      "length": 0.25,
+      "pitch": 63,
+      "lyric": "cri-"
+     },
+     {
+      "beat": 19,
+      "length": 0.75,
+      "pitch": 63,
+      "lyric": "bus"
+     },
+     {
+      "beat": 19.75,
+      "length": 0.25,
+      "pitch": 63,
+      "lyric": "ad-"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "di-"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "ctis."
+     },
+     {
+      "beat": 41,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "Con-",
+      "br": true
+     },
+     {
+      "beat": 41.75,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "fu-"
+     },
+     {
+      "beat": 42,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "ta-"
+     },
+     {
+      "beat": 43,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "tis"
+     },
+     {
+      "beat": 45,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "ma-",
+      "br": true
+     },
+     {
+      "beat": 45.75,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "le-"
+     },
+     {
+      "beat": 46,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "di-"
+     },
+     {
+      "beat": 47,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 48,
+      "length": 1.5,
+      "pitch": 65,
+      "lyric": "flam-",
+      "br": true
+     },
+     {
+      "beat": 49.5,
+      "length": 0.5,
+      "pitch": 67,
+      "lyric": "mis"
+     },
+     {
+      "beat": 50,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "a-"
+     },
+     {
+      "beat": 50.75,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "cri-"
+     },
+     {
+      "beat": 51,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "bus"
+     },
+     {
+      "beat": 51.75,
+      "length": 0.25,
+      "pitch": 65,
+      "lyric": "ad-"
+     },
+     {
+      "beat": 52,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "di-"
+     },
+     {
+      "beat": 52.75,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 53,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "con-",
+      "br": true
+     },
+     {
+      "beat": 53.75,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "fu-"
+     },
+     {
+      "beat": 54,
+      "length": 0.75,
+      "pitch": 60,
+      "lyric": "ta-"
+     },
+     {
+      "beat": 54.75,
+      "length": 0.25,
+      "pitch": 60,
+      "lyric": "tis"
+     },
+     {
+      "beat": 55,
+      "length": 0.75,
+      "pitch": 58,
+      "lyric": "ma-"
+     },
+     {
+      "beat": 55.75,
+      "length": 0.25,
+      "pitch": 58,
+      "lyric": "le-"
+     },
+     {
+      "beat": 56,
+      "length": 0.75,
+      "pitch": 57,
+      "lyric": "di-"
+     },
+     {
+      "beat": 56.75,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 57,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "flam-",
+      "br": true
+     },
+     {
+      "beat": 57.75,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "mis"
+     },
+     {
+      "beat": 58,
+      "length": 0.75,
+      "pitch": 63,
+      "lyric": "a-"
+     },
+     {
+      "beat": 58.75,
+      "length": 0.25,
+      "pitch": 63,
+      "lyric": "cri-"
+     },
+     {
+      "beat": 59,
+      "length": 0.75,
+      "pitch": 63,
+      "lyric": "bus"
+     },
+     {
+      "beat": 59.75,
+      "length": 0.25,
+      "pitch": 63,
+      "lyric": "ad-"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "di-"
+     },
+     {
+      "beat": 61,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "ctis."
+     },
+     {
+      "beat": 102,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "O-",
+      "br": true
+     },
+     {
+      "beat": 103,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ro"
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "sup-"
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "plex"
+     },
+     {
+      "beat": 106,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "et"
+     },
+     {
+      "beat": 107,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "ac-"
+     },
+     {
+      "beat": 108,
+      "length": 2,
+      "pitch": 59,
+      "lyric": "cli-"
+     },
+     {
+      "beat": 110,
+      "length": 2,
+      "pitch": 58
+     },
+     {
+      "beat": 112,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "nis,"
+     },
+     {
+      "beat": 118,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "cor",
+      "br": true
+     },
+     {
+      "beat": 119,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "con-"
+     },
+     {
+      "beat": 120,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "tri-"
+     },
+     {
+      "beat": 121,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "tum"
+     },
+     {
+      "beat": 122,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "qua-"
+     },
+     {
+      "beat": 123,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "si"
+     },
+     {
+      "beat": 124,
+      "length": 2,
+      "pitch": 58,
+      "lyric": "ci-"
+     },
+     {
+      "beat": 126,
+      "length": 2,
+      "pitch": 57
+     },
+     {
+      "beat": 128,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "nis."
+     },
+     {
+      "beat": 134,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "Ge-",
+      "br": true
+     },
+     {
+      "beat": 135,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "re"
+     },
+     {
+      "beat": 136,
+      "length": 2,
+      "pitch": 59,
+      "lyric": "cu-"
+     },
+     {
+      "beat": 138,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ram,"
+     },
+     {
+      "beat": 142,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ge-",
+      "br": true
+     },
+     {
+      "beat": 143,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "re"
+     },
+     {
+      "beat": 144,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "cu-"
+     },
+     {
+      "beat": 145,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "ram"
+     },
+     {
+      "beat": 146,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "me-"
+     },
+     {
+      "beat": 147,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "i"
+     },
+     {
+      "beat": 148,
+      "length": 4,
+      "pitch": 55,
+      "lyric": "fi-"
+     },
+     {
+      "beat": 152,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "nis!"
+     }
+    ]
+   }
+  },
+  {
+   "key": "bass",
+   "name": "Bass",
+   "range": {
+    "low": 41,
+    "high": 64
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 1,
+      "length": 0.75,
+      "pitch": 57,
+      "lyric": "Con-",
+      "br": true
+     },
+     {
+      "beat": 1.75,
+      "length": 0.25,
+      "pitch": 52,
+      "lyric": "fu-"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ta-"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "tis"
+     },
+     {
+      "beat": 5,
+      "length": 0.75,
+      "pitch": 59,
+      "lyric": "ma-",
+      "br": true
+     },
+     {
+      "beat": 5.75,
+      "length": 0.25,
+      "pitch": 52,
+      "lyric": "le-"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "di-"
+     },
+     {
+      "beat": 7,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 9,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "flam-",
+      "br": true
+     },
+     {
+      "beat": 9.75,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "mis"
+     },
+     {
+      "beat": 10,
+      "length": 0.75,
+      "pitch": 60,
+      "lyric": "a-"
+     },
+     {
+      "beat": 10.75,
+      "length": 0.25,
+      "pitch": 59,
+      "lyric": "cri-"
+     },
+     {
+      "beat": 11,
+      "length": 0.75,
+      "pitch": 57,
+      "lyric": "bus"
+     },
+     {
+      "beat": 11.75,
+      "length": 0.25,
+      "pitch": 55,
+      "lyric": "ad-"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "di-"
+     },
+     {
+      "beat": 13,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 15,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "ma-",
+      "br": true
+     },
+     {
+      "beat": 15.75,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "le-"
+     },
+     {
+      "beat": 16,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "di-"
+     },
+     {
+      "beat": 16.75,
+      "length": 0.25,
+      "pitch": 52,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 17,
+      "length": 0.75,
+      "pitch": 56,
+      "lyric": "flam-",
+      "br": true
+     },
+     {
+      "beat": 17.75,
+      "length": 0.25,
+      "pitch": 52,
+      "lyric": "mis"
+     },
+     {
+      "beat": 18,
+      "length": 0.75,
+      "pitch": 60,
+      "lyric": "a-"
+     },
+     {
+      "beat": 18.75,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "cri-"
+     },
+     {
+      "beat": 19,
+      "length": 0.75,
+      "pitch": 60,
+      "lyric": "bus"
+     },
+     {
+      "beat": 19.75,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "ad-"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "di-"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "ctis."
+     },
+     {
+      "beat": 39,
+      "length": 0.75,
+      "pitch": 55,
+      "lyric": "Con-",
+      "br": true
+     },
+     {
+      "beat": 39.75,
+      "length": 0.25,
+      "pitch": 60,
+      "lyric": "fu-"
+     },
+     {
+      "beat": 40,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "ta-"
+     },
+     {
+      "beat": 41,
+      "length": 1,
+      "pitch": 55,
+      "lyric": "tis"
+     },
+     {
+      "beat": 43,
+      "length": 0.75,
+      "pitch": 57,
+      "lyric": "ma-",
+      "br": true
+     },
+     {
+      "beat": 43.75,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "le-"
+     },
+     {
+      "beat": 44,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "di-"
+     },
+     {
+      "beat": 45,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 47,
+      "length": 0.75,
+      "pitch": 59,
+      "lyric": "flam-",
+      "br": true
+     },
+     {
+      "beat": 47.75,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "mis"
+     },
+     {
+      "beat": 48,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "a-"
+     },
+     {
+      "beat": 48.75,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "cri-"
+     },
+     {
+      "beat": 49,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "bus"
+     },
+     {
+      "beat": 49.75,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "ad-"
+     },
+     {
+      "beat": 50,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "di-"
+     },
+     {
+      "beat": 50.75,
+      "length": 0.25,
+      "pitch": 55,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 51,
+      "length": 0.75,
+      "pitch": 60,
+      "lyric": "con-",
+      "br": true
+     },
+     {
+      "beat": 51.75,
+      "length": 0.25,
+      "pitch": 60,
+      "lyric": "fu-"
+     },
+     {
+      "beat": 52,
+      "length": 0.75,
+      "pitch": 60,
+      "lyric": "ta-"
+     },
+     {
+      "beat": 52.75,
+      "length": 0.25,
+      "pitch": 54,
+      "lyric": "tis"
+     },
+     {
+      "beat": 53,
+      "length": 0.75,
+      "pitch": 59,
+      "lyric": "ma-"
+     },
+     {
+      "beat": 53.75,
+      "length": 0.25,
+      "pitch": 59,
+      "lyric": "le-"
+     },
+     {
+      "beat": 54,
+      "length": 0.75,
+      "pitch": 57,
+      "lyric": "di-"
+     },
+     {
+      "beat": 54.75,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 55,
+      "length": 0.75,
+      "pitch": 61,
+      "lyric": "ma-",
+      "br": true
+     },
+     {
+      "beat": 55.75,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "le-"
+     },
+     {
+      "beat": 56,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "di-"
+     },
+     {
+      "beat": 56.75,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "ctis,"
+     },
+     {
+      "beat": 57,
+      "length": 0.75,
+      "pitch": 57,
+      "lyric": "flam-",
+      "br": true
+     },
+     {
+      "beat": 57.75,
+      "length": 0.25,
+      "pitch": 59,
+      "lyric": "mis"
+     },
+     {
+      "beat": 58,
+      "length": 0.75,
+      "pitch": 60,
+      "lyric": "a-"
+     },
+     {
+      "beat": 58.75,
+      "length": 0.25,
+      "pitch": 60,
+      "lyric": "cri-"
+     },
+     {
+      "beat": 59,
+      "length": 0.75,
+      "pitch": 59,
+      "lyric": "bus"
+     },
+     {
+      "beat": 59.75,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "ad-"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "di-"
+     },
+     {
+      "beat": 61,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "ctis."
+     },
+     {
+      "beat": 100,
+      "length": 3,
+      "pitch": 51,
+      "lyric": "O-",
+      "br": true
+     },
+     {
+      "beat": 103,
+      "length": 1,
+      "pitch": 51,
+      "lyric": "ro"
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 51,
+      "lyric": "sup-"
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 51,
+      "lyric": "plex"
+     },
+     {
+      "beat": 106,
+      "length": 1,
+      "pitch": 51,
+      "lyric": "et"
+     },
+     {
+      "beat": 107,
+      "length": 1,
+      "pitch": 51,
+      "lyric": "ac-"
+     },
+     {
+      "beat": 108,
+      "length": 4,
+      "pitch": 51,
+      "lyric": "cli-"
+     },
+     {
+      "beat": 112,
+      "length": 1,
+      "pitch": 44,
+      "lyric": "nis,"
+     },
+     {
+      "beat": 116,
+      "length": 3,
+      "pitch": 50,
+      "lyric": "cor",
+      "br": true
+     },
+     {
+      "beat": 119,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "con-"
+     },
+     {
+      "beat": 120,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "tri-"
+     },
+     {
+      "beat": 121,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "tum"
+     },
+     {
+      "beat": 122,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "qua-"
+     },
+     {
+      "beat": 123,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "si"
+     },
+     {
+      "beat": 124,
+      "length": 4,
+      "pitch": 50,
+      "lyric": "ci-"
+     },
+     {
+      "beat": 128,
+      "length": 1,
+      "pitch": 43,
+      "lyric": "nis."
+     },
+     {
+      "beat": 132,
+      "length": 3,
+      "pitch": 49,
+      "lyric": "Ge-",
+      "br": true
+     },
+     {
+      "beat": 135,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "re"
+     },
+     {
+      "beat": 136,
+      "length": 3,
+      "pitch": 49,
+      "lyric": "cu-"
+     },
+     {
+      "beat": 139,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "ram,"
+     },
+     {
+      "beat": 140,
+      "length": 3,
+      "pitch": 48,
+      "lyric": "cu-",
+      "br": true
+     },
+     {
+      "beat": 143,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "ram"
+     },
+     {
+      "beat": 144,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "me-"
+     },
+     {
+      "beat": 146,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "i"
+     },
+     {
+      "beat": 148,
+      "length": 4,
+      "pitch": 48,
+      "lyric": "fi-"
+     },
+     {
+      "beat": 152,
+      "length": 1,
+      "pitch": 41,
+      "lyric": "nis!"
+     }
+    ]
+   }
+  }
+ ]
+}
