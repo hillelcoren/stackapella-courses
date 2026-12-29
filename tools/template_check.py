@@ -213,7 +213,8 @@ def check_bar_numbers(song, where):
     """The printed score's bar numbers (barNumbers, optional): each entry {beat, bar} says the bar starting at that beat is
     printed bar `bar`, counting on by one from there. Each beat is on a bar line (after the pickup, and as the metre changes),
     the beats go up, and the bars are whole numbers from 1 that never go down: a slow printed bar written here as
-    several has its number on each."""
+    several has its number on each. So the count never goes down either: a bar between two marks of the same number,
+    left without its own, would show 1, 2, 1."""
     marks = song.get("barNumbers")
     if marks is None:
         return
@@ -222,6 +223,13 @@ def check_bar_numbers(song, where):
         return
     pickup = song.get("pickupBeats", 0) or 0
     runs = [(pickup, song.get("timeSignature"))] + [(m.get("beat"), m.get("timeSignature")) for m in song.get("meters") or [] if isinstance(m, dict)]
+
+    def bars_to(end):
+        """How many whole bars start before `end`, counted from the pickup through each metre."""
+        known = sorted(r for r in runs if isinstance(r[0], (int, float)))
+        spans = zip(known, [r[0] for r in known[1:]] + [end])
+        return sum(max(0, round((min(stop, end) - start) / PER_BAR.get(sig, 4))) for (start, sig), stop in spans if start < end)
+
     last_beat, last_bar = None, 0
     for i, m in enumerate(marks):
         beat, bar = (m or {}).get("beat"), (m or {}).get("bar")
@@ -236,6 +244,8 @@ def check_bar_numbers(song, where):
         bars = (beat - start) / PER_BAR.get(sig, 4)
         if abs(bars - round(bars)) > 1e-6:
             problems.append(f"{where}: barNumbers[{i}] at beat {beat} is not on a bar line")
+        elif last_beat is not None and last_bar <= bar < last_bar + bars_to(beat) - bars_to(last_beat) - 1:
+            problems.append(f"{where}: barNumbers[{i}] at beat {beat} is bar {bar}, but the bars before it have counted past that: each bar of a run needs its own mark")
         last_beat, last_bar = beat, bar
 
 
