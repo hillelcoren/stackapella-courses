@@ -1,0 +1,5841 @@
+{
+ "id": "der-mond-ist-aufgegangen",
+ "version": 1,
+ "reviewed": false,
+ "title": "Der Mond ist aufgegangen",
+ "aliases": [
+  "Abendlied",
+  "The Moon Has Risen"
+ ],
+ "description": "Matthias Claudius's evening song, to the tune Johann Abraham Peter Schulz gave it, for 2 to 4 singers, in German: verses 1, 2, 3 and the last, the ones most often sung. The harmony is ours and quiet: the alto keeps mostly to thirds and sixths under the tune, and the tenor and bass stay close to home.",
+ "language": "de",
+ "difficulty": "beginner",
+ "genre": [
+  "folk",
+  "lullaby"
+ ],
+ "style": "straight",
+ "tempo": 60,
+ "key": "F",
+ "timeSignature": "4/4",
+ "pickupBeats": 1,
+ "credits": {
+  "words": "Matthias Claudius (1770s)",
+  "tune": "Johann Abraham Peter Schulz (1790)",
+  "arrangement": "Stackapella"
+ },
+ "licence": {
+  "words": "public domain: Matthias Claudius died in 1815. Verses 1, 2, 3 and 7 of his seven, as Heinrich Werckmeister's Deutsches Lautenlied (2nd ed., Berlin, 1917) chooses them too, No. 516, p. 532, https://archive.org/details/WerckmeisterDeutschesLautenliedAufl2Berlin1917 (image n553). Compared with Claudius's own book, ASMUS omnia sua SECUM portans IV (1782), on de.wikisource.org. Today's spelling (\"lass\" for \"laß\", \"Verschon\" for \"Verschon'\"); in the last line Claudius has one sick neighbor (\"Nachbar\"), and we sing \"Nachbarn\", as the 1917 book has it and as it is widely sung",
+  "tune": "public domain: Johann Abraham Peter Schulz died in 1800",
+  "arrangement": "ours, for Stackapella: the tune in F as printed in 1914, 1915 and 1917, with alto, tenor and bass written by us. Philipp Scharwenka's setting in the 1915 book is not used. \"Wunderbar\" and its like in the last line are two half notes and a long note, as in the 1915 book; the books of 1914 and 1917 print three quarter notes there. Short last syllables are halved for a breath. Accepted exception (singable.py rule 2): the last line of each verse is 11 seconds on one breath, 12 in the last verse, because of those long notes; no comma falls where all four verses could breathe.",
+  "recordings": "synthesized guides",
+  "source": "Georg Böse, Volkslieder für Heim und Wanderung (Berlin, 1914), No. 104, p. 88, https://archive.org/details/BoeseVolkslfHuWBerlin1914 (image n103); Volksliederbuch für gemischten Chor I (Leipzig: Peters, 1915), No. 178, p. 438, https://archive.org/details/volksliederbuchf01unse (image n462), which dates the tune 1790; and Werckmeister 1917 as above",
+  "checked": null
+ },
+ "makers": [
+  {
+   "name": "Matthias Claudius",
+   "role": "words",
+   "died": 1815,
+   "nationality": "DE"
+  },
+  {
+   "name": "Johann Abraham Peter Schulz",
+   "role": "music",
+   "died": 1800,
+   "nationality": "DE"
+  }
+ ],
+ "firstPublished": {
+  "year": 1790,
+  "country": "DE"
+ },
+ "order": [
+  "soprano",
+  "alto",
+  "bass",
+  "tenor"
+ ],
+ "voicings": {
+  "2": [
+   "soprano",
+   "alto"
+  ],
+  "3": [
+   "soprano",
+   "alto",
+   "bass"
+  ],
+  "4": [
+   "soprano",
+   "alto",
+   "tenor",
+   "bass"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "startBeat": 0,
+   "endBeat": 52,
+   "phrases": [
+    [
+     0,
+     8
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     16,
+     24
+    ],
+    [
+     24,
+     32
+    ],
+    [
+     32,
+     40
+    ],
+    [
+     40,
+     52
+    ]
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "startBeat": 52,
+   "endBeat": 104,
+   "phrases": [
+    [
+     52,
+     60
+    ],
+    [
+     60,
+     68
+    ],
+    [
+     68,
+     76
+    ],
+    [
+     76,
+     84
+    ],
+    [
+     84,
+     92
+    ],
+    [
+     92,
+     104
+    ]
+   ]
+  },
+  {
+   "name": "Verse 3",
+   "startBeat": 104,
+   "endBeat": 156,
+   "phrases": [
+    [
+     104,
+     112
+    ],
+    [
+     112,
+     120
+    ],
+    [
+     120,
+     128
+    ],
+    [
+     128,
+     136
+    ],
+    [
+     136,
+     144
+    ],
+    [
+     144,
+     156
+    ]
+   ]
+  },
+  {
+   "name": "Verse 4",
+   "startBeat": 156,
+   "endBeat": 208,
+   "phrases": [
+    [
+     156,
+     164
+    ],
+    [
+     164,
+     172
+    ],
+    [
+     172,
+     180
+    ],
+    [
+     180,
+     188
+    ],
+    [
+     188,
+     196
+    ],
+    [
+     196,
+     208
+    ]
+   ]
+  }
+ ],
+ "chords": [
+  {
+   "beat": 0,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 1,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 2,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 3,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 4,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 5,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 7,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 10,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 11,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 12,
+   "root": 5,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 13,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 15,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 18,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 19,
+   "root": 7,
+   "quality": "min",
+   "bass": 10
+  },
+  {
+   "beat": 20,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 21,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 24,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 25,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 26,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 27,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 29,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 31,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 34,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 35,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 36,
+   "root": 5,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 37,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 39,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 42,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 43,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 44,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 45,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 49,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 53,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 54,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 55,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 56,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 57,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 59,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 62,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 63,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 64,
+   "root": 5,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 65,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 67,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 70,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 71,
+   "root": 7,
+   "quality": "min",
+   "bass": 10
+  },
+  {
+   "beat": 72,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 73,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 76,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 77,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 78,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 79,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 80,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 81,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 83,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 86,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 87,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 88,
+   "root": 5,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 89,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 91,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 94,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 95,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 96,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 97,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 101,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 105,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 106,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 107,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 108,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 109,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 111,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 114,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 115,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 116,
+   "root": 5,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 117,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 119,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 122,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 123,
+   "root": 7,
+   "quality": "min",
+   "bass": 10
+  },
+  {
+   "beat": 124,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 125,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 128,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 129,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 130,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 131,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 132,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 133,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 135,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 138,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 139,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 140,
+   "root": 5,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 141,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 143,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 146,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 147,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 148,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 149,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 153,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 157,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 158,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 159,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 160,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 161,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 163,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 166,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 167,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 168,
+   "root": 5,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 169,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 171,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 174,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 175,
+   "root": 7,
+   "quality": "min",
+   "bass": 10
+  },
+  {
+   "beat": 176,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 177,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 180,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 181,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 182,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 183,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 184,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 185,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 187,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 190,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 191,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 192,
+   "root": 5,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 193,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 195,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 198,
+   "root": 2,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 199,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 200,
+   "root": 5,
+   "quality": "maj",
+   "bass": 0
+  },
+  {
+   "beat": 201,
+   "root": 0,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 205,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "playChords": [
+  {
+   "beat": 0,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 1,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 2,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 3,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 4,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 5,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 7,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 11,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 12,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 13,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 15,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 19,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 20,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 21,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 24,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 25,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 26,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 27,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 29,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 31,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 35,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 36,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 37,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 39,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 43,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 44,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 45,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 49,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 53,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 54,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 55,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 56,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 57,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 59,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 63,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 64,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 65,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 67,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 71,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 72,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 73,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 76,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 77,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 78,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 79,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 80,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 81,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 83,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 87,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 88,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 89,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 91,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 95,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 96,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 97,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 101,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 105,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 106,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 107,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 108,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 109,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 111,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 115,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 116,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 117,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 119,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 123,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 124,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 125,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 128,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 129,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 130,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 131,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 132,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 133,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 135,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 139,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 140,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 141,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 143,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 147,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 148,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 149,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 153,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 157,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 158,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 159,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 160,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 161,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 163,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 167,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 168,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 169,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 171,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 175,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 176,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 177,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 180,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 181,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 182,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 183,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 184,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 185,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 187,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 191,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 192,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 193,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 195,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 199,
+   "root": 10,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 200,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 201,
+   "root": 0,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 205,
+   "root": 5,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "parts": [
+  {
+   "key": "soprano",
+   "name": "Soprano",
+   "melody": true,
+   "range": {
+    "low": 65,
+    "high": 74
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Der",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "Mond"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ist"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "auf-"
+     },
+     {
+      "beat": 4,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ge-"
+     },
+     {
+      "beat": 5,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "gan-"
+     },
+     {
+      "beat": 7,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "gen,"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "die",
+      "br": true
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "gold-"
+     },
+     {
+      "beat": 10,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "nen"
+     },
+     {
+      "beat": 11,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "Stern-"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "lein"
+     },
+     {
+      "beat": 13,
+      "length": 2,
+      "pitch": 70,
+      "lyric": "pran-"
+     },
+     {
+      "beat": 15,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "gen"
+     },
+     {
+      "beat": 16,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "am",
+      "br": true
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "Him-"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "mel"
+     },
+     {
+      "beat": 19,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "hell"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "und"
+     },
+     {
+      "beat": 21,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "klar;"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "der",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "Wald"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "steht"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "schwarz"
+     },
+     {
+      "beat": 28,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "und"
+     },
+     {
+      "beat": 29,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "schwei-"
+     },
+     {
+      "beat": 31,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "get,"
+     },
+     {
+      "beat": 32,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 33,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "aus"
+     },
+     {
+      "beat": 34,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "den"
+     },
+     {
+      "beat": 35,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "Wie-"
+     },
+     {
+      "beat": 36,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "sen"
+     },
+     {
+      "beat": 37,
+      "length": 2,
+      "pitch": 70,
+      "lyric": "stei-"
+     },
+     {
+      "beat": 39,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "get"
+     },
+     {
+      "beat": 40,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "der",
+      "br": true
+     },
+     {
+      "beat": 41,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "wei-"
+     },
+     {
+      "beat": 42,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ße"
+     },
+     {
+      "beat": 43,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "Ne-"
+     },
+     {
+      "beat": 44,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "bel"
+     },
+     {
+      "beat": 45,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "wun-"
+     },
+     {
+      "beat": 47,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "der-"
+     },
+     {
+      "beat": 49,
+      "length": 2,
+      "pitch": 65,
+      "lyric": "bar."
+     },
+     {
+      "beat": 52,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Wie",
+      "br": true
+     },
+     {
+      "beat": 53,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "ist"
+     },
+     {
+      "beat": 54,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "die"
+     },
+     {
+      "beat": 55,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "Welt"
+     },
+     {
+      "beat": 56,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "so"
+     },
+     {
+      "beat": 57,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "stil-"
+     },
+     {
+      "beat": 59,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "le"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 61,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "in"
+     },
+     {
+      "beat": 62,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "der"
+     },
+     {
+      "beat": 63,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "Dämm-"
+     },
+     {
+      "beat": 64,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "rung"
+     },
+     {
+      "beat": 65,
+      "length": 2,
+      "pitch": 70,
+      "lyric": "Hül-"
+     },
+     {
+      "beat": 67,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "le"
+     },
+     {
+      "beat": 68,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "so",
+      "br": true
+     },
+     {
+      "beat": 69,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "trau-"
+     },
+     {
+      "beat": 70,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "lich"
+     },
+     {
+      "beat": 71,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "und"
+     },
+     {
+      "beat": 72,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "so"
+     },
+     {
+      "beat": 73,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "hold"
+     },
+     {
+      "beat": 76,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "als",
+      "br": true
+     },
+     {
+      "beat": 77,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "ei-"
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ne"
+     },
+     {
+      "beat": 79,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "stil-"
+     },
+     {
+      "beat": 80,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "le"
+     },
+     {
+      "beat": 81,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "Kam-"
+     },
+     {
+      "beat": 83,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "mer,"
+     },
+     {
+      "beat": 84,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "wo",
+      "br": true
+     },
+     {
+      "beat": 85,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 86,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "des"
+     },
+     {
+      "beat": 87,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "Ta-"
+     },
+     {
+      "beat": 88,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "ges"
+     },
+     {
+      "beat": 89,
+      "length": 2,
+      "pitch": 70,
+      "lyric": "Jam-"
+     },
+     {
+      "beat": 91,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "mer"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ver-",
+      "br": true
+     },
+     {
+      "beat": 93,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "schla-"
+     },
+     {
+      "beat": 94,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "fen"
+     },
+     {
+      "beat": 95,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "und"
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ver-"
+     },
+     {
+      "beat": 97,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "ges-"
+     },
+     {
+      "beat": 99,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "sen"
+     },
+     {
+      "beat": 101,
+      "length": 2,
+      "pitch": 65,
+      "lyric": "sollt."
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Seht",
+      "br": true
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 106,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "den"
+     },
+     {
+      "beat": 107,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "Mond"
+     },
+     {
+      "beat": 108,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "dort"
+     },
+     {
+      "beat": 109,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "ste-"
+     },
+     {
+      "beat": 111,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "hen?"
+     },
+     {
+      "beat": 112,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "Er",
+      "br": true
+     },
+     {
+      "beat": 113,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ist"
+     },
+     {
+      "beat": 114,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "nur"
+     },
+     {
+      "beat": 115,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "halb"
+     },
+     {
+      "beat": 116,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "zu"
+     },
+     {
+      "beat": 117,
+      "length": 2,
+      "pitch": 70,
+      "lyric": "se-"
+     },
+     {
+      "beat": 119,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "hen"
+     },
+     {
+      "beat": 120,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 121,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ist"
+     },
+     {
+      "beat": 122,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "doch"
+     },
+     {
+      "beat": 123,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "rund"
+     },
+     {
+      "beat": 124,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "und"
+     },
+     {
+      "beat": 125,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "schön!"
+     },
+     {
+      "beat": 128,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "So",
+      "br": true
+     },
+     {
+      "beat": 129,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "sind"
+     },
+     {
+      "beat": 130,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "wohl"
+     },
+     {
+      "beat": 131,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "man-"
+     },
+     {
+      "beat": 132,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "che"
+     },
+     {
+      "beat": 133,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "Sa-"
+     },
+     {
+      "beat": 135,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "chen,"
+     },
+     {
+      "beat": 136,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "die",
+      "br": true
+     },
+     {
+      "beat": 137,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "wir"
+     },
+     {
+      "beat": 138,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ge-"
+     },
+     {
+      "beat": 139,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "trost"
+     },
+     {
+      "beat": 140,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "be-"
+     },
+     {
+      "beat": 141,
+      "length": 2,
+      "pitch": 70,
+      "lyric": "la-"
+     },
+     {
+      "beat": 143,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "chen,"
+     },
+     {
+      "beat": 144,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "weil",
+      "br": true
+     },
+     {
+      "beat": 145,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "uns-"
+     },
+     {
+      "beat": 146,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "re"
+     },
+     {
+      "beat": 147,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "Au-"
+     },
+     {
+      "beat": 148,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "gen"
+     },
+     {
+      "beat": 149,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "sie"
+     },
+     {
+      "beat": 151,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "nicht"
+     },
+     {
+      "beat": 153,
+      "length": 2,
+      "pitch": 65,
+      "lyric": "sehn."
+     },
+     {
+      "beat": 156,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "So",
+      "br": true
+     },
+     {
+      "beat": 157,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "legt"
+     },
+     {
+      "beat": 158,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "euch"
+     },
+     {
+      "beat": 159,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "denn,"
+     },
+     {
+      "beat": 160,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 161,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "Brü-"
+     },
+     {
+      "beat": 163,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "der,"
+     },
+     {
+      "beat": 164,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "in",
+      "br": true
+     },
+     {
+      "beat": 165,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "Got-"
+     },
+     {
+      "beat": 166,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "tes"
+     },
+     {
+      "beat": 167,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "Na-"
+     },
+     {
+      "beat": 168,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "men"
+     },
+     {
+      "beat": 169,
+      "length": 2,
+      "pitch": 70,
+      "lyric": "nie-"
+     },
+     {
+      "beat": 171,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "der;"
+     },
+     {
+      "beat": 172,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "kalt",
+      "br": true
+     },
+     {
+      "beat": 173,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ist"
+     },
+     {
+      "beat": 174,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "der"
+     },
+     {
+      "beat": 175,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "A-"
+     },
+     {
+      "beat": 176,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "bend-"
+     },
+     {
+      "beat": 177,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "hauch."
+     },
+     {
+      "beat": 180,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Ver-",
+      "br": true
+     },
+     {
+      "beat": 181,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "schon"
+     },
+     {
+      "beat": 182,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "uns,"
+     },
+     {
+      "beat": 183,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "Gott,"
+     },
+     {
+      "beat": 184,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "mit"
+     },
+     {
+      "beat": 185,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "Stra-"
+     },
+     {
+      "beat": 187,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "fen"
+     },
+     {
+      "beat": 188,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 189,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "lass"
+     },
+     {
+      "beat": 190,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "uns"
+     },
+     {
+      "beat": 191,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "ru-"
+     },
+     {
+      "beat": 192,
+      "length": 1,
+      "pitch": 72,
+      "lyric": "hig"
+     },
+     {
+      "beat": 193,
+      "length": 2,
+      "pitch": 70,
+      "lyric": "schla-"
+     },
+     {
+      "beat": 195,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "fen"
+     },
+     {
+      "beat": 196,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 197,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "un-"
+     },
+     {
+      "beat": 198,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "sern"
+     },
+     {
+      "beat": 199,
+      "length": 1,
+      "pitch": 70,
+      "lyric": "kran-"
+     },
+     {
+      "beat": 200,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ken"
+     },
+     {
+      "beat": 201,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "Nach-"
+     },
+     {
+      "beat": 203,
+      "length": 2,
+      "pitch": 67,
+      "lyric": "barn"
+     },
+     {
+      "beat": 205,
+      "length": 3,
+      "pitch": 65,
+      "lyric": "auch."
+     }
+    ]
+   }
+  },
+  {
+   "key": "alto",
+   "name": "Alto",
+   "range": {
+    "low": 57,
+    "high": 67
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Der",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Mond"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "ist"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "auf-"
+     },
+     {
+      "beat": 4,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ge-"
+     },
+     {
+      "beat": 5,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "gan-"
+     },
+     {
+      "beat": 7,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "gen,"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "die",
+      "br": true
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "gold-"
+     },
+     {
+      "beat": 10,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "nen"
+     },
+     {
+      "beat": 11,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Stern-"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "lein"
+     },
+     {
+      "beat": 13,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "pran-"
+     },
+     {
+      "beat": 15,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "gen"
+     },
+     {
+      "beat": 16,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "am",
+      "br": true
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Him-"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "mel"
+     },
+     {
+      "beat": 19,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "hell"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "und"
+     },
+     {
+      "beat": 21,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "klar;"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "der",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Wald"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "steht"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "schwarz"
+     },
+     {
+      "beat": 28,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "und"
+     },
+     {
+      "beat": 29,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "schwei-"
+     },
+     {
+      "beat": 31,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "get,"
+     },
+     {
+      "beat": 32,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 33,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "aus"
+     },
+     {
+      "beat": 34,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "den"
+     },
+     {
+      "beat": 35,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Wie-"
+     },
+     {
+      "beat": 36,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "sen"
+     },
+     {
+      "beat": 37,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "stei-"
+     },
+     {
+      "beat": 39,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "get"
+     },
+     {
+      "beat": 40,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "der",
+      "br": true
+     },
+     {
+      "beat": 41,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "wei-"
+     },
+     {
+      "beat": 42,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ße"
+     },
+     {
+      "beat": 43,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "Ne-"
+     },
+     {
+      "beat": 44,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "bel"
+     },
+     {
+      "beat": 45,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "wun-"
+     },
+     {
+      "beat": 47,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "der-"
+     },
+     {
+      "beat": 49,
+      "length": 2,
+      "pitch": 57,
+      "lyric": "bar."
+     },
+     {
+      "beat": 52,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Wie",
+      "br": true
+     },
+     {
+      "beat": 53,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "ist"
+     },
+     {
+      "beat": 54,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "die"
+     },
+     {
+      "beat": 55,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "Welt"
+     },
+     {
+      "beat": 56,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "so"
+     },
+     {
+      "beat": 57,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "stil-"
+     },
+     {
+      "beat": 59,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "le"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 61,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "in"
+     },
+     {
+      "beat": 62,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "der"
+     },
+     {
+      "beat": 63,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Dämm-"
+     },
+     {
+      "beat": 64,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "rung"
+     },
+     {
+      "beat": 65,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "Hül-"
+     },
+     {
+      "beat": 67,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "le"
+     },
+     {
+      "beat": 68,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "so",
+      "br": true
+     },
+     {
+      "beat": 69,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "trau-"
+     },
+     {
+      "beat": 70,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "lich"
+     },
+     {
+      "beat": 71,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "und"
+     },
+     {
+      "beat": 72,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "so"
+     },
+     {
+      "beat": 73,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "hold"
+     },
+     {
+      "beat": 76,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "als",
+      "br": true
+     },
+     {
+      "beat": 77,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "ei-"
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "ne"
+     },
+     {
+      "beat": 79,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "stil-"
+     },
+     {
+      "beat": 80,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "le"
+     },
+     {
+      "beat": 81,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "Kam-"
+     },
+     {
+      "beat": 83,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "mer,"
+     },
+     {
+      "beat": 84,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "wo",
+      "br": true
+     },
+     {
+      "beat": 85,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 86,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "des"
+     },
+     {
+      "beat": 87,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Ta-"
+     },
+     {
+      "beat": 88,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ges"
+     },
+     {
+      "beat": 89,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "Jam-"
+     },
+     {
+      "beat": 91,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "mer"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ver-",
+      "br": true
+     },
+     {
+      "beat": 93,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "schla-"
+     },
+     {
+      "beat": 94,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "fen"
+     },
+     {
+      "beat": 95,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "und"
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ver-"
+     },
+     {
+      "beat": 97,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "ges-"
+     },
+     {
+      "beat": 99,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "sen"
+     },
+     {
+      "beat": 101,
+      "length": 2,
+      "pitch": 57,
+      "lyric": "sollt."
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Seht",
+      "br": true
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 106,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "den"
+     },
+     {
+      "beat": 107,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "Mond"
+     },
+     {
+      "beat": 108,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "dort"
+     },
+     {
+      "beat": 109,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "ste-"
+     },
+     {
+      "beat": 111,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "hen?"
+     },
+     {
+      "beat": 112,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Er",
+      "br": true
+     },
+     {
+      "beat": 113,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ist"
+     },
+     {
+      "beat": 114,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "nur"
+     },
+     {
+      "beat": 115,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "halb"
+     },
+     {
+      "beat": 116,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "zu"
+     },
+     {
+      "beat": 117,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "se-"
+     },
+     {
+      "beat": 119,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "hen"
+     },
+     {
+      "beat": 120,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 121,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ist"
+     },
+     {
+      "beat": 122,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "doch"
+     },
+     {
+      "beat": 123,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "rund"
+     },
+     {
+      "beat": 124,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "und"
+     },
+     {
+      "beat": 125,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "schön!"
+     },
+     {
+      "beat": 128,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "So",
+      "br": true
+     },
+     {
+      "beat": 129,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "sind"
+     },
+     {
+      "beat": 130,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "wohl"
+     },
+     {
+      "beat": 131,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "man-"
+     },
+     {
+      "beat": 132,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "che"
+     },
+     {
+      "beat": 133,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "Sa-"
+     },
+     {
+      "beat": 135,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "chen,"
+     },
+     {
+      "beat": 136,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "die",
+      "br": true
+     },
+     {
+      "beat": 137,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "wir"
+     },
+     {
+      "beat": 138,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ge-"
+     },
+     {
+      "beat": 139,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "trost"
+     },
+     {
+      "beat": 140,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "be-"
+     },
+     {
+      "beat": 141,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "la-"
+     },
+     {
+      "beat": 143,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "chen,"
+     },
+     {
+      "beat": 144,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "weil",
+      "br": true
+     },
+     {
+      "beat": 145,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "uns-"
+     },
+     {
+      "beat": 146,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "re"
+     },
+     {
+      "beat": 147,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "Au-"
+     },
+     {
+      "beat": 148,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "gen"
+     },
+     {
+      "beat": 149,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "sie"
+     },
+     {
+      "beat": 151,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "nicht"
+     },
+     {
+      "beat": 153,
+      "length": 2,
+      "pitch": 57,
+      "lyric": "sehn."
+     },
+     {
+      "beat": 156,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "So",
+      "br": true
+     },
+     {
+      "beat": 157,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "legt"
+     },
+     {
+      "beat": 158,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "euch"
+     },
+     {
+      "beat": 159,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "denn,"
+     },
+     {
+      "beat": 160,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 161,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "Brü-"
+     },
+     {
+      "beat": 163,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "der,"
+     },
+     {
+      "beat": 164,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "in",
+      "br": true
+     },
+     {
+      "beat": 165,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Got-"
+     },
+     {
+      "beat": 166,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "tes"
+     },
+     {
+      "beat": 167,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "Na-"
+     },
+     {
+      "beat": 168,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "men"
+     },
+     {
+      "beat": 169,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "nie-"
+     },
+     {
+      "beat": 171,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "der;"
+     },
+     {
+      "beat": 172,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "kalt",
+      "br": true
+     },
+     {
+      "beat": 173,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ist"
+     },
+     {
+      "beat": 174,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "der"
+     },
+     {
+      "beat": 175,
+      "length": 1,
+      "pitch": 67,
+      "lyric": "A-"
+     },
+     {
+      "beat": 176,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "bend-"
+     },
+     {
+      "beat": 177,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "hauch."
+     },
+     {
+      "beat": 180,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Ver-",
+      "br": true
+     },
+     {
+      "beat": 181,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "schon"
+     },
+     {
+      "beat": 182,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "uns,"
+     },
+     {
+      "beat": 183,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "Gott,"
+     },
+     {
+      "beat": 184,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "mit"
+     },
+     {
+      "beat": 185,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "Stra-"
+     },
+     {
+      "beat": 187,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "fen"
+     },
+     {
+      "beat": 188,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 189,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "lass"
+     },
+     {
+      "beat": 190,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "uns"
+     },
+     {
+      "beat": 191,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "ru-"
+     },
+     {
+      "beat": 192,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "hig"
+     },
+     {
+      "beat": 193,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "schla-"
+     },
+     {
+      "beat": 195,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "fen"
+     },
+     {
+      "beat": 196,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 197,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "un-"
+     },
+     {
+      "beat": 198,
+      "length": 1,
+      "pitch": 65,
+      "lyric": "sern"
+     },
+     {
+      "beat": 199,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "kran-"
+     },
+     {
+      "beat": 200,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ken"
+     },
+     {
+      "beat": 201,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "Nach-"
+     },
+     {
+      "beat": 203,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "barn"
+     },
+     {
+      "beat": 205,
+      "length": 3,
+      "pitch": 57,
+      "lyric": "auch."
+     }
+    ]
+   }
+  },
+  {
+   "key": "tenor",
+   "name": "Tenor",
+   "range": {
+    "low": 48,
+    "high": 62
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Der",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "Mond"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ist"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "auf-"
+     },
+     {
+      "beat": 4,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ge-"
+     },
+     {
+      "beat": 5,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "gan-"
+     },
+     {
+      "beat": 7,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "gen,"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "die",
+      "br": true
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "gold-"
+     },
+     {
+      "beat": 10,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "nen"
+     },
+     {
+      "beat": 11,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "Stern-"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "lein"
+     },
+     {
+      "beat": 13,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "pran-"
+     },
+     {
+      "beat": 15,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "gen"
+     },
+     {
+      "beat": 16,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "am",
+      "br": true
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "Him-"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "mel"
+     },
+     {
+      "beat": 19,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "hell"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "und"
+     },
+     {
+      "beat": 21,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "klar;"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "der",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "Wald"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "steht"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "schwarz"
+     },
+     {
+      "beat": 28,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "und"
+     },
+     {
+      "beat": 29,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "schwei-"
+     },
+     {
+      "beat": 31,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "get,"
+     },
+     {
+      "beat": 32,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 33,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "aus"
+     },
+     {
+      "beat": 34,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "den"
+     },
+     {
+      "beat": 35,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "Wie-"
+     },
+     {
+      "beat": 36,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "sen"
+     },
+     {
+      "beat": 37,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "stei-"
+     },
+     {
+      "beat": 39,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "get"
+     },
+     {
+      "beat": 40,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "der",
+      "br": true
+     },
+     {
+      "beat": 41,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "wei-"
+     },
+     {
+      "beat": 42,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ße"
+     },
+     {
+      "beat": 43,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Ne-"
+     },
+     {
+      "beat": 44,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "bel"
+     },
+     {
+      "beat": 45,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "wun-"
+     },
+     {
+      "beat": 47,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "der-"
+     },
+     {
+      "beat": 49,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "bar."
+     },
+     {
+      "beat": 52,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Wie",
+      "br": true
+     },
+     {
+      "beat": 53,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "ist"
+     },
+     {
+      "beat": 54,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "die"
+     },
+     {
+      "beat": 55,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Welt"
+     },
+     {
+      "beat": 56,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "so"
+     },
+     {
+      "beat": 57,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "stil-"
+     },
+     {
+      "beat": 59,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "le"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 61,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "in"
+     },
+     {
+      "beat": 62,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "der"
+     },
+     {
+      "beat": 63,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "Dämm-"
+     },
+     {
+      "beat": 64,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "rung"
+     },
+     {
+      "beat": 65,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "Hül-"
+     },
+     {
+      "beat": 67,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "le"
+     },
+     {
+      "beat": 68,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "so",
+      "br": true
+     },
+     {
+      "beat": 69,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "trau-"
+     },
+     {
+      "beat": 70,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "lich"
+     },
+     {
+      "beat": 71,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "und"
+     },
+     {
+      "beat": 72,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "so"
+     },
+     {
+      "beat": 73,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "hold"
+     },
+     {
+      "beat": 76,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "als",
+      "br": true
+     },
+     {
+      "beat": 77,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "ei-"
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ne"
+     },
+     {
+      "beat": 79,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "stil-"
+     },
+     {
+      "beat": 80,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "le"
+     },
+     {
+      "beat": 81,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "Kam-"
+     },
+     {
+      "beat": 83,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "mer,"
+     },
+     {
+      "beat": 84,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "wo",
+      "br": true
+     },
+     {
+      "beat": 85,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 86,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "des"
+     },
+     {
+      "beat": 87,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "Ta-"
+     },
+     {
+      "beat": 88,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ges"
+     },
+     {
+      "beat": 89,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "Jam-"
+     },
+     {
+      "beat": 91,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "mer"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ver-",
+      "br": true
+     },
+     {
+      "beat": 93,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "schla-"
+     },
+     {
+      "beat": 94,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "fen"
+     },
+     {
+      "beat": 95,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "und"
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ver-"
+     },
+     {
+      "beat": 97,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "ges-"
+     },
+     {
+      "beat": 99,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "sen"
+     },
+     {
+      "beat": 101,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "sollt."
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Seht",
+      "br": true
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 106,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "den"
+     },
+     {
+      "beat": 107,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Mond"
+     },
+     {
+      "beat": 108,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "dort"
+     },
+     {
+      "beat": 109,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "ste-"
+     },
+     {
+      "beat": 111,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "hen?"
+     },
+     {
+      "beat": 112,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Er",
+      "br": true
+     },
+     {
+      "beat": 113,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ist"
+     },
+     {
+      "beat": 114,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "nur"
+     },
+     {
+      "beat": 115,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "halb"
+     },
+     {
+      "beat": 116,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "zu"
+     },
+     {
+      "beat": 117,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "se-"
+     },
+     {
+      "beat": 119,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "hen"
+     },
+     {
+      "beat": 120,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 121,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ist"
+     },
+     {
+      "beat": 122,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "doch"
+     },
+     {
+      "beat": 123,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "rund"
+     },
+     {
+      "beat": 124,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "und"
+     },
+     {
+      "beat": 125,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "schön!"
+     },
+     {
+      "beat": 128,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "So",
+      "br": true
+     },
+     {
+      "beat": 129,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "sind"
+     },
+     {
+      "beat": 130,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "wohl"
+     },
+     {
+      "beat": 131,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "man-"
+     },
+     {
+      "beat": 132,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "che"
+     },
+     {
+      "beat": 133,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "Sa-"
+     },
+     {
+      "beat": 135,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "chen,"
+     },
+     {
+      "beat": 136,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "die",
+      "br": true
+     },
+     {
+      "beat": 137,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "wir"
+     },
+     {
+      "beat": 138,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ge-"
+     },
+     {
+      "beat": 139,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "trost"
+     },
+     {
+      "beat": 140,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "be-"
+     },
+     {
+      "beat": 141,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "la-"
+     },
+     {
+      "beat": 143,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "chen,"
+     },
+     {
+      "beat": 144,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "weil",
+      "br": true
+     },
+     {
+      "beat": 145,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "uns-"
+     },
+     {
+      "beat": 146,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "re"
+     },
+     {
+      "beat": 147,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Au-"
+     },
+     {
+      "beat": 148,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "gen"
+     },
+     {
+      "beat": 149,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "sie"
+     },
+     {
+      "beat": 151,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "nicht"
+     },
+     {
+      "beat": 153,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "sehn."
+     },
+     {
+      "beat": 156,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "So",
+      "br": true
+     },
+     {
+      "beat": 157,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "legt"
+     },
+     {
+      "beat": 158,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "euch"
+     },
+     {
+      "beat": 159,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "denn,"
+     },
+     {
+      "beat": 160,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 161,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "Brü-"
+     },
+     {
+      "beat": 163,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "der,"
+     },
+     {
+      "beat": 164,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "in",
+      "br": true
+     },
+     {
+      "beat": 165,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Got-"
+     },
+     {
+      "beat": 166,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "tes"
+     },
+     {
+      "beat": 167,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "Na-"
+     },
+     {
+      "beat": 168,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "men"
+     },
+     {
+      "beat": 169,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "nie-"
+     },
+     {
+      "beat": 171,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "der;"
+     },
+     {
+      "beat": 172,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "kalt",
+      "br": true
+     },
+     {
+      "beat": 173,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "ist"
+     },
+     {
+      "beat": 174,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "der"
+     },
+     {
+      "beat": 175,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "A-"
+     },
+     {
+      "beat": 176,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "bend-"
+     },
+     {
+      "beat": 177,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "hauch."
+     },
+     {
+      "beat": 180,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Ver-",
+      "br": true
+     },
+     {
+      "beat": 181,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "schon"
+     },
+     {
+      "beat": 182,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "uns,"
+     },
+     {
+      "beat": 183,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Gott,"
+     },
+     {
+      "beat": 184,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "mit"
+     },
+     {
+      "beat": 185,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "Stra-"
+     },
+     {
+      "beat": 187,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "fen"
+     },
+     {
+      "beat": 188,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 189,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "lass"
+     },
+     {
+      "beat": 190,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "uns"
+     },
+     {
+      "beat": 191,
+      "length": 1,
+      "pitch": 58,
+      "lyric": "ru-"
+     },
+     {
+      "beat": 192,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "hig"
+     },
+     {
+      "beat": 193,
+      "length": 2,
+      "pitch": 60,
+      "lyric": "schla-"
+     },
+     {
+      "beat": 195,
+      "length": 0.5,
+      "pitch": 60,
+      "lyric": "fen"
+     },
+     {
+      "beat": 196,
+      "length": 1,
+      "pitch": 60,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 197,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "un-"
+     },
+     {
+      "beat": 198,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "sern"
+     },
+     {
+      "beat": 199,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "kran-"
+     },
+     {
+      "beat": 200,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ken"
+     },
+     {
+      "beat": 201,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "Nach-"
+     },
+     {
+      "beat": 203,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "barn"
+     },
+     {
+      "beat": 205,
+      "length": 3,
+      "pitch": 48,
+      "lyric": "auch."
+     }
+    ]
+   }
+  },
+  {
+   "key": "bass",
+   "name": "Bass",
+   "range": {
+    "low": 41,
+    "high": 53
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Der",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "Mond"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "ist"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "auf-"
+     },
+     {
+      "beat": 4,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "ge-"
+     },
+     {
+      "beat": 5,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "gan-"
+     },
+     {
+      "beat": 7,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "gen,"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "die",
+      "br": true
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "gold-"
+     },
+     {
+      "beat": 10,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "nen"
+     },
+     {
+      "beat": 11,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Stern-"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "lein"
+     },
+     {
+      "beat": 13,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "pran-"
+     },
+     {
+      "beat": 15,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "gen"
+     },
+     {
+      "beat": 16,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "am",
+      "br": true
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Him-"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "mel"
+     },
+     {
+      "beat": 19,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "hell"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "und"
+     },
+     {
+      "beat": 21,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "klar;"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "der",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "Wald"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "steht"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "schwarz"
+     },
+     {
+      "beat": 28,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "und"
+     },
+     {
+      "beat": 29,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "schwei-"
+     },
+     {
+      "beat": 31,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "get,"
+     },
+     {
+      "beat": 32,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 33,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "aus"
+     },
+     {
+      "beat": 34,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "den"
+     },
+     {
+      "beat": 35,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Wie-"
+     },
+     {
+      "beat": 36,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "sen"
+     },
+     {
+      "beat": 37,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "stei-"
+     },
+     {
+      "beat": 39,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "get"
+     },
+     {
+      "beat": 40,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "der",
+      "br": true
+     },
+     {
+      "beat": 41,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "wei-"
+     },
+     {
+      "beat": 42,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "ße"
+     },
+     {
+      "beat": 43,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Ne-"
+     },
+     {
+      "beat": 44,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "bel"
+     },
+     {
+      "beat": 45,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "wun-"
+     },
+     {
+      "beat": 47,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "der-"
+     },
+     {
+      "beat": 49,
+      "length": 2,
+      "pitch": 41,
+      "lyric": "bar."
+     },
+     {
+      "beat": 52,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Wie",
+      "br": true
+     },
+     {
+      "beat": 53,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "ist"
+     },
+     {
+      "beat": 54,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "die"
+     },
+     {
+      "beat": 55,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Welt"
+     },
+     {
+      "beat": 56,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "so"
+     },
+     {
+      "beat": 57,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "stil-"
+     },
+     {
+      "beat": 59,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "le"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 61,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "in"
+     },
+     {
+      "beat": 62,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "der"
+     },
+     {
+      "beat": 63,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Dämm-"
+     },
+     {
+      "beat": 64,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "rung"
+     },
+     {
+      "beat": 65,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "Hül-"
+     },
+     {
+      "beat": 67,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "le"
+     },
+     {
+      "beat": 68,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "so",
+      "br": true
+     },
+     {
+      "beat": 69,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "trau-"
+     },
+     {
+      "beat": 70,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "lich"
+     },
+     {
+      "beat": 71,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "und"
+     },
+     {
+      "beat": 72,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "so"
+     },
+     {
+      "beat": 73,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "hold"
+     },
+     {
+      "beat": 76,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "als",
+      "br": true
+     },
+     {
+      "beat": 77,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "ei-"
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "ne"
+     },
+     {
+      "beat": 79,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "stil-"
+     },
+     {
+      "beat": 80,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "le"
+     },
+     {
+      "beat": 81,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "Kam-"
+     },
+     {
+      "beat": 83,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "mer,"
+     },
+     {
+      "beat": 84,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "wo",
+      "br": true
+     },
+     {
+      "beat": 85,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 86,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "des"
+     },
+     {
+      "beat": 87,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Ta-"
+     },
+     {
+      "beat": 88,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "ges"
+     },
+     {
+      "beat": 89,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "Jam-"
+     },
+     {
+      "beat": 91,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "mer"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ver-",
+      "br": true
+     },
+     {
+      "beat": 93,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "schla-"
+     },
+     {
+      "beat": 94,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "fen"
+     },
+     {
+      "beat": 95,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "und"
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "ver-"
+     },
+     {
+      "beat": 97,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "ges-"
+     },
+     {
+      "beat": 99,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "sen"
+     },
+     {
+      "beat": 101,
+      "length": 2,
+      "pitch": 41,
+      "lyric": "sollt."
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Seht",
+      "br": true
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 106,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "den"
+     },
+     {
+      "beat": 107,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Mond"
+     },
+     {
+      "beat": 108,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "dort"
+     },
+     {
+      "beat": 109,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "ste-"
+     },
+     {
+      "beat": 111,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "hen?"
+     },
+     {
+      "beat": 112,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Er",
+      "br": true
+     },
+     {
+      "beat": 113,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ist"
+     },
+     {
+      "beat": 114,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "nur"
+     },
+     {
+      "beat": 115,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "halb"
+     },
+     {
+      "beat": 116,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "zu"
+     },
+     {
+      "beat": 117,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "se-"
+     },
+     {
+      "beat": 119,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "hen"
+     },
+     {
+      "beat": 120,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 121,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ist"
+     },
+     {
+      "beat": 122,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "doch"
+     },
+     {
+      "beat": 123,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "rund"
+     },
+     {
+      "beat": 124,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "und"
+     },
+     {
+      "beat": 125,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "schön!"
+     },
+     {
+      "beat": 128,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "So",
+      "br": true
+     },
+     {
+      "beat": 129,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "sind"
+     },
+     {
+      "beat": 130,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "wohl"
+     },
+     {
+      "beat": 131,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "man-"
+     },
+     {
+      "beat": 132,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "che"
+     },
+     {
+      "beat": 133,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "Sa-"
+     },
+     {
+      "beat": 135,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "chen,"
+     },
+     {
+      "beat": 136,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "die",
+      "br": true
+     },
+     {
+      "beat": 137,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "wir"
+     },
+     {
+      "beat": 138,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "ge-"
+     },
+     {
+      "beat": 139,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "trost"
+     },
+     {
+      "beat": 140,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "be-"
+     },
+     {
+      "beat": 141,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "la-"
+     },
+     {
+      "beat": 143,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "chen,"
+     },
+     {
+      "beat": 144,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "weil",
+      "br": true
+     },
+     {
+      "beat": 145,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "uns-"
+     },
+     {
+      "beat": 146,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "re"
+     },
+     {
+      "beat": 147,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Au-"
+     },
+     {
+      "beat": 148,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "gen"
+     },
+     {
+      "beat": 149,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "sie"
+     },
+     {
+      "beat": 151,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "nicht"
+     },
+     {
+      "beat": 153,
+      "length": 2,
+      "pitch": 41,
+      "lyric": "sehn."
+     },
+     {
+      "beat": 156,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "So",
+      "br": true
+     },
+     {
+      "beat": 157,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "legt"
+     },
+     {
+      "beat": 158,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "euch"
+     },
+     {
+      "beat": 159,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "denn,"
+     },
+     {
+      "beat": 160,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "ihr"
+     },
+     {
+      "beat": 161,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "Brü-"
+     },
+     {
+      "beat": 163,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "der,"
+     },
+     {
+      "beat": 164,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "in",
+      "br": true
+     },
+     {
+      "beat": 165,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Got-"
+     },
+     {
+      "beat": 166,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "tes"
+     },
+     {
+      "beat": 167,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Na-"
+     },
+     {
+      "beat": 168,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "men"
+     },
+     {
+      "beat": 169,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "nie-"
+     },
+     {
+      "beat": 171,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "der;"
+     },
+     {
+      "beat": 172,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "kalt",
+      "br": true
+     },
+     {
+      "beat": 173,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "ist"
+     },
+     {
+      "beat": 174,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "der"
+     },
+     {
+      "beat": 175,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "A-"
+     },
+     {
+      "beat": 176,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "bend-"
+     },
+     {
+      "beat": 177,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "hauch."
+     },
+     {
+      "beat": 180,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "Ver-",
+      "br": true
+     },
+     {
+      "beat": 181,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "schon"
+     },
+     {
+      "beat": 182,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "uns,"
+     },
+     {
+      "beat": 183,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "Gott,"
+     },
+     {
+      "beat": 184,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "mit"
+     },
+     {
+      "beat": 185,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "Stra-"
+     },
+     {
+      "beat": 187,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "fen"
+     },
+     {
+      "beat": 188,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 189,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "lass"
+     },
+     {
+      "beat": 190,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "uns"
+     },
+     {
+      "beat": 191,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "ru-"
+     },
+     {
+      "beat": 192,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "hig"
+     },
+     {
+      "beat": 193,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "schla-"
+     },
+     {
+      "beat": 195,
+      "length": 0.5,
+      "pitch": 53,
+      "lyric": "fen"
+     },
+     {
+      "beat": 196,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "und",
+      "br": true
+     },
+     {
+      "beat": 197,
+      "length": 1,
+      "pitch": 53,
+      "lyric": "un-"
+     },
+     {
+      "beat": 198,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "sern"
+     },
+     {
+      "beat": 199,
+      "length": 1,
+      "pitch": 46,
+      "lyric": "kran-"
+     },
+     {
+      "beat": 200,
+      "length": 1,
+      "pitch": 48,
+      "lyric": "ken"
+     },
+     {
+      "beat": 201,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "Nach-"
+     },
+     {
+      "beat": 203,
+      "length": 2,
+      "pitch": 48,
+      "lyric": "barn"
+     },
+     {
+      "beat": 205,
+      "length": 3,
+      "pitch": 41,
+      "lyric": "auch."
+     }
+    ]
+   }
+  }
+ ]
+}
