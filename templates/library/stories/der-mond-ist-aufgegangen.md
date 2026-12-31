@@ -181,7 +181,7 @@ Say "OWF-guh-gahng-un", with the weight on the first syllable, which rhymes with
 - [^julian]: John Julian (ed.), *A Dictionary of Hymnology* (London: John Murray, 1907), "Claudius, Matthias", pp. 236 and 237; facsimile, image n259. https://archive.org/details/b24850998
 - [^hymnary-text]: "Der Mond ist aufgegangen", Hymnary.org. https://hymnary.org/text/der_mond_ist_aufgegangen
 - [^imslp]: "Lieder im Volkston (Schulz)", IMSLP, with the date and contents of part 3 and a list of arrangements. https://imslp.org/wiki/Lieder_im_Volkston_(Schulz,_Johann_Abraham_Peter)
-- [^boese1914]: Georg Böse, *Volkslieder für Heim und Wanderung* (Berlin, 1914), No. 104, p. 88; facsimile, image n103. https://archive.org/details/BoeseVolkslfHuWBerlin1914
+- [^boese1914]: Hermann Böse, *Volkslieder für Heim und Wanderung* (Berlin, 1914), No. 104, p. 88; facsimile, image n103. https://archive.org/details/BoeseVolkslfHuWBerlin1914
 - [^peters1915]: *Volksliederbuch für gemischten Chor*, I (Leipzig: Peters, 1915), No. 178, p. 438; facsimile, image n461. https://archive.org/details/volksliederbuchf01unse
-- [^werckmeister1917]: Heinrich Werckmeister, *Deutsches Lautenlied*, 2nd ed. (Berlin, 1917), No. 516, p. 532; facsimile, image n553. https://archive.org/details/WerckmeisterDeutschesLautenliedAufl2Berlin1917
+- [^werckmeister1917]: Walther Werckmeister, *Deutsches Lautenlied*, 2nd ed. (Berlin, 1917), No. 516, p. 532; facsimile, image n553. https://archive.org/details/WerckmeisterDeutschesLautenliedAufl2Berlin1917
 - [^winkworth]: Catherine Winkworth, "The Moon Hath Risen on High", *Lyra Germanica* (1855), Bible Hub library. https://biblehub.com/library/winkworth/lyra_germanica_the_christian_year/iv_the_moon_hath_risen.htm

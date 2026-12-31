@@ -19,25 +19,25 @@ reviewed: false
 searches: die gedanken sind frei lyrics | die gedanken sind frei translation | die gedanken sind frei english | thoughts are free song | thoughts are free lyrics | die gedanken sind frei meaning | die gedanken sind frei sheet music | die gedanken sind frei satb | die gedanken sind frei history | german folk songs lyrics
 ---
 
-Die Gedanken sind frei is a German folk song: thoughts are free, nobody can guess them, and no hunter can shoot them. Nobody knows who wrote it. A version of the words was in print in 1808, and the words and tune stand together in a book of Silesian folk songs from 1842 [^wunderhorn1808][^schlesische1842]. Many stories are told about it as a song of protest. Some are only stories, and this page says which. We sing the four verses most people sing, in German, for two to four singers. We leave out a fifth verse, about wine and a sweetheart. The alto, tenor and bass are our own, and easy to learn.
+Die Gedanken sind frei is a German folk song: thoughts are free, nobody can guess them, and no hunter can shoot them. Nobody knows who wrote it. A version of the words was in print in 1808, and the words and tune stand together in a book of Silesian folk songs from 1842 [^wunderhorn1808][^schlesische1842]. Many stories are told about it as a song of protest. Some are only stories, and this page says which. We sing four verses, the ones in a songbook of 1914, in German, for two to four singers. We leave out a fifth verse, about wine and a sweetheart. The alto, tenor and bass are our own, and easy to learn.
 
 ## Where it comes from
 
 **In print by 1808.** The oldest printing we have read is in *Des Knaben Wunderhorn*, the boy's magic horn, the famous collection of old German songs. There it is "Lied des Verfolgten im Thurm", song of the persecuted man in the tower: a prisoner sings our verses, and a girl outside answers him with verses of another kind [^wunderhorn1808]. The heading says "after Swiss songs".
 
-**In print by 1842, with the tune.** Hoffmann von Fallersleben and Ernst Richter printed five verses and the tune in *Schlesische Volkslieder*, Silesian folk songs. They thought that the dialogue of 1808 was a trick of its editors, who had turned an older song into a conversation. They also set two lines by the old poet Freidank above it, in medieval German: nobody can find the bonds that could bind my thoughts [^schlesische1842].
+**In print by 1842, with the tune.** Hoffmann von Fallersleben and Ernst Richter printed five verses and the tune in *Schlesische Volkslieder*, Silesian folk songs. They thought that the dialogue of 1808 was probably a trick of its editors, who had turned an older song into a conversation. They also set two lines by the old poet Freidank above it, in medieval German: nobody can find the bonds that could bind my thoughts [^schlesische1842].
 
 **Older still?** Probably. A songbook of 1914 says that the words are from broadsheets of 1780, and the tune from *Lieder der Brienzer Mädchen*, songs of the girls of Brienz, printed in Bern between 1810 and 1820 [^boese1914]. The publisher Carus dates the broadsheets 1780 to 1800, and the first printing of words and tune together 1820 [^carus]. We haven't seen those prints ourselves.
 
-**Myth and record.** Often told: the song comes from the German peasants' war of the 1520s. Pete Seeger said on a record of 1968 that he had been told so, and added that there was some disagreement [^folkways1968]. What the record shows: nothing we have found takes this song back before about 1780. The thought is much older, as Freidank's lines show, but a thought isn't a song.
+**Myth and record.** Often told: the song comes from the German peasants' war of the 1520s. Pete Seeger said on a record of 1968 that he had been told so. He added that there was some disagreement, but that he thought it very possible [^folkways1968]. What the record shows: nothing we have found takes this song back before about 1780. The thought is much older, as Freidank's lines show, but a thought isn't a song.
 
-**Told of the Nazi years.** In 1942 Robert Scholl was in prison for something he had said about Hitler. His daughter Sophie, later put to death for the leaflets of the White Rose, is said to have stood near the prison with her flute and played this tune for him [^spartacus]. The story comes from her sister Inge, after the war [^heap]. We have found no letter of the time that mentions it. It is also told that Hans Litten, a lawyer who had once questioned Hitler in court, sang it to his fellow prisoners while SS officers watched [^irishlegal]. We haven't found the witness's own words, so we pass that on only as told.
+**Told of the Nazi years.** In 1942 Robert Scholl was in prison for something he had said about Hitler. His daughter Sophie, later put to death for the leaflets of the White Rose, is said to have stood near the prison with her flute and played this tune for him [^spartacus]. The story comes from her sister Inge, after the war [^heap]. We have found no letter of the time that mentions it. It is also told that Hans Litten, a lawyer who had once questioned Hitler in court, sang it, or spoke the words, to his fellow prisoners while SS officers watched [^irishlegal]. We haven't found the witness's own words, so we pass that on only as told.
 
 ### Timeline
 
 - 1808: Des Knaben Wunderhorn prints a version as a prisoner's song [^wunderhorn1808]
 - 1842: Hoffmann von Fallersleben and Richter print five verses with the tune [^schlesische1842]
-- 1914: A Berlin songbook puts it among its songs of freedom [^boese1914]
+- 1914: A Berlin songbook for young workers puts it among its songs of freedom [^boese1914]
 - 1917: A book of lute songs prints the tune and first verse we follow [^werckmeister1917]
 - 1968: An English version by Arthur Kevess is on a Folkways record [^folkways1968]
 
@@ -49,7 +49,7 @@ The song makes one point four times, and each time it's a little bolder.
 
 **Verse 2.** I think what I like, but "in der Still", quietly, and "wie es sich schicket", as is proper. It's a careful sort of freedom. The singer keeps it inside.
 
-**Verse 3.** Now there's a dungeon, a "Kerker". It is work in vain, because thoughts tear bars and walls in two. This is the verse people remember when the song is sung against someone in power.
+**Verse 3.** Now there's a dungeon, a "Kerker". It is work in vain, because thoughts tear bars and walls in two. This is the verse that makes it a song against someone in power.
 
 **Verse 4.** After all that, a cheerful ending. "Grillen" are gloomy fancies, and the same word means crickets. In your heart you can always laugh.
 
@@ -113,7 +113,7 @@ thoughts are free.
 
 **Verse 4**
 > Drum will ich auf immer
-So I will for ever
+So I will forever
 > den Sorgen entsagen
 give up my worries
 > und will mich auch nimmer
@@ -157,7 +157,7 @@ You can sing any of these to our notes, but choose one before you start:
 ## Did you know?
 
 - Gustav Mahler set a changed version of the poem to music of his own [^liedernet].
-- In 1808 the girl at the tower gets an answer that isn't kind: since you complain so, I give up love, and then I can laugh in my heart [^wunderhorn1808].
+- In 1808 the girl outside the tower gets an answer that isn't kind: since you complain so, I give up love, and then I can laugh in my heart [^wunderhorn1808].
 
 ## Singing it
 
@@ -178,7 +178,7 @@ Nobody knows. It's often credited to Hoffmann von Fallersleben, who printed it i
 
 ### Is it a protest song?
 
-It can be. The words praise a freedom that nobody can take away, and the third verse is sung from a dungeon. In 1914 a songbook put it among its songs of freedom [^boese1914]. The same song also has a cheerful verse about wine, so it has been a sociable song too. The best-known stories about prisons come from later memories.
+It can be. The words praise a freedom that nobody can take away, and the third verse is sung from a dungeon. In 1914 a songbook put it among its songs of freedom [^boese1914]. The same song also has a cheerful verse about wine, so it has been a sociable song too. The best-known story about a prison comes from a later memory.
 
 ### Is it easy to sing?
 
@@ -194,8 +194,8 @@ Yes. The tune goes the same way in every verse, each verse has eight short lines
 
 - [^wunderhorn1808]: Achim von Arnim and Clemens Brentano, *Des Knaben Wunderhorn*, volume 3 (Heidelberg, 1808), pp. 38 to 40, "Lied des Verfolgten im Thurm"; facsimile. https://archive.org/details/desknabenwunderhorn11806
 - [^schlesische1842]: Hoffmann von Fallersleben and Ernst Richter, *Schlesische Volkslieder mit Melodien* (Leipzig: Breitkopf und Härtel, 1842), No. 262, p. 307; facsimile, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Die_Gedanken_sind_frei.png
-- [^boese1914]: Georg Böse, *Volkslieder für Heim und Wanderung* (Berlin, 1914), No. 221, pp. 193 and 194; facsimile, images n208 and n209. https://archive.org/details/BoeseVolkslfHuWBerlin1914
-- [^werckmeister1917]: Heinrich Werckmeister, *Deutsches Lautenlied*, 2nd edition (Berlin, 1917), No. 517, p. 533; facsimile, image n554. https://archive.org/details/WerckmeisterDeutschesLautenliedAufl2Berlin1917
+- [^boese1914]: Hermann Böse (editor), *Volkslieder für Heim und Wanderung* (Berlin, 1914), No. 221, pp. 193 and 194; facsimile, images n208 and n209. https://archive.org/details/BoeseVolkslfHuWBerlin1914
+- [^werckmeister1917]: Walther Werckmeister (editor), *Deutsches Lautenlied*, 2nd edition (Berlin, 1917), No. 517, p. 533; facsimile, image n554. https://archive.org/details/WerckmeisterDeutschesLautenliedAufl2Berlin1917
 - [^carus]: "Die Gedanken sind frei", *Liederprojekt*, Carus-Verlag and SWR, in German. https://www.liederprojekt.org/lied29164-Die_Gedanken_sind_frei.html
 - [^liedernet]: "Die Gedanken sind frei", *The LiederNet Archive*. https://www.lieder.net/lieder/get_text.html?TextId=59851
 - [^folkways1968]: Booklet to a Pete Seeger record of songs and talk, Folkways FH 5702 (1968), Smithsonian Folkways. https://folkways-media.si.edu/docs/folkways/artwork/FW05702.pdf
