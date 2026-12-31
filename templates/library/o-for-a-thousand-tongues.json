@@ -1,0 +1,4745 @@
+{
+ "version": 1,
+ "reviewed": false,
+ "language": "en",
+ "style": "straight",
+ "id": "o-for-a-thousand-tongues",
+ "title": "O for a Thousand Tongues to Sing",
+ "aliases": [
+  "Oh, for a Thousand Tongues to Sing",
+  "O for a Thousand Tongues",
+  "My Great Redeemer's Praise",
+  "Azmon"
+ ],
+ "description": "Charles Wesley's hymn of 1740 to the tune Azmon, for 2 to 4 singers, in Lowell Mason's own four parts: five verses, all the voices singing the words together. The tenor stays within a sixth, and the soprano rises to a high E at the start of the third line.",
+ "difficulty": "beginner",
+ "genre": [
+  "hymn"
+ ],
+ "tempo": 88,
+ "key": "A",
+ "timeSignature": "3/4",
+ "pickupBeats": 1,
+ "credits": {
+  "words": "Charles Wesley (1740)",
+  "tune": "\"Azmon\", Carl Gotthelf Gläser, arranged by Lowell Mason (1839)",
+  "arrangement": "Lowell Mason's four parts (Songs of Zion, 1851)"
+ },
+ "licence": {
+  "words": "public domain: Charles Wesley died 1788 (hymnary.org). Stanzas 7 to 11 of the eighteen in Hymns and Sacred Poems (London, 1740), pp. 120 to 123, as The Methodist Hymnal of 1905 prints them for its verses 1 to 5, its small letters (\"his\", \"thy\"), \"canceled\" and \"honors\" kept. The 1740 book has \"My dear Redeemer's praise\". The 1905 book's sixth verse, \"Hear him, ye deaf\", is left out, because of how it speaks of deaf, mute and lame people",
+  "tune": "public domain: Carl Gotthelf Gläser died 16 April 1829 (Canterbury Dictionary of Hymnology), Lowell Mason 11 August 1872 (hymnary.org). Mason's The Modern Psalmist (Boston, 1839), p. 169, has it as \"Azmon ... From Glaser\", in 4/4 and to other words; in Songs of Zion (1851) it is in triple time, as sung today",
+  "arrangement": "Lowell Mason's own four parts, in his key, A. Songs of Zion (1851) prints them as \"Arr'd by L. Mason\", and The Methodist Hymnal (1905) prints the same notes with these words; we compared every note. A half note there is written as one beat. The two half notes that end the second and the fourth line are held for two beats, to fill the bars that both books leave a half note short. The Amen of 1905 is left out. The tempo is ours, 88 beats a minute. The breaths are marks only, at the start of each line. Accepted exceptions (singable.py, app:templates:check), all as printed: no rests to breathe in (rules 1 and 2); the bass's leaps, the alto's slurred \"The\" and its share of small moves, just under 70% (rule 5); octaves between soprano and tenor from one verse to the next (rule C); and for 2 or 3 singers a bare fifth and some chords without their third, because the tenor has it",
+  "recordings": "synthesized guides",
+  "checked": null,
+  "source": "Music: Songs of Zion: A Manual of the Best and Most Popular Hymns and Tunes (New York: American Tract Society, 1851), p. 164, \"Azmon\", archive.org/details/songsofzionmanua00amer (leaf 158). Music and words: The Methodist Hymnal (New York: Eaton and Mains; Cincinnati: Jennings and Graham, 1905), No. 1, archive.org/details/methodi00meth (leaf 13)"
+ },
+ "makers": [
+  {
+   "name": "Charles Wesley",
+   "role": "words",
+   "died": 1788,
+   "nationality": "GB"
+  },
+  {
+   "name": "Carl Gotthelf Gläser",
+   "role": "music",
+   "died": 1829,
+   "nationality": "DE"
+  },
+  {
+   "name": "Lowell Mason",
+   "role": "music",
+   "died": 1872,
+   "nationality": "US"
+  },
+  {
+   "name": "Lowell Mason",
+   "role": "arrangement",
+   "died": 1872,
+   "nationality": "US"
+  }
+ ],
+ "firstPublished": {
+  "year": 1851,
+  "country": "US"
+ },
+ "order": [
+  "soprano",
+  "alto",
+  "bass",
+  "tenor"
+ ],
+ "voicings": {
+  "2": [
+   "soprano",
+   "alto"
+  ],
+  "3": [
+   "soprano",
+   "alto",
+   "bass"
+  ],
+  "4": [
+   "soprano",
+   "alto",
+   "tenor",
+   "bass"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "startBeat": 0,
+   "endBeat": 24,
+   "phrases": [
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     12,
+     18
+    ],
+    [
+     18,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "startBeat": 24,
+   "endBeat": 48,
+   "phrases": [
+    [
+     24,
+     30
+    ],
+    [
+     30,
+     36
+    ],
+    [
+     36,
+     42
+    ],
+    [
+     42,
+     48
+    ]
+   ]
+  },
+  {
+   "name": "Verse 3",
+   "startBeat": 48,
+   "endBeat": 72,
+   "phrases": [
+    [
+     48,
+     54
+    ],
+    [
+     54,
+     60
+    ],
+    [
+     60,
+     66
+    ],
+    [
+     66,
+     72
+    ]
+   ]
+  },
+  {
+   "name": "Verse 4",
+   "startBeat": 72,
+   "endBeat": 96,
+   "phrases": [
+    [
+     72,
+     78
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     84,
+     90
+    ],
+    [
+     90,
+     96
+    ]
+   ]
+  },
+  {
+   "name": "Verse 5",
+   "startBeat": 96,
+   "endBeat": 120,
+   "phrases": [
+    [
+     96,
+     102
+    ],
+    [
+     102,
+     108
+    ],
+    [
+     108,
+     114
+    ],
+    [
+     114,
+     120
+    ]
+   ]
+  }
+ ],
+ "chords": [
+  {
+   "beat": 0,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 1,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 1.5,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 2,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 4,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 4.5,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 5,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 6,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 7,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 8,
+   "root": 4,
+   "quality": "dom7",
+   "bass": 8
+  },
+  {
+   "beat": 9,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 10,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 13,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 15,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 16,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 19,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 21,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 22,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 24,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 25,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 25.5,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 26,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28.5,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 29,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 30,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 31,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 32,
+   "root": 4,
+   "quality": "dom7",
+   "bass": 8
+  },
+  {
+   "beat": 33,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 34,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 37,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 39,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 40,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 43,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 45,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 46,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 48,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 49,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 49.5,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 50,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 52,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 52.5,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 53,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 54,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 55,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 56,
+   "root": 4,
+   "quality": "dom7",
+   "bass": 8
+  },
+  {
+   "beat": 57,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 58,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 61,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 63,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 64,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 67,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 69,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 70,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 72,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 73,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 73.5,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 74,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 76,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 76.5,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 77,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 78,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 79,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 80,
+   "root": 4,
+   "quality": "dom7",
+   "bass": 8
+  },
+  {
+   "beat": 81,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 82,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 85,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 87,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 88,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 91,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 93,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 94,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 96,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 97,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 97.5,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 98,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 100,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 100.5,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 101,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 102,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 103,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 104,
+   "root": 4,
+   "quality": "dom7",
+   "bass": 8
+  },
+  {
+   "beat": 105,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 106,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 109,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 111,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 112,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 115,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 117,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 118,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "playChords": [
+  {
+   "beat": 0,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 2,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 4,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 4.5,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 5,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 6,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 7,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 8,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 9,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 10,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 13,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 16,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 19,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 21,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 22,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 24,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 26,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28.5,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 29,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 30,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 31,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 32,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 33,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 34,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 37,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 40,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 43,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 45,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 46,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 48,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 50,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 52,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 52.5,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 53,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 54,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 55,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 56,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 57,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 58,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 61,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 64,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 67,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 69,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 70,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 72,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 74,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 76,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 76.5,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 77,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 78,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 79,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 80,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 81,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 82,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 85,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 88,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 91,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 93,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 94,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 96,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 98,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 100,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 100.5,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 101,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 102,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 103,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 104,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 105,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 106,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 109,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 112,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 115,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 117,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 118,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "parts": [
+  {
+   "key": "soprano",
+   "name": "Soprano",
+   "melody": true,
+   "range": {
+    "low": 64,
+    "high": 76
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "O",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "for"
+     },
+     {
+      "beat": 1.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "a"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "thou-"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "sand"
+     },
+     {
+      "beat": 4,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "tongues"
+     },
+     {
+      "beat": 4.5,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "to"
+     },
+     {
+      "beat": 5,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "sing"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "My",
+      "br": true
+     },
+     {
+      "beat": 7,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "great"
+     },
+     {
+      "beat": 7.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "Re-"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "deem-"
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "er's"
+     },
+     {
+      "beat": 10,
+      "length": 2,
+      "pitch": 71,
+      "lyric": "praise,"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 76,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 13,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "glo-"
+     },
+     {
+      "beat": 13.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "ries"
+     },
+     {
+      "beat": 14,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "of"
+     },
+     {
+      "beat": 15,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "my"
+     },
+     {
+      "beat": 16,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "God"
+     },
+     {
+      "beat": 16.5,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "and"
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "King,"
+     },
+     {
+      "beat": 18,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 18.5,
+      "length": 0.5,
+      "pitch": 66
+     },
+     {
+      "beat": 19,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "tri-"
+     },
+     {
+      "beat": 19.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "umphs"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "of"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "his"
+     },
+     {
+      "beat": 22,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "grace!"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "My",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "gra-"
+     },
+     {
+      "beat": 25.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "cious"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "Mas-"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "ter"
+     },
+     {
+      "beat": 28,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "and"
+     },
+     {
+      "beat": 28.5,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "my"
+     },
+     {
+      "beat": 29,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "God,"
+     },
+     {
+      "beat": 30,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "As-",
+      "br": true
+     },
+     {
+      "beat": 31,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "sist"
+     },
+     {
+      "beat": 31.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "me"
+     },
+     {
+      "beat": 32,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "to"
+     },
+     {
+      "beat": 33,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "pro-"
+     },
+     {
+      "beat": 34,
+      "length": 2,
+      "pitch": 71,
+      "lyric": "claim,"
+     },
+     {
+      "beat": 36,
+      "length": 1,
+      "pitch": 76,
+      "lyric": "To",
+      "br": true
+     },
+     {
+      "beat": 37,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "spread"
+     },
+     {
+      "beat": 37.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "through"
+     },
+     {
+      "beat": 38,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "all"
+     },
+     {
+      "beat": 39,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "the"
+     },
+     {
+      "beat": 40,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "earth"
+     },
+     {
+      "beat": 40.5,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "a-"
+     },
+     {
+      "beat": 41,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "broad,"
+     },
+     {
+      "beat": 42,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 42.5,
+      "length": 0.5,
+      "pitch": 66
+     },
+     {
+      "beat": 43,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "hon-"
+     },
+     {
+      "beat": 43.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "ors"
+     },
+     {
+      "beat": 44,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "of"
+     },
+     {
+      "beat": 45,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "thy"
+     },
+     {
+      "beat": 46,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "name."
+     },
+     {
+      "beat": 48,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Je-",
+      "br": true
+     },
+     {
+      "beat": 49,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "sus!"
+     },
+     {
+      "beat": 49.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "the"
+     },
+     {
+      "beat": 50,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "name"
+     },
+     {
+      "beat": 51,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "that"
+     },
+     {
+      "beat": 52,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "charms"
+     },
+     {
+      "beat": 52.5,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "our"
+     },
+     {
+      "beat": 53,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "fears,"
+     },
+     {
+      "beat": 54,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "That",
+      "br": true
+     },
+     {
+      "beat": 55,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "bids"
+     },
+     {
+      "beat": 55.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "our"
+     },
+     {
+      "beat": 56,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "sor-"
+     },
+     {
+      "beat": 57,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "rows"
+     },
+     {
+      "beat": 58,
+      "length": 2,
+      "pitch": 71,
+      "lyric": "cease;"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 76,
+      "lyric": "'Tis",
+      "br": true
+     },
+     {
+      "beat": 61,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "mu-"
+     },
+     {
+      "beat": 61.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "sic"
+     },
+     {
+      "beat": 62,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "in"
+     },
+     {
+      "beat": 63,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "the"
+     },
+     {
+      "beat": 64,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "sin-"
+     },
+     {
+      "beat": 64.5,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "ner's"
+     },
+     {
+      "beat": 65,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "ears,"
+     },
+     {
+      "beat": 66,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "'Tis",
+      "br": true
+     },
+     {
+      "beat": 66.5,
+      "length": 0.5,
+      "pitch": 66
+     },
+     {
+      "beat": 67,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "life,"
+     },
+     {
+      "beat": 67.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "and"
+     },
+     {
+      "beat": 68,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "health,"
+     },
+     {
+      "beat": 69,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "and"
+     },
+     {
+      "beat": 70,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "peace."
+     },
+     {
+      "beat": 72,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 73,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "breaks"
+     },
+     {
+      "beat": 73.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "the"
+     },
+     {
+      "beat": 74,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "power"
+     },
+     {
+      "beat": 75,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "of"
+     },
+     {
+      "beat": 76,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "can-"
+     },
+     {
+      "beat": 76.5,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "celed"
+     },
+     {
+      "beat": 77,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "sin,"
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 79,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "sets"
+     },
+     {
+      "beat": 79.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "the"
+     },
+     {
+      "beat": 80,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "pris-"
+     },
+     {
+      "beat": 81,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "oner"
+     },
+     {
+      "beat": 82,
+      "length": 2,
+      "pitch": 71,
+      "lyric": "free;"
+     },
+     {
+      "beat": 84,
+      "length": 1,
+      "pitch": 76,
+      "lyric": "His",
+      "br": true
+     },
+     {
+      "beat": 85,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "blood"
+     },
+     {
+      "beat": 85.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "can"
+     },
+     {
+      "beat": 86,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "make"
+     },
+     {
+      "beat": 87,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "the"
+     },
+     {
+      "beat": 88,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "foul-"
+     },
+     {
+      "beat": 88.5,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "est"
+     },
+     {
+      "beat": 89,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "clean;"
+     },
+     {
+      "beat": 90,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "His",
+      "br": true
+     },
+     {
+      "beat": 90.5,
+      "length": 0.5,
+      "pitch": 66
+     },
+     {
+      "beat": 91,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "blood"
+     },
+     {
+      "beat": 91.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "a-"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "vailed"
+     },
+     {
+      "beat": 93,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "for"
+     },
+     {
+      "beat": 94,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "me."
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 97,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "speaks,"
+     },
+     {
+      "beat": 97.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "and,"
+     },
+     {
+      "beat": 98,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "lis-"
+     },
+     {
+      "beat": 99,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "tening"
+     },
+     {
+      "beat": 100,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "to"
+     },
+     {
+      "beat": 100.5,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "his"
+     },
+     {
+      "beat": 101,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "voice,"
+     },
+     {
+      "beat": 102,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "New",
+      "br": true
+     },
+     {
+      "beat": 103,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "life"
+     },
+     {
+      "beat": 103.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "the"
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "dead"
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "re-"
+     },
+     {
+      "beat": 106,
+      "length": 2,
+      "pitch": 71,
+      "lyric": "ceive;"
+     },
+     {
+      "beat": 108,
+      "length": 1,
+      "pitch": 76,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 109,
+      "length": 0.5,
+      "pitch": 76,
+      "lyric": "mourn-"
+     },
+     {
+      "beat": 109.5,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "ful,"
+     },
+     {
+      "beat": 110,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "bro-"
+     },
+     {
+      "beat": 111,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ken"
+     },
+     {
+      "beat": 112,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "hearts"
+     },
+     {
+      "beat": 112.5,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "re-"
+     },
+     {
+      "beat": 113,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "joice;"
+     },
+     {
+      "beat": 114,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 114.5,
+      "length": 0.5,
+      "pitch": 66
+     },
+     {
+      "beat": 115,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "hum-"
+     },
+     {
+      "beat": 115.5,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "ble"
+     },
+     {
+      "beat": 116,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "poor"
+     },
+     {
+      "beat": 117,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "be-"
+     },
+     {
+      "beat": 118,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "lieve."
+     }
+    ]
+   }
+  },
+  {
+   "key": "alto",
+   "name": "Alto",
+   "range": {
+    "low": 61,
+    "high": 69
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "O",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "for"
+     },
+     {
+      "beat": 1.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "a"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "thou-"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "sand"
+     },
+     {
+      "beat": 4,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "tongues"
+     },
+     {
+      "beat": 4.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "to"
+     },
+     {
+      "beat": 5,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "sing"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "My",
+      "br": true
+     },
+     {
+      "beat": 7,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "great"
+     },
+     {
+      "beat": 7.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "Re-"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "deem-"
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "er's"
+     },
+     {
+      "beat": 10,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "praise,"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 13,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "glo-"
+     },
+     {
+      "beat": 13.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "ries"
+     },
+     {
+      "beat": 14,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "of"
+     },
+     {
+      "beat": 15,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "my"
+     },
+     {
+      "beat": 16,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "God"
+     },
+     {
+      "beat": 16.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "and"
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "King,"
+     },
+     {
+      "beat": 18,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 18.5,
+      "length": 0.5,
+      "pitch": 62
+     },
+     {
+      "beat": 19,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "tri-"
+     },
+     {
+      "beat": 19.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "umphs"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "of"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "his"
+     },
+     {
+      "beat": 22,
+      "length": 2,
+      "pitch": 61,
+      "lyric": "grace!"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "My",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "gra-"
+     },
+     {
+      "beat": 25.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "cious"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Mas-"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "ter"
+     },
+     {
+      "beat": 28,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "and"
+     },
+     {
+      "beat": 28.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "my"
+     },
+     {
+      "beat": 29,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "God,"
+     },
+     {
+      "beat": 30,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "As-",
+      "br": true
+     },
+     {
+      "beat": 31,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "sist"
+     },
+     {
+      "beat": 31.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "me"
+     },
+     {
+      "beat": 32,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "to"
+     },
+     {
+      "beat": 33,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "pro-"
+     },
+     {
+      "beat": 34,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "claim,"
+     },
+     {
+      "beat": 36,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "To",
+      "br": true
+     },
+     {
+      "beat": 37,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "spread"
+     },
+     {
+      "beat": 37.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "through"
+     },
+     {
+      "beat": 38,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "all"
+     },
+     {
+      "beat": 39,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "the"
+     },
+     {
+      "beat": 40,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "earth"
+     },
+     {
+      "beat": 40.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "a-"
+     },
+     {
+      "beat": 41,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "broad,"
+     },
+     {
+      "beat": 42,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 42.5,
+      "length": 0.5,
+      "pitch": 62
+     },
+     {
+      "beat": 43,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "hon-"
+     },
+     {
+      "beat": 43.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "ors"
+     },
+     {
+      "beat": 44,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "of"
+     },
+     {
+      "beat": 45,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "thy"
+     },
+     {
+      "beat": 46,
+      "length": 2,
+      "pitch": 61,
+      "lyric": "name."
+     },
+     {
+      "beat": 48,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Je-",
+      "br": true
+     },
+     {
+      "beat": 49,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "sus!"
+     },
+     {
+      "beat": 49.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "the"
+     },
+     {
+      "beat": 50,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "name"
+     },
+     {
+      "beat": 51,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "that"
+     },
+     {
+      "beat": 52,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "charms"
+     },
+     {
+      "beat": 52.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "our"
+     },
+     {
+      "beat": 53,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "fears,"
+     },
+     {
+      "beat": 54,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "That",
+      "br": true
+     },
+     {
+      "beat": 55,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "bids"
+     },
+     {
+      "beat": 55.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "our"
+     },
+     {
+      "beat": 56,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "sor-"
+     },
+     {
+      "beat": 57,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "rows"
+     },
+     {
+      "beat": 58,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "cease;"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "'Tis",
+      "br": true
+     },
+     {
+      "beat": 61,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "mu-"
+     },
+     {
+      "beat": 61.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "sic"
+     },
+     {
+      "beat": 62,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "in"
+     },
+     {
+      "beat": 63,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "the"
+     },
+     {
+      "beat": 64,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "sin-"
+     },
+     {
+      "beat": 64.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "ner's"
+     },
+     {
+      "beat": 65,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "ears,"
+     },
+     {
+      "beat": 66,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "'Tis",
+      "br": true
+     },
+     {
+      "beat": 66.5,
+      "length": 0.5,
+      "pitch": 62
+     },
+     {
+      "beat": 67,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "life,"
+     },
+     {
+      "beat": 67.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "and"
+     },
+     {
+      "beat": 68,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "health,"
+     },
+     {
+      "beat": 69,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "and"
+     },
+     {
+      "beat": 70,
+      "length": 2,
+      "pitch": 61,
+      "lyric": "peace."
+     },
+     {
+      "beat": 72,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 73,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "breaks"
+     },
+     {
+      "beat": 73.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "the"
+     },
+     {
+      "beat": 74,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "power"
+     },
+     {
+      "beat": 75,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "of"
+     },
+     {
+      "beat": 76,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "can-"
+     },
+     {
+      "beat": 76.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "celed"
+     },
+     {
+      "beat": 77,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "sin,"
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 79,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "sets"
+     },
+     {
+      "beat": 79.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "the"
+     },
+     {
+      "beat": 80,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "pris-"
+     },
+     {
+      "beat": 81,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "oner"
+     },
+     {
+      "beat": 82,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "free;"
+     },
+     {
+      "beat": 84,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "His",
+      "br": true
+     },
+     {
+      "beat": 85,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "blood"
+     },
+     {
+      "beat": 85.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "can"
+     },
+     {
+      "beat": 86,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "make"
+     },
+     {
+      "beat": 87,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "the"
+     },
+     {
+      "beat": 88,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "foul-"
+     },
+     {
+      "beat": 88.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "est"
+     },
+     {
+      "beat": 89,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "clean;"
+     },
+     {
+      "beat": 90,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "His",
+      "br": true
+     },
+     {
+      "beat": 90.5,
+      "length": 0.5,
+      "pitch": 62
+     },
+     {
+      "beat": 91,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "blood"
+     },
+     {
+      "beat": 91.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "a-"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "vailed"
+     },
+     {
+      "beat": 93,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "for"
+     },
+     {
+      "beat": 94,
+      "length": 2,
+      "pitch": 61,
+      "lyric": "me."
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 97,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "speaks,"
+     },
+     {
+      "beat": 97.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "and,"
+     },
+     {
+      "beat": 98,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "lis-"
+     },
+     {
+      "beat": 99,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "tening"
+     },
+     {
+      "beat": 100,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "to"
+     },
+     {
+      "beat": 100.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "his"
+     },
+     {
+      "beat": 101,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "voice,"
+     },
+     {
+      "beat": 102,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "New",
+      "br": true
+     },
+     {
+      "beat": 103,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "life"
+     },
+     {
+      "beat": 103.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "the"
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "dead"
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "re-"
+     },
+     {
+      "beat": 106,
+      "length": 2,
+      "pitch": 64,
+      "lyric": "ceive;"
+     },
+     {
+      "beat": 108,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 109,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "mourn-"
+     },
+     {
+      "beat": 109.5,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "ful,"
+     },
+     {
+      "beat": 110,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "bro-"
+     },
+     {
+      "beat": 111,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "ken"
+     },
+     {
+      "beat": 112,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "hearts"
+     },
+     {
+      "beat": 112.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "re-"
+     },
+     {
+      "beat": 113,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "joice;"
+     },
+     {
+      "beat": 114,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 114.5,
+      "length": 0.5,
+      "pitch": 62
+     },
+     {
+      "beat": 115,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "hum-"
+     },
+     {
+      "beat": 115.5,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "ble"
+     },
+     {
+      "beat": 116,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "poor"
+     },
+     {
+      "beat": 117,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "be-"
+     },
+     {
+      "beat": 118,
+      "length": 2,
+      "pitch": 61,
+      "lyric": "lieve."
+     }
+    ]
+   }
+  },
+  {
+   "key": "tenor",
+   "name": "Tenor",
+   "range": {
+    "low": 52,
+    "high": 61
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "O",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "for"
+     },
+     {
+      "beat": 1.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "a"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "thou-"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "sand"
+     },
+     {
+      "beat": 4,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "tongues"
+     },
+     {
+      "beat": 4.5,
+      "length": 0.5,
+      "pitch": 56,
+      "lyric": "to"
+     },
+     {
+      "beat": 5,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "sing"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "My",
+      "br": true
+     },
+     {
+      "beat": 7,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "great"
+     },
+     {
+      "beat": 7.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "Re-"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "deem-"
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "er's"
+     },
+     {
+      "beat": 10,
+      "length": 2,
+      "pitch": 56,
+      "lyric": "praise,"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 13,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "glo-"
+     },
+     {
+      "beat": 13.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "ries"
+     },
+     {
+      "beat": 14,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "of"
+     },
+     {
+      "beat": 15,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "my"
+     },
+     {
+      "beat": 16,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "God"
+     },
+     {
+      "beat": 16.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "and"
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "King,"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 19,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "tri-"
+     },
+     {
+      "beat": 19.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "umphs"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "of"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "his"
+     },
+     {
+      "beat": 22,
+      "length": 2,
+      "pitch": 57,
+      "lyric": "grace!"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "My",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "gra-"
+     },
+     {
+      "beat": 25.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "cious"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "Mas-"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "ter"
+     },
+     {
+      "beat": 28,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "and"
+     },
+     {
+      "beat": 28.5,
+      "length": 0.5,
+      "pitch": 56,
+      "lyric": "my"
+     },
+     {
+      "beat": 29,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "God,"
+     },
+     {
+      "beat": 30,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "As-",
+      "br": true
+     },
+     {
+      "beat": 31,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "sist"
+     },
+     {
+      "beat": 31.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "me"
+     },
+     {
+      "beat": 32,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "to"
+     },
+     {
+      "beat": 33,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "pro-"
+     },
+     {
+      "beat": 34,
+      "length": 2,
+      "pitch": 56,
+      "lyric": "claim,"
+     },
+     {
+      "beat": 36,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "To",
+      "br": true
+     },
+     {
+      "beat": 37,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "spread"
+     },
+     {
+      "beat": 37.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "through"
+     },
+     {
+      "beat": 38,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "all"
+     },
+     {
+      "beat": 39,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 40,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "earth"
+     },
+     {
+      "beat": 40.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "a-"
+     },
+     {
+      "beat": 41,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "broad,"
+     },
+     {
+      "beat": 42,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 43,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "hon-"
+     },
+     {
+      "beat": 43.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "ors"
+     },
+     {
+      "beat": 44,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "of"
+     },
+     {
+      "beat": 45,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "thy"
+     },
+     {
+      "beat": 46,
+      "length": 2,
+      "pitch": 57,
+      "lyric": "name."
+     },
+     {
+      "beat": 48,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "Je-",
+      "br": true
+     },
+     {
+      "beat": 49,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "sus!"
+     },
+     {
+      "beat": 49.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 50,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "name"
+     },
+     {
+      "beat": 51,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "that"
+     },
+     {
+      "beat": 52,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "charms"
+     },
+     {
+      "beat": 52.5,
+      "length": 0.5,
+      "pitch": 56,
+      "lyric": "our"
+     },
+     {
+      "beat": 53,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "fears,"
+     },
+     {
+      "beat": 54,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "That",
+      "br": true
+     },
+     {
+      "beat": 55,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "bids"
+     },
+     {
+      "beat": 55.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "our"
+     },
+     {
+      "beat": 56,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "sor-"
+     },
+     {
+      "beat": 57,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "rows"
+     },
+     {
+      "beat": 58,
+      "length": 2,
+      "pitch": 56,
+      "lyric": "cease;"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "'Tis",
+      "br": true
+     },
+     {
+      "beat": 61,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "mu-"
+     },
+     {
+      "beat": 61.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "sic"
+     },
+     {
+      "beat": 62,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "in"
+     },
+     {
+      "beat": 63,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 64,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "sin-"
+     },
+     {
+      "beat": 64.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "ner's"
+     },
+     {
+      "beat": 65,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ears,"
+     },
+     {
+      "beat": 66,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "'Tis",
+      "br": true
+     },
+     {
+      "beat": 67,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "life,"
+     },
+     {
+      "beat": 67.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "and"
+     },
+     {
+      "beat": 68,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "health,"
+     },
+     {
+      "beat": 69,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "and"
+     },
+     {
+      "beat": 70,
+      "length": 2,
+      "pitch": 57,
+      "lyric": "peace."
+     },
+     {
+      "beat": 72,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 73,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "breaks"
+     },
+     {
+      "beat": 73.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 74,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "power"
+     },
+     {
+      "beat": 75,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "of"
+     },
+     {
+      "beat": 76,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "can-"
+     },
+     {
+      "beat": 76.5,
+      "length": 0.5,
+      "pitch": 56,
+      "lyric": "celed"
+     },
+     {
+      "beat": 77,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "sin,"
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 79,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "sets"
+     },
+     {
+      "beat": 79.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 80,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "pris-"
+     },
+     {
+      "beat": 81,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "oner"
+     },
+     {
+      "beat": 82,
+      "length": 2,
+      "pitch": 56,
+      "lyric": "free;"
+     },
+     {
+      "beat": 84,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "His",
+      "br": true
+     },
+     {
+      "beat": 85,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "blood"
+     },
+     {
+      "beat": 85.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "can"
+     },
+     {
+      "beat": 86,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "make"
+     },
+     {
+      "beat": 87,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 88,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "foul-"
+     },
+     {
+      "beat": 88.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "est"
+     },
+     {
+      "beat": 89,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "clean;"
+     },
+     {
+      "beat": 90,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "His",
+      "br": true
+     },
+     {
+      "beat": 91,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "blood"
+     },
+     {
+      "beat": 91.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "a-"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "vailed"
+     },
+     {
+      "beat": 93,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "for"
+     },
+     {
+      "beat": 94,
+      "length": 2,
+      "pitch": 57,
+      "lyric": "me."
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 97,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "speaks,"
+     },
+     {
+      "beat": 97.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "and,"
+     },
+     {
+      "beat": 98,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "lis-"
+     },
+     {
+      "beat": 99,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "tening"
+     },
+     {
+      "beat": 100,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "to"
+     },
+     {
+      "beat": 100.5,
+      "length": 0.5,
+      "pitch": 56,
+      "lyric": "his"
+     },
+     {
+      "beat": 101,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "voice,"
+     },
+     {
+      "beat": 102,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "New",
+      "br": true
+     },
+     {
+      "beat": 103,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "life"
+     },
+     {
+      "beat": 103.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "dead"
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "re-"
+     },
+     {
+      "beat": 106,
+      "length": 2,
+      "pitch": 56,
+      "lyric": "ceive;"
+     },
+     {
+      "beat": 108,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 109,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "mourn-"
+     },
+     {
+      "beat": 109.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "ful,"
+     },
+     {
+      "beat": 110,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "bro-"
+     },
+     {
+      "beat": 111,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ken"
+     },
+     {
+      "beat": 112,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "hearts"
+     },
+     {
+      "beat": 112.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "re-"
+     },
+     {
+      "beat": 113,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "joice;"
+     },
+     {
+      "beat": 114,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 115,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "hum-"
+     },
+     {
+      "beat": 115.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "ble"
+     },
+     {
+      "beat": 116,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "poor"
+     },
+     {
+      "beat": 117,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "be-"
+     },
+     {
+      "beat": 118,
+      "length": 2,
+      "pitch": 57,
+      "lyric": "lieve."
+     }
+    ]
+   }
+  },
+  {
+   "key": "bass",
+   "name": "Bass",
+   "range": {
+    "low": 45,
+    "high": 57
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "O",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 0.5,
+      "pitch": 49,
+      "lyric": "for"
+     },
+     {
+      "beat": 1.5,
+      "length": 0.5,
+      "pitch": 45,
+      "lyric": "a"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "thou-"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "sand"
+     },
+     {
+      "beat": 4,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "tongues"
+     },
+     {
+      "beat": 4.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "to"
+     },
+     {
+      "beat": 5,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "sing"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "My",
+      "br": true
+     },
+     {
+      "beat": 7,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "great"
+     },
+     {
+      "beat": 7.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "Re-"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "deem-"
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "er's"
+     },
+     {
+      "beat": 10,
+      "length": 2,
+      "pitch": 52,
+      "lyric": "praise,"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 13,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "glo-"
+     },
+     {
+      "beat": 13.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "ries"
+     },
+     {
+      "beat": 14,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "of"
+     },
+     {
+      "beat": 15,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "my"
+     },
+     {
+      "beat": 16,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "God"
+     },
+     {
+      "beat": 16.5,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "and"
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "King,"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 19,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "tri-"
+     },
+     {
+      "beat": 19.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "umphs"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "of"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "his"
+     },
+     {
+      "beat": 22,
+      "length": 2,
+      "pitch": 45,
+      "lyric": "grace!"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "My",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 0.5,
+      "pitch": 49,
+      "lyric": "gra-"
+     },
+     {
+      "beat": 25.5,
+      "length": 0.5,
+      "pitch": 45,
+      "lyric": "cious"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "Mas-"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "ter"
+     },
+     {
+      "beat": 28,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "and"
+     },
+     {
+      "beat": 28.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "my"
+     },
+     {
+      "beat": 29,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "God,"
+     },
+     {
+      "beat": 30,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "As-",
+      "br": true
+     },
+     {
+      "beat": 31,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "sist"
+     },
+     {
+      "beat": 31.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "me"
+     },
+     {
+      "beat": 32,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "to"
+     },
+     {
+      "beat": 33,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "pro-"
+     },
+     {
+      "beat": 34,
+      "length": 2,
+      "pitch": 52,
+      "lyric": "claim,"
+     },
+     {
+      "beat": 36,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "To",
+      "br": true
+     },
+     {
+      "beat": 37,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "spread"
+     },
+     {
+      "beat": 37.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "through"
+     },
+     {
+      "beat": 38,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "all"
+     },
+     {
+      "beat": 39,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "the"
+     },
+     {
+      "beat": 40,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "earth"
+     },
+     {
+      "beat": 40.5,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "a-"
+     },
+     {
+      "beat": 41,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "broad,"
+     },
+     {
+      "beat": 42,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 43,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "hon-"
+     },
+     {
+      "beat": 43.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "ors"
+     },
+     {
+      "beat": 44,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "of"
+     },
+     {
+      "beat": 45,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "thy"
+     },
+     {
+      "beat": 46,
+      "length": 2,
+      "pitch": 45,
+      "lyric": "name."
+     },
+     {
+      "beat": 48,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "Je-",
+      "br": true
+     },
+     {
+      "beat": 49,
+      "length": 0.5,
+      "pitch": 49,
+      "lyric": "sus!"
+     },
+     {
+      "beat": 49.5,
+      "length": 0.5,
+      "pitch": 45,
+      "lyric": "the"
+     },
+     {
+      "beat": 50,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "name"
+     },
+     {
+      "beat": 51,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "that"
+     },
+     {
+      "beat": 52,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "charms"
+     },
+     {
+      "beat": 52.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "our"
+     },
+     {
+      "beat": 53,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "fears,"
+     },
+     {
+      "beat": 54,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "That",
+      "br": true
+     },
+     {
+      "beat": 55,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "bids"
+     },
+     {
+      "beat": 55.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "our"
+     },
+     {
+      "beat": 56,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "sor-"
+     },
+     {
+      "beat": 57,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "rows"
+     },
+     {
+      "beat": 58,
+      "length": 2,
+      "pitch": 52,
+      "lyric": "cease;"
+     },
+     {
+      "beat": 60,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "'Tis",
+      "br": true
+     },
+     {
+      "beat": 61,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "mu-"
+     },
+     {
+      "beat": 61.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "sic"
+     },
+     {
+      "beat": 62,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "in"
+     },
+     {
+      "beat": 63,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "the"
+     },
+     {
+      "beat": 64,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "sin-"
+     },
+     {
+      "beat": 64.5,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "ner's"
+     },
+     {
+      "beat": 65,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "ears,"
+     },
+     {
+      "beat": 66,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "'Tis",
+      "br": true
+     },
+     {
+      "beat": 67,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "life,"
+     },
+     {
+      "beat": 67.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "and"
+     },
+     {
+      "beat": 68,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "health,"
+     },
+     {
+      "beat": 69,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "and"
+     },
+     {
+      "beat": 70,
+      "length": 2,
+      "pitch": 45,
+      "lyric": "peace."
+     },
+     {
+      "beat": 72,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 73,
+      "length": 0.5,
+      "pitch": 49,
+      "lyric": "breaks"
+     },
+     {
+      "beat": 73.5,
+      "length": 0.5,
+      "pitch": 45,
+      "lyric": "the"
+     },
+     {
+      "beat": 74,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "power"
+     },
+     {
+      "beat": 75,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "of"
+     },
+     {
+      "beat": 76,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "can-"
+     },
+     {
+      "beat": 76.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "celed"
+     },
+     {
+      "beat": 77,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "sin,"
+     },
+     {
+      "beat": 78,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 79,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "sets"
+     },
+     {
+      "beat": 79.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 80,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "pris-"
+     },
+     {
+      "beat": 81,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "oner"
+     },
+     {
+      "beat": 82,
+      "length": 2,
+      "pitch": 52,
+      "lyric": "free;"
+     },
+     {
+      "beat": 84,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "His",
+      "br": true
+     },
+     {
+      "beat": 85,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "blood"
+     },
+     {
+      "beat": 85.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "can"
+     },
+     {
+      "beat": 86,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "make"
+     },
+     {
+      "beat": 87,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "the"
+     },
+     {
+      "beat": 88,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "foul-"
+     },
+     {
+      "beat": 88.5,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "est"
+     },
+     {
+      "beat": 89,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "clean;"
+     },
+     {
+      "beat": 90,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "His",
+      "br": true
+     },
+     {
+      "beat": 91,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "blood"
+     },
+     {
+      "beat": 91.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "a-"
+     },
+     {
+      "beat": 92,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "vailed"
+     },
+     {
+      "beat": 93,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "for"
+     },
+     {
+      "beat": 94,
+      "length": 2,
+      "pitch": 45,
+      "lyric": "me."
+     },
+     {
+      "beat": 96,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "He",
+      "br": true
+     },
+     {
+      "beat": 97,
+      "length": 0.5,
+      "pitch": 49,
+      "lyric": "speaks,"
+     },
+     {
+      "beat": 97.5,
+      "length": 0.5,
+      "pitch": 45,
+      "lyric": "and,"
+     },
+     {
+      "beat": 98,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "lis-"
+     },
+     {
+      "beat": 99,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "tening"
+     },
+     {
+      "beat": 100,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "to"
+     },
+     {
+      "beat": 100.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "his"
+     },
+     {
+      "beat": 101,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "voice,"
+     },
+     {
+      "beat": 102,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "New",
+      "br": true
+     },
+     {
+      "beat": 103,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "life"
+     },
+     {
+      "beat": 103.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "the"
+     },
+     {
+      "beat": 104,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "dead"
+     },
+     {
+      "beat": 105,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "re-"
+     },
+     {
+      "beat": 106,
+      "length": 2,
+      "pitch": 52,
+      "lyric": "ceive;"
+     },
+     {
+      "beat": 108,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 109,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "mourn-"
+     },
+     {
+      "beat": 109.5,
+      "length": 0.5,
+      "pitch": 57,
+      "lyric": "ful,"
+     },
+     {
+      "beat": 110,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "bro-"
+     },
+     {
+      "beat": 111,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "ken"
+     },
+     {
+      "beat": 112,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "hearts"
+     },
+     {
+      "beat": 112.5,
+      "length": 0.5,
+      "pitch": 50,
+      "lyric": "re-"
+     },
+     {
+      "beat": 113,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "joice;"
+     },
+     {
+      "beat": 114,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "The",
+      "br": true
+     },
+     {
+      "beat": 115,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "hum-"
+     },
+     {
+      "beat": 115.5,
+      "length": 0.5,
+      "pitch": 52,
+      "lyric": "ble"
+     },
+     {
+      "beat": 116,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "poor"
+     },
+     {
+      "beat": 117,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "be-"
+     },
+     {
+      "beat": 118,
+      "length": 2,
+      "pitch": 45,
+      "lyric": "lieve."
+     }
+    ]
+   }
+  }
+ ]
+}

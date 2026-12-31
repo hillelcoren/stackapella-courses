@@ -27,7 +27,7 @@
  "licence": {
   "words": "public domain: Russell Kelso Carter died 23 August 1928 (Wikipedia, from the Baltimore Sun's notice of 24 August 1928; hymnary.org gives 1849-1928). Verses 1, 2, 4 and 5 of the five that Songs of Perfect Love prints; the third (\"Standing on the promises I now can see\") is one that hymnals often leave out. The book's spelling is kept (\"Thro'\", \"Saviour\", \"his\"), except that its \"Spirits'\" is written \"Spirit's\"",
   "tune": "public domain: R. Kelso Carter died 1928. \"Copyright, 1886, by John J. Hood\"",
-  "arrangement": "Carter's own four parts of 1886, in his key, B flat, every printed note and length, except the alto's first two notes at the second \"Standing on the promise,\": the print turns their long and short round, against the tenor and bass below, and we sing them together, as it has them at the other three places. The pause printed on the chorus's high E flat is not held. The tempo is ours, 96 beats a minute. The breaths are marks only, at the start of each line, apart from the printed rest before the chorus. Accepted exceptions (singable.py, app:templates:check), all as printed: hardly any rests to breathe in (rules 1 and 2); the very short notes of the dotted rhythm (rule 3); the bass's octave drop at \"God my Saviour\" and the tenor's fourth down on \"shout and\" (rule 5); quick notes passing against a held chord; and for 2 or 3 singers a few chords without their third, because the tenor has it",
+  "arrangement": "Carter's own four parts of 1886, in his key, B flat, every printed note and length, except the alto's first two notes at the second \"Standing on the promise,\": the print turns their long and short round, against the tenor and bass below, and we sing them together, as it has them at the other three places. The pause printed on the chorus's high E flat is not held. The tempo is ours, 96 beats a minute. The breaths are marks only, at the start of each line (in the chorus's last line before \"I'm\"), apart from the printed rest before the chorus. Accepted exceptions (singable.py, app:templates:check), all as printed: hardly any rests to breathe in (rules 1 and 2); the bass's octave drop at \"God my Saviour\" and the tenor's fourth down on \"shout and\" (rule 5); quick notes passing against a held chord; and for 2 or 3 singers a few chords without their third, because the tenor has it",
   "recordings": "synthesized guides",
   "checked": null,
   "source": "Songs of Perfect Love, ed. Capt. R. Kelso Carter and John R. Sweney (Philadelphia: John J. Hood, 1886), No. 120, p. 101, \"Standing on the Promises\", in B flat, 4/4, four parts, five verses and chorus, archive.org/details/songsofperfectlo00cart (leaf 101)"
@@ -118,10 +118,10 @@
     ],
     [
      48,
-     56
+     55.5
     ],
     [
-     56,
+     55.5,
      64
     ]
    ]
@@ -164,10 +164,10 @@
     ],
     [
      112,
-     120
+     119.5
     ],
     [
-     120,
+     119.5,
      128
     ]
    ]
@@ -210,10 +210,10 @@
     ],
     [
      176,
-     184
+     183.5
     ],
     [
-     184,
+     183.5,
      192
     ]
    ]
@@ -256,10 +256,10 @@
     ],
     [
      240,
-     248
+     247.5
     ],
     [
-     248,
+     247.5,
      256
     ]
    ]
@@ -1492,14 +1492,14 @@
       "beat": 55.5,
       "length": 0.5,
       "pitch": 72,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 56,
       "length": 0.75,
       "pitch": 70,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 56.75,
@@ -1932,14 +1932,14 @@
       "beat": 119.5,
       "length": 0.5,
       "pitch": 72,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 120,
       "length": 0.75,
       "pitch": 70,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 120.75,
@@ -2372,14 +2372,14 @@
       "beat": 183.5,
       "length": 0.5,
       "pitch": 72,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 184,
       "length": 0.75,
       "pitch": 70,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 184.75,
@@ -2812,14 +2812,14 @@
       "beat": 247.5,
       "length": 0.5,
       "pitch": 72,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 248,
       "length": 0.75,
       "pitch": 70,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 248.75,
@@ -3361,14 +3361,14 @@
       "beat": 55.5,
       "length": 0.5,
       "pitch": 63,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 56,
       "length": 0.75,
       "pitch": 62,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 56.75,
@@ -3897,14 +3897,14 @@
       "beat": 119.5,
       "length": 0.5,
       "pitch": 63,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 120,
       "length": 0.75,
       "pitch": 62,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 120.75,
@@ -4433,14 +4433,14 @@
       "beat": 183.5,
       "length": 0.5,
       "pitch": 63,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 184,
       "length": 0.75,
       "pitch": 62,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 184.75,
@@ -4969,14 +4969,14 @@
       "beat": 247.5,
       "length": 0.5,
       "pitch": 63,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 248,
       "length": 0.75,
       "pitch": 62,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 248.75,
@@ -5518,14 +5518,14 @@
       "beat": 55.5,
       "length": 0.5,
       "pitch": 55,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 56,
       "length": 0.75,
       "pitch": 58,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 56.75,
@@ -6054,14 +6054,14 @@
       "beat": 119.5,
       "length": 0.5,
       "pitch": 55,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 120,
       "length": 0.75,
       "pitch": 58,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 120.75,
@@ -6590,14 +6590,14 @@
       "beat": 183.5,
       "length": 0.5,
       "pitch": 55,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 184,
       "length": 0.75,
       "pitch": 58,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 184.75,
@@ -7126,14 +7126,14 @@
       "beat": 247.5,
       "length": 0.5,
       "pitch": 55,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 248,
       "length": 0.75,
       "pitch": 58,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 248.75,
@@ -7675,14 +7675,14 @@
       "beat": 55.5,
       "length": 0.5,
       "pitch": 51,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 56,
       "length": 0.75,
       "pitch": 53,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 56.75,
@@ -8211,14 +8211,14 @@
       "beat": 119.5,
       "length": 0.5,
       "pitch": 51,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 120,
       "length": 0.75,
       "pitch": 53,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 120.75,
@@ -8747,14 +8747,14 @@
       "beat": 183.5,
       "length": 0.5,
       "pitch": 51,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 184,
       "length": 0.75,
       "pitch": 53,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 184.75,
@@ -9283,14 +9283,14 @@
       "beat": 247.5,
       "length": 0.5,
       "pitch": 51,
-      "lyric": "I'm"
+      "lyric": "I'm",
+      "br": true
      },
      {
       "beat": 248,
       "length": 0.75,
       "pitch": 53,
-      "lyric": "stand-",
-      "br": true
+      "lyric": "stand-"
      },
      {
       "beat": 248.75,
