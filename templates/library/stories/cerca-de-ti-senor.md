@@ -29,7 +29,7 @@ Cerca de ti, Señor is Nearer, My God, to Thee in Spanish: a hymn about wanting 
 
 **The 1893 page.** El Himnario evangélico was made in New York "para el uso de todas las iglesias", for the use of all the churches [^h1893]. Its No. 167 is "Cerca de Tí, Señor", with the tune name BETHANY and Lowell Mason's name above the music. Under the words it says "(Tr.) T. M. Westrup": translated by Westrup [^h1893]. The same words are in Himnos evangélicos of 1895 and in the Libro de fórmulas, a Presbyterian book of 1905 [^h1895][^f1905].
 
-**The translator.** Thomas Martin Westrup was born in 1837 and died in 1909, according to Hymnary.org [^westrup]. He was fifteen when his family left London for Mexico. He translated hundreds of hymns and, with his son Enrique, published Incienso Cristiano, a hymnal in three volumes [^westrup].
+**The translator.** Thomas Martin Westrup was born in London in 1837 and died in Monterrey, Mexico, in 1909 [^sbhla]. He was fifteen when his family moved to Mexico [^westrup]. He became a Baptist missionary there, and the first pastor of a church founded in Monterrey in 1864 [^sbhla][^texasbaptists]. He translated hundreds of hymns and, with his son Enrique, published Incienso Cristiano, a hymnal in three volumes [^westrup].
 
 **What isn't known.** We don't know what year he made the translation, only that it was in print by 1893. Nor can we promise that every word is his. In the preface, the people who prepared the hymnal say that in some hymns they allowed themselves "cambiar en algo la fraseología", to change the wording a little [^h1893]. They don't say which.
 
@@ -41,7 +41,7 @@ Cerca de ti, Señor is Nearer, My God, to Thee in Spanish: a hymn about wanting 
 - 1859: BETHANY, in four parts and with those words, in The Sabbath Hymn and Tune Book, New York [^sabbath1859]
 - 1878: A Madrid hymnal has another Spanish version, "Más cerca, oh Dios, de ti" [^h1878]
 - 1893: Cerca de ti, Señor, in El Himnario evangélico, the earliest printing we have found [^h1893]
-- 1909: Thomas M. Westrup dies [^westrup]
+- 1909: Thomas M. Westrup dies in Monterrey [^sbhla]
 
 ## What the words mean
 
@@ -61,7 +61,7 @@ These are the words of the hymnal of 1893, word for word, in modern spelling and
 > Cerca de ti, Señor,
 Close to you, Lord,
 > quiero morar;
-I want to live;
+I want to dwell;
 > lo tierno de tu amor
 the tenderness of your love
 > quiero gozar.
@@ -113,13 +113,13 @@ close to you.
 
 ## How it is sung
 
-Many people sing it to say goodbye to someone. El Himnario of 1998 and Oramos Cantando of 2013 list it among their songs for funerals [^eh1998][^oramos2013]. Hymnary.org finds it in 25 hymnals [^hymnary]. The ones it shows include Presbyterian hymnals and a Baptist one.
+It is also a hymn for saying goodbye to someone: El Himnario of 1998 and El Himnario Presbiteriano of 1999 list it under funerals [^hymnary]. Hymnary.org finds it in 25 hymnals [^hymnary]. The ones it shows include Presbyterian hymnals and a Baptist one.
 
 We sing it at 120 beats a minute, in G. That sounds fast, but it isn't: the long syllables last two or three beats, and it helps to feel one slow beat to a bar. Every line takes four bars and ends on a long note. There is a breath before the next line, and the whole choir breathes at once.
 
 **If you're singing it to say goodbye.** Choose the verses you can manage. The second is about fear going away. If your voice gives way, let someone else hold the tune, and come back in when you can.
 
-**The shape.** The tune of the first two lines comes back for the third and fourth, and again at the end. Only the middle of the verse is different, from "Llena mi pobre ser" to "limpia mi corazón", and that is where the soprano sings highest. Learn the opening and you know most of it.
+**The shape.** The tune of the first two lines comes back, with a new ending, for the third and fourth, and again at the end. Only the middle of the verse is different, from "Llena mi pobre ser" to "limpia mi corazón", and that is where the soprano sings highest. Learn the opening and you know most of it.
 
 **Syllables that join.** In "tu amor", "contigo estoy", "creyendo en", "nombre allí" and "mi alma" two vowels share one note. Sing them joined, with no knock between them. "En que habitaré" is the exception: "que" and "ha" have a note each.
 
@@ -127,24 +127,24 @@ We sing it at 120 beats a minute, in G. That sounds fast, but it isn't: the long
 
 ## Versions and other words
 
-**The words sung today.** If you learned it in church, you may know other words. Where the book of 1893 has "lo tierno de tu amor", people now print "tu grande y tierno amor", your great and tender love [^hymnary], or "tu grande tierno amor" [^once]. Where it has "en tu mansión", some have "en la aflicción", in trouble [^hymnary], and some sing "en comunión", in communion [^once]. In verse 3, "en que habitaré" is now "en que yo habitaré" [^hymnary][^once]. The three old books we have read, of 1893, 1895 and 1905, don't have those changes, and we sing the words they have [^h1893][^h1895][^f1905]. The syllables match, so you can sing yours with our parts.
+**The words sung today.** If you learned it in church, you may know other words. Where the book of 1893 has "lo tierno de tu amor", people now print "tu grande y tierno amor", your great and tender love [^hymnary], or "tu grande tierno amor" [^once]. Where it has "en tu mansión", some have "en la aflicción", in trouble [^hymnary], and some sing "en comunión", in communion [^once]. In verse 3, "en que habitaré" is now "en que yo habitaré", and "tu dulce nombre" is often "tu santo nombre" [^hymnary][^once]. One hymnal even begins "Cerca de ti, Señor, quiero estar" [^hymnary]. The three old books we have read, of 1893, 1895 and 1905, don't have those changes, and we sing the words they have [^h1893][^h1895][^f1905]. The syllables match, so you can sing yours with our parts.
 
 **Más cerca, oh Dios, de ti.** This is another Spanish version of the same hymn, and it is older: it is in the hymnal that Juan B. Cabrera published in Madrid in 1878, with no name under it [^h1878]. It stays closer to the English, with the cross, the stone and Bethel. Himnos evangélicos of 1895 has both, and both to BETHANY: Westrup's is No. 167 and the other is No. 396 [^h1895].
 
-**In Catholic songbooks.** "Cerca de ti, Señor, yo quiero estar" is a different version, by Juan A. Espinosa, from 1982, and it is under copyright [^espinosa]. Hymnary.org lists it in Catholic songbooks such as Flor y Canto, also to the tune BETHANY [^espinosa]. It isn't the one we sing here. Westrup's, with some changes, is in Oramos Cantando, a Catholic hymnal of 2013 [^oramos2013].
+**In Catholic hymnals.** "Cerca de ti, Señor, yo quiero estar" is a different version, by Juan A. Espinosa, with a copyright of 1982 [^espinosa]. Hymnary.org lists it in Catholic songbooks such as Flor y Canto, also to the tune BETHANY [^espinosa]. It isn't the one we sing here. Westrup's version is in a Catholic hymnal too: Oramos Cantando, of 2013, has it as No. 794 [^oramos2013][^gia2013].
 
 **How it differs from the English.** Westrup's version is a free one. The English tells Jacob's dream: the stone for a pillow, the steps up to heaven, the angels [^sabbath1859]. None of that is in the Spanish. What stays is the sun going down, in verse 2. And there is something new: "Jesús". The English hymn speaks only of God [^sabbath1859].
 
 ## Did you know?
 
 - On the same page of 1893, just above, is another hymn that Westrup translated: "En el agitado mar", on the rough sea [^h1893].
-- A Rev. Thos. M. Westrup also signs English words for [La golondrina](/songs/la-golondrina), on a music sheet of 1883 [^levy1883]. It is very likely the same person, but the sheet doesn't say.
+- A Rev. Thos. M. Westrup also signs English words for [La golondrina](/songs/la-golondrina), on a music sheet of 1883 [^levy1883]. It is very likely the same person, a Baptist missionary in Mexico at the time [^sbhla], but the sheet doesn't say.
 
 ## Singing it
 
 - [Soprano](/songs/cerca-de-ti-senor/soprano): you have the tune, and you sing most often on G. You start on B and come down. Your lowest note, a D, opens the short lines, like "quiero morar". Your top note, an E, is in "Llena" and "limpia". In "quiero gozar" and "en tu mansión" the first syllable has two notes.
 - [Alto](/songs/cerca-de-ti-senor/alto): you sing mostly D, near the middle of your voice. In "Llena mi pobre ser, limpia mi" you repeat G, your top note, while the soprano moves above you. You go down to B on "quiero" and on the last syllable of "mansión".
-- [Tenor](/songs/cerca-de-ti-senor/tenor): you have only five notes, from F-sharp to C, and you sing G most often. Your top note, C, comes in "Llena", in "limpia" and near the end, in "mansión".
+- [Tenor](/songs/cerca-de-ti-senor/tenor): you have only five notes, from F-sharp to C, and you sing G most often. Your top note, C, comes in "gozar", in "Llena", in "limpia" and near the end, in "mansión".
 - [Bass](/songs/cerca-de-ti-senor/bass): you sing mostly G and D. In "Llena mi pobre ser, limpia mi" you stay on the upper G. The low G, an octave below, is in "quiero morar" and on the last note.
 
 ## Questions
@@ -178,11 +178,13 @@ Three, in G: G, D7 and C. The first line goes G, D7, G, C, and the second goes G
 - [^f1905]: *Libro de fórmulas* (Iglesia Presbiteriana en México, El Faro, 1905), No. 167, pp. 169 and 170; facsimile, images n180 and n181. https://archive.org/details/librodeformulasp00igle
 - [^h1878]: Juan B. Cabrera, *Himnario para uso de la Iglesia Cristiana Española* (Madrid: Imprenta de José Cruzado, 1878), No. 286, pp. 261 and 262; facsimile, images n272 and n273. https://archive.org/details/himnarioparausod00cabr
 - [^westrup]: Hymnary.org, "Thomas M. Westrup", biographical note by Dianne Shapiro, from *Celebremos su Gloria* (1992). https://hymnary.org/person/Westrup_TM
+- [^sbhla]: Southern Baptist Historical Library and Archives, "John and Thomas Westrup Missionary Correspondence, 1881-1897". https://sbhla.org/digital-resources/westrup-correspondence/
+- [^texasbaptists]: Texas Baptists, "A Sketch of Hispanic Baptist Work in Texas". https://texasbaptists.org/article/a-sketch-of-hispanic-baptist-work-in-texas
 - [^hymnary]: Hymnary.org, "Cerca de Ti, Señor, quiero morar", with the words of *El Himnario Presbiteriano*, No. 285, and its list of hymnals. https://hymnary.org/text/cerca_de_ti_senor_quiero_morar
 - [^once]: Carlos Gaiera, "Conociendo más de nuestros himnos tradicionales: Cerca de Tí", Iglesia Evangélica Bautista de Once, Buenos Aires, in Spanish. https://ibonce.org.ar/novedad_20240528_01.php
 - [^espinosa]: Hymnary.org, "Cerca de Ti, Señor, yo quiero estar", Juan A. Espinosa, © 1982. https://hymnary.org/text/cerca_de_ti_senor_yo_quiero_estar
-- [^eh1998]: Hymnary.org, *El Himnario* (1998), No. 285. https://hymnary.org/hymn/EH1998/285
-- [^oramos2013]: Hymnary.org, *Oramos Cantando* (Chicago: GIA, 2013), No. 794. https://hymnary.org/hymn/OC2013/794
+- [^oramos2013]: Hymnary.org, *Oramos Cantando = We Pray in Song* (2013), No. 794. https://hymnary.org/hymn/OC2013/794
+- [^gia2013]: GIA Publications, *Oramos Cantando / We Pray in Song*, pew edition, © 2013. https://giamusic.com/resource/oramos-cantando-we-pray-in-song-pew-edition-hymnal-g7400
 - [^fox1841]: William Johnson Fox (ed.), *Hymns and Anthems* (London: Charles Fox, 1841), No. 85; facsimile, image n70. https://archive.org/details/hymnsandanthems01foxgoog
 - [^julian]: John Julian, *A Dictionary of Hymnology* (London: John Murray, 1892), "Adams, Sarah", p. 16; facsimile. https://archive.org/details/dictionaryofhymn01lond
 - [^sabbath1859]: Lowell Mason, Edwards A. Park and Austin Phelps (eds.), *The Sabbath Hymn and Tune Book* (New York: Mason Brothers, 1859), p. 244, "Bethany"; facsimile, image n249. https://archive.org/details/sabbtune00maso

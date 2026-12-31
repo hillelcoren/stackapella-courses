@@ -19,7 +19,7 @@ updated: 2026-12-31
 checked: 2026-12-31
 reviewed: false
 searches: cerca de ti señor letra | cerca de ti señor himno | cerca de ti señor quiero morar letra | cerca de ti señor acordes | cerca de ti señor partitura | cerca de ti señor himno historia | cerca de ti señor coro a cuatro voces | himno del titanic en español | nearer my god to thee en español | cerca de ti señor piano
-translatedFrom: a2d0ba679447
+translatedFrom: 1bb24db16cbf
 ---
 
 Cerca de ti, Señor es un himno sobre el deseo de vivir junto a Dios, y de no tener miedo cuando cae la noche. Es la versión en español de Nearer, My God, to Thee. La letra inglesa es de Sarah Flower Adams y ya estaba impresa en 1841 [^fox1841]. La impresión en español más antigua que hemos encontrado es de 1893, y atribuye la traducción a T. M. Westrup [^h1893]. Cantamos las tres estrofas de ese libro, así que algunas palabras no son las que se cantan hoy. Las cuatro voces son las de Lowell Mason, de 1859 [^sabbath1859], apenas retocadas para quien empieza. Va en compás de tres tiempos, tranquilo y sin saltos difíciles.
@@ -30,7 +30,7 @@ Cerca de ti, Señor es un himno sobre el deseo de vivir junto a Dios, y de no te
 
 **La página de 1893.** El Himnario evangélico se hizo en Nueva York "para el uso de todas las iglesias" [^h1893]. El n.º 167 es "Cerca de Tí, Señor", con la melodía BETHANY y el nombre de Lowell Mason encima. Debajo de la letra dice "(Tr.) T. M. Westrup": traducción de Westrup [^h1893]. La misma letra está en Himnos evangélicos, de 1895, y en el Libro de fórmulas, un libro presbiteriano de 1905 [^h1895][^f1905].
 
-**El traductor.** Thomas Martin Westrup nació en 1837 y murió en 1909, según Hymnary.org [^westrup]. Tenía quince años cuando su familia dejó Londres y se fue a México. Tradujo cientos de himnos y, con su hijo Enrique, publicó Incienso Cristiano, un himnario en tres tomos [^westrup].
+**El traductor.** Thomas Martin Westrup nació en Londres en 1837 y murió en Monterrey en 1909 [^sbhla]. Tenía quince años cuando su familia se fue a México [^westrup]. Allí fue misionero bautista, y el primer pastor de una iglesia fundada en Monterrey en 1864 [^sbhla][^texasbaptists]. Tradujo cientos de himnos y, con su hijo Enrique, publicó Incienso Cristiano, un himnario en tres tomos [^westrup].
 
 **Lo que no se sabe.** No sabemos en qué año hizo la traducción: solo que ya estaba impresa en 1893. Tampoco podemos asegurar que cada palabra sea suya. En el prefacio, quienes prepararon el himnario cuentan que en algunos himnos se permitieron "cambiar en algo la fraseología" [^h1893]. No dicen en cuáles.
 
@@ -42,7 +42,7 @@ Cerca de ti, Señor es un himno sobre el deseo de vivir junto a Dios, y de no te
 - 1859: BETHANY, a cuatro voces y con esa letra, en The Sabbath Hymn and Tune Book, de Nueva York [^sabbath1859]
 - 1878: Un himnario de Madrid trae otra versión en español, "Más cerca, oh Dios, de ti" [^h1878]
 - 1893: Cerca de ti, Señor, en El Himnario evangélico, la impresión más antigua que hemos encontrado [^h1893]
-- 1909: Muere Thomas M. Westrup [^westrup]
+- 1909: Muere Thomas M. Westrup en Monterrey [^sbhla]
 
 ## Qué dice la letra
 
@@ -90,13 +90,13 @@ cerca de ti.
 
 ## Cómo se canta
 
-Muchos lo cantan para despedir a alguien. El Himnario, de 1998, y Oramos Cantando, de 2013, lo ponen entre los cantos para funerales [^eh1998][^oramos2013]. Hymnary.org lo registra en 25 himnarios [^hymnary]. Entre los que muestra hay himnarios presbiterianos y uno bautista.
+También es un himno para despedir a alguien: El Himnario, de 1998, y El Himnario Presbiteriano, de 1999, lo ponen entre los cantos para funerales [^hymnary]. Hymnary.org lo registra en 25 himnarios [^hymnary]. Entre los que muestra hay himnarios presbiterianos y uno bautista.
 
 Lo cantamos a 120 pulsos por minuto, en Sol mayor. Parece rápido, pero no lo es: las sílabas largas duran dos o tres pulsos, y conviene sentir uno solo por compás. Cada verso ocupa cuatro compases y termina en una nota larga. Antes del verso siguiente hay una respiración, y respira todo el coro a la vez.
 
 **Si lo cantas en una despedida.** Elige las estrofas que puedas cantar. La segunda habla del miedo que se va. Si se te quiebra la voz, deja que otra persona sostenga la melodía, y vuelve a entrar cuando puedas.
 
-**La forma.** La melodía de los dos primeros versos vuelve en el tercero y el cuarto, y otra vez al final. Solo cambia el centro de la estrofa, de "Llena mi pobre ser" a "limpia mi corazón", que es donde la soprano canta más arriba. Quien aprende el principio ya sabe casi todo.
+**La forma.** La melodía de los dos primeros versos vuelve, con otro final, en el tercero y el cuarto, y otra vez al final de la estrofa. Solo cambia el centro de la estrofa, de "Llena mi pobre ser" a "limpia mi corazón", que es donde la soprano canta más arriba. Quien aprende el principio ya sabe casi todo.
 
 **Las sílabas que se juntan.** En "tu amor", "contigo estoy", "creyendo en", "nombre allí" y "mi alma" dos vocales caen en una sola nota. Conviene cantarlas unidas, sin cortar entre una y otra.
 
@@ -104,24 +104,24 @@ Lo cantamos a 120 pulsos por minuto, en Sol mayor. Parece rápido, pero no lo es
 
 ## Versiones y otras letras
 
-**La letra que se canta hoy.** Si la aprendiste en la iglesia, quizá la recuerdes con otras palabras. Donde el libro de 1893 dice "lo tierno de tu amor", hoy se lee "tu grande y tierno amor" [^hymnary] o "tu grande tierno amor" [^once]. Donde dice "en tu mansión", hay libros con "en la aflicción" [^hymnary] y también se canta "en comunión" [^once]. En la tercera estrofa, "en que habitaré" es ahora "en que yo habitaré" [^hymnary][^once]. Los tres libros antiguos que hemos leído, de 1893, 1895 y 1905, no traen esos cambios, y su letra es la que cantamos [^h1893][^h1895][^f1905]. Las sílabas son las mismas, así que puedes cantar la letra que tú sabes con nuestras voces.
+**La letra que se canta hoy.** Si la aprendiste en la iglesia, quizá la recuerdes con otras palabras. Donde el libro de 1893 dice "lo tierno de tu amor", hoy se lee "tu grande y tierno amor" [^hymnary] o "tu grande tierno amor" [^once]. Donde dice "en tu mansión", hay libros con "en la aflicción" [^hymnary] y también se canta "en comunión" [^once]. En la tercera estrofa, "en que habitaré" es ahora "en que yo habitaré", y "tu dulce nombre" es muchas veces "tu santo nombre" [^hymnary][^once]. Un himnario empieza incluso "Cerca de ti, Señor, quiero estar" [^hymnary]. Los tres libros antiguos que hemos leído, de 1893, 1895 y 1905, no traen esos cambios, y su letra es la que cantamos [^h1893][^h1895][^f1905]. Las sílabas son las mismas, así que puedes cantar la letra que tú sabes con nuestras voces.
 
 **Más cerca, oh Dios, de ti.** Es otra versión del mismo himno inglés, y es anterior: está en el himnario que Juan B. Cabrera publicó en Madrid en 1878, sin firma [^h1878]. Sigue más de cerca el inglés, con la cruz, la piedra y Betel. Himnos evangélicos, de 1895, trae las dos, y las dos con BETHANY: la de Westrup es el n.º 167 y la otra, el 396 [^h1895].
 
-**En los cancioneros católicos.** "Cerca de ti, Señor, yo quiero estar" es otra versión, de Juan A. Espinosa, de 1982, y tiene derechos de autor [^espinosa]. Hymnary.org la registra en cancioneros católicos como Flor y Canto, también con la melodía BETHANY [^espinosa]. No es la que cantamos aquí. La de Westrup, con algunos cambios, está en Oramos Cantando, un himnario católico de 2013 [^oramos2013].
+**En los himnarios católicos.** "Cerca de ti, Señor, yo quiero estar" es otra versión, de Juan A. Espinosa, con derechos de autor de 1982 [^espinosa]. Hymnary.org la registra en cancioneros católicos como Flor y Canto, también con la melodía BETHANY [^espinosa]. No es la que cantamos aquí. La de Westrup también está en un himnario católico: Oramos Cantando, de 2013, la trae con el n.º 794 [^oramos2013][^gia2013].
 
 **Qué cambia frente al inglés.** La versión de Westrup es libre. El inglés cuenta el sueño de Jacob: la piedra por almohada, la escalera al cielo, los ángeles [^sabbath1859]. Nada de eso pasó a esta versión. Queda el sol que se va, en la segunda estrofa. Y hay algo nuevo: "Jesús". El himno inglés solo habla de Dios [^sabbath1859].
 
 ## ¿Sabías que...?
 
 - En la misma página de 1893, justo encima, está otro himno que tradujo Westrup: "En el agitado mar" [^h1893].
-- Un reverendo Thos. M. Westrup firma también una letra en inglés para [La golondrina](/songs/la-golondrina), en una partitura de 1883 [^levy1883]. Es muy probable que sea la misma persona, pero la hoja no lo aclara.
+- Un reverendo Thos. M. Westrup firma también una letra en inglés para [La golondrina](/songs/la-golondrina), en una partitura de 1883 [^levy1883]. Es muy probable que sea la misma persona, por entonces misionero bautista en México [^sbhla], pero la hoja no lo aclara.
 
 ## Cómo cantarla
 
 - [Soprano](/songs/cerca-de-ti-senor/soprano): llevas la melodía, y la nota que más cantas es el Sol. Empiezas en el Si y bajas. Tu nota más grave, un Re, abre los versos cortos, como "quiero morar". Tu nota más aguda, un Mi, está en "Llena" y en "limpia". En "quiero gozar" y en "en tu mansión" la primera sílaba lleva dos notas.
 - [Contralto](/songs/cerca-de-ti-senor/alto): cantas sobre todo Re, cerca del centro de tu voz. En "Llena mi pobre ser, limpia mi" repites el Sol, tu nota más aguda, mientras la soprano se mueve por encima. Bajas al Si en "quiero" y en la última sílaba de "mansión".
-- [Tenor](/songs/cerca-de-ti-senor/tenor): tienes solo cinco notas, de Fa sostenido a Do, y la que más cantas es el Sol. Tu nota más aguda, el Do, llega en "Llena", en "limpia" y casi al final, en "mansión".
+- [Tenor](/songs/cerca-de-ti-senor/tenor): tienes solo cinco notas, de Fa sostenido a Do, y la que más cantas es el Sol. Tu nota más aguda, el Do, llega en "gozar", en "Llena", en "limpia" y casi al final, en "mansión".
 - [Bajo](/songs/cerca-de-ti-senor/bass): cantas sobre todo Sol y Re. En "Llena mi pobre ser, limpia mi" te quedas en el Sol agudo. El Sol grave, una octava más abajo, está en "quiero morar" y en la última nota.
 
 ## Preguntas
@@ -155,11 +155,13 @@ Sí. La música y la tonalidad son las mismas que en nuestro [Nearer, My God, to
 - [^f1905]: *Libro de fórmulas* (Iglesia Presbiteriana en México, El Faro, 1905), n.º 167, pp. 169 y 170; facsímil, imágenes n180 y n181. https://archive.org/details/librodeformulasp00igle
 - [^h1878]: Juan B. Cabrera, *Himnario para uso de la Iglesia Cristiana Española* (Madrid: Imprenta de José Cruzado, 1878), n.º 286, pp. 261 y 262; facsímil, imágenes n272 y n273. https://archive.org/details/himnarioparausod00cabr
 - [^westrup]: Hymnary.org, "Thomas M. Westrup", nota biográfica de Dianne Shapiro, tomada de *Celebremos su Gloria* (1992), en inglés. https://hymnary.org/person/Westrup_TM
+- [^sbhla]: Southern Baptist Historical Library and Archives, "John and Thomas Westrup Missionary Correspondence, 1881-1897", en inglés. https://sbhla.org/digital-resources/westrup-correspondence/
+- [^texasbaptists]: Texas Baptists, "A Sketch of Hispanic Baptist Work in Texas", en inglés. https://texasbaptists.org/article/a-sketch-of-hispanic-baptist-work-in-texas
 - [^hymnary]: Hymnary.org, "Cerca de Ti, Señor, quiero morar", con la letra de *El Himnario Presbiteriano*, n.º 285, y la lista de himnarios. https://hymnary.org/text/cerca_de_ti_senor_quiero_morar
 - [^once]: Carlos Gaiera, "Conociendo más de nuestros himnos tradicionales: Cerca de Tí", Iglesia Evangélica Bautista de Once, Buenos Aires. https://ibonce.org.ar/novedad_20240528_01.php
 - [^espinosa]: Hymnary.org, "Cerca de Ti, Señor, yo quiero estar", Juan A. Espinosa, © 1982. https://hymnary.org/text/cerca_de_ti_senor_yo_quiero_estar
-- [^eh1998]: Hymnary.org, *El Himnario* (1998), n.º 285, en inglés. https://hymnary.org/hymn/EH1998/285
-- [^oramos2013]: Hymnary.org, *Oramos Cantando* (Chicago: GIA, 2013), n.º 794, en inglés. https://hymnary.org/hymn/OC2013/794
+- [^oramos2013]: Hymnary.org, *Oramos Cantando = We Pray in Song* (2013), n.º 794, en inglés. https://hymnary.org/hymn/OC2013/794
+- [^gia2013]: GIA Publications, *Oramos Cantando / We Pray in Song*, edición para los bancos de la iglesia, © 2013, en inglés. https://giamusic.com/resource/oramos-cantando-we-pray-in-song-pew-edition-hymnal-g7400
 - [^fox1841]: William Johnson Fox (ed.), *Hymns and Anthems* (Londres: Charles Fox, 1841), n.º 85, en inglés; facsímil, imagen n70. https://archive.org/details/hymnsandanthems01foxgoog
 - [^julian]: John Julian, *A Dictionary of Hymnology* (Londres: John Murray, 1892), "Adams, Sarah", p. 16, en inglés; facsímil. https://archive.org/details/dictionaryofhymn01lond
 - [^sabbath1859]: Lowell Mason, Edwards A. Park y Austin Phelps (eds.), *The Sabbath Hymn and Tune Book* (Nueva York: Mason Brothers, 1859), p. 244, "Bethany", en inglés; facsímil, imagen n249. https://archive.org/details/sabbtune00maso
