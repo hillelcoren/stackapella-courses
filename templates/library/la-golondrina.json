@@ -1,0 +1,3482 @@
+{
+ "id": "la-golondrina",
+ "version": 1,
+ "reviewed": false,
+ "title": "La golondrina",
+ "aliases": [
+  "The Swallow",
+  "A dónde irá veloz y fatigada"
+ ],
+ "description": "Narciso Serradell's Mexican song of farewell, about a swallow far from home, for 2 to 4 singers: two verses. Soprano and alto carry the words, close together in thirds and sixths, over a soft \"oo\" from the tenor and bass, who join the words in each verse's last line. A stretch song: the tune climbs high and dips low, so take both ends gently, or move the key.",
+ "language": "es",
+ "difficulty": "intermediate",
+ "genre": [
+  "mexican",
+  "folk"
+ ],
+ "style": "straight",
+ "tempo": 60,
+ "key": "D",
+ "timeSignature": "4/4",
+ "pickupBeats": 1.25,
+ "credits": {
+  "words": "Author uncertain (19th century)",
+  "tune": "Narciso Serradell (19th century)",
+  "arrangement": "Stackapella"
+ },
+ "licence": {
+  "words": "public domain, though the author is uncertain: Canciones populares (1921) names no one, and the poem is given in different places to Niceto de Zamacois (1820 to 1885), Francisco Martínez de la Rosa (1787 to 1862) and José Zorrilla (1817 to 1893). All three died more than 130 years ago",
+  "tune": "public domain: Narciso Serradell Sevilla died in 1910. In print by 1883; Albert Friedenthal wrote in 1911 that the early editions of Wagner & Levien in Mexico name Serradell and later ones call it a folk song (Stimmen der Völker I, p. 25, https://archive.org/details/stimmendervlkeri00frie, image n51)",
+  "arrangement": "ours, for Stackapella, on the printed tune and chords, moved down from F to D. Two old printings, of 1911 and 1921, set a second voice in plain thirds under the tune, as the song is often sung; our alto sings in thirds too, and leaves them to keep in range, to fill the chord and to end a third above the tune. The piano's opening, close and repeats are left out: each verse is sung once through. For breath, short last syllables are cut shorter still, and on \"extraviada\" (\"angustiada\" in verse 2) the last syllable comes half a beat early. Accepted exceptions (singable.py, app:templates:check): the tune's own range, from A below middle C on the pickups up to F sharp on \"nido\" (rule 4); the tune's runs on one syllable, as printed; the alto's one two-note slur (\"fatigada\"), and its G sharp and F natural beside the held chord on \"que de aquí\", \"no lo encontrará\" and \"sin poder\", the printed neighbor notes; the two voices meeting in unison at the start of lines; and chords whose C sharp is left out for a moment under the printed pair of voices; and the tenor's slow \"oo\", which moves by thirds and fourths as often as by step (rule 5)",
+  "recordings": "synthesized guides",
+  "source": "Allena Luce, Canciones populares (Boston: Silver, Burdett, 1921), pp. 62 and 63, \"La golondrina\", in F, common time, \"Moderato\", with two verses, https://archive.org/details/cancionespopular0000unse_b7h2 (images n72 and n73). Compared with Stimmen der Völker I (Berlin, 1911), pp. 26 and 27, which has the same tune, and with a sheet of 1883 given away by the Mexican National Railroad, words in English by Thomas M. Westrup, tune in F, https://archive.org/details/hdl-levy-058-033. In 1911 and 1921 \"Junto a mi lecho\" goes to the high second half of the tune, as here; in 1883 it goes to the first half again. The dotted half note of 1921 on \"pasar\" is read as a half, as the bar needs. Spelling and question marks are today's",
+  "checked": null
+ },
+ "makers": [
+  {
+   "name": "Narciso Serradell",
+   "role": "music",
+   "died": 1910,
+   "nationality": "MX"
+  }
+ ],
+ "firstPublished": {
+  "year": 1883,
+  "country": "US"
+ },
+ "order": [
+  "soprano",
+  "alto",
+  "bass",
+  "tenor"
+ ],
+ "voicings": {
+  "2": [
+   "soprano",
+   "alto"
+  ],
+  "3": [
+   "soprano",
+   "alto",
+   "bass"
+  ],
+  "4": [
+   "soprano",
+   "alto",
+   "tenor",
+   "bass"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Verse 1",
+   "startBeat": 0,
+   "endBeat": 64,
+   "phrases": [
+    [
+     0,
+     8
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     16,
+     23.75
+    ],
+    [
+     23.75,
+     32
+    ],
+    [
+     32,
+     40
+    ],
+    [
+     40,
+     48
+    ],
+    [
+     48,
+     56
+    ],
+    [
+     56,
+     64
+    ]
+   ]
+  },
+  {
+   "name": "Verse 2",
+   "startBeat": 64,
+   "endBeat": 128,
+   "phrases": [
+    [
+     64,
+     72
+    ],
+    [
+     72,
+     80
+    ],
+    [
+     80,
+     87.75
+    ],
+    [
+     87.75,
+     96
+    ],
+    [
+     96,
+     104
+    ],
+    [
+     104,
+     112
+    ],
+    [
+     112,
+     120
+    ],
+    [
+     120,
+     128
+    ]
+   ]
+  }
+ ],
+ "chords": [
+  {
+   "beat": 0,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 5.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": 1
+  },
+  {
+   "beat": 7.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 9.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 13.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 17.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 21.25,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 25.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 28.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 29.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 33.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 37.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 40.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 45.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 53.25,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 56,
+   "root": 4,
+   "quality": "min",
+   "bass": 7
+  },
+  {
+   "beat": 56.75,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 57.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 60.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 61.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 69.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": 1
+  },
+  {
+   "beat": 71.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 73.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 77.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 81.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 85.25,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 89.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 92.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 93.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 97.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 101.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 104.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 109.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 117.25,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 120,
+   "root": 4,
+   "quality": "min",
+   "bass": 7
+  },
+  {
+   "beat": 120.75,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 121.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": 9
+  },
+  {
+   "beat": 124.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 125.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "playChords": [
+  {
+   "beat": 0,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 5.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 9.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 13.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 17.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 21.25,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 25.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 29.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 33.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 37.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 40.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 45.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 53.25,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 56.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 57.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 60.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 61.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 69.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 73.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 77.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 81.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 85.25,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 89.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 92.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 93.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 97.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 101.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 104.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 109.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 117.25,
+   "root": 7,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 120.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 121.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 124.25,
+   "root": 9,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 125.25,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "parts": [
+  {
+   "key": "soprano",
+   "name": "Soprano",
+   "melody": true,
+   "range": {
+    "low": 57,
+    "high": 78
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "¿A-",
+      "br": true
+     },
+     {
+      "beat": 0.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "dón-"
+     },
+     {
+      "beat": 1,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "de i-"
+     },
+     {
+      "beat": 1.25,
+      "length": 1.75,
+      "pitch": 66,
+      "lyric": "rá"
+     },
+     {
+      "beat": 3,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "ve-"
+     },
+     {
+      "beat": 3.25,
+      "length": 0.75,
+      "pitch": 66,
+      "lyric": "loz"
+     },
+     {
+      "beat": 4,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "y"
+     },
+     {
+      "beat": 4.25,
+      "length": 0.75,
+      "pitch": 69,
+      "lyric": "fa-"
+     },
+     {
+      "beat": 5,
+      "length": 0.25,
+      "pitch": 71,
+      "lyric": "ti-"
+     },
+     {
+      "beat": 5.25,
+      "length": 1.25,
+      "pitch": 71,
+      "lyric": "ga-"
+     },
+     {
+      "beat": 6.5,
+      "length": 0.25,
+      "pitch": 69
+     },
+     {
+      "beat": 6.75,
+      "length": 0.25,
+      "pitch": 67
+     },
+     {
+      "beat": 7,
+      "length": 0.25,
+      "pitch": 66
+     },
+     {
+      "beat": 7.25,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "da"
+     },
+     {
+      "beat": 8,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "la",
+      "br": true
+     },
+     {
+      "beat": 8.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "go-"
+     },
+     {
+      "beat": 9,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "lon-"
+     },
+     {
+      "beat": 9.25,
+      "length": 1.5,
+      "pitch": 66,
+      "lyric": "dri-"
+     },
+     {
+      "beat": 10.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "na"
+     },
+     {
+      "beat": 11.25,
+      "length": 0.5,
+      "pitch": 68,
+      "lyric": "que"
+     },
+     {
+      "beat": 11.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "de a-"
+     },
+     {
+      "beat": 12.25,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "quí"
+     },
+     {
+      "beat": 12.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "se"
+     },
+     {
+      "beat": 13.25,
+      "length": 1.5,
+      "pitch": 64,
+      "lyric": "va?"
+     },
+     {
+      "beat": 14.75,
+      "length": 0.25,
+      "pitch": 67
+     },
+     {
+      "beat": 15,
+      "length": 0.25,
+      "pitch": 66
+     },
+     {
+      "beat": 15.25,
+      "length": 0.25,
+      "pitch": 64
+     },
+     {
+      "beat": 16,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "¿O",
+      "br": true
+     },
+     {
+      "beat": 16.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "si en"
+     },
+     {
+      "beat": 17,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "el"
+     },
+     {
+      "beat": 17.25,
+      "length": 1.5,
+      "pitch": 66,
+      "lyric": "vien-"
+     },
+     {
+      "beat": 18.75,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "to"
+     },
+     {
+      "beat": 19.25,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "se ha-"
+     },
+     {
+      "beat": 19.75,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "lla-"
+     },
+     {
+      "beat": 20.25,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "rá ex-"
+     },
+     {
+      "beat": 20.75,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "tra-"
+     },
+     {
+      "beat": 21.25,
+      "length": 1.5,
+      "pitch": 74,
+      "lyric": "via-"
+     },
+     {
+      "beat": 22.75,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "da"
+     },
+     {
+      "beat": 23.75,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "bus-",
+      "br": true
+     },
+     {
+      "beat": 24.25,
+      "length": 0.5,
+      "pitch": 67,
+      "lyric": "can-"
+     },
+     {
+      "beat": 24.75,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "do a-"
+     },
+     {
+      "beat": 25.25,
+      "length": 1.5,
+      "pitch": 66,
+      "lyric": "bri-"
+     },
+     {
+      "beat": 26.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "go y"
+     },
+     {
+      "beat": 27.25,
+      "length": 0.75,
+      "pitch": 68,
+      "lyric": "no"
+     },
+     {
+      "beat": 28,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "lo en-"
+     },
+     {
+      "beat": 28.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "con-"
+     },
+     {
+      "beat": 29,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "tra-"
+     },
+     {
+      "beat": 29.25,
+      "length": 2,
+      "pitch": 62,
+      "lyric": "rá?"
+     },
+     {
+      "beat": 32,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "Jun-",
+      "br": true
+     },
+     {
+      "beat": 32.25,
+      "length": 0.75,
+      "pitch": 71,
+      "lyric": "to a"
+     },
+     {
+      "beat": 33,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "mi"
+     },
+     {
+      "beat": 33.25,
+      "length": 1.333333,
+      "pitch": 69,
+      "lyric": "le-"
+     },
+     {
+      "beat": 34.583333,
+      "length": 0.333333,
+      "pitch": 67
+     },
+     {
+      "beat": 34.916667,
+      "length": 0.333333,
+      "pitch": 64
+     },
+     {
+      "beat": 35.25,
+      "length": 0.333333,
+      "pitch": 61,
+      "lyric": "cho"
+     },
+     {
+      "beat": 35.583333,
+      "length": 0.333333,
+      "pitch": 69,
+      "lyric": "le"
+     },
+     {
+      "beat": 35.916667,
+      "length": 0.333333,
+      "pitch": 71,
+      "lyric": "pon-"
+     },
+     {
+      "beat": 36.25,
+      "length": 0.333333,
+      "pitch": 73,
+      "lyric": "dré"
+     },
+     {
+      "beat": 36.583333,
+      "length": 0.333333,
+      "pitch": 74
+     },
+     {
+      "beat": 36.916667,
+      "length": 0.333333,
+      "pitch": 76,
+      "lyric": "su"
+     },
+     {
+      "beat": 37.25,
+      "length": 2,
+      "pitch": 78,
+      "lyric": "ni-"
+     },
+     {
+      "beat": 39.25,
+      "length": 0.25,
+      "pitch": 74,
+      "lyric": "do,"
+     },
+     {
+      "beat": 40,
+      "length": 0.25,
+      "pitch": 78,
+      "lyric": "en",
+      "br": true
+     },
+     {
+      "beat": 40.25,
+      "length": 0.75,
+      "pitch": 76,
+      "lyric": "don-"
+     },
+     {
+      "beat": 41,
+      "length": 0.25,
+      "pitch": 74,
+      "lyric": "de"
+     },
+     {
+      "beat": 41.25,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "pue-"
+     },
+     {
+      "beat": 42.25,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "da"
+     },
+     {
+      "beat": 43.25,
+      "length": 0.333333,
+      "pitch": 73,
+      "lyric": "la"
+     },
+     {
+      "beat": 43.583333,
+      "length": 0.333333,
+      "pitch": 71,
+      "lyric": "es-"
+     },
+     {
+      "beat": 43.916667,
+      "length": 0.333333,
+      "pitch": 73,
+      "lyric": "ta-"
+     },
+     {
+      "beat": 44.25,
+      "length": 0.333333,
+      "pitch": 74,
+      "lyric": "ción"
+     },
+     {
+      "beat": 44.583333,
+      "length": 0.333333,
+      "pitch": 73
+     },
+     {
+      "beat": 44.916667,
+      "length": 0.333333,
+      "pitch": 71,
+      "lyric": "pa-"
+     },
+     {
+      "beat": 45.25,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "sar;"
+     },
+     {
+      "beat": 47.25,
+      "length": 0.25,
+      "pitch": 66
+     },
+     {
+      "beat": 48,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "tam-",
+      "br": true
+     },
+     {
+      "beat": 48.25,
+      "length": 0.75,
+      "pitch": 69,
+      "lyric": "bién"
+     },
+     {
+      "beat": 49,
+      "length": 0.25,
+      "pitch": 68,
+      "lyric": "yo es-"
+     },
+     {
+      "beat": 49.25,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "toy"
+     },
+     {
+      "beat": 51.25,
+      "length": 0.333333,
+      "pitch": 66,
+      "lyric": "en"
+     },
+     {
+      "beat": 51.583333,
+      "length": 0.333333,
+      "pitch": 66,
+      "lyric": "la"
+     },
+     {
+      "beat": 51.916667,
+      "length": 0.333333,
+      "pitch": 67,
+      "lyric": "re-"
+     },
+     {
+      "beat": 52.25,
+      "length": 0.333333,
+      "pitch": 69,
+      "lyric": "gión"
+     },
+     {
+      "beat": 52.583333,
+      "length": 0.333333,
+      "pitch": 71
+     },
+     {
+      "beat": 52.916667,
+      "length": 0.333333,
+      "pitch": 73,
+      "lyric": "per-"
+     },
+     {
+      "beat": 53.25,
+      "length": 2,
+      "pitch": 74,
+      "lyric": "di-"
+     },
+     {
+      "beat": 55.25,
+      "length": 0.25,
+      "pitch": 71,
+      "lyric": "do,"
+     },
+     {
+      "beat": 56,
+      "length": 0.25,
+      "pitch": 71,
+      "lyric": "¡oh,",
+      "br": true
+     },
+     {
+      "beat": 56.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "cie-"
+     },
+     {
+      "beat": 57,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "lo"
+     },
+     {
+      "beat": 57.25,
+      "length": 1.75,
+      "pitch": 66,
+      "lyric": "san-"
+     },
+     {
+      "beat": 59,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "to y"
+     },
+     {
+      "beat": 59.25,
+      "length": 0.75,
+      "pitch": 68,
+      "lyric": "sin"
+     },
+     {
+      "beat": 60,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "po-"
+     },
+     {
+      "beat": 60.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "der"
+     },
+     {
+      "beat": 61,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "vo-"
+     },
+     {
+      "beat": 61.25,
+      "length": 2,
+      "pitch": 62,
+      "lyric": "lar."
+     },
+     {
+      "beat": 64,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "De-",
+      "br": true
+     },
+     {
+      "beat": 64.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "jé"
+     },
+     {
+      "beat": 65,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "tam-"
+     },
+     {
+      "beat": 65.25,
+      "length": 1.75,
+      "pitch": 66,
+      "lyric": "bién"
+     },
+     {
+      "beat": 67,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "mi"
+     },
+     {
+      "beat": 67.25,
+      "length": 0.75,
+      "pitch": 66,
+      "lyric": "pa-"
+     },
+     {
+      "beat": 68,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "tria i-"
+     },
+     {
+      "beat": 68.25,
+      "length": 0.75,
+      "pitch": 69,
+      "lyric": "do-"
+     },
+     {
+      "beat": 69,
+      "length": 0.25,
+      "pitch": 71,
+      "lyric": "la-"
+     },
+     {
+      "beat": 69.25,
+      "length": 1.25,
+      "pitch": 71,
+      "lyric": "tra-"
+     },
+     {
+      "beat": 70.5,
+      "length": 0.25,
+      "pitch": 69
+     },
+     {
+      "beat": 70.75,
+      "length": 0.25,
+      "pitch": 67
+     },
+     {
+      "beat": 71,
+      "length": 0.25,
+      "pitch": 66
+     },
+     {
+      "beat": 71.25,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "da,"
+     },
+     {
+      "beat": 72,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "e-",
+      "br": true
+     },
+     {
+      "beat": 72.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "sa"
+     },
+     {
+      "beat": 73,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "man-"
+     },
+     {
+      "beat": 73.25,
+      "length": 1.5,
+      "pitch": 66,
+      "lyric": "sión"
+     },
+     {
+      "beat": 74.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "que"
+     },
+     {
+      "beat": 75.25,
+      "length": 0.5,
+      "pitch": 68,
+      "lyric": "me"
+     },
+     {
+      "beat": 75.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "mi-"
+     },
+     {
+      "beat": 76.25,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "ró"
+     },
+     {
+      "beat": 76.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "na-"
+     },
+     {
+      "beat": 77.25,
+      "length": 1.5,
+      "pitch": 64,
+      "lyric": "cer;"
+     },
+     {
+      "beat": 78.75,
+      "length": 0.25,
+      "pitch": 67
+     },
+     {
+      "beat": 79,
+      "length": 0.25,
+      "pitch": 66
+     },
+     {
+      "beat": 79.25,
+      "length": 0.25,
+      "pitch": 64
+     },
+     {
+      "beat": 80,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "mi",
+      "br": true
+     },
+     {
+      "beat": 80.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "vi-"
+     },
+     {
+      "beat": 81,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "da es"
+     },
+     {
+      "beat": 81.25,
+      "length": 1.5,
+      "pitch": 66,
+      "lyric": "hoy"
+     },
+     {
+      "beat": 82.75,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "e-"
+     },
+     {
+      "beat": 83.25,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "rran-"
+     },
+     {
+      "beat": 83.75,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "te y"
+     },
+     {
+      "beat": 84.25,
+      "length": 0.5,
+      "pitch": 74,
+      "lyric": "an-"
+     },
+     {
+      "beat": 84.75,
+      "length": 0.5,
+      "pitch": 73,
+      "lyric": "gus-"
+     },
+     {
+      "beat": 85.25,
+      "length": 1.5,
+      "pitch": 74,
+      "lyric": "tia-"
+     },
+     {
+      "beat": 86.75,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "da"
+     },
+     {
+      "beat": 87.75,
+      "length": 0.5,
+      "pitch": 71,
+      "lyric": "y",
+      "br": true
+     },
+     {
+      "beat": 88.25,
+      "length": 0.5,
+      "pitch": 67,
+      "lyric": "ya"
+     },
+     {
+      "beat": 88.75,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "no"
+     },
+     {
+      "beat": 89.25,
+      "length": 1.5,
+      "pitch": 66,
+      "lyric": "pue-"
+     },
+     {
+      "beat": 90.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "do a"
+     },
+     {
+      "beat": 91.25,
+      "length": 0.75,
+      "pitch": 68,
+      "lyric": "mi"
+     },
+     {
+      "beat": 92,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "man-"
+     },
+     {
+      "beat": 92.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "sión"
+     },
+     {
+      "beat": 93,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "vol-"
+     },
+     {
+      "beat": 93.25,
+      "length": 2,
+      "pitch": 62,
+      "lyric": "ver."
+     },
+     {
+      "beat": 96,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "A-",
+      "br": true
+     },
+     {
+      "beat": 96.25,
+      "length": 0.75,
+      "pitch": 71,
+      "lyric": "ve"
+     },
+     {
+      "beat": 97,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "que-"
+     },
+     {
+      "beat": 97.25,
+      "length": 1.333333,
+      "pitch": 69,
+      "lyric": "ri-"
+     },
+     {
+      "beat": 98.583333,
+      "length": 0.333333,
+      "pitch": 67
+     },
+     {
+      "beat": 98.916667,
+      "length": 0.333333,
+      "pitch": 64
+     },
+     {
+      "beat": 99.25,
+      "length": 0.333333,
+      "pitch": 61,
+      "lyric": "da, a-"
+     },
+     {
+      "beat": 99.583333,
+      "length": 0.333333,
+      "pitch": 69,
+      "lyric": "ma-"
+     },
+     {
+      "beat": 99.916667,
+      "length": 0.333333,
+      "pitch": 71,
+      "lyric": "da"
+     },
+     {
+      "beat": 100.25,
+      "length": 0.333333,
+      "pitch": 73,
+      "lyric": "pe-"
+     },
+     {
+      "beat": 100.583333,
+      "length": 0.333333,
+      "pitch": 74
+     },
+     {
+      "beat": 100.916667,
+      "length": 0.333333,
+      "pitch": 76,
+      "lyric": "re-"
+     },
+     {
+      "beat": 101.25,
+      "length": 2,
+      "pitch": 78,
+      "lyric": "gri-"
+     },
+     {
+      "beat": 103.25,
+      "length": 0.25,
+      "pitch": 74,
+      "lyric": "na,"
+     },
+     {
+      "beat": 104,
+      "length": 0.25,
+      "pitch": 78,
+      "lyric": "mi",
+      "br": true
+     },
+     {
+      "beat": 104.25,
+      "length": 0.75,
+      "pitch": 76,
+      "lyric": "co-"
+     },
+     {
+      "beat": 105,
+      "length": 0.25,
+      "pitch": 74,
+      "lyric": "ra-"
+     },
+     {
+      "beat": 105.25,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "zón"
+     },
+     {
+      "beat": 106.25,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "al"
+     },
+     {
+      "beat": 107.25,
+      "length": 0.333333,
+      "pitch": 73,
+      "lyric": "tu-"
+     },
+     {
+      "beat": 107.583333,
+      "length": 0.333333,
+      "pitch": 71
+     },
+     {
+      "beat": 107.916667,
+      "length": 0.333333,
+      "pitch": 73,
+      "lyric": "yo es-"
+     },
+     {
+      "beat": 108.25,
+      "length": 0.333333,
+      "pitch": 74,
+      "lyric": "tre-"
+     },
+     {
+      "beat": 108.583333,
+      "length": 0.333333,
+      "pitch": 73
+     },
+     {
+      "beat": 108.916667,
+      "length": 0.333333,
+      "pitch": 71,
+      "lyric": "cha-"
+     },
+     {
+      "beat": 109.25,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "ré;"
+     },
+     {
+      "beat": 111.25,
+      "length": 0.25,
+      "pitch": 66
+     },
+     {
+      "beat": 112,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "oi-",
+      "br": true
+     },
+     {
+      "beat": 112.25,
+      "length": 0.75,
+      "pitch": 69,
+      "lyric": "ré"
+     },
+     {
+      "beat": 113,
+      "length": 0.25,
+      "pitch": 68,
+      "lyric": "tu"
+     },
+     {
+      "beat": 113.25,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "can-"
+     },
+     {
+      "beat": 115.25,
+      "length": 0.333333,
+      "pitch": 66,
+      "lyric": "to,"
+     },
+     {
+      "beat": 115.583333,
+      "length": 0.333333,
+      "pitch": 66,
+      "lyric": "tier-"
+     },
+     {
+      "beat": 115.916667,
+      "length": 0.333333,
+      "pitch": 67,
+      "lyric": "na"
+     },
+     {
+      "beat": 116.25,
+      "length": 0.333333,
+      "pitch": 69,
+      "lyric": "go-"
+     },
+     {
+      "beat": 116.583333,
+      "length": 0.333333,
+      "pitch": 71
+     },
+     {
+      "beat": 116.916667,
+      "length": 0.333333,
+      "pitch": 73,
+      "lyric": "lon-"
+     },
+     {
+      "beat": 117.25,
+      "length": 2,
+      "pitch": 74,
+      "lyric": "dri-"
+     },
+     {
+      "beat": 119.25,
+      "length": 0.25,
+      "pitch": 71,
+      "lyric": "na,"
+     },
+     {
+      "beat": 120,
+      "length": 0.25,
+      "pitch": 71,
+      "lyric": "re-",
+      "br": true
+     },
+     {
+      "beat": 120.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "cor-"
+     },
+     {
+      "beat": 121,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "da-"
+     },
+     {
+      "beat": 121.25,
+      "length": 1.75,
+      "pitch": 66,
+      "lyric": "ré"
+     },
+     {
+      "beat": 123,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "mi"
+     },
+     {
+      "beat": 123.25,
+      "length": 0.75,
+      "pitch": 68,
+      "lyric": "pa-"
+     },
+     {
+      "beat": 124,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "tria y"
+     },
+     {
+      "beat": 124.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "llo-"
+     },
+     {
+      "beat": 125,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "ra-"
+     },
+     {
+      "beat": 125.25,
+      "length": 2.75,
+      "pitch": 62,
+      "lyric": "ré."
+     }
+    ]
+   }
+  },
+  {
+   "key": "alto",
+   "name": "Alto",
+   "range": {
+    "low": 57,
+    "high": 71
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "¿A-",
+      "br": true
+     },
+     {
+      "beat": 0.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "dón-"
+     },
+     {
+      "beat": 1,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "de i-"
+     },
+     {
+      "beat": 1.25,
+      "length": 1.75,
+      "pitch": 62,
+      "lyric": "rá"
+     },
+     {
+      "beat": 3,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "ve-"
+     },
+     {
+      "beat": 3.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "loz"
+     },
+     {
+      "beat": 4,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "y"
+     },
+     {
+      "beat": 4.25,
+      "length": 0.75,
+      "pitch": 66,
+      "lyric": "fa-"
+     },
+     {
+      "beat": 5,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "ti-"
+     },
+     {
+      "beat": 5.25,
+      "length": 1.5,
+      "pitch": 67,
+      "lyric": "ga-"
+     },
+     {
+      "beat": 6.75,
+      "length": 0.5,
+      "pitch": 64
+     },
+     {
+      "beat": 7.25,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "da"
+     },
+     {
+      "beat": 8,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "la",
+      "br": true
+     },
+     {
+      "beat": 8.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "go-"
+     },
+     {
+      "beat": 9,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "lon-"
+     },
+     {
+      "beat": 9.25,
+      "length": 1.5,
+      "pitch": 62,
+      "lyric": "dri-"
+     },
+     {
+      "beat": 10.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "na"
+     },
+     {
+      "beat": 11.25,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "que"
+     },
+     {
+      "beat": 11.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "de a-"
+     },
+     {
+      "beat": 12.25,
+      "length": 0.5,
+      "pitch": 67,
+      "lyric": "quí"
+     },
+     {
+      "beat": 12.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "se"
+     },
+     {
+      "beat": 13.25,
+      "length": 2.25,
+      "pitch": 61,
+      "lyric": "va?"
+     },
+     {
+      "beat": 16,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "¿O",
+      "br": true
+     },
+     {
+      "beat": 16.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "si en"
+     },
+     {
+      "beat": 17,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "el"
+     },
+     {
+      "beat": 17.25,
+      "length": 1.5,
+      "pitch": 62,
+      "lyric": "vien-"
+     },
+     {
+      "beat": 18.75,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "to"
+     },
+     {
+      "beat": 19.25,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "se ha-"
+     },
+     {
+      "beat": 19.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "lla-"
+     },
+     {
+      "beat": 20.25,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "rá ex-"
+     },
+     {
+      "beat": 20.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "tra-"
+     },
+     {
+      "beat": 21.25,
+      "length": 1.5,
+      "pitch": 71,
+      "lyric": "via-"
+     },
+     {
+      "beat": 22.75,
+      "length": 0.5,
+      "pitch": 67,
+      "lyric": "da"
+     },
+     {
+      "beat": 23.75,
+      "length": 0.5,
+      "pitch": 67,
+      "lyric": "bus-",
+      "br": true
+     },
+     {
+      "beat": 24.25,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "can-"
+     },
+     {
+      "beat": 24.75,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "do a-"
+     },
+     {
+      "beat": 25.25,
+      "length": 1.5,
+      "pitch": 62,
+      "lyric": "bri-"
+     },
+     {
+      "beat": 26.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "go y"
+     },
+     {
+      "beat": 27.25,
+      "length": 0.75,
+      "pitch": 65,
+      "lyric": "no"
+     },
+     {
+      "beat": 28,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "lo en-"
+     },
+     {
+      "beat": 28.25,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "con-"
+     },
+     {
+      "beat": 29,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "tra-"
+     },
+     {
+      "beat": 29.25,
+      "length": 2,
+      "pitch": 66,
+      "lyric": "rá?"
+     },
+     {
+      "beat": 32,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "Jun-",
+      "br": true
+     },
+     {
+      "beat": 32.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "to a"
+     },
+     {
+      "beat": 33,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "mi"
+     },
+     {
+      "beat": 33.25,
+      "length": 2,
+      "pitch": 61,
+      "lyric": "le-"
+     },
+     {
+      "beat": 35.25,
+      "length": 0.333333,
+      "pitch": 57,
+      "lyric": "cho"
+     },
+     {
+      "beat": 35.583333,
+      "length": 0.333333,
+      "pitch": 61,
+      "lyric": "le"
+     },
+     {
+      "beat": 35.916667,
+      "length": 0.333333,
+      "pitch": 62,
+      "lyric": "pon-"
+     },
+     {
+      "beat": 36.25,
+      "length": 0.666667,
+      "pitch": 64,
+      "lyric": "dré"
+     },
+     {
+      "beat": 36.916667,
+      "length": 0.333333,
+      "pitch": 67,
+      "lyric": "su"
+     },
+     {
+      "beat": 37.25,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "ni-"
+     },
+     {
+      "beat": 39.25,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "do,"
+     },
+     {
+      "beat": 40,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "en",
+      "br": true
+     },
+     {
+      "beat": 40.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "don-"
+     },
+     {
+      "beat": 41,
+      "length": 0.25,
+      "pitch": 71,
+      "lyric": "de"
+     },
+     {
+      "beat": 41.25,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "pue-"
+     },
+     {
+      "beat": 42.25,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "da"
+     },
+     {
+      "beat": 43.25,
+      "length": 0.333333,
+      "pitch": 69,
+      "lyric": "la"
+     },
+     {
+      "beat": 43.583333,
+      "length": 0.333333,
+      "pitch": 68,
+      "lyric": "es-"
+     },
+     {
+      "beat": 43.916667,
+      "length": 0.333333,
+      "pitch": 69,
+      "lyric": "ta-"
+     },
+     {
+      "beat": 44.25,
+      "length": 0.666667,
+      "pitch": 69,
+      "lyric": "ción"
+     },
+     {
+      "beat": 44.916667,
+      "length": 0.333333,
+      "pitch": 67,
+      "lyric": "pa-"
+     },
+     {
+      "beat": 45.25,
+      "length": 2.25,
+      "pitch": 66,
+      "lyric": "sar;"
+     },
+     {
+      "beat": 48,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "tam-",
+      "br": true
+     },
+     {
+      "beat": 48.25,
+      "length": 0.75,
+      "pitch": 66,
+      "lyric": "bién"
+     },
+     {
+      "beat": 49,
+      "length": 0.25,
+      "pitch": 65,
+      "lyric": "yo es-"
+     },
+     {
+      "beat": 49.25,
+      "length": 2,
+      "pitch": 66,
+      "lyric": "toy"
+     },
+     {
+      "beat": 51.25,
+      "length": 0.333333,
+      "pitch": 62,
+      "lyric": "en"
+     },
+     {
+      "beat": 51.583333,
+      "length": 0.333333,
+      "pitch": 62,
+      "lyric": "la"
+     },
+     {
+      "beat": 51.916667,
+      "length": 0.333333,
+      "pitch": 64,
+      "lyric": "re-"
+     },
+     {
+      "beat": 52.25,
+      "length": 0.666667,
+      "pitch": 66,
+      "lyric": "gión"
+     },
+     {
+      "beat": 52.916667,
+      "length": 0.333333,
+      "pitch": 69,
+      "lyric": "per-"
+     },
+     {
+      "beat": 53.25,
+      "length": 2,
+      "pitch": 71,
+      "lyric": "di-"
+     },
+     {
+      "beat": 55.25,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "do,"
+     },
+     {
+      "beat": 56,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "¡oh,",
+      "br": true
+     },
+     {
+      "beat": 56.25,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "cie-"
+     },
+     {
+      "beat": 57,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "lo"
+     },
+     {
+      "beat": 57.25,
+      "length": 1.75,
+      "pitch": 62,
+      "lyric": "san-"
+     },
+     {
+      "beat": 59,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "to y"
+     },
+     {
+      "beat": 59.25,
+      "length": 0.75,
+      "pitch": 65,
+      "lyric": "sin"
+     },
+     {
+      "beat": 60,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "po-"
+     },
+     {
+      "beat": 60.25,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "der"
+     },
+     {
+      "beat": 61,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "vo-"
+     },
+     {
+      "beat": 61.25,
+      "length": 2,
+      "pitch": 66,
+      "lyric": "lar."
+     },
+     {
+      "beat": 64,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "De-",
+      "br": true
+     },
+     {
+      "beat": 64.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "jé"
+     },
+     {
+      "beat": 65,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "tam-"
+     },
+     {
+      "beat": 65.25,
+      "length": 1.75,
+      "pitch": 62,
+      "lyric": "bién"
+     },
+     {
+      "beat": 67,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "mi"
+     },
+     {
+      "beat": 67.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "pa-"
+     },
+     {
+      "beat": 68,
+      "length": 0.25,
+      "pitch": 64,
+      "lyric": "tria i-"
+     },
+     {
+      "beat": 68.25,
+      "length": 0.75,
+      "pitch": 66,
+      "lyric": "do-"
+     },
+     {
+      "beat": 69,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "la-"
+     },
+     {
+      "beat": 69.25,
+      "length": 1.5,
+      "pitch": 67,
+      "lyric": "tra-"
+     },
+     {
+      "beat": 70.75,
+      "length": 0.5,
+      "pitch": 64
+     },
+     {
+      "beat": 71.25,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "da,"
+     },
+     {
+      "beat": 72,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "e-",
+      "br": true
+     },
+     {
+      "beat": 72.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "sa"
+     },
+     {
+      "beat": 73,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "man-"
+     },
+     {
+      "beat": 73.25,
+      "length": 1.5,
+      "pitch": 62,
+      "lyric": "sión"
+     },
+     {
+      "beat": 74.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "que"
+     },
+     {
+      "beat": 75.25,
+      "length": 0.5,
+      "pitch": 65,
+      "lyric": "me"
+     },
+     {
+      "beat": 75.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "mi-"
+     },
+     {
+      "beat": 76.25,
+      "length": 0.5,
+      "pitch": 67,
+      "lyric": "ró"
+     },
+     {
+      "beat": 76.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "na-"
+     },
+     {
+      "beat": 77.25,
+      "length": 2.25,
+      "pitch": 61,
+      "lyric": "cer;"
+     },
+     {
+      "beat": 80,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "mi",
+      "br": true
+     },
+     {
+      "beat": 80.25,
+      "length": 0.75,
+      "pitch": 62,
+      "lyric": "vi-"
+     },
+     {
+      "beat": 81,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "da es"
+     },
+     {
+      "beat": 81.25,
+      "length": 1.5,
+      "pitch": 62,
+      "lyric": "hoy"
+     },
+     {
+      "beat": 82.75,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "e-"
+     },
+     {
+      "beat": 83.25,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "rran-"
+     },
+     {
+      "beat": 83.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "te y"
+     },
+     {
+      "beat": 84.25,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "an-"
+     },
+     {
+      "beat": 84.75,
+      "length": 0.5,
+      "pitch": 69,
+      "lyric": "gus-"
+     },
+     {
+      "beat": 85.25,
+      "length": 1.5,
+      "pitch": 71,
+      "lyric": "tia-"
+     },
+     {
+      "beat": 86.75,
+      "length": 0.5,
+      "pitch": 67,
+      "lyric": "da"
+     },
+     {
+      "beat": 87.75,
+      "length": 0.5,
+      "pitch": 67,
+      "lyric": "y",
+      "br": true
+     },
+     {
+      "beat": 88.25,
+      "length": 0.5,
+      "pitch": 64,
+      "lyric": "ya"
+     },
+     {
+      "beat": 88.75,
+      "length": 0.5,
+      "pitch": 61,
+      "lyric": "no"
+     },
+     {
+      "beat": 89.25,
+      "length": 1.5,
+      "pitch": 62,
+      "lyric": "pue-"
+     },
+     {
+      "beat": 90.75,
+      "length": 0.5,
+      "pitch": 66,
+      "lyric": "do a"
+     },
+     {
+      "beat": 91.25,
+      "length": 0.75,
+      "pitch": 65,
+      "lyric": "mi"
+     },
+     {
+      "beat": 92,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "man-"
+     },
+     {
+      "beat": 92.25,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "sión"
+     },
+     {
+      "beat": 93,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "vol-"
+     },
+     {
+      "beat": 93.25,
+      "length": 2,
+      "pitch": 66,
+      "lyric": "ver."
+     },
+     {
+      "beat": 96,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "A-",
+      "br": true
+     },
+     {
+      "beat": 96.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "ve"
+     },
+     {
+      "beat": 97,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "que-"
+     },
+     {
+      "beat": 97.25,
+      "length": 2,
+      "pitch": 61,
+      "lyric": "ri-"
+     },
+     {
+      "beat": 99.25,
+      "length": 0.333333,
+      "pitch": 57,
+      "lyric": "da, a-"
+     },
+     {
+      "beat": 99.583333,
+      "length": 0.333333,
+      "pitch": 61,
+      "lyric": "ma-"
+     },
+     {
+      "beat": 99.916667,
+      "length": 0.333333,
+      "pitch": 62,
+      "lyric": "da"
+     },
+     {
+      "beat": 100.25,
+      "length": 0.666667,
+      "pitch": 64,
+      "lyric": "pe-"
+     },
+     {
+      "beat": 100.916667,
+      "length": 0.333333,
+      "pitch": 67,
+      "lyric": "re-"
+     },
+     {
+      "beat": 101.25,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "gri-"
+     },
+     {
+      "beat": 103.25,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "na,"
+     },
+     {
+      "beat": 104,
+      "length": 0.25,
+      "pitch": 69,
+      "lyric": "mi",
+      "br": true
+     },
+     {
+      "beat": 104.25,
+      "length": 0.75,
+      "pitch": 67,
+      "lyric": "co-"
+     },
+     {
+      "beat": 105,
+      "length": 0.25,
+      "pitch": 71,
+      "lyric": "ra-"
+     },
+     {
+      "beat": 105.25,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "zón"
+     },
+     {
+      "beat": 106.25,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "al"
+     },
+     {
+      "beat": 107.25,
+      "length": 0.666667,
+      "pitch": 69,
+      "lyric": "tu-"
+     },
+     {
+      "beat": 107.916667,
+      "length": 0.333333,
+      "pitch": 69,
+      "lyric": "yo es-"
+     },
+     {
+      "beat": 108.25,
+      "length": 0.666667,
+      "pitch": 69,
+      "lyric": "tre-"
+     },
+     {
+      "beat": 108.916667,
+      "length": 0.333333,
+      "pitch": 67,
+      "lyric": "cha-"
+     },
+     {
+      "beat": 109.25,
+      "length": 2.25,
+      "pitch": 66,
+      "lyric": "ré;"
+     },
+     {
+      "beat": 112,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "oi-",
+      "br": true
+     },
+     {
+      "beat": 112.25,
+      "length": 0.75,
+      "pitch": 66,
+      "lyric": "ré"
+     },
+     {
+      "beat": 113,
+      "length": 0.25,
+      "pitch": 65,
+      "lyric": "tu"
+     },
+     {
+      "beat": 113.25,
+      "length": 2,
+      "pitch": 66,
+      "lyric": "can-"
+     },
+     {
+      "beat": 115.25,
+      "length": 0.333333,
+      "pitch": 62,
+      "lyric": "to,"
+     },
+     {
+      "beat": 115.583333,
+      "length": 0.333333,
+      "pitch": 62,
+      "lyric": "tier-"
+     },
+     {
+      "beat": 115.916667,
+      "length": 0.333333,
+      "pitch": 64,
+      "lyric": "na"
+     },
+     {
+      "beat": 116.25,
+      "length": 0.666667,
+      "pitch": 66,
+      "lyric": "go-"
+     },
+     {
+      "beat": 116.916667,
+      "length": 0.333333,
+      "pitch": 69,
+      "lyric": "lon-"
+     },
+     {
+      "beat": 117.25,
+      "length": 2,
+      "pitch": 71,
+      "lyric": "dri-"
+     },
+     {
+      "beat": 119.25,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "na,"
+     },
+     {
+      "beat": 120,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "re-",
+      "br": true
+     },
+     {
+      "beat": 120.25,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "cor-"
+     },
+     {
+      "beat": 121,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "da-"
+     },
+     {
+      "beat": 121.25,
+      "length": 1.75,
+      "pitch": 62,
+      "lyric": "ré"
+     },
+     {
+      "beat": 123,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "mi"
+     },
+     {
+      "beat": 123.25,
+      "length": 0.75,
+      "pitch": 65,
+      "lyric": "pa-"
+     },
+     {
+      "beat": 124,
+      "length": 0.25,
+      "pitch": 66,
+      "lyric": "tria y"
+     },
+     {
+      "beat": 124.25,
+      "length": 0.75,
+      "pitch": 64,
+      "lyric": "llo-"
+     },
+     {
+      "beat": 125,
+      "length": 0.25,
+      "pitch": 67,
+      "lyric": "ra-"
+     },
+     {
+      "beat": 125.25,
+      "length": 2.75,
+      "pitch": 66,
+      "lyric": "ré."
+     }
+    ]
+   }
+  },
+  {
+   "key": "tenor",
+   "name": "Tenor",
+   "range": {
+    "low": 55,
+    "high": 64
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 1.25,
+      "length": 7.5,
+      "pitch": 57,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 9.25,
+      "length": 4,
+      "pitch": 57,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 13.25,
+      "length": 3.5,
+      "pitch": 55
+     },
+     {
+      "beat": 17.25,
+      "length": 4,
+      "pitch": 57,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 21.25,
+      "length": 2,
+      "pitch": 62
+     },
+     {
+      "beat": 23.25,
+      "length": 1.5,
+      "pitch": 59
+     },
+     {
+      "beat": 25.25,
+      "length": 3,
+      "pitch": 57,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 28.25,
+      "length": 1,
+      "pitch": 61
+     },
+     {
+      "beat": 29.25,
+      "length": 2,
+      "pitch": 57
+     },
+     {
+      "beat": 33.25,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 35.25,
+      "length": 5,
+      "pitch": 57
+     },
+     {
+      "beat": 40.25,
+      "length": 0.5,
+      "pitch": 61
+     },
+     {
+      "beat": 41.25,
+      "length": 3,
+      "pitch": 64,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 44.25,
+      "length": 1,
+      "pitch": 61
+     },
+     {
+      "beat": 45.25,
+      "length": 3.5,
+      "pitch": 62
+     },
+     {
+      "beat": 49.25,
+      "length": 2,
+      "pitch": 62,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 51.25,
+      "length": 2,
+      "pitch": 57
+     },
+     {
+      "beat": 53.25,
+      "length": 2,
+      "pitch": 62
+     },
+     {
+      "beat": 56,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "¡oh,",
+      "br": true
+     },
+     {
+      "beat": 56.25,
+      "length": 0.75,
+      "pitch": 59,
+      "lyric": "cie-"
+     },
+     {
+      "beat": 57,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "lo"
+     },
+     {
+      "beat": 57.25,
+      "length": 1.75,
+      "pitch": 57,
+      "lyric": "san-"
+     },
+     {
+      "beat": 59,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "to y"
+     },
+     {
+      "beat": 59.25,
+      "length": 0.75,
+      "pitch": 57,
+      "lyric": "sin"
+     },
+     {
+      "beat": 60,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "po-"
+     },
+     {
+      "beat": 60.25,
+      "length": 0.75,
+      "pitch": 61,
+      "lyric": "der"
+     },
+     {
+      "beat": 61,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "vo-"
+     },
+     {
+      "beat": 61.25,
+      "length": 2,
+      "pitch": 57,
+      "lyric": "lar."
+     },
+     {
+      "beat": 65.25,
+      "length": 7.5,
+      "pitch": 57,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 73.25,
+      "length": 4,
+      "pitch": 57,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 77.25,
+      "length": 3.5,
+      "pitch": 55
+     },
+     {
+      "beat": 81.25,
+      "length": 4,
+      "pitch": 57,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 85.25,
+      "length": 2,
+      "pitch": 62
+     },
+     {
+      "beat": 87.25,
+      "length": 1.5,
+      "pitch": 59
+     },
+     {
+      "beat": 89.25,
+      "length": 3,
+      "pitch": 57,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 92.25,
+      "length": 1,
+      "pitch": 61
+     },
+     {
+      "beat": 93.25,
+      "length": 2,
+      "pitch": 57
+     },
+     {
+      "beat": 97.25,
+      "length": 2,
+      "pitch": 55,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 99.25,
+      "length": 5,
+      "pitch": 57
+     },
+     {
+      "beat": 104.25,
+      "length": 0.5,
+      "pitch": 61
+     },
+     {
+      "beat": 105.25,
+      "length": 3,
+      "pitch": 64,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 108.25,
+      "length": 1,
+      "pitch": 61
+     },
+     {
+      "beat": 109.25,
+      "length": 3.5,
+      "pitch": 62
+     },
+     {
+      "beat": 113.25,
+      "length": 2,
+      "pitch": 62,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 115.25,
+      "length": 2,
+      "pitch": 57
+     },
+     {
+      "beat": 117.25,
+      "length": 2,
+      "pitch": 62
+     },
+     {
+      "beat": 120,
+      "length": 0.25,
+      "pitch": 62,
+      "lyric": "re-",
+      "br": true
+     },
+     {
+      "beat": 120.25,
+      "length": 0.75,
+      "pitch": 59,
+      "lyric": "cor-"
+     },
+     {
+      "beat": 121,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "da-"
+     },
+     {
+      "beat": 121.25,
+      "length": 1.75,
+      "pitch": 57,
+      "lyric": "ré"
+     },
+     {
+      "beat": 123,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "mi"
+     },
+     {
+      "beat": 123.25,
+      "length": 0.75,
+      "pitch": 57,
+      "lyric": "pa-"
+     },
+     {
+      "beat": 124,
+      "length": 0.25,
+      "pitch": 57,
+      "lyric": "tria y"
+     },
+     {
+      "beat": 124.25,
+      "length": 0.75,
+      "pitch": 61,
+      "lyric": "llo-"
+     },
+     {
+      "beat": 125,
+      "length": 0.25,
+      "pitch": 61,
+      "lyric": "ra-"
+     },
+     {
+      "beat": 125.25,
+      "length": 2.75,
+      "pitch": 57,
+      "lyric": "ré."
+     }
+    ]
+   }
+  },
+  {
+   "key": "bass",
+   "name": "Bass",
+   "range": {
+    "low": 43,
+    "high": 50
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 1.25,
+      "length": 4,
+      "pitch": 50,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 5.25,
+      "length": 2,
+      "pitch": 49
+     },
+     {
+      "beat": 7.25,
+      "length": 1.5,
+      "pitch": 45
+     },
+     {
+      "beat": 9.25,
+      "length": 3.5,
+      "pitch": 50,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 13.25,
+      "length": 4,
+      "pitch": 45,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 17.25,
+      "length": 3.5,
+      "pitch": 50
+     },
+     {
+      "beat": 21.25,
+      "length": 3.5,
+      "pitch": 43,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 25.25,
+      "length": 4,
+      "pitch": 45,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 29.25,
+      "length": 2,
+      "pitch": 50
+     },
+     {
+      "beat": 33.25,
+      "length": 4,
+      "pitch": 45,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 37.25,
+      "length": 2.5,
+      "pitch": 50
+     },
+     {
+      "beat": 40.25,
+      "length": 5,
+      "pitch": 45,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 45.25,
+      "length": 2.5,
+      "pitch": 50
+     },
+     {
+      "beat": 48.25,
+      "length": 5,
+      "pitch": 50,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 53.25,
+      "length": 2,
+      "pitch": 43
+     },
+     {
+      "beat": 56,
+      "length": 0.25,
+      "pitch": 43,
+      "lyric": "¡oh,",
+      "br": true
+     },
+     {
+      "beat": 56.25,
+      "length": 0.75,
+      "pitch": 43,
+      "lyric": "cie-"
+     },
+     {
+      "beat": 57,
+      "length": 0.25,
+      "pitch": 45,
+      "lyric": "lo"
+     },
+     {
+      "beat": 57.25,
+      "length": 1.75,
+      "pitch": 45,
+      "lyric": "san-"
+     },
+     {
+      "beat": 59,
+      "length": 0.25,
+      "pitch": 45,
+      "lyric": "to y"
+     },
+     {
+      "beat": 59.25,
+      "length": 0.75,
+      "pitch": 45,
+      "lyric": "sin"
+     },
+     {
+      "beat": 60,
+      "length": 0.25,
+      "pitch": 45,
+      "lyric": "po-"
+     },
+     {
+      "beat": 60.25,
+      "length": 0.75,
+      "pitch": 45,
+      "lyric": "der"
+     },
+     {
+      "beat": 61,
+      "length": 0.25,
+      "pitch": 45,
+      "lyric": "vo-"
+     },
+     {
+      "beat": 61.25,
+      "length": 2,
+      "pitch": 50,
+      "lyric": "lar."
+     },
+     {
+      "beat": 65.25,
+      "length": 4,
+      "pitch": 50,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 69.25,
+      "length": 2,
+      "pitch": 49
+     },
+     {
+      "beat": 71.25,
+      "length": 1.5,
+      "pitch": 45
+     },
+     {
+      "beat": 73.25,
+      "length": 3.5,
+      "pitch": 50,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 77.25,
+      "length": 4,
+      "pitch": 45,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 81.25,
+      "length": 3.5,
+      "pitch": 50
+     },
+     {
+      "beat": 85.25,
+      "length": 3.5,
+      "pitch": 43,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 89.25,
+      "length": 4,
+      "pitch": 45,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 93.25,
+      "length": 2,
+      "pitch": 50
+     },
+     {
+      "beat": 97.25,
+      "length": 4,
+      "pitch": 45,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 101.25,
+      "length": 2.5,
+      "pitch": 50
+     },
+     {
+      "beat": 104.25,
+      "length": 5,
+      "pitch": 45,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 109.25,
+      "length": 2.5,
+      "pitch": 50
+     },
+     {
+      "beat": 112.25,
+      "length": 5,
+      "pitch": 50,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 117.25,
+      "length": 2,
+      "pitch": 43
+     },
+     {
+      "beat": 120,
+      "length": 0.25,
+      "pitch": 43,
+      "lyric": "re-",
+      "br": true
+     },
+     {
+      "beat": 120.25,
+      "length": 0.75,
+      "pitch": 43,
+      "lyric": "cor-"
+     },
+     {
+      "beat": 121,
+      "length": 0.25,
+      "pitch": 45,
+      "lyric": "da-"
+     },
+     {
+      "beat": 121.25,
+      "length": 1.75,
+      "pitch": 45,
+      "lyric": "ré"
+     },
+     {
+      "beat": 123,
+      "length": 0.25,
+      "pitch": 45,
+      "lyric": "mi"
+     },
+     {
+      "beat": 123.25,
+      "length": 0.75,
+      "pitch": 45,
+      "lyric": "pa-"
+     },
+     {
+      "beat": 124,
+      "length": 0.25,
+      "pitch": 45,
+      "lyric": "tria y"
+     },
+     {
+      "beat": 124.25,
+      "length": 0.75,
+      "pitch": 45,
+      "lyric": "llo-"
+     },
+     {
+      "beat": 125,
+      "length": 0.25,
+      "pitch": 45,
+      "lyric": "ra-"
+     },
+     {
+      "beat": 125.25,
+      "length": 2.75,
+      "pitch": 50,
+      "lyric": "ré."
+     }
+    ]
+   }
+  }
+ ]
+}

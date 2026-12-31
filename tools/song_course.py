@@ -223,6 +223,7 @@ SONGS = {
     "oh-que-amigo-nos-es-cristo": "with the song",
     "arroz-con-leche": "with the song",
     "la-cucaracha": "with the song",
+    "la-golondrina": "with the song",
     # (end of the Spanish and German songs)
     # For Easter: two choruses from Messiah's second part, and Mozart's Requiem again (2026-12-29).
     "surely-he-hath-borne-our-griefs": "with the song",
