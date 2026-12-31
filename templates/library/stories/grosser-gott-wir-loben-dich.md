@@ -77,7 +77,7 @@ and marvels at your works.
 > Wie du warst vor aller Zeit,
 As you were before all time,
 > so bleibst du in Ewigkeit.
-so you remain for ever.
+so you remain forever.
 
 **Verse 2**
 > Alles, was dich preisen kann,
