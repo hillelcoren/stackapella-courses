@@ -17,9 +17,9 @@ quoteSource: h1893
 original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n123 || Himnos evangélicos, 1895, Internet Archive | https://archive.org/details/himnosevanglicos00amer/page/n70
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: cerca de ti señor letra | cerca de ti señor himno | cerca de ti señor quiero morar letra | cerca de ti señor acordes | cerca de ti señor partitura | cerca de ti señor himno historia | cerca de ti señor coro a cuatro voces | himno del titanic en español | nearer my god to thee en español | cerca de ti señor piano
-translatedFrom: 1bb24db16cbf
+translatedFrom: e72553f44d45
 ---
 
 Cerca de ti, Señor es un himno sobre el deseo de vivir junto a Dios, y de no tener miedo cuando cae la noche. Es la versión en español de Nearer, My God, to Thee. La letra inglesa es de Sarah Flower Adams y ya estaba impresa en 1841 [^fox1841]. La impresión en español más antigua que hemos encontrado es de 1893, y atribuye la traducción a T. M. Westrup [^h1893]. Cantamos las tres estrofas de ese libro, así que algunas palabras no son las que se cantan hoy. Las cuatro voces son las de Lowell Mason, de 1859 [^sabbath1859], apenas retocadas para quien empieza. Va en compás de tres tiempos, tranquilo y sin saltos difíciles.

@@ -16,7 +16,7 @@ quoteSource: maiblumen1862
 original: Maiblumen, 1862, the hymn's page, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Julie_Hausmann_Maiblumen_1862_So_nimm_denn_meine_H%C3%A4nde.jpg || Liederlust, 1886, words and tune, Internet Archive | https://archive.org/details/liederlustaltesu00spae/page/n129
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: so nimm denn meine hände lyrics | so nimm denn meine hände english translation | so nimm denn meine hände meaning | take thou my hand o father | take thou my hands and lead me lyrics german | german funeral hymn | german funeral songs | so nimm denn meine hände sheet music | so nimm denn meine hände satb | julie hausmann hymn
 ---
 

@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "die-gedanken-sind-frei",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 60,
+    "high": 76,
+    "semitones": 16
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "3/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 150,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 1.16,
+  "climaxAt": 0.03,
+  "opening": [
+    "sol",
+    "do",
+    "mi",
+    "do"
+  ],
+  "ending": [
+    "do",
+    "ti",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 47,
+    "parts": {
+      "soprano": 47,
+      "alto": 10,
+      "tenor": 21,
+      "bass": 24
+    }
+  },
+  "kin": [
+    {
+      "id": "arroz-con-leche",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "do",
+        "mi",
+        "do"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

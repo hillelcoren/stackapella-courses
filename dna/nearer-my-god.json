@@ -59,6 +59,24 @@
   },
   "kin": [
     {
+      "id": "cerca-de-ti-senor",
+      "kind": "sameTune",
+      "notes": 35,
+      "solfa": [
+        "mi",
+        "re",
+        "do",
+        "la",
+        "sol",
+        "do",
+        "mi",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
       "id": "noche-de-paz",
       "kind": "sharedRun",
       "notes": 10,
@@ -94,19 +112,6 @@
       ],
       "beat": 57.0,
       "theirBeat": 43.0
-    },
-    {
-      "id": "we-three-kings",
-      "kind": "sameOpening",
-      "notes": 4,
-      "solfa": [
-        "mi",
-        "re",
-        "do",
-        "la"
-      ],
-      "beat": 0.0,
-      "theirBeat": 0.0
     }
   ]
 }

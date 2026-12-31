@@ -15,9 +15,9 @@ quoteSource: werckmeister1917
 original: Schlesische Volkslieder, 1842, p. 307, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Die_Gedanken_sind_frei.png || Deutsches Lautenlied, 1917, Internet Archive | https://archive.org/details/WerckmeisterDeutschesLautenliedAufl2Berlin1917/page/n554
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: die gedanken sind frei letra | die gedanken sind frei traducción | die gedanken sind frei español | die gedanken sind frei letra en español | los pensamientos son libres canción | los pensamientos son libres canción alemana | die gedanken sind frei significado | die gedanken sind frei partitura | die gedanken sind frei historia | canciones populares alemanas letra
-translatedFrom: dc761705a805
+translatedFrom: f1c566b22f60
 ---
 
 Die Gedanken sind frei es una canción popular alemana: los pensamientos son libres, nadie puede adivinarlos y ningún cazador puede abatirlos. No se sabe quién la escribió. Una versión de la letra ya estaba impresa en 1808, y la letra y la melodía aparecen juntas en un libro de canciones populares de Silesia de 1842 [^wunderhorn1808][^schlesische1842]. Se cuentan muchas historias sobre ella como canción de protesta. Algunas son solo historias, y aquí decimos cuáles. Cantamos en alemán cuatro estrofas, las de un cancionero de 1914, para dos a cuatro cantantes. Dejamos fuera una quinta, sobre el vino y la novia. Las voces de contralto, tenor y bajo las escribimos nosotros, y son fáciles de aprender.

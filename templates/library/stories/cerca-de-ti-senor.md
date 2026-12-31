@@ -17,7 +17,7 @@ quoteSource: h1893
 original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n123 || Himnos evangélicos, 1895, Internet Archive | https://archive.org/details/himnosevanglicos00amer/page/n70
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: nearer my god to thee in spanish | cerca de ti señor lyrics | cerca de ti señor in english | cerca de ti señor chords | cerca de ti señor sheet music | cerca de ti señor hymn | nearer my god to thee spanish lyrics | cerca de ti señor satb | spanish hymns for choir | cerca de ti señor quiero morar
 ---
 

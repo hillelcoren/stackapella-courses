@@ -18,7 +18,7 @@ updated: 2026-12-31
 checked: 2026-12-31
 reviewed: true
 searches: der mond ist aufgegangen letra | der mond ist aufgegangen traducción | der mond ist aufgegangen español | der mond ist aufgegangen letra en español | der mond ist aufgegangen significado | der mond ist aufgegangen partitura | canción de cuna alemana | canción alemana de la luna | abendlied matthias claudius | canciones en alemán para coro
-translatedFrom: 2691b97ea858
+translatedFrom: 3a47f59d76d0
 ---
 
 Der Mond ist aufgegangen es una canción alemana para la noche: un poema de Matthias Claudius, que la llamó "Abendlied" (canción de la noche), con melodía de Johann Abraham Peter Schulz [^asmus1782][^imslp]. El poema mira la luna sobre un prado con niebla, piensa en lo poco que vemos y termina con una oración: que Dios nos deje dormir en paz, "y también a nuestro vecino enfermo". La letra ya estaba impresa en 1778, y la melodía en 1790 [^canterbury][^imslp]. Cantamos las estrofas 1, 2, 3 y la última de las siete, en alemán. Las voces de contralto, tenor y bajo las escribimos nosotros, y son sencillas. No es la versión de Max Reger.

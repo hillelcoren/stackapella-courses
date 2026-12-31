@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "cerca-de-ti-senor",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 62,
+    "high": 76,
+    "semitones": 14
+  },
+  "scale": {
+    "notes": 6,
+    "kind": "hexatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": [
+      "fa"
+    ]
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "3/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 88,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 1.49,
+  "climaxAt": 0.25,
+  "opening": [
+    "mi",
+    "re",
+    "do",
+    "la"
+  ],
+  "ending": [
+    "ti",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 30,
+    "parts": {
+      "soprano": 30,
+      "alto": 16,
+      "tenor": 10,
+      "bass": 46
+    }
+  },
+  "kin": [
+    {
+      "id": "nearer-my-god",
+      "kind": "sameTune",
+      "notes": 35,
+      "solfa": [
+        "mi",
+        "re",
+        "do",
+        "la",
+        "sol",
+        "do",
+        "mi",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "noche-de-paz",
+      "kind": "sharedRun",
+      "notes": 10,
+      "solfa": [
+        "re",
+        "do",
+        "sol",
+        "la",
+        "sol",
+        "mi",
+        "sol",
+        "la",
+        "sol",
+        "mi"
+      ],
+      "beat": 41.0,
+      "theirBeat": 21.667
+    },
+    {
+      "id": "ezekiel-saw-the-wheel",
+      "kind": "sharedRun",
+      "notes": 10,
+      "solfa": [
+        "re",
+        "do",
+        "mi",
+        "re",
+        "do",
+        "la",
+        "sol",
+        "do",
+        "mi",
+        "re"
+      ],
+      "beat": 89.0,
+      "theirBeat": 6.0
+    }
+  ]
+}

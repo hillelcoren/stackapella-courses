@@ -15,7 +15,7 @@ quoteSource: werckmeister1917
 original: Schlesische Volkslieder, 1842, p. 307, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Die_Gedanken_sind_frei.png || Deutsches Lautenlied, 1917, Internet Archive | https://archive.org/details/WerckmeisterDeutschesLautenliedAufl2Berlin1917/page/n554
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: die gedanken sind frei lyrics | die gedanken sind frei translation | die gedanken sind frei english | thoughts are free song | thoughts are free lyrics | die gedanken sind frei meaning | die gedanken sind frei sheet music | die gedanken sind frei satb | die gedanken sind frei history | german folk songs lyrics
 ---
 

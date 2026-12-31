@@ -16,9 +16,9 @@ quoteSource: maiblumen1862
 original: Maiblumen, 1862, la página del himno, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Julie_Hausmann_Maiblumen_1862_So_nimm_denn_meine_H%C3%A4nde.jpg || Liederlust, 1886, letra y melodía, Internet Archive | https://archive.org/details/liederlustaltesu00spae/page/n129
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: so nimm denn meine hände letra | so nimm denn meine hände español | so nimm denn meine hände traducción | so nimm denn meine hände letra en español | so nimm denn meine hände significado | himno alemán para funeral | canciones alemanas para funerales | himnos alemanes con letra | so nimm denn meine hände partitura | señor heme en tus manos himno
-translatedFrom: 9d9e3497e37a
+translatedFrom: 3dc9b88104c5
 ---
 
 So nimm denn meine Hände es un himno alemán de confianza, y uno de los cantos que la gente pide para despedir a alguien. La letra es de Julie Hausmann, hija de un maestro de la costa báltica, y se imprimió en 1862 sin su nombre [^fischer2005]. La melodía es más antigua: Friedrich Silcher la escribió para una canción infantil para la hora de dormir, impresa hacia 1843 [^silcher1843]. En inglés el himno se conoce como Take Thou My Hand, O Father, entre otros títulos. Cantamos las tres estrofas en alemán, despacio, para dos a cuatro cantantes. Las voces de contralto, tenor y bajo las escribimos nosotros, y acompañan de cerca a la melodía, con calma.

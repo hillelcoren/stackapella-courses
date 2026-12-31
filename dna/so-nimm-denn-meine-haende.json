@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "so-nimm-denn-meine-haende",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 62,
+    "high": 74,
+    "semitones": 12
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 94,
+    "scotchSnaps": 0,
+    "dottedPairs": 2,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.41,
+  "climaxAt": 0.32,
+  "opening": [
+    "sol",
+    "la",
+    "sol",
+    "fa"
+  ],
+  "ending": [
+    "fa",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 25,
+    "parts": {
+      "soprano": 25,
+      "alto": 13,
+      "tenor": 26,
+      "bass": 38
+    }
+  },
+  "kin": [
+    {
+      "id": "we-gather-together",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "sol",
+        "fa",
+        "mi",
+        "fa",
+        "re",
+        "do",
+        "sol",
+        "la",
+        "sol"
+      ],
+      "beat": 55.0,
+      "theirBeat": 40.0
+    },
+    {
+      "id": "all-we-like-sheep",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "fa",
+        "mi",
+        "re",
+        "mi",
+        "fa",
+        "sol",
+        "mi",
+        "sol",
+        "la"
+      ],
+      "beat": 3.0,
+      "theirBeat": 277.5
+    },
+    {
+      "id": "now-thank-we-all-our-god",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "la",
+        "sol",
+        "fa"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}
