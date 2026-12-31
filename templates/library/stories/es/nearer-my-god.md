@@ -19,7 +19,7 @@ updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
 searches: más cerca oh dios de ti historia | quién escribió nearer my god to thee | quién compuso la música de nearer my god to thee | nearer my god to thee significado versículo bíblico | nearer my god to thee titanic | nearer my god to thee historia del himno
-translatedFrom: d027045d71ec
+translatedFrom: e4eb06708486
 listen: National Jukebox, grabación de 1901 | https://archive.org/details/loc-jukebox-5890-nearer-my-god-to-thee || National Jukebox, grabación de 1908 | https://archive.org/details/loc-jukebox-119042-nearer-my-god-to-thee
 ---
 
@@ -151,7 +151,7 @@ más cerca de ti.
 
 ## Cómo se canta
 
-Nacido entre unitarios, en menos de veinte años ya estaba en Hymns Ancient and Modern, de la Iglesia de Inglaterra [^ham1861][^canterbury], y en iglesias de muchas clases en Gran Bretaña y Estados Unidos [^julian][^bb1906]. Los Santos de los Últimos Días lo cantan, como n.º 100 de su himnario de 1985 [^hymnary-lds1985], y también lo han impreso himnarios católicos, desde Hymns and Songs for Catholic Children (1870) hasta Lead Me, Guide Me (2012) [^hymnary-catholic]. En español se canta como "Más cerca, oh Dios, de ti", en la versión de Juan B. Cabrera [^hymnary-es]. Sus versos tienen seis y cuatro sílabas, y en BETHANY se canta dos veces el penúltimo verso, así que la métrica es 6.4.6.4.6.6.6.4 [^sabbath1859][^hymnary-text].
+Nacido entre unitarios, en menos de veinte años ya estaba en Hymns Ancient and Modern, de la Iglesia de Inglaterra [^ham1861][^canterbury], y en iglesias de muchas clases en Gran Bretaña y Estados Unidos [^julian][^bb1906]. Los Santos de los Últimos Días lo cantan, como n.º 100 de su himnario de 1985 [^hymnary-lds1985], y también lo han impreso himnarios católicos, desde Hymns and Songs for Catholic Children (1870) hasta Lead Me, Guide Me (2012) [^hymnary-catholic]. En español se canta como "Más cerca, oh Dios, de ti", en la versión de Juan B. Cabrera [^hymnary-es]. Otra versión española, la de Thomas M. Westrup, es [Cerca de ti, Señor](/songs/cerca-de-ti-senor), que también cantamos. Sus versos tienen seis y cuatro sílabas, y en BETHANY se canta dos veces el penúltimo verso, así que la métrica es 6.4.6.4.6.6.6.4 [^sabbath1859][^hymnary-text].
 
 Nuestro arreglo sigue las cuatro voces del propio Mason en Sol, tomadas del libro de 1859, cotejadas nota por nota con Hymns and Songs of Praise, de 1874 [^sabbath1859][^hsp1874], y escritas en 3/4 donde el libro de 1859 tiene compases de seis negras. Cantamos la estrofa 1, con su verso repetido; las voces inferiores cantan una nota por sílaba, mientras la melodía liga dos notas en "That" y en el último "Nearer". Cambiamos nueve notas de la armonía, seis de ellas para suavizar las líneas de la contralto y del tenor. La última nota se sostiene, y hay una respiración marcada antes de cada verso.
 
