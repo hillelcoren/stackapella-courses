@@ -158,7 +158,7 @@ en el canto de triunfo de la vida.
 
 ## ¿Sabías que...?
 
-- El himnario de 1911 que leímos, digitalizado, era el de Louis Benson, el amigo a quien van Dyke envió el himno. Anotó a lápiz que fue el primer ejemplar que se envió, y que lo recibió el 11 de septiembre de 1911 [^h1911].
+- El himnario de 1911 que leímos, digitalizado, era el de Louis Benson, el amigo a quien van Dyke envió el himno. Benson anotó a lápiz que fue el primer ejemplar que se envió, y que lo recibió el 11 de septiembre de 1911 [^h1911].
 
 ## Cómo cantarla
 

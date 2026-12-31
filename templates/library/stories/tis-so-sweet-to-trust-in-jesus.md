@@ -30,7 +30,7 @@ original: Guide to Holiness, vol. 67 (New York, 1881), p. 48, "Just Trusting", I
 
 **Louisa Stead's life.** The Canterbury Dictionary of Hymnology gives the outline. She was born in Dover, England, in 1846, and moved to the United States in about 1871. She wanted to be a missionary, but poor health held her back. In 1873 she married George Stead, and they had one daughter. She died in 1917 near Umtali, today's Mutare, in Zimbabwe [^cdh-stead].
 
-**A missionary after all?** It seems so. The dictionary calls George Stead her "first husband" [^cdh-tis]. And in 1908 a New York magazine printed a letter from "Mrs. Louise M. Wodehouse", an American missionary at Umtali, about a long journey with her husband, Rev. Robert Wodehouse [^herald1908]. The first name, the place and the work all fit Stead, but we haven't read a page that says so outright.
+**A missionary after all.** Yes. The dictionary calls George Stead her "first husband" [^cdh-tis], and Hymnary gives her full name as Louisa Maria Rouse Stead Wodehouse [^hymnary-es]. In 1908 a New York magazine printed a letter from "Mrs. Louise M. Wodehouse", an American missionary at Umtali, about a long journey with her husband, Rev. Robert Wodehouse [^herald1908].
 
 **The tune.** William J. Kirkpatrick (1838 to 1921) came to Philadelphia as a young man to study music and learn a trade. The trade was carpentry, but he gave all his free time to music, and his violin and cello were soon in demand at choir rehearsals [^hall1914]. In the end he put together about a hundred gospel songbooks [^hymnary-kirk]. His tune for Stead's words is marked "Copyright, 1882, by W. J. Kirkpatrick". It came out that year as No. 46 in Songs of Triumph, edited by the preacher John S. Inskip [^triumph1882].
 
@@ -165,4 +165,4 @@ Yes. The words are gentle, and verse 4 is about not being alone: "And I know tha
 - [^hall1914]: J. H. Hall, *Biography of Gospel Song and Hymn Writers* (New York: Fleming H. Revell, 1914), pp. 155 to 157, "Wm. J. Kirkpatrick". https://archive.org/details/biographyofgospe00hall
 - [^hymnary-kirk]: Hymnary.org, "William J. Kirkpatrick" (1838 to 1921), with a short life by Bert Polman. https://hymnary.org/person/Kirkpatrick_WJ
 - [^kjv]: The Holy Bible, King James Version, Ephesians 1:12 to 13, at Bible Gateway. https://www.biblegateway.com/passage/?search=Ephesians+1%3A12-13&version=KJV
-- [^hymnary-es]: Hymnary.org, "¡Oh, cuán dulce es fiar en Cristo!", Spanish text by Vicente Mendoza. https://hymnary.org/text/oh_cuan_dulce_es_fiar_en_cristo
+- [^hymnary-es]: Hymnary.org, "¡Oh, cuán dulce es fiar en Cristo!", Spanish text by Vicente Mendoza, with a short life of Louisa Stead Wodehouse. https://hymnary.org/text/oh_cuan_dulce_es_fiar_en_cristo

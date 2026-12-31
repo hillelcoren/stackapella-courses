@@ -2,7 +2,7 @@
 title: Doxology (Praise God, from Whom All Blessings Flow): voces SATB
 description: La Doxología en inglés, Praise God from whom all blessings flow, a cuatro voces (SATB): ensaya soprano, contralto, tenor o bajo, con la letra explicada.
 lead: Los cuatro versos de alabanza de Thomas Ken, con la melodía Old Hundredth, impresa en Ginebra en 1551. Una estrofa y un amén a cuatro voces, alrededor de medio minuto de música.
-translatedFrom: 0ae7fcb934ea
+translatedFrom: afc0c58abc92
 words: Thomas Ken (1637 a 1711), impresa ya en 1693, con el penúltimo verso revisado después
 tune: Salterio de Ginebra, 1551, atribuida a Louis Bourgeois
 tuneName: OLD HUNDREDTH
@@ -12,17 +12,17 @@ earliestPrintingSource: playford1693
 language: inglés
 origin: Inglaterra (la letra); Ginebra (la melodía)
 occasion: culto durante todo el año; la ofrenda; acción de gracias; el final de un culto
-alsoKnownAs: Praise God, from Whom All Blessings Flow; The Doxology; Common Doxology; Old Hundredth; Old 100th; Old Hundred; Doxología
+alsoKnownAs: Praise God, from Whom All Blessings Flow; The Doxology; Common Doxology; Old Hundredth; Old 100th; Old Hundred; Doxología; A Dios, el Padre celestial
 quote: Praise God, from whom all blessings flow; Praise Him, all creatures here below
 quoteSource: h1911
 updated: 2026-12-31
 checked: 2026-12-31
 reviewed: false
-searches: doxología en inglés | doxology letra en español | praise god from whom all blessings flow en español | doxología himno | doxología a cuatro voces | doxología partitura | old hundredth a cuatro voces | salmo 100 melodía ginebra | qué es una doxología | doxology contralto | doxology tenor
+searches: doxología en inglés | doxology letra en español | praise god from whom all blessings flow en español | doxología himno | doxología a cuatro voces | doxología partitura | old hundredth a cuatro voces | salmo 100 melodía ginebra | qué es una doxología | doxology contralto | doxology tenor | a dios el padre celestial himno | a dios el padre celestial doxología en inglés
 original: Harmonia Sacra, segundo libro (Londres, 1693), p. 33, Internet Archive | https://archive.org/details/bim_early-english-books-1641-1700_harmonia-sacra-the-s_playford-henry_1693 || Hymns Ancient and Modern (Londres, edición de 1875), himno 166, Internet Archive | https://archive.org/details/hymnsancientmode00monk
 ---
 
-La Doxología inglesa, "Praise God, from whom all blessings flow" (alaben a Dios, de quien manan todas las bendiciones), son cuatro versos de alabanza de Thomas Ken (1637 a 1711), un obispo inglés. Los escribió para terminar tres himnos más largos, para la mañana, la tarde y la medianoche [^julian]. La melodía es más antigua que la letra: se imprimió en Ginebra en 1551, y se llama Old Hundredth, "el viejo Cien" [^cowan]. Cantamos la estrofa y su amén para dos a cuatro cantantes, alrededor de medio minuto de música. Las cuatro voces vienen de Hymns Ancient and Modern, un himnario inglés cuyo editor musical fue William Henry Monk [^ham]. Todas cantan juntas la letra, casi siempre una nota por sílaba: una buena primera pieza para un grupo nuevo.
+La Doxología inglesa, "Praise God, from whom all blessings flow" (alaben a Dios, de quien manan todas las bendiciones; en español suele cantarse como "A Dios, el Padre celestial"), son cuatro versos de alabanza de Thomas Ken (1637 a 1711), un obispo inglés. Los escribió para terminar tres himnos más largos, para la mañana, la tarde y la medianoche [^julian]. La melodía es más antigua que la letra: se imprimió en Ginebra en 1551, y se llama Old Hundredth, "el viejo Cien" [^cowan]. Cantamos la estrofa y su amén para dos a cuatro cantantes, alrededor de medio minuto de música. Las cuatro voces vienen de Hymns Ancient and Modern, un himnario inglés cuyo editor musical fue William Henry Monk [^ham]. Todas cantan juntas la letra, casi siempre una nota por sílaba: una buena primera pieza para un grupo nuevo.
 
 ## De dónde viene
 
@@ -38,7 +38,7 @@ La Doxología inglesa, "Praise God, from whom all blessings flow" (alaben a Dios
 
 **¿Quién hizo la armonía?** No lo sabemos. Nuestras cuatro voces son la segunda versión del himno 166 de Hymns Ancient and Modern, donde llevan la letra "All people that on earth do dwell". La página no nombra a quien las armonizó [^ham]. Monk fue el editor musical del libro, lo que no quiere decir que escribiera estos acordes. La letra de Ken la pusimos nosotros bajo las notas.
 
-**Mito y documentos.** Se suele contar que la melodía es de Martín Lutero. Lo que muestran los documentos: un clérigo, W. H. Havergal, buscó el origen de esa historia en la década de 1850. Lo encontró en un comentario que se atribuía a Händel, dos siglos posterior a la melodía impresa [^havergal]. La impresión más antigua que se conoce es la de Ginebra [^cowan].
+**Mito y documentos.** Se suele contar que la melodía es de Martín Lutero. Lo que muestran los documentos: un clérigo, W. H. Havergal, buscó el origen de esa historia en la década de 1850. La rastreó hasta un comentario que se atribuía a Handel, dos siglos después de que se imprimiera la melodía [^havergal]. La impresión más antigua que se conoce es la de Ginebra [^cowan].
 
 ### Cronología
 
@@ -47,18 +47,18 @@ La Doxología inglesa, "Praise God, from whom all blessings flow" (alaben a Dios
 - 1674: El libro de oraciones de Ken para el Winchester College menciona sus himnos [^julian]
 - 1693: Harmonia Sacra imprime su himno vespertino, que termina con "Praise God" [^playford1693]
 - 1695: Los tres himnos se añaden al libro del propio Ken [^julian]
-- 1709: Se revisa la letra [^julian]
+- 1709: El libro de oraciones de Ken sale con la letra revisada [^julian]
 - 1875: Sale la edición ampliada de Hymns Ancient and Modern, con las cuatro voces que cantamos [^ham][^cowan]
 
 ## Qué dice la letra
 
-Una doxología es una estrofa breve de alabanza a Dios. Hay muchas, pero en las iglesias de habla inglesa "the Doxology" suele ser esta.
+Una doxología es una estrofa breve de alabanza a Dios. Hay muchas, pero en las iglesias de habla inglesa "the Doxology" suele referirse a esta.
 
 **Verso 1.** Todo lo bueno viene de Dios, como el agua que mana de una fuente.
 
 **Verso 2.** "Creatures" no son solo los animales. La palabra abarca todo lo que Dios creó, también a las personas. "Here below" (aquí abajo) es la tierra.
 
-**Verso 3.** Ahora quienes cantan llaman hacia el cielo. "Host" (hueste) es un ejército o una gran multitud; aquí, los ángeles. El Salmo 148 hace lo mismo: "Praise ye him, all his angels: praise ye him, all his hosts" (alábenlo, todos sus ángeles; alábenlo, todos sus ejércitos) [^kjv].
+**Verso 3.** Ahora quienes cantan se dirigen al cielo. "Host" (hueste) es un ejército o una gran multitud; aquí, los ángeles. El Salmo 148 hace lo mismo: "Praise ye him, all his angels: praise ye him, all his hosts" (alábenlo, todos sus ángeles; alábenlo, todos sus ejércitos) [^kjv].
 
 **Verso 4.** Los cristianos creen en un solo Dios en tres personas: Padre, Hijo y Espíritu Santo. "Ghost" es una palabra antigua para "espíritu". Hoy mucha gente dice "Holy Spirit".
 
@@ -66,7 +66,7 @@ Una doxología es una estrofa breve de alabanza a Dios. Hay muchas, pero en las 
 
 ### La letra completa
 
-Esta es la letra tal como la imprime The Hymnal, un libro presbiteriano de 1911, con una coma añadida después de "God" [^h1911]. El sentido en español es nuestro.
+Esta es la letra tal como la imprime The Hymnal, un libro presbiteriano de 1911, con una coma añadida después de "God". La fecha en 1692; la impresión más antigua que hemos visto es de 1693 [^h1911]. El sentido en español es nuestro.
 
 **Doxología**
 > Praise God, from whom all blessings flow;
@@ -82,7 +82,7 @@ Amén.
 
 ## Cómo se canta
 
-**Cuándo se canta.** En muchas iglesias se canta todos los domingos, a menudo cuando se lleva la ofrenda o al final del culto. También sirve para bendecir la mesa cantando. Es corta, la conoce casi todo el mundo y no necesita ningún instrumento.
+**Cuándo se canta.** En muchas iglesias se canta todos los domingos, a menudo al presentar la ofrenda o al final del culto. También sirve para bendecir la mesa cantando. Es corta, la conoce casi todo el mundo y no necesita ningún instrumento.
 
 **Cómo está construida.** Cuatro versos de ocho sílabas y cuatro frases breves de música. Las tres primeras empiezan y terminan en la zona media de la melodía, ni muy arriba ni muy abajo. La última arranca en la nota más aguda y baja, vuelve a subir en "Son, and" y termina bajando por grados hasta el La, la nota en que empezó la melodía.
 
@@ -95,12 +95,14 @@ Amén.
 - **El ritmo antiguo:** en 1551, los tres primeros versos empezaban cada uno con una nota larga, seguían con cuatro rápidas y terminaban con tres largas. Nuestra melodía es la misma, nota por nota, pero todas las notas de los cuatro versos duran igual [^cowan][^ham].
 - **All People That on Earth Do Dwell:** la versión del Salmo 100 de William Kethe, una letra para esta melodía más antigua que la de Ken [^cowan]. Puedes cantarla con nuestras cuatro voces, porque con ella se imprimieron [^ham].
 - **Awake, My Soul, and with the Sun** (despierta, alma mía, con el sol) y **All Praise to Thee, My God, This Night** (toda alabanza a ti, Dios mío, esta noche): el himno matutino y el vespertino de Ken, de donde vienen estos cuatro versos [^julian].
+- **En español:** muchos himnarios la traen como "A Dios, el Padre celestial", con la misma melodía. Hymnary da a quien la tradujo por desconocido [^hymnary-es].
 - **Letras cambiadas:** algunas iglesias tienen su propia letra. El ritmo suele ser el mismo, así que las voces siguen encajando.
 
 ## ¿Sabías que...?
 
 - Ken fue a la cárcel por motivos de conciencia. En junio de 1688 fue uno de los siete obispos enviados a la Torre de Londres, después de pedirle al rey Jacobo II que no obligara a los clérigos a leer en público una de sus declaraciones [^dnb].
 - De estudiante, Ken grabó su nombre en el claustro del Winchester College, con la fecha de 1656. Una biografía de la época victoriana dice que todavía se podía ver allí [^dnb].
+- El verso antiguo siguió vivo. Hymns Ancient and Modern, de donde salen nuestras notas, todavía imprime los himnos matutino y vespertino de Ken con "Praise Him above, Angelic host" [^ham].
 
 ## Cómo cantarla
 
@@ -113,7 +115,7 @@ Amén.
 
 ### ¿Quién escribió la Doxología?
 
-La letra es de Thomas Ken (1637 a 1711), un obispo inglés, que la escribió como última estrofa de tres himnos [^julian]. Ya estaba impresa en 1693 [^playford1693]. La melodía es de Ginebra, de 1551, y se atribuye a Louis Bourgeois [^cowan][^grove]. No se sabe quién hizo la armonía a cuatro voces que cantamos [^ham].
+La letra es de Thomas Ken (1637 a 1711), un obispo inglés, que la escribió como última estrofa de tres himnos [^julian]. Ya estaba impresa en 1693 [^playford1693]. La melodía es de Ginebra, de 1551, y se atribuye a Louis Bourgeois [^cowan][^grove]. No sabemos quién hizo la armonía a cuatro voces que cantamos: el himnario no lo dice [^ham].
 
 ### ¿Qué significa la palabra "doxología"?
 
@@ -135,7 +137,7 @@ Sí. Con dos tienes soprano y contralto, y con tres añades el bajo. A más de l
 
 - [Holy, Holy, Holy](/songs/holy-holy-holy): otro himno sobre el Padre, el Hijo y el Espíritu Santo, con la letra en las cuatro voces.
 - [Now Thank We All Our God](/songs/now-thank-we-all-our-god): un himno alemán de acción de gracias, más largo y más solemne.
-- [Praise to the Lord, the Almighty](/songs/praise-to-the-lord): más alabanza, en un compás de tres que se balancea.
+- [Praise to the Lord, the Almighty](/songs/praise-to-the-lord): más alabanza, en un compás de tres tiempos que se balancea.
 
 ## Fuentes
 
@@ -143,6 +145,7 @@ Sí. Con dos tienes soprano y contralto, y con tres añades el bajo. A más de l
 - [^ken1697]: Thomas Ken, *A Manual of Prayers for the Use of the Scholars of Winchester College* (Londres: Charles Brome, 1697), "To which is added three Hymns for Morning, Evening, and Midnight", pp. 144 a 151, imagen 162. https://archive.org/details/manualofprayersf00kent_0
 - [^ken1725]: Thomas Ken, *A Manual of Prayers for the Use of the Scholars of Winchester College* (Londres, 1725), los tres himnos. https://archive.org/details/amanualprayersf03kengoog
 - [^julian]: John Julian, *Dictionary of Hymnology* (1907), "Ken, Thomas", en Hymnary.org, sobre el manual de 1674, las ediciones de 1693, 1695 y 1709 y la revisión. https://hymnary.org/person/Ken_T
+- [^hymnary-es]: Hymnary.org, "A Dios, el Padre celestial", letra en español, de traductor desconocido. https://hymnary.org/text/a_dios_el_padre_celestial
 - [^dnb]: "Ken, Thomas", *Dictionary of National Biography*, en Wikisource, sobre Winchester, su órgano, su nombre en el claustro y los siete obispos. https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Ken,_Thomas
 - [^cowan]: William Cowan y James Love, *The Music of the Church Hymnary and the Psalter in Metre* (Edimburgo: Henry Frowde, 1901), p. 105, "Old 100th", con la melodía tal como se imprimió en 1551, y la nota sobre Bourgeois en "Commandments". https://archive.org/details/themusicofthech00cowauoft
 - [^grove]: "Bourgeois, Louis", *A Dictionary of Music and Musicians*, editado por George Grove, en Wikisource, sobre su trabajo en Ginebra y el acta del consejo del 28 de julio de 1552. https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Bourgeois,_Louis

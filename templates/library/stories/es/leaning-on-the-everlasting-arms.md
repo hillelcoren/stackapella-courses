@@ -125,7 +125,7 @@ apoyándome en los brazos eternos.
 
 - En la película La noche del cazador (The Night of the Hunter, 1955), un predicador asesino canta este himno a oscuras delante de una casa, y la mujer que vigila dentro, con un arma en el regazo, se une al canto [^loc][^filmsite].
 - La música de la película True Grit (2010), ambientada en el viejo Oeste, lo usa como un tranquilo solo de piano en uno de los momentos de más peligro [^kunc].
-- La página de 1887 está impresa en "shape notes" (notas de formas): la forma de cada nota indica su grado en la escala [^hymnarchive].
+- La página de 1887 está impresa en notación de formas ("shape notes"): la forma de la cabeza de cada nota indica su grado en la escala [^hymnarchive].
 - En 1924, según las cuentas de Showalter, se había reimpreso en "nearly five hundred" (casi quinientos) cancioneros distintos [^garrett1924].
 
 ## Cómo cantarla

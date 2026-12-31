@@ -2,7 +2,7 @@
 title: 'Tis So Sweet to Trust in Jesus: voces SATB, letra e historia
 description: 'Tis So Sweet to Trust in Jesus a cuatro voces (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con la letra explicada en español y su historia.
 lead: El himno de confianza de Louisa Stead, impreso en 1881, con la melodía que William Kirkpatrick le puso en 1882. Cantamos las cuatro estrofas y el estribillo en las cuatro voces de Kirkpatrick.
-translatedFrom: 7770edf331a1
+translatedFrom: 3678792b6fe5
 words: Louisa M. R. Stead (1846 a 1917), impresa en 1881; no se dice quién escribió el estribillo
 tune: William J. Kirkpatrick (1838 a 1921), 1882
 meter: 8.7.8.7 con estribillo
@@ -31,7 +31,7 @@ original: Guide to Holiness, vol. 67 (Nueva York, 1881), p. 48, "Just Trusting",
 
 **La vida de Louisa Stead.** El Canterbury Dictionary of Hymnology recoge los datos principales. Nació en Dover, Inglaterra, en 1846, y se mudó a los Estados Unidos hacia 1871. Quería ser misionera, pero su mala salud la frenó. En 1873 se casó con George Stead, y tuvieron una hija. Murió en 1917 cerca de Umtali, la actual Mutare, en Zimbabue [^cdh-stead].
 
-**¿Misionera al final?** Parece que sí. El diccionario llama a George Stead su "first husband" (primer marido) [^cdh-tis]. Y en 1908 una revista de Nueva York publicó una carta de "Mrs. Louise M. Wodehouse", misionera estadounidense en Umtali, sobre un largo viaje con su esposo, el reverendo Robert Wodehouse [^herald1908]. El nombre de pila, el lugar y el trabajo coinciden con los de Stead, pero no hemos leído ninguna página que lo diga claramente.
+**Misionera al final.** Sí. El diccionario llama a George Stead su "first husband" (primer esposo) [^cdh-tis], y Hymnary da su nombre completo: Louisa Maria Rouse Stead Wodehouse [^hymnary-es]. En 1908 una revista de Nueva York publicó una carta de "Mrs. Louise M. Wodehouse", misionera estadounidense en Umtali, sobre un largo viaje con su esposo, el reverendo Robert Wodehouse [^herald1908].
 
 **La melodía.** William J. Kirkpatrick (1838 a 1921) llegó joven a Filadelfia para estudiar música y aprender un oficio. El oficio fue la carpintería, pero dedicaba a la música todo su tiempo libre, y pronto lo buscaban, con su violín y su violonchelo, para los ensayos de los coros [^hall1914]. Con los años preparó unos cien cancioneros evangélicos [^hymnary-kirk]. Su melodía para la letra de Stead lleva la indicación "Copyright, 1882, by W. J. Kirkpatrick". Salió ese año con el n.º 46 en Songs of Triumph (Cantos de triunfo), un libro editado por el predicador John S. Inskip [^triumph1882].
 
@@ -136,7 +136,7 @@ que estarás conmigo hasta el final.
 
 ## ¿Sabías que...?
 
-- En noviembre de 1880, Guide to Holiness publicó otro poema suyo, "The Precious Blood" (la sangre preciosa). Su verso "Let me plunge beneath Thy tide" (déjame sumergirme bajo tu marea) se parece mucho a nuestra estrofa 2 [^guide1880].
+- En noviembre de 1880, Guide to Holiness publicó otro poema de Stead, "The Precious Blood" (la sangre preciosa). Su verso "Let me plunge beneath Thy tide" (déjame sumergirme bajo tu marea) se parece mucho a nuestra estrofa 2 [^guide1880].
 - Más avanzado el año 1881, la misma revista publicó otro poema de Stead, enviado desde Port Elizabeth. En él recuerda la promesa de Jesús "Lo, I am with you" (yo estoy con ustedes) y dice: "It hushes my grief and quiets my fears", acalla mi dolor y calma mis miedos [^guide1881b].
 
 ## Cómo cantarla
@@ -186,4 +186,4 @@ Sí. La letra es tierna, y la estrofa 4 habla de no estar solo: "And I know that
 - [^hall1914]: J. H. Hall, *Biography of Gospel Song and Hymn Writers* (Nueva York: Fleming H. Revell, 1914), pp. 155 a 157, "Wm. J. Kirkpatrick". https://archive.org/details/biographyofgospe00hall
 - [^hymnary-kirk]: Hymnary.org, "William J. Kirkpatrick" (1838 a 1921), con una breve biografía de Bert Polman. https://hymnary.org/person/Kirkpatrick_WJ
 - [^kjv]: La Biblia, King James Version, Efesios 1:12 a 13, en Bible Gateway. https://www.biblegateway.com/passage/?search=Ephesians+1%3A12-13&version=KJV
-- [^hymnary-es]: Hymnary.org, "¡Oh, cuán dulce es fiar en Cristo!", letra en español de Vicente Mendoza. https://hymnary.org/text/oh_cuan_dulce_es_fiar_en_cristo
+- [^hymnary-es]: Hymnary.org, "¡Oh, cuán dulce es fiar en Cristo!", letra en español de Vicente Mendoza, con una breve biografía de Louisa Stead Wodehouse. https://hymnary.org/text/oh_cuan_dulce_es_fiar_en_cristo

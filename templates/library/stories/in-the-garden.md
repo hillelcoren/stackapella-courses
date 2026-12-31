@@ -11,7 +11,7 @@ earliestPrintingSource: gm1912
 language: English
 origin: The United States; published in Philadelphia
 occasion: Easter; funerals; worship all year; gospel singing
-alsoKnownAs: I Come to the Garden Alone; And He Walks with Me; He Walks with Me and He Talks with Me; He Walks with Me
+alsoKnownAs: I Come to the Garden Alone; And He Walks with Me; He Walks with Me and He Talks with Me; He Walks with Me; A solas al huerto yo voy
 quote: I come to the garden alone, While the dew is still on the roses
 quoteSource: gm1912
 updated: 2026-12-31
@@ -25,11 +25,11 @@ In the Garden is a gospel song of 1912, which many people know by its first line
 
 ## Where it comes from
 
-**From medicines to music.** Charles Austin Miles was born in Lakehurst, New Jersey, and trained as a pharmacist in Philadelphia [^hymnary-miles][^hymnarchive]. In the 1890s he left the trade for gospel music. He became an editor at the Hall-Mack Company, a Philadelphia publisher, and wrote or composed some four hundred hymns [^hymnary-miles][^hymnarchive].
+**From medicines to music.** Charles Austin Miles was born in Lakehurst, New Jersey, and trained as a pharmacist in Philadelphia [^hymnary-miles][^hymnarchive]. In 1892 he left the trade for gospel music. He became an editor at the Hall-Mack Company, a Philadelphia publisher, and wrote or composed more than four hundred hymns [^hymnary-miles][^hymnarchive].
 
-**A day in March.** Miles told the story of the song himself, to his colleague George Sanville, who printed it in 1943. One day in March 1912 he was sitting in the dark-room where he kept his photographic equipment and also an organ. His Bible opened at John 20, his favorite chapter, in which Mary Magdalene meets the risen Jesus. As he read, he seemed to be standing in the garden and watching the scene. He wrote the poem at once, and the music that same evening [^hymnarchive].
+**A day in March.** Miles told the story of the song himself, to his colleague George Sanville, who printed it in 1943. One day in March 1912 he was sitting in the dark-room where he kept his photographic equipment and also an organ. His Bible opened at John 20, his favorite chapter, in which Mary Magdalene meets the risen Jesus. As he read, he seemed to be standing in the garden and watching the scene. He wrote the poem at once, and the music that same evening [^hymnarchive]. That is how he remembered it: we have no page from 1912 that tells the story.
 
-**Into print, 1912.** The song came out in The Gospel Message No. 2, a songbook that Miles edited with J. Lincoln Hall and Adam Geibel. It is No. 45, "Copyright, MCMXII, by Hall-Mack Co.", and it is marked "Slowly" [^gm1912]. The Hymnology Archive names this book as the first publication [^hymnarchive]. We have seen the page, and our notes and words come from it.
+**Into print, 1912.** The song came out in The Gospel Message No. 2, a songbook that Miles edited with J. Lincoln Hall and Adam Geibel. It is No. 45, "Copyright, MCMXII, by Hall-Mack Co.", and it is marked "Slowly" [^gm1912]. The title page says 1911, but the song's own page says 1912. The Hymnology Archive names this book as the first publication [^hymnarchive]. We have seen the page, and our notes and words come from it.
 
 **How it became famous.** The song leader Homer Rodeheaver used it a great deal in the campaigns of the preacher Billy Sunday [^hymnarchive]. In June 1916 the Victor company listed a record of it, sung by Virginia Asher and Rodeheaver with organ and brass [^tmw1916]. So it was on record only four years after it was printed.
 
@@ -100,12 +100,13 @@ His voice to me is calling.
 
 - **"He" or "he":** the 1912 page prints small letters. Later books often capitalize "He" and "His", as the Baptist Hymnal of 1991 does [^gm1912][^hymnary-garden]. It sounds the same.
 - **Solo version:** Hall-Mack brought out an edition for one voice in 1917 [^hymnarchive].
+- **In Spanish:** it is sung as "A solas al huerto yo voy", in a translation by Vicente Mendoza [^hymnary-es].
 - **Loved and disliked:** Hymnary counts it in 347 hymnals [^hymnary-garden]. But a companion to the United Methodist Hymnal, from 1993, says that it was one of the most requested hymns and also one of the least liked. Some people find it sentimental [^hymnarchive].
 
 ## Did you know?
 
 - The film Places in the Heart (1984) ends in a church. While the choir sings In the Garden, the living and the dead of the story pass the communion to one another [^looper].
-- The Gospel Message No. 2 opens with another song by Miles, Send the Gospel Message, written to match the book's title [^gm1912].
+- The Gospel Message No. 2 opens with another song by Miles, Send the Gospel Message, which goes with the book's title [^gm1912].
 
 ## Singing it
 
@@ -130,7 +131,7 @@ John chapter 20, above all verses 14 to 18, where Mary Magdalene turns and sees 
 
 ### Did Miles write the harmony too?
 
-Yes, most of it. The 1912 page has his soprano and alto all the way through and four voices in the chorus [^gm1912]. Under the verses it has only a piano part. For our version we kept every note of his and added a tenor and a bass in the verses, so that four people can sing from the first word.
+Yes, most of it. The 1912 page has his soprano and alto all the way through and four voices in the chorus [^gm1912]. Under the verses it has only a piano part. For our version we kept every note he wrote for voices and added a tenor and a bass in the verses, so that four people can sing from the first word.
 
 ### Can two or three people sing it?
 
@@ -148,6 +149,7 @@ Yes. With two you have soprano and alto, which is how Miles printed the verses, 
 - [^hymnarchive]: Chris Fenner, "In the Garden", Hymnology Archive (18 September 2019), with Miles's account from George W. Sanville, *Forty Gospel Hymn Stories* (1943), and the views of Carlton R. Young and Donald P. Hustad. https://www.hymnologyarchive.com/in-the-garden
 - [^hymnary-miles]: Hymnary.org, "C. Austin Miles" (1868 to 1946). https://hymnary.org/person/Miles_CAustin
 - [^hymnary-garden]: Hymnary.org, "In the Garden", text, tune GARDEN and count of hymnals. https://hymnary.org/text/i_come_to_the_garden_alone
+- [^hymnary-es]: Hymnary.org, "A solas al huerto yo voy", Spanish text by Vicente Mendoza. https://hymnary.org/text/a_solas_al_huerto_yo_voy
 - [^tmw1916]: *The Talking Machine World* (New York: Edward Lyman Bill, 1916), p. 88, "Record Bulletins for June, 1916", Victor No. 18020, "In the Garden (C. Austin Miles) (with Organ and Brass Quartet)", Mrs. Wm. Asher and Homer Rodeheaver. https://lantern.mediahist.org/catalog/talkingmachinewo12bill_0484
 - [^hhh]: Heroes, Heroines, and History, "Music for Our Souls: C. Austin Miles" (June 2025), with the great-granddaughter's memory of the basement. https://www.hhhistory.com/2025/06/music-for-our-souls-c-austin-miles-in.html
 - [^kjv]: The Holy Bible, King James Version, John 20:1 to 18, at Bible Gateway. https://www.biblegateway.com/passage/?search=John+20%3A1-18&version=KJV

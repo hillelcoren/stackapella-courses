@@ -1,8 +1,8 @@
 ---
 title: In the Garden: voces SATB, letra explicada e historia
 description: In the Garden (I Come to the Garden Alone) a cuatro voces (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con la letra explicada y su historia.
-lead: La canción evangélica de C. Austin Miles, de 1912, "I come to the garden alone", con su estribillo "And he walks with me". Cantamos las tres estrofas, con la contralto y el estribillo del propio Miles.
-translatedFrom: 331199bf64d3
+lead: La canción evangélica de C. Austin Miles, de 1912, "I come to the garden alone", con su estribillo "And he walks with me". Cantamos las tres estrofas, con la voz de contralto y el estribillo del propio Miles.
+translatedFrom: 95a6cbc87577
 words: C. Austin Miles (1868 a 1946), 1912
 tune: C. Austin Miles, 1912
 tuneName: GARDEN
@@ -12,27 +12,27 @@ earliestPrintingSource: gm1912
 language: inglés
 origin: Estados Unidos; publicada en Filadelfia
 occasion: Pascua; funerales; culto durante todo el año; canto góspel
-alsoKnownAs: I Come to the Garden Alone; And He Walks with Me; He Walks with Me and He Talks with Me; He Walks with Me
+alsoKnownAs: I Come to the Garden Alone; And He Walks with Me; He Walks with Me and He Talks with Me; He Walks with Me; A solas al huerto yo voy
 quote: I come to the garden alone, While the dew is still on the roses
 quoteSource: gm1912
 updated: 2026-12-31
 checked: 2026-12-31
 reviewed: false
-searches: in the garden himno | in the garden letra en español | i come to the garden alone letra en español | and he walks with me and he talks with me traducción | in the garden significado | in the garden himno historia | in the garden a cuatro voces | in the garden contralto | in the garden tenor | himnos de pascua a cuatro voces
+searches: in the garden himno | in the garden letra en español | i come to the garden alone letra en español | and he walks with me and he talks with me traducción | in the garden significado | in the garden himno historia | in the garden a cuatro voces | in the garden contralto | in the garden tenor | himnos de pascua a cuatro voces | a solas al huerto yo voy himno | a solas al huerto yo voy en inglés
 original: The Gospel Message No. 2 (Filadelfia, 1912), n.º 45, Internet Archive | https://archive.org/details/gospelmessage00hall
 ---
 
-In the Garden ("En el jardín") es una canción evangélica de 1912, que mucha gente conoce por su primer verso, "I come to the garden alone" (vengo sola al jardín), o por su estribillo, "And he walks with me, and he talks with me" (y camina conmigo, y habla conmigo). C. Austin Miles (1868 a 1946), un farmacéutico que se hizo editor de música, escribió la letra y la melodía [^gm1912][^hymnarchive]. El jardín es el huerto del Evangelio de Juan, en la primera mañana de Pascua, y quien habla es María Magdalena [^hymnarchive][^kjv]. Cantamos las tres estrofas, para dos a cuatro cantantes. La melodía, la contralto y todo el estribillo están como los imprimió Miles. Las voces de tenor y bajo de las estrofas las escribimos nosotros.
+In the Garden ("En el jardín"; en español, "A solas al huerto yo voy") es una canción evangélica de 1912, que mucha gente conoce por su primer verso, "I come to the garden alone" (vengo sola al jardín), o por su estribillo, "And he walks with me, and he talks with me" (y camina conmigo, y habla conmigo). C. Austin Miles (1868 a 1946), un farmacéutico que se hizo editor de música, escribió la letra y la melodía [^gm1912][^hymnarchive]. El jardín es el huerto del Evangelio de Juan, en la primera mañana de Pascua, y quien habla es María Magdalena [^hymnarchive][^kjv]. Cantamos las tres estrofas, para dos a cuatro cantantes. La melodía, la voz de contralto y todo el estribillo están tal como los imprimió Miles. Las voces de tenor y bajo de las estrofas las escribimos nosotros.
 
 ## De dónde viene
 
-**De las medicinas a la música.** Charles Austin Miles nació en Lakehurst, Nueva Jersey, y estudió farmacia en Filadelfia [^hymnary-miles][^hymnarchive]. En la década de 1890 dejó el oficio por la música evangélica. Fue editor en la Hall-Mack Company, una editorial de Filadelfia, y escribió o compuso unos cuatrocientos himnos [^hymnary-miles][^hymnarchive].
+**De las medicinas a la música.** Charles Austin Miles nació en Lakehurst, Nueva Jersey, y estudió farmacia en Filadelfia [^hymnary-miles][^hymnarchive]. En 1892 dejó el oficio por la música evangélica. Fue editor en la Hall-Mack Company, una editorial de Filadelfia, y escribió o compuso más de cuatrocientos himnos [^hymnary-miles][^hymnarchive].
 
-**Un día de marzo.** El propio Miles le contó la historia de la canción a su colega George Sanville, que la publicó en 1943. Un día de marzo de 1912 estaba en el cuarto oscuro donde guardaba su equipo de fotografía y también un órgano. La Biblia se le abrió en Juan 20, su capítulo preferido, en el que María Magdalena se encuentra con Jesús resucitado. Mientras leía, le pareció estar en el jardín, viendo la escena. Escribió el poema enseguida, y la música esa misma noche [^hymnarchive].
+**Un día de marzo.** El propio Miles le contó la historia de la canción a su colega George Sanville, que la publicó en 1943. Un día de marzo de 1912 estaba en el cuarto oscuro donde guardaba su equipo de fotografía y también un órgano. La Biblia se le abrió en Juan 20, su capítulo preferido, en el que María Magdalena se encuentra con Jesús resucitado. Mientras leía, le pareció estar en el jardín, viendo la escena. Escribió el poema enseguida, y la música esa misma noche [^hymnarchive]. Así lo recordaba él: no conocemos ninguna página de 1912 que cuente la historia.
 
-**A la imprenta, 1912.** La canción salió en The Gospel Message No. 2, un cancionero que Miles editó con J. Lincoln Hall y Adam Geibel. Es el n.º 45, dice "Copyright, MCMXII, by Hall-Mack Co." y lleva la indicación "Slowly" (despacio) [^gm1912]. El Hymnology Archive señala este libro como la primera publicación [^hymnarchive]. Hemos visto la página, y de ella salen nuestras notas y nuestra letra.
+**A la imprenta, 1912.** La canción salió en The Gospel Message No. 2, un cancionero que Miles editó con J. Lincoln Hall y Adam Geibel. Es el n.º 45, dice "Copyright, MCMXII, by Hall-Mack Co." y lleva la indicación "Slowly" (despacio) [^gm1912]. La portada dice 1911, pero la página de la canción dice 1912. El Hymnology Archive señala este libro como la primera publicación [^hymnarchive]. Hemos visto la página, y de ella salen nuestras notas y nuestra letra.
 
-**Cómo se hizo famosa.** Homer Rodeheaver, que dirigía el canto, la usó mucho en las campañas del predicador Billy Sunday [^hymnarchive]. En junio de 1916 la compañía Victor anunció un disco con ella, cantada por Virginia Asher y Rodeheaver, con órgano y metales [^tmw1916]. Así que ya estaba grabada solo cuatro años después de imprimirse.
+**Cómo se hizo famosa.** Homer Rodeheaver, director de canto, la usó mucho en las campañas del predicador Billy Sunday [^hymnarchive]. En junio de 1916 la compañía Victor anunció un disco con ella, cantada por Virginia Asher y Rodeheaver, con órgano y metales [^tmw1916]. Así que ya estaba grabada solo cuatro años después de imprimirse.
 
 **Mito y documentos.** Se suele contar que Miles la escribió en un sótano oscuro de Nueva Jersey que no tenía ni una ventana, y mucho menos vistas a un jardín. Lo que muestran los documentos: eso viene de su familia, de una bisnieta [^hhh]. Bien puede ser cierto, pero el relato del propio Miles dice solo que fue en su cuarto oscuro, y no menciona ningún sótano ni ninguna ciudad [^hymnarchive]. También se suele pensar que la canción habla de un paseo tranquilo por cualquier jardín bonito. Miles dejó claro a qué jardín se refería [^hymnarchive].
 
@@ -56,7 +56,7 @@ En la Reina-Valera de 1909, Juan 20:15 dice: "Ella, pensando que era el hortelan
 
 **Estrofa 2.** Su voz es tan dulce que hasta los pájaros se callan para escuchar. La melodía que ella oyó le sigue sonando dentro cuando él ya no habla. Esta estrofa también es imaginación de Miles [^hymnarchive].
 
-**Estrofa 3.** Ella quisiera quedarse, aunque caiga la noche, pero él le pide que se vaya. En Juan le dice "go to my brethren, and say unto them, I ascend unto my Father" (ve a mis hermanos y diles: subo a mi Padre) [^kjv]. "Woe" es una pena honda: el mundo está lleno de ella, y es ahí donde hace falta María.
+**Estrofa 3.** Ella quisiera quedarse, aunque caiga la noche, pero él le dice que se vaya. En Juan le dice "go to my brethren, and say unto them, I ascend unto my Father" (ve a mis hermanos y diles: subo a mi Padre) [^kjv]. "Woe" es una pena honda: el mundo está lleno de ella, y es ahí donde hace falta María.
 
 ### La letra completa
 
@@ -102,7 +102,7 @@ Me quedaría en el jardín con él,
 > Tho' the night around me be falling,
 aunque la noche caiga a mi alrededor,
 > But he bids me go;
-pero me pide que me vaya;
+pero me dice que me vaya;
 > Thro' the voice of woe,
 a través de la voz del dolor,
 > His voice to me is calling.
@@ -116,13 +116,14 @@ su voz me está llamando.
 
 **Nuestra versión.** Está en la tonalidad de Miles, La bemol, y dura unos dos minutos. En las estrofas él imprimió solo dos voces, sobre acordes desplegados para el piano, así que escribimos voces de tenor y bajo que siguen sus acordes y cantan la letra contigo. Desde "And he walks with me" las cuatro voces son suyas [^gm1912].
 
-**Para ensayarla.** Miles marcó tres lugares donde esperar: la última nota de la estrofa, el primer "And" del estribillo, y "there" [^gm1912]. Nosotros esperamos en los dos primeros y pasamos "there" sin detenernos. Conviene ensayar juntos el paso de la estrofa al estribillo, porque es ahí donde un grupo se descoloca. Después canta los pares de notas rápidas, como "And the" y "Falling", con ligereza y sin retrasarte.
+**Para ensayarla.** Miles marcó tres lugares donde esperar: la última nota de la estrofa, el primer "And" del estribillo, y "there" [^gm1912]. Nosotros esperamos en los dos primeros y pasamos "there" sin detenernos. Conviene ensayar juntos el paso de la estrofa al estribillo, porque es ahí donde un grupo se desajusta. Después canta los pares de notas rápidas, como "And the" y "Falling", con ligereza y sin retrasarte.
 
 ## Versiones y otras letras
 
 - **"He" o "he":** la página de 1912 usa minúsculas. Muchos libros posteriores escriben "He" y "His" con mayúscula, como el Baptist Hymnal de 1991 [^gm1912][^hymnary-garden]. Suena igual.
 - **Versión para solista:** Hall-Mack sacó una edición para una sola voz en 1917 [^hymnarchive].
-- **Querida y criticada:** Hymnary la cuenta en 347 himnarios [^hymnary-garden]. Pero un libro de 1993 que acompaña al himnario metodista unido de Estados Unidos dice que era uno de los himnos más pedidos y también uno de los que menos gustaban. A algunas personas les parece sentimental [^hymnarchive].
+- **En español:** se canta como "A solas al huerto yo voy", en traducción de Vicente Mendoza [^hymnary-es].
+- **Querida y criticada:** Hymnary la registra en 347 himnarios [^hymnary-garden]. Pero un libro de 1993 que acompaña al himnario de la Iglesia Metodista Unida de Estados Unidos dice que era uno de los himnos más pedidos y también uno de los que menos gustaban. A algunas personas les parece sentimental [^hymnarchive].
 
 ## ¿Sabías que...?
 
@@ -131,10 +132,10 @@ su voz me está llamando.
 
 ## Cómo cantarla
 
-- [Soprano](/songs/in-the-garden/soprano): llevas la melodía, que abarca algo más de una octava. Baja al Do central en el primer verso de cada estrofa, en el "to" de "come to the garden", así que empieza con suavidad, pero sin que la voz suene a susurro. En el estribillo saltas del Mi bemol a tu nota más aguda, el Re bemol, en "he tells me". Piensa en la nota aguda antes de cantar la grave.
-- [Contralto](/songs/in-the-garden/alto): es la voz del propio Miles, y cantas sobre todo en el Do y el Re bemol. Lo difícil para ti es el final de cada estrofa. En "Son of God" empiezas en Re natural y saltas al La bemol, tu nota más aguda. Luego bajas por Sol, Fa, Mi bemol en "God discloses" y en la última sílaba vuelves a subir al Sol. En el estribillo, atención al Mi natural de "share as we" y al Sol bemol de "tarry".
-- [Tenor](/songs/in-the-garden/tenor): en las estrofas tu voz es nuestra; en el estribillo, de Miles. Cantas con más frecuencia en el La bemol que está debajo del Do central. En "Son of God" subes del La bemol, pasando por el Si bemol, a tu Mi bemol agudo. Luego bajas en el estribillo: "walks with me" va todo en un mismo Mi bemol grave.
-- [Bajo](/songs/in-the-garden/bass): en las estrofas tu voz es nuestra; en el estribillo, de Miles. Te mueves sobre todo entre La bemol y Mi bemol. En el primer verso de cada estrofa te quedas en el mismo La bemol grave, como un bordón. Una vez en cada estribillo subes a tu nota más aguda, el Fa, y desde ahí bajas en "tarry there": Fa, Mi bemol, Re bemol.
+- [Soprano](/songs/in-the-garden/soprano): llevas la melodía, que abarca algo más de una octava. Baja al Do central en el primer verso de cada estrofa, en el "to" de "come to the garden", así que empieza con suavidad, pero sin aire en la voz. En el estribillo saltas del Mi bemol a tu nota más aguda, el Re bemol, en "he tells me". Piensa en la nota aguda antes de cantar la grave.
+- [Contralto](/songs/in-the-garden/alto): es la voz del propio Miles, y cantas sobre todo en el Do y el Re bemol. Lo difícil para ti es el final de cada estrofa. En "Son of God" empiezas en un Re natural y saltas al La bemol, tu nota más aguda. Luego bajas por Sol, Fa, Mi bemol en "God discloses" y en la última sílaba vuelves a subir al Sol. En el estribillo, atención al Mi natural de "share as we" y al Sol bemol de "tarry".
+- [Tenor](/songs/in-the-garden/tenor): tu voz la escribimos nosotros en las estrofas; en el estribillo es la de Miles. Cantas con más frecuencia en el La bemol que está debajo del Do central. En "Son of God" subes del La bemol, pasando por el Si bemol, a tu Mi bemol agudo. Luego bajas en el estribillo: "walks with me" va todo en un mismo Mi bemol grave.
+- [Bajo](/songs/in-the-garden/bass): tu voz la escribimos nosotros en las estrofas; en el estribillo es la de Miles. Te mueves sobre todo entre La bemol y Mi bemol. En el primer verso de cada estrofa te quedas en el mismo La bemol grave, como un bordón. Una vez en cada estribillo subes a tu nota más aguda, el Fa, y desde ahí bajas en "tarry there": Fa, Mi bemol, Re bemol.
 
 ## Preguntas
 
@@ -148,11 +149,11 @@ Cuenta la historia de Pascua de Juan 20 en boca de María Magdalena. Ella llega 
 
 ### ¿En qué versículo de la Biblia se basa?
 
-En el capítulo 20 de Juan, sobre todo los versículos 14 a 18, donde María Magdalena se vuelve, ve a Jesús y lo toma por el jardinero [^kjv][^hymnarchive]. De ahí viene el jardín. "He bids me go" (me pide que me vaya) corresponde al versículo 17: "go to my brethren" (ve a mis hermanos) [^kjv]. El rocío, las rosas y los pájaros son de Miles.
+En el capítulo 20 de Juan, sobre todo los versículos 14 a 18, donde María Magdalena se vuelve, ve a Jesús y lo toma por el jardinero [^kjv][^hymnarchive]. De ahí viene el jardín. "He bids me go" (me dice que me vaya) corresponde al versículo 17: "go to my brethren" (ve a mis hermanos) [^kjv]. El rocío, las rosas y los pájaros son de Miles.
 
 ### ¿Escribió Miles también la armonía?
 
-Sí, casi toda. La página de 1912 tiene su soprano y su contralto de principio a fin, y cuatro voces en el estribillo [^gm1912]. Bajo las estrofas solo hay una parte de piano. En nuestra versión conservamos todas sus notas y añadimos voces de tenor y bajo en las estrofas, para que cuatro personas puedan cantar desde la primera palabra.
+Sí, casi toda. La página de 1912 tiene su soprano y su contralto de principio a fin, y cuatro voces en el estribillo [^gm1912]. Bajo las estrofas solo hay una parte de piano. En nuestra versión conservamos todas las notas que escribió para las voces y añadimos voces de tenor y bajo en las estrofas, para que cuatro personas puedan cantar desde la primera palabra.
 
 ### ¿Pueden cantarla dos o tres personas?
 
@@ -160,7 +161,7 @@ Sí. Con dos tienes soprano y contralto, que es como Miles imprimió las estrofa
 
 ## Canta después
 
-- ['Tis So Sweet to Trust in Jesus](/songs/tis-so-sweet-to-trust-in-jesus): otro himno suave de confianza, treinta años más antiguo.
+- ['Tis So Sweet to Trust in Jesus](/songs/tis-so-sweet-to-trust-in-jesus): otro himno tierno de confianza, treinta años más antiguo.
 - [Leaning on the Everlasting Arms](/songs/leaning-on-the-everlasting-arms): un himno evangélico más animado, en el que tenores y bajos responden en el estribillo.
 - [Were You There](/songs/were-you-there): el espiritual que cuenta lo que pasó en los días anteriores a esa mañana de Pascua.
 
@@ -170,6 +171,7 @@ Sí. Con dos tienes soprano y contralto, que es como Miles imprimió las estrofa
 - [^hymnarchive]: Chris Fenner, "In the Garden", Hymnology Archive (18 de septiembre de 2019), con el relato de Miles tomado de George W. Sanville, *Forty Gospel Hymn Stories* (1943), y las opiniones de Carlton R. Young y Donald P. Hustad. https://www.hymnologyarchive.com/in-the-garden
 - [^hymnary-miles]: Hymnary.org, "C. Austin Miles" (1868 a 1946). https://hymnary.org/person/Miles_CAustin
 - [^hymnary-garden]: Hymnary.org, "In the Garden", letra, melodía GARDEN y recuento de himnarios. https://hymnary.org/text/i_come_to_the_garden_alone
+- [^hymnary-es]: Hymnary.org, "A solas al huerto yo voy", letra en español de Vicente Mendoza. https://hymnary.org/text/a_solas_al_huerto_yo_voy
 - [^tmw1916]: *The Talking Machine World* (Nueva York: Edward Lyman Bill, 1916), p. 88, "Record Bulletins for June, 1916", Victor n.º 18020, "In the Garden (C. Austin Miles) (with Organ and Brass Quartet)", Mrs. Wm. Asher y Homer Rodeheaver. https://lantern.mediahist.org/catalog/talkingmachinewo12bill_0484
 - [^hhh]: Heroes, Heroines, and History, "Music for Our Souls: C. Austin Miles" (junio de 2025), con el recuerdo de la bisnieta sobre el sótano. https://www.hhhistory.com/2025/06/music-for-our-souls-c-austin-miles-in.html
 - [^kjv]: La Biblia, King James Version, Juan 20:1 a 18, en Bible Gateway, y Juan 20:15 en la Reina-Valera de 1909. https://www.biblegateway.com/passage/?search=John+20%3A1-18&version=KJV

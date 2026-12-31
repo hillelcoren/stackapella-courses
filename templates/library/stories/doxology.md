@@ -11,7 +11,7 @@ earliestPrintingSource: playford1693
 language: English
 origin: England (the words); Geneva (the tune)
 occasion: Worship all year; the offering; thanksgiving; the end of a service
-alsoKnownAs: Praise God, from Whom All Blessings Flow; The Doxology; Common Doxology; Old Hundredth; Old 100th; Old Hundred
+alsoKnownAs: Praise God, from Whom All Blessings Flow; The Doxology; Common Doxology; Old Hundredth; Old 100th; Old Hundred; A Dios, el Padre celestial
 quote: Praise God, from whom all blessings flow; Praise Him, all creatures here below
 quoteSource: h1911
 updated: 2026-12-31
@@ -46,7 +46,7 @@ The Doxology, "Praise God, from whom all blessings flow", is four lines of prais
 - 1674: Ken's prayer book for Winchester College mentions his hymns [^julian]
 - 1693: Harmonia Sacra prints his Evening Hymn, ending with "Praise God" [^playford1693]
 - 1695: The three hymns are added to Ken's own book [^julian]
-- 1709: The words are revised [^julian]
+- 1709: Ken's prayer book comes out with the revised words [^julian]
 - 1875: The enlarged Hymns Ancient and Modern appears, with the four parts we sing [^ham][^cowan]
 
 ## What the words mean
@@ -65,7 +65,7 @@ A doxology is a short verse of praise to God. There are many, but in English-spe
 
 ### The full words
 
-These are the words as The Hymnal prints them, a Presbyterian book of 1911, with a comma added after "God" [^h1911].
+These are the words as The Hymnal prints them, a Presbyterian book of 1911, with a comma added after "God". It dates them 1692; the oldest printing we have seen is of 1693 [^h1911].
 
 **Doxology**
 Praise God, from whom all blessings flow;
@@ -87,14 +87,16 @@ Amen.
 ## Versions and other words
 
 - **The old rhythm:** in 1551 the first three lines each began with a long note, went on with four quick ones and ended with three long ones. Our tune has the same melody, note for note, but all the notes of the four lines are the same length [^cowan][^ham].
-- **All People That on Earth Do Dwell:** William Kethe's version of Psalm 100, the older words for this tune [^cowan]. You can sing them to our four parts, because that is what the parts were printed with [^ham].
+- **All People That on Earth Do Dwell:** William Kethe's version of Psalm 100, older English words for this tune [^cowan]. You can sing them to our four parts, because that is what the parts were printed with [^ham].
 - **Awake, My Soul, and with the Sun** and **All Praise to Thee, My God, This Night:** Ken's morning and evening hymns, where these four lines come from [^julian].
+- **In Spanish:** many hymnals have it as "A Dios, el Padre celestial", to the same tune. Hymnary lists the translator as unknown [^hymnary-es].
 - **Changed words:** some churches have their own wording. The rhythm is usually the same, so the parts still fit.
 
 ## Did you know?
 
 - Ken went to prison for his conscience. In June 1688 he was one of seven bishops sent to the Tower of London, after they had asked King James II not to make the clergy read out one of his declarations [^dnb].
 - As a schoolboy Ken cut his name into the cloister at Winchester College, with the date 1656. A Victorian biography says it could still be seen there [^dnb].
+- The old line lived on. Hymns Ancient and Modern, our source for the notes, still prints Ken's morning and evening hymns with "Praise Him above, Angelic host" [^ham].
 
 ## Singing it
 
@@ -137,6 +139,7 @@ Yes. With two you have soprano and alto, and with three you add the bass. More t
 - [^ken1697]: Thomas Ken, *A Manual of Prayers for the Use of the Scholars of Winchester College* (London: Charles Brome, 1697), "To which is added three Hymns for Morning, Evening, and Midnight", pp. 144 to 151, image 162. https://archive.org/details/manualofprayersf00kent_0
 - [^ken1725]: Thomas Ken, *A Manual of Prayers for the Use of the Scholars of Winchester College* (London, 1725), the three hymns. https://archive.org/details/amanualprayersf03kengoog
 - [^julian]: John Julian, *Dictionary of Hymnology* (1907), "Ken, Thomas", at Hymnary.org, on the manual of 1674, the editions of 1693, 1695 and 1709 and the revision. https://hymnary.org/person/Ken_T
+- [^hymnary-es]: Hymnary.org, "A Dios, el Padre celestial", Spanish text, translator unknown. https://hymnary.org/text/a_dios_el_padre_celestial
 - [^dnb]: "Ken, Thomas", *Dictionary of National Biography*, at Wikisource, on Winchester, his organ, his name in the cloister and the seven bishops. https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Ken,_Thomas
 - [^cowan]: William Cowan and James Love, *The Music of the Church Hymnary and the Psalter in Metre* (Edinburgh: Henry Frowde, 1901), p. 105, "Old 100th", with the tune as printed in 1551, and the note on Bourgeois under "Commandments". https://archive.org/details/themusicofthech00cowauoft
 - [^grove]: "Bourgeois, Louis", *A Dictionary of Music and Musicians*, edited by George Grove, at Wikisource, on his work in Geneva and the council's register of 28 July 1552. https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Bourgeois,_Louis
