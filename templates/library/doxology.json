@@ -1,0 +1,1373 @@
+{
+ "version": 1,
+ "reviewed": false,
+ "language": "en",
+ "style": "straight",
+ "pickupBeats": 1,
+ "id": "doxology",
+ "title": "Doxology",
+ "aliases": [
+  "Praise God, from Whom All Blessings Flow",
+  "Old Hundredth",
+  "Old 100th",
+  "The Doxology"
+ ],
+ "description": "Thomas Ken's four lines \"Praise God, from whom all blessings flow\" to the Old Hundredth, with the Amen, for 2 to 4 singers. The four parts are those of Hymns Ancient and Modern, edited by William Henry Monk: all the voices sing the words together, almost always one note to a syllable.",
+ "difficulty": "beginner",
+ "genre": [
+  "hymn"
+ ],
+ "tempo": 72,
+ "key": "A",
+ "timeSignature": "4/4",
+ "credits": {
+  "words": "Thomas Ken (1695, revised 1709)",
+  "tune": "Genevan Psalter (1551), attributed to Louis Bourgeois",
+  "arrangement": "Hymns Ancient and Modern, edited by William Henry Monk (1875)"
+ },
+ "licence": {
+  "words": "public domain: Thomas Ken died 1711 (hymnary.org). The last verse of his morning, evening and midnight hymns, printed 1695 and revised 1709 (the same page). As The Hymnal (Philadelphia, 1911), p. xxiii, prints it, with a comma added after \"God\"",
+  "tune": "public domain: in print since the Genevan Psalter of 1551, there for Psalm 134 (Cowan and Love, The Music of the Church Hymnary, 1901, p. 105); attributed to Louis Bourgeois, who died 1561 (hymnary.org). Sung in even notes, as the hymnal prints it and most people know it; the first printing mixes long and short ones",
+  "arrangement": "the four parts of Hymns Ancient and Modern, Hymn 166, \"Second Version\", in its key, A, every note and length, a half note there written as one beat. The page names no harmonizer; the book was \"compiled and arranged under the musical editorship of William Henry Monk\", who died 1889 (hymnary.org). That page has \"All people that on earth do dwell\", so the Doxology's words are set under the notes by us. Ours too: a one-beat rest before the Amen, which fills the bar, and the tempo, 72 beats a minute. The other breaths are marks only, at the start of each line. Accepted exceptions (singable.py, app:templates:check), all as printed: no rests between the lines (rules 1 and 2); the bass's leaps, a seventh up to \"Praise Father\" among them, and the alto's quicker notes on \"Father,\" and \"Holy\" (rule 5); and for 2 or 3 singers bare fourths and fifths and chords without their third, because the tenor has it",
+  "recordings": "synthesized guides",
+  "checked": null,
+  "source": "Music: Hymns Ancient and Modern for Use in the Services of the Church, with Accompanying Tunes, ed. William Henry Monk (London: William Clowes and Sons; the revised and enlarged edition, first issued 1875; the copy has no date we could find and its library says 1874), Hymn 166, second version, p. 124, archive.org/details/hymnsancientmode00monk (leaf 140). Words: The Hymnal (Philadelphia: Presbyterian Board of Publication and Sabbath-School Work, 1911), p. xxiii, archive.org/details/hyprech00pres (leaf 30)"
+ },
+ "makers": [
+  {
+   "name": "Thomas Ken",
+   "role": "words",
+   "died": 1711,
+   "nationality": "GB"
+  },
+  {
+   "name": "Louis Bourgeois",
+   "role": "music",
+   "died": 1561,
+   "nationality": "FR"
+  },
+  {
+   "name": "William Henry Monk",
+   "role": "arrangement",
+   "died": 1889,
+   "nationality": "GB"
+  }
+ ],
+ "firstPublished": {
+  "year": 1875,
+  "country": "GB"
+ },
+ "order": [
+  "soprano",
+  "alto",
+  "bass",
+  "tenor"
+ ],
+ "voicings": {
+  "2": [
+   "soprano",
+   "alto"
+  ],
+  "3": [
+   "soprano",
+   "alto",
+   "bass"
+  ],
+  "4": [
+   "soprano",
+   "alto",
+   "tenor",
+   "bass"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Doxology",
+   "startBeat": 0,
+   "endBeat": 37,
+   "phrases": [
+    [
+     0,
+     8
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     16,
+     24
+    ],
+    [
+     24,
+     33
+    ],
+    [
+     33,
+     37
+    ]
+   ]
+  }
+ ],
+ "chords": [
+  {
+   "beat": 0,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 2,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 3,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 4,
+   "root": 1,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 5,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 6,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 7,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 10,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 11,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 12,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 13,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 14,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 15,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 16,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 17,
+   "root": 4,
+   "quality": "maj",
+   "bass": 8
+  },
+  {
+   "beat": 18,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 19,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 20,
+   "root": 9,
+   "quality": "maj",
+   "bass": 1
+  },
+  {
+   "beat": 21,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 22,
+   "root": 4,
+   "quality": "dom7",
+   "bass": 11
+  },
+  {
+   "beat": 23,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 24,
+   "root": 4,
+   "quality": "maj",
+   "bass": 8
+  },
+  {
+   "beat": 25,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 26,
+   "root": 6,
+   "quality": "min7",
+   "bass": null
+  },
+  {
+   "beat": 27,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 29,
+   "root": 9,
+   "quality": "maj",
+   "bass": 4
+  },
+  {
+   "beat": 30,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 31,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 33,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 35,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "playChords": [
+  {
+   "beat": 0,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 2,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 3,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 4,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 5,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 6,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 7,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 11,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 12,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 13,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 14,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 15,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 16,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 17,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 18,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 19,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 20,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 21,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 22,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 23,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 24,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 25,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 26,
+   "root": 6,
+   "quality": "min",
+   "bass": null
+  },
+  {
+   "beat": 27,
+   "root": 4,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 28,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 29,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 30,
+   "root": 4,
+   "quality": "dom7",
+   "bass": null
+  },
+  {
+   "beat": 31,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 33,
+   "root": 2,
+   "quality": "maj",
+   "bass": null
+  },
+  {
+   "beat": 35,
+   "root": 9,
+   "quality": "maj",
+   "bass": null
+  }
+ ],
+ "parts": [
+  {
+   "key": "soprano",
+   "name": "Soprano",
+   "melody": true,
+   "range": {
+    "low": 64,
+    "high": 76
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "God,"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "from"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "whom"
+     },
+     {
+      "beat": 4,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "all"
+     },
+     {
+      "beat": 5,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "bless-"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "ings"
+     },
+     {
+      "beat": 7,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "flow;"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "Him,"
+     },
+     {
+      "beat": 10,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "all"
+     },
+     {
+      "beat": 11,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "crea-"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "tures"
+     },
+     {
+      "beat": 13,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "here"
+     },
+     {
+      "beat": 14,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "be-"
+     },
+     {
+      "beat": 15,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "low;"
+     },
+     {
+      "beat": 16,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "Him"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "a-"
+     },
+     {
+      "beat": 19,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "bove,"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ye"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "heaven-"
+     },
+     {
+      "beat": 22,
+      "length": 1,
+      "pitch": 68,
+      "lyric": "ly"
+     },
+     {
+      "beat": 23,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "host;"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 76,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "Fa-"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "ther,"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "Son,"
+     },
+     {
+      "beat": 28,
+      "length": 1,
+      "pitch": 74,
+      "lyric": "and"
+     },
+     {
+      "beat": 29,
+      "length": 1,
+      "pitch": 73,
+      "lyric": "Ho-"
+     },
+     {
+      "beat": 30,
+      "length": 1,
+      "pitch": 71,
+      "lyric": "ly"
+     },
+     {
+      "beat": 31,
+      "length": 1,
+      "pitch": 69,
+      "lyric": "Ghost."
+     },
+     {
+      "beat": 33,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "A-",
+      "br": true
+     },
+     {
+      "beat": 35,
+      "length": 2,
+      "pitch": 69,
+      "lyric": "men."
+     }
+    ]
+   }
+  },
+  {
+   "key": "alto",
+   "name": "Alto",
+   "range": {
+    "low": 61,
+    "high": 66
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "God,"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "from"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "whom"
+     },
+     {
+      "beat": 4,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "all"
+     },
+     {
+      "beat": 5,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "bless-"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "ings"
+     },
+     {
+      "beat": 7,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "flow;"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Him,"
+     },
+     {
+      "beat": 10,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "all"
+     },
+     {
+      "beat": 11,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "crea-"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "tures"
+     },
+     {
+      "beat": 13,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "here"
+     },
+     {
+      "beat": 14,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "be-"
+     },
+     {
+      "beat": 15,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "low;"
+     },
+     {
+      "beat": 16,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Him"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "a-"
+     },
+     {
+      "beat": 19,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "bove,"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "ye"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "heaven-"
+     },
+     {
+      "beat": 22,
+      "length": 1,
+      "pitch": 62,
+      "lyric": "ly"
+     },
+     {
+      "beat": 23,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "host;"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 1.5,
+      "pitch": 64,
+      "lyric": "Fa-"
+     },
+     {
+      "beat": 26.5,
+      "length": 0.5,
+      "pitch": 63,
+      "lyric": "ther,"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 64,
+      "lyric": "Son,"
+     },
+     {
+      "beat": 28,
+      "length": 1,
+      "pitch": 66,
+      "lyric": "and"
+     },
+     {
+      "beat": 29,
+      "length": 1.5,
+      "pitch": 64,
+      "lyric": "Ho-"
+     },
+     {
+      "beat": 30.5,
+      "length": 0.5,
+      "pitch": 62,
+      "lyric": "ly"
+     },
+     {
+      "beat": 31,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "Ghost."
+     },
+     {
+      "beat": 33,
+      "length": 2,
+      "pitch": 62,
+      "lyric": "A-",
+      "br": true
+     },
+     {
+      "beat": 35,
+      "length": 2,
+      "pitch": 61,
+      "lyric": "men."
+     }
+    ]
+   }
+  },
+  {
+   "key": "tenor",
+   "name": "Tenor",
+   "range": {
+    "low": 52,
+    "high": 61
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "God,"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "from"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "whom"
+     },
+     {
+      "beat": 4,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "all"
+     },
+     {
+      "beat": 5,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "bless-"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "ings"
+     },
+     {
+      "beat": 7,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "flow;"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Him,"
+     },
+     {
+      "beat": 10,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "all"
+     },
+     {
+      "beat": 11,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "crea-"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "tures"
+     },
+     {
+      "beat": 13,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "here"
+     },
+     {
+      "beat": 14,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "be-"
+     },
+     {
+      "beat": 15,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "low;"
+     },
+     {
+      "beat": 16,
+      "length": 1,
+      "pitch": 61,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "Him"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "a-"
+     },
+     {
+      "beat": 19,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "bove,"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ye"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "heaven-"
+     },
+     {
+      "beat": 22,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "ly"
+     },
+     {
+      "beat": 23,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "host;"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 59,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Fa-"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "ther,"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "Son,"
+     },
+     {
+      "beat": 28,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "and"
+     },
+     {
+      "beat": 29,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Ho-"
+     },
+     {
+      "beat": 30,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "ly"
+     },
+     {
+      "beat": 31,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Ghost."
+     },
+     {
+      "beat": 33,
+      "length": 2,
+      "pitch": 54,
+      "lyric": "A-",
+      "br": true
+     },
+     {
+      "beat": 35,
+      "length": 2,
+      "pitch": 52,
+      "lyric": "men."
+     }
+    ]
+   }
+  },
+  {
+   "key": "bass",
+   "name": "Bass",
+   "range": {
+    "low": 45,
+    "high": 57
+   },
+   "guide": {
+    "type": "notes",
+    "notes": [
+     {
+      "beat": 0,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 1,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "God,"
+     },
+     {
+      "beat": 2,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "from"
+     },
+     {
+      "beat": 3,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "whom"
+     },
+     {
+      "beat": 4,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "all"
+     },
+     {
+      "beat": 5,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "bless-"
+     },
+     {
+      "beat": 6,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "ings"
+     },
+     {
+      "beat": 7,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "flow;"
+     },
+     {
+      "beat": 8,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 9,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Him,"
+     },
+     {
+      "beat": 10,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "all"
+     },
+     {
+      "beat": 11,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "crea-"
+     },
+     {
+      "beat": 12,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "tures"
+     },
+     {
+      "beat": 13,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "here"
+     },
+     {
+      "beat": 14,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "be-"
+     },
+     {
+      "beat": 15,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "low;"
+     },
+     {
+      "beat": 16,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 17,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "Him"
+     },
+     {
+      "beat": 18,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "a-"
+     },
+     {
+      "beat": 19,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "bove,"
+     },
+     {
+      "beat": 20,
+      "length": 1,
+      "pitch": 49,
+      "lyric": "ye"
+     },
+     {
+      "beat": 21,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "heaven-"
+     },
+     {
+      "beat": 22,
+      "length": 1,
+      "pitch": 47,
+      "lyric": "ly"
+     },
+     {
+      "beat": 23,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "host;"
+     },
+     {
+      "beat": 24,
+      "length": 1,
+      "pitch": 56,
+      "lyric": "Praise",
+      "br": true
+     },
+     {
+      "beat": 25,
+      "length": 1,
+      "pitch": 57,
+      "lyric": "Fa-"
+     },
+     {
+      "beat": 26,
+      "length": 1,
+      "pitch": 54,
+      "lyric": "ther,"
+     },
+     {
+      "beat": 27,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "Son,"
+     },
+     {
+      "beat": 28,
+      "length": 1,
+      "pitch": 50,
+      "lyric": "and"
+     },
+     {
+      "beat": 29,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "Ho-"
+     },
+     {
+      "beat": 30,
+      "length": 1,
+      "pitch": 52,
+      "lyric": "ly"
+     },
+     {
+      "beat": 31,
+      "length": 1,
+      "pitch": 45,
+      "lyric": "Ghost."
+     },
+     {
+      "beat": 33,
+      "length": 2,
+      "pitch": 50,
+      "lyric": "A-",
+      "br": true
+     },
+     {
+      "beat": 35,
+      "length": 2,
+      "pitch": 45,
+      "lyric": "men."
+     }
+    ]
+   }
+  }
+ ]
+}

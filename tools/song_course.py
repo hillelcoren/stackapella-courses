@@ -236,6 +236,7 @@ SONGS = {
     "leaning-on-the-everlasting-arms": "with the song",
     "in-the-garden": "with the song",
     "standing-on-the-promises": "with the song",
+    "doxology": "with the song",
 }
 COLOURS = [1, 2, 3, 4, 5, 6]  # a unit's colour, by its part's place in the course
 SCORED = EN("Scored on the notes.")
