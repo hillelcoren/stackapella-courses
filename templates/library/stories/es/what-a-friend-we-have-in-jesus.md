@@ -11,7 +11,7 @@ earliestPrintingSource: harchive
 language: inglés
 origin: Ontario, Canadá (letra); Estados Unidos (melodía)
 occasion: el culto y el canto de himnos en cualquier época del año, y los momentos de dificultad o de duelo
-alsoKnownAs: What a Friend We Have in Jesus, All Our Sins and Griefs to Bear; Pray Without Ceasing; O qué amigo nos es Cristo
+alsoKnownAs: What a Friend We Have in Jesus, All Our Sins and Griefs to Bear; Pray Without Ceasing; Oh, qué amigo nos es Cristo
 wikidata: Q3364742
 quote: What a friend we have in Jesus, All our sins and griefs to bear
 quoteSource: wings
@@ -21,10 +21,10 @@ updated: 2026-12-26
 checked: 2026-12-26
 reviewed: true
 searches: oh qué amigo nos es cristo historia del himno | quién escribió oh qué amigo nos es cristo | what a friend we have in jesus letra en español | what a friend we have in jesus significado | what a friend we have in jesus historia | what a friend we have in jesus versículo bíblico
-translatedFrom: 1d8776c0c940
+translatedFrom: 8f28780dcf48
 ---
 
-What a Friend We Have in Jesus ("O qué amigo nos es Cristo" en español) es un himno sobre la oración: sea cual sea el problema, "take it to the Lord in prayer" (llévalo al Señor en oración). La letra es de Joseph Scriven, un irlandés que enseñó y predicó en Canadá. En la década de 1850 regaló copias a mano a amigos y familiares, y dejó el himno fuera de su propio libro [^dcb][^cleland]. Se imprimió sin su nombre en 1865 [^harchive][^dcb]. La melodía es de Charles Crozat Converse, abogado y compositor estadounidense. Su primera impresión conocida está en Silver Wings, un cancionero de escuela dominical de 1870 [^wings][^harchive]. Hymnary.org encuentra hoy el himno en más de 2000 himnarios [^hymnary].
+What a Friend We Have in Jesus ("Oh, qué amigo nos es Cristo" en español) es un himno sobre la oración: sea cual sea el problema, "take it to the Lord in prayer" (llévalo al Señor en oración). La letra es de Joseph Scriven, un irlandés que enseñó y predicó en Canadá. En la década de 1850 regaló copias a mano a amigos y familiares, y dejó el himno fuera de su propio libro [^dcb][^cleland]. Se imprimió sin su nombre en 1865 [^harchive][^dcb]. La melodía es de Charles Crozat Converse, abogado y compositor estadounidense. Su primera impresión conocida está en Silver Wings, un cancionero de escuela dominical de 1870 [^wings][^harchive]. Hymnary.org encuentra hoy el himno en más de 2000 himnarios [^hymnary].
 
 ## De dónde viene
 
@@ -130,7 +130,7 @@ y allí encontrarás consuelo.
 
 ## Cómo se canta
 
-Con la melodía de Converse empezó como canción de escuela dominical, y hoy la cantan iglesias de muchos tipos [^wings][^hymnary]. La melodía suele llamarse CONVERSE, por su compositor [^harchive], y algunos libros la llaman ERIE o FRIENDSHIP [^hymnary]. Su métrica es 8.7.8.7 doble [^hymnary]. En español se canta como "O qué amigo nos es Cristo" [^hymnary].
+Con la melodía de Converse empezó como canción de escuela dominical, y hoy la cantan iglesias de muchos tipos [^wings][^hymnary]. La melodía suele llamarse CONVERSE, por su compositor [^harchive], y algunos libros la llaman ERIE o FRIENDSHIP [^hymnary]. Su métrica es 8.7.8.7 doble [^hymnary]. En español se canta como [Oh, qué amigo nos es Cristo](/songs/oh-que-amigo-nos-es-cristo) [^hymnary].
 
 **Una melodía fácil de aprender.** Los versos 3 y 4 de cada estrofa tienen la misma música que los versos 7 y 8, así que apréndelos primero y tendrás media canción. El verso 1 tiene la misma música que el 3. Solo quedan los versos 2, 5 y 6.
 

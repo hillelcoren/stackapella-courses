@@ -11,7 +11,7 @@ earliestPrintingSource: harchive
 language: English
 origin: Ontario, Canada (words); United States (tune)
 occasion: Worship and hymn singing at any time of year, and times of trouble or grief
-alsoKnownAs: What a Friend We Have in Jesus, All Our Sins and Griefs to Bear; Pray Without Ceasing; O qué amigo nos es Cristo
+alsoKnownAs: What a Friend We Have in Jesus, All Our Sins and Griefs to Bear; Pray Without Ceasing; Oh, qué amigo nos es Cristo
 wikidata: Q3364742
 quote: What a friend we have in Jesus, All our sins and griefs to bear
 quoteSource: wings
@@ -105,7 +105,7 @@ Thou wilt find a solace there.
 
 ## How it is sung
 
-With Converse's tune it began as a Sunday school song, and churches of many kinds now sing it [^wings][^hymnary]. The tune is usually called CONVERSE after its composer [^harchive], and some books call it ERIE or FRIENDSHIP [^hymnary]. Its meter is 8.7.8.7 doubled [^hymnary]. In Spanish it is sung as "O qué amigo nos es Cristo" [^hymnary].
+With Converse's tune it began as a Sunday school song, and churches of many kinds now sing it [^wings][^hymnary]. The tune is usually called CONVERSE after its composer [^harchive], and some books call it ERIE or FRIENDSHIP [^hymnary]. Its meter is 8.7.8.7 doubled [^hymnary]. In Spanish it is sung as [Oh, qué amigo nos es Cristo](/songs/oh-que-amigo-nos-es-cristo) [^hymnary].
 
 **An easy tune to learn.** Lines 3 and 4 of each verse have the same music as lines 7 and 8, so learn those first and you have half the song. Line 1 has the same music as line 3. That leaves only lines 2, 5 and 6.
 
