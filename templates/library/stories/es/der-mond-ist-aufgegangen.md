@@ -18,7 +18,7 @@ updated: 2026-12-31
 checked: 2026-12-31
 reviewed: false
 searches: der mond ist aufgegangen letra | der mond ist aufgegangen traducción | der mond ist aufgegangen español | der mond ist aufgegangen letra en español | der mond ist aufgegangen significado | der mond ist aufgegangen partitura | canción de cuna alemana | canción alemana de la luna | abendlied matthias claudius | canciones en alemán para coro
-translatedFrom: 97ea79f75995
+translatedFrom: 2691b97ea858
 ---
 
 Der Mond ist aufgegangen es una canción alemana para la noche: un poema de Matthias Claudius, que la llamó "Abendlied" (canción de la noche), con melodía de Johann Abraham Peter Schulz [^asmus1782][^imslp]. El poema mira la luna sobre un prado con niebla, piensa en lo poco que vemos y termina con una oración: que Dios nos deje dormir en paz, "y también a nuestro vecino enfermo". La letra ya estaba impresa en 1778, y la melodía en 1790 [^canterbury][^imslp]. Cantamos las estrofas 1, 2, 3 y la última de las siete, en alemán. Las voces de contralto, tenor y bajo las escribimos nosotros, y son sencillas. No es la versión de Max Reger.
@@ -182,7 +182,7 @@ Di "ÁUF-gue-gang-en", con la fuerza en la primera sílaba. Las dos primeras g s
 - [^julian]: John Julian (ed.), *A Dictionary of Hymnology* (Londres: John Murray, 1907), "Claudius, Matthias", pp. 236 y 237, en inglés; facsímil, imagen n259. https://archive.org/details/b24850998
 - [^hymnary-text]: "Der Mond ist aufgegangen", Hymnary.org. https://hymnary.org/text/der_mond_ist_aufgegangen
 - [^imslp]: "Lieder im Volkston (Schulz)", IMSLP, con la fecha y el contenido de la parte 3 y una lista de arreglos. https://imslp.org/wiki/Lieder_im_Volkston_(Schulz,_Johann_Abraham_Peter)
-- [^boese1914]: Georg Böse, *Volkslieder für Heim und Wanderung* (Berlín, 1914), n.º 104, p. 88; facsímil, imagen n103. https://archive.org/details/BoeseVolkslfHuWBerlin1914
+- [^boese1914]: Hermann Böse, *Volkslieder für Heim und Wanderung* (Berlín, 1914), n.º 104, p. 88; facsímil, imagen n103. https://archive.org/details/BoeseVolkslfHuWBerlin1914
 - [^peters1915]: *Volksliederbuch für gemischten Chor*, I (Leipzig: Peters, 1915), n.º 178, p. 438; facsímil, imagen n461. https://archive.org/details/volksliederbuchf01unse
-- [^werckmeister1917]: Heinrich Werckmeister, *Deutsches Lautenlied*, 2.ª ed. (Berlín, 1917), n.º 516, p. 532; facsímil, imagen n553. https://archive.org/details/WerckmeisterDeutschesLautenliedAufl2Berlin1917
+- [^werckmeister1917]: Walther Werckmeister, *Deutsches Lautenlied*, 2.ª ed. (Berlín, 1917), n.º 516, p. 532; facsímil, imagen n553. https://archive.org/details/WerckmeisterDeutschesLautenliedAufl2Berlin1917
 - [^winkworth]: Catherine Winkworth, "The Moon Hath Risen on High", *Lyra Germanica* (1855), biblioteca de Bible Hub, en inglés. https://biblehub.com/library/winkworth/lyra_germanica_the_christian_year/iv_the_moon_hath_risen.htm

@@ -10,6 +10,7 @@ earliestPrinting: El Himnario evangélico, New York, 1893, No. 167 (the Spanish 
 earliestPrintingSource: h1893
 language: Spanish
 origin: England (the hymn); the United States (the tune, and the first Spanish printing we know)
+occasion: Funerals, hard times and the end of the day
 alsoKnownAs: Cerca de ti, Señor, quiero morar; Nearer, My God, to Thee in Spanish
 quote: Cerca de ti, Señor, quiero morar
 quoteSource: h1893
@@ -112,9 +113,11 @@ close to you.
 
 ## How it is sung
 
-Hymnary.org finds it in 25 hymnals [^hymnary]. The ones it shows include Presbyterian hymnals and a Baptist one.
+Many people sing it to say goodbye to someone. El Himnario of 1998 and Oramos Cantando of 2013 list it among their songs for funerals [^eh1998][^oramos2013]. Hymnary.org finds it in 25 hymnals [^hymnary]. The ones it shows include Presbyterian hymnals and a Baptist one.
 
 We sing it at 120 beats a minute, in G. That sounds fast, but it isn't: the long syllables last two or three beats, and it helps to feel one slow beat to a bar. Every line takes four bars and ends on a long note. There is a breath before the next line, and the whole choir breathes at once.
+
+**If you're singing it to say goodbye.** Choose the verses you can manage. The second is about fear going away. If your voice gives way, let someone else hold the tune, and come back in when you can.
 
 **The shape.** The tune of the first two lines comes back for the third and fourth, and again at the end. Only the middle of the verse is different, from "Llena mi pobre ser" to "limpia mi corazón", and that is where the soprano sings highest. Learn the opening and you know most of it.
 
@@ -128,7 +131,7 @@ We sing it at 120 beats a minute, in G. That sounds fast, but it isn't: the long
 
 **Más cerca, oh Dios, de ti.** This is another Spanish version of the same hymn, and it is older: it is in the hymnal that Juan B. Cabrera published in Madrid in 1878, with no name under it [^h1878]. It stays closer to the English, with the cross, the stone and Bethel. Himnos evangélicos of 1895 has both, and both to BETHANY: Westrup's is No. 167 and the other is No. 396 [^h1895].
 
-**The Catholic song.** "Cerca de ti, Señor, yo quiero estar" is a different version, by Juan A. Espinosa, from 1982, and it is under copyright [^espinosa]. Hymnary.org lists it in Catholic songbooks such as Flor y Canto, also to the tune BETHANY [^espinosa]. It isn't the one we sing here.
+**In Catholic songbooks.** "Cerca de ti, Señor, yo quiero estar" is a different version, by Juan A. Espinosa, from 1982, and it is under copyright [^espinosa]. Hymnary.org lists it in Catholic songbooks such as Flor y Canto, also to the tune BETHANY [^espinosa]. It isn't the one we sing here. Westrup's, with some changes, is in Oramos Cantando, a Catholic hymnal of 2013 [^oramos2013].
 
 **How it differs from the English.** Westrup's version is a free one. The English tells Jacob's dream: the stone for a pillow, the steps up to heaven, the angels [^sabbath1859]. None of that is in the Spanish. What stays is the sun going down, in verse 2. And there is something new: "Jesús". The English hymn speaks only of God [^sabbath1859].
 
@@ -178,6 +181,8 @@ Three, in G: G, D7 and C. The first line goes G, D7, G, C, and the second goes G
 - [^hymnary]: Hymnary.org, "Cerca de Ti, Señor, quiero morar", with the words of *El Himnario Presbiteriano*, No. 285, and its list of hymnals. https://hymnary.org/text/cerca_de_ti_senor_quiero_morar
 - [^once]: Carlos Gaiera, "Conociendo más de nuestros himnos tradicionales: Cerca de Tí", Iglesia Evangélica Bautista de Once, Buenos Aires, in Spanish. https://ibonce.org.ar/novedad_20240528_01.php
 - [^espinosa]: Hymnary.org, "Cerca de Ti, Señor, yo quiero estar", Juan A. Espinosa, © 1982. https://hymnary.org/text/cerca_de_ti_senor_yo_quiero_estar
+- [^eh1998]: Hymnary.org, *El Himnario* (1998), No. 285. https://hymnary.org/hymn/EH1998/285
+- [^oramos2013]: Hymnary.org, *Oramos Cantando* (Chicago: GIA, 2013), No. 794. https://hymnary.org/hymn/OC2013/794
 - [^fox1841]: William Johnson Fox (ed.), *Hymns and Anthems* (London: Charles Fox, 1841), No. 85; facsimile, image n70. https://archive.org/details/hymnsandanthems01foxgoog
 - [^julian]: John Julian, *A Dictionary of Hymnology* (London: John Murray, 1892), "Adams, Sarah", p. 16; facsimile. https://archive.org/details/dictionaryofhymn01lond
 - [^sabbath1859]: Lowell Mason, Edwards A. Park and Austin Phelps (eds.), *The Sabbath Hymn and Tune Book* (New York: Mason Brothers, 1859), p. 244, "Bethany"; facsimile, image n249. https://archive.org/details/sabbtune00maso

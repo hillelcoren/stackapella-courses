@@ -1,15 +1,16 @@
 ---
 title: Cerca de ti, Señor: letra, acordes, historia y partitura
 description: Letra completa del himno Cerca de ti, Señor, quién lo tradujo del inglés, qué dice cada estrofa, los acordes y la partitura para coro a cuatro voces.
-lead: Cerca de ti, Señor es Nearer, My God, to Thee en español, impreso ya en 1893. Aquí están la letra de las tres estrofas, su historia, los acordes y las cuatro voces.
+lead: Cerca de ti, Señor, el himno que en inglés es Nearer, My God, to Thee, ya estaba impreso en español en 1893. Aquí están sus tres estrofas, su historia, los acordes y las cuatro voces.
 words: Sarah Flower Adams (1805 a 1848), en inglés; Thomas M. Westrup (1837 a 1909), en español
 tune: Lowell Mason (1792 a 1872)
 tuneName: BETHANY
 meter: 6.4.6.4.6.6.6.4
-earliestPrinting: El Himnario evangélico, Nueva York, 1893, n.º 167 (la letra española)
+earliestPrinting: El Himnario evangélico, Nueva York, 1893, n.º 167 (la letra en español)
 earliestPrintingSource: h1893
 language: español
 origin: Inglaterra (el himno); Estados Unidos (la melodía y la primera impresión que conocemos en español)
+occasion: Funerales, momentos difíciles y el final del día
 alsoKnownAs: Cerca de ti, Señor, quiero morar; Nearer, My God, to Thee en español
 quote: Cerca de ti, Señor, quiero morar
 quoteSource: h1893
@@ -18,10 +19,10 @@ updated: 2026-12-31
 checked: 2026-12-31
 reviewed: false
 searches: cerca de ti señor letra | cerca de ti señor himno | cerca de ti señor quiero morar letra | cerca de ti señor acordes | cerca de ti señor partitura | cerca de ti señor himno historia | cerca de ti señor coro a cuatro voces | himno del titanic en español | nearer my god to thee en español | cerca de ti señor piano
-translatedFrom: e6a4783cf60e
+translatedFrom: a2d0ba679447
 ---
 
-Cerca de ti, Señor es un himno sobre el deseo de vivir junto a Dios, y de no tener miedo cuando cae la noche. Es la versión en español de Nearer, My God, to Thee. La letra inglesa es de Sarah Flower Adams y ya estaba impresa en 1841 [^fox1841]. La impresión en español más antigua que hemos encontrado es de 1893, y atribuye la traducción a T. M. Westrup [^h1893]. Cantamos las tres estrofas de ese libro, así que verás alguna palabra distinta de las que se cantan hoy. Las cuatro voces son las de Lowell Mason, de 1859 [^sabbath1859], apenas retocadas para quien empieza. Va en compás de tres tiempos, tranquilo y sin saltos difíciles.
+Cerca de ti, Señor es un himno sobre el deseo de vivir junto a Dios, y de no tener miedo cuando cae la noche. Es la versión en español de Nearer, My God, to Thee. La letra inglesa es de Sarah Flower Adams y ya estaba impresa en 1841 [^fox1841]. La impresión en español más antigua que hemos encontrado es de 1893, y atribuye la traducción a T. M. Westrup [^h1893]. Cantamos las tres estrofas de ese libro, así que algunas palabras no son las que se cantan hoy. Las cuatro voces son las de Lowell Mason, de 1859 [^sabbath1859], apenas retocadas para quien empieza. Va en compás de tres tiempos, tranquilo y sin saltos difíciles.
 
 ## De dónde viene
 
@@ -33,7 +34,7 @@ Cerca de ti, Señor es un himno sobre el deseo de vivir junto a Dios, y de no te
 
 **Lo que no se sabe.** No sabemos en qué año hizo la traducción: solo que ya estaba impresa en 1893. Tampoco podemos asegurar que cada palabra sea suya. En el prefacio, quienes prepararon el himnario cuentan que en algunos himnos se permitieron "cambiar en algo la fraseología" [^h1893]. No dicen en cuáles.
 
-**Mito y documentos.** Se suele contar que la orquesta del Titanic tocó este himno mientras el barco se hundía, en abril de 1912. Lo que muestran los documentos: los supervivientes no contaron lo mismo. Una mujer dijo que lo oyó desde su bote [^marshall1912]. El coronel Archibald Gracie escribió que la orquesta tocaba melodías alegres, no himnos, y que este lo habría notado [^gracie]. Harold Bride, el radiotelegrafista, recordaba otra pieza, "Autumn" [^marshall1912].
+**Mito y documentos.** Se suele contar que la orquesta del Titanic tocó este himno mientras el barco se hundía, en abril de 1912. Lo que muestran los documentos: los supervivientes no contaron lo mismo. Una mujer dijo que lo había oído desde su bote salvavidas [^marshall1912]. El coronel Archibald Gracie escribió que la orquesta tocaba melodías alegres, no himnos, y que este lo habría notado [^gracie]. Harold Bride, el radiotelegrafista, recordaba otra pieza, "Autumn" [^marshall1912].
 
 ### Cronología
 
@@ -45,13 +46,13 @@ Cerca de ti, Señor es un himno sobre el deseo de vivir junto a Dios, y de no te
 
 ## Qué dice la letra
 
-Todo el himno habla con Dios de tú, como en una oración. Su deseo es el del salmo 73: "el acercarme á Dios es el bien" [^rva].
+Todo el himno le habla a Dios de tú, como una oración. Su deseo es el del salmo 73: "el acercarme á Dios es el bien" [^rva].
 
-**Estrofa 1.** "Morar" es vivir, quedarse. Quien canta quiere vivir cerca de Dios y sentir la ternura de su amor, "lo tierno de tu amor". Pide tres cosas: que lo llene, que le limpie el corazón y que le deje ver su rostro. La "mansión" es la casa de Dios. El salmo 27 junta las dos ideas: estar en la casa de Jehová y buscar su rostro [^rva].
+**Estrofa 1.** "Morar" es vivir, quedarse. Quien canta quiere vivir cerca de Dios y sentir la ternura de su amor, "lo tierno de tu amor". Pide tres cosas: lléname, limpia mi corazón y déjame ver tu rostro. La "mansión" es la casa de Dios. El salmo 27 junta las dos ideas: vivir en la casa del Señor y buscar su rostro [^rva].
 
 **Estrofa 2.** Cae la tarde y el camino no se ve bien: "pasos inciertos" son pasos inseguros. Pero con Dios al lado se va el miedo, como en el salmo 23: "no temeré mal alguno; porque tú estarás conmigo" [^rva]. Entonces el miedo se vuelve gratitud, y la gratitud, canto.
 
-**Estrofa 3.** Mira hacia adelante, al "día feliz" en que por fin vivirá cerca de Dios. "Allí" es ese lugar, el cielo. La última línea del himno repite sus primeras palabras: "cerca de ti".
+**Estrofa 3.** Mira hacia adelante, al "día feliz" en que por fin vivirá cerca de Dios. "Allí" es ese lugar, el cielo. El último verso del himno repite sus primeras palabras: "cerca de ti".
 
 ### La letra completa
 
@@ -89,25 +90,27 @@ cerca de ti.
 
 ## Cómo se canta
 
-Hymnary.org lo registra en 25 himnarios [^hymnary]. Entre los que muestra hay himnarios presbiterianos y uno bautista.
+Muchos lo cantan para despedir a alguien. El Himnario, de 1998, y Oramos Cantando, de 2013, lo ponen entre los cantos para funerales [^eh1998][^oramos2013]. Hymnary.org lo registra en 25 himnarios [^hymnary]. Entre los que muestra hay himnarios presbiterianos y uno bautista.
 
 Lo cantamos a 120 pulsos por minuto, en Sol mayor. Parece rápido, pero no lo es: las sílabas largas duran dos o tres pulsos, y conviene sentir uno solo por compás. Cada verso ocupa cuatro compases y termina en una nota larga. Antes del verso siguiente hay una respiración, y respira todo el coro a la vez.
+
+**Si lo cantas en una despedida.** Elige las estrofas que puedas cantar. La segunda habla del miedo que se va. Si se te quiebra la voz, deja que otra persona sostenga la melodía, y vuelve a entrar cuando puedas.
 
 **La forma.** La melodía de los dos primeros versos vuelve en el tercero y el cuarto, y otra vez al final. Solo cambia el centro de la estrofa, de "Llena mi pobre ser" a "limpia mi corazón", que es donde la soprano canta más arriba. Quien aprende el principio ya sabe casi todo.
 
 **Las sílabas que se juntan.** En "tu amor", "contigo estoy", "creyendo en", "nombre allí" y "mi alma" dos vocales caen en una sola nota. Conviene cantarlas unidas, sin cortar entre una y otra.
 
-**En que habitaré.** Aquí no se junta nada: "que" y "ha" van en dos notas distintas. Muchos cantan "en que yo habitaré", y entonces "yo" y "ha" se juntan en una sola nota.
+**"En que habitaré".** Aquí no se junta nada: "que" y "ha" van en dos notas distintas. Muchos cantan "en que yo habitaré", y entonces "yo" y "ha" se juntan en una sola nota.
 
 ## Versiones y otras letras
 
-**La letra que se canta hoy.** Si la aprendiste en la iglesia, quizá la recuerdes con otras palabras. Donde el libro de 1893 dice "lo tierno de tu amor", hoy se lee "tu grande y tierno amor" [^hymnary] o "tu grande tierno amor" [^once]. Donde dice "en tu mansión", hay libros con "en la aflicción" [^hymnary] y también se canta "en comunión" [^once]. En la tercera estrofa, "en que habitaré" es ahora "en que yo habitaré" [^hymnary][^once]. Los tres libros antiguos que hemos leído, de 1893, 1895 y 1905, no traen esos cambios, y cantamos la letra que traen [^h1893][^h1895][^f1905]. Las sílabas son las mismas: puedes cantar las tuyas con nuestras voces.
+**La letra que se canta hoy.** Si la aprendiste en la iglesia, quizá la recuerdes con otras palabras. Donde el libro de 1893 dice "lo tierno de tu amor", hoy se lee "tu grande y tierno amor" [^hymnary] o "tu grande tierno amor" [^once]. Donde dice "en tu mansión", hay libros con "en la aflicción" [^hymnary] y también se canta "en comunión" [^once]. En la tercera estrofa, "en que habitaré" es ahora "en que yo habitaré" [^hymnary][^once]. Los tres libros antiguos que hemos leído, de 1893, 1895 y 1905, no traen esos cambios, y su letra es la que cantamos [^h1893][^h1895][^f1905]. Las sílabas son las mismas, así que puedes cantar la letra que tú sabes con nuestras voces.
 
-**Más cerca, oh Dios, de ti.** Es otra versión del mismo himno inglés, y es anterior: está en el himnario que Juan B. Cabrera publicó en Madrid en 1878, sin firma [^h1878]. Sigue el inglés más de cerca, con la cruz, la piedra y Betel. Himnos evangélicos, de 1895, trae las dos, y las dos con BETHANY: la de Westrup es el n.º 167 y la otra, el 396 [^h1895].
+**Más cerca, oh Dios, de ti.** Es otra versión del mismo himno inglés, y es anterior: está en el himnario que Juan B. Cabrera publicó en Madrid en 1878, sin firma [^h1878]. Sigue más de cerca el inglés, con la cruz, la piedra y Betel. Himnos evangélicos, de 1895, trae las dos, y las dos con BETHANY: la de Westrup es el n.º 167 y la otra, el 396 [^h1895].
 
-**El canto católico.** "Cerca de ti, Señor, yo quiero estar" es otra versión, de Juan A. Espinosa, de 1982, y tiene derechos de autor [^espinosa]. Hymnary.org la registra en cancioneros católicos como Flor y Canto, también con la melodía BETHANY [^espinosa]. No es la que cantamos aquí.
+**En los cancioneros católicos.** "Cerca de ti, Señor, yo quiero estar" es otra versión, de Juan A. Espinosa, de 1982, y tiene derechos de autor [^espinosa]. Hymnary.org la registra en cancioneros católicos como Flor y Canto, también con la melodía BETHANY [^espinosa]. No es la que cantamos aquí. La de Westrup, con algunos cambios, está en Oramos Cantando, un himnario católico de 2013 [^oramos2013].
 
-**Qué cambia frente al inglés.** La versión de Westrup es libre. El inglés cuenta el sueño de Jacob: la piedra por almohada, la escalera al cielo, los ángeles [^sabbath1859]. Nada de eso pasó al español. Queda el sol que se va, en la segunda estrofa. Y hay algo nuevo: "Jesús". El himno inglés solo habla de Dios [^sabbath1859].
+**Qué cambia frente al inglés.** La versión de Westrup es libre. El inglés cuenta el sueño de Jacob: la piedra por almohada, la escalera al cielo, los ángeles [^sabbath1859]. Nada de eso pasó a esta versión. Queda el sol que se va, en la segunda estrofa. Y hay algo nuevo: "Jesús". El himno inglés solo habla de Dios [^sabbath1859].
 
 ## ¿Sabías que...?
 
@@ -117,7 +120,7 @@ Lo cantamos a 120 pulsos por minuto, en Sol mayor. Parece rápido, pero no lo es
 ## Cómo cantarla
 
 - [Soprano](/songs/cerca-de-ti-senor/soprano): llevas la melodía, y la nota que más cantas es el Sol. Empiezas en el Si y bajas. Tu nota más grave, un Re, abre los versos cortos, como "quiero morar". Tu nota más aguda, un Mi, está en "Llena" y en "limpia". En "quiero gozar" y en "en tu mansión" la primera sílaba lleva dos notas.
-- [Contralto](/songs/cerca-de-ti-senor/alto): cantas sobre todo Re, cerca del centro de tu voz. En "Llena mi pobre ser, limpia mi" repites el Sol, tu nota más aguda, mientras la soprano se mueve por encima. Bajas al Si en "quiero" y en la última sílaba, "mansión".
+- [Contralto](/songs/cerca-de-ti-senor/alto): cantas sobre todo Re, cerca del centro de tu voz. En "Llena mi pobre ser, limpia mi" repites el Sol, tu nota más aguda, mientras la soprano se mueve por encima. Bajas al Si en "quiero" y en la última sílaba de "mansión".
 - [Tenor](/songs/cerca-de-ti-senor/tenor): tienes solo cinco notas, de Fa sostenido a Do, y la que más cantas es el Sol. Tu nota más aguda, el Do, llega en "Llena", en "limpia" y casi al final, en "mansión".
 - [Bajo](/songs/cerca-de-ti-senor/bass): cantas sobre todo Sol y Re. En "Llena mi pobre ser, limpia mi" te quedas en el Sol agudo. El Sol grave, una octava más abajo, está en "quiero morar" y en la última nota.
 
@@ -125,7 +128,7 @@ Lo cantamos a 120 pulsos por minuto, en Sol mayor. Parece rápido, pero no lo es
 
 ### ¿Quién escribió Cerca de ti, Señor?
 
-La letra inglesa es de Sarah Flower Adams y la música, de Lowell Mason, un compositor de Estados Unidos [^fox1841][^sabbath1859]. La letra española es de Thomas M. Westrup, que llegó de Londres a México a los quince años [^westrup]. Así lo dice el himnario de 1893, la impresión más antigua que hemos encontrado [^h1893].
+La letra inglesa es de Sarah Flower Adams y la música, de Lowell Mason, un compositor de Estados Unidos [^fox1841][^sabbath1859]. La letra en español es de Thomas M. Westrup, que llegó de Londres a México a los quince años [^westrup]. Lo nombra como traductor el himnario de 1893, la impresión más antigua que hemos encontrado [^h1893].
 
 ### ¿Con qué acordes se toca Cerca de ti, Señor?
 
@@ -133,7 +136,7 @@ En Sol mayor bastan tres: Sol, Re7 y Do. El primer verso es Sol, Re7, Sol y Do; 
 
 ### ¿Es el himno del Titanic?
 
-Es el que más se nombra, en su versión inglesa, Nearer, My God, to Thee. Una mujer contó que lo oyó desde su bote [^marshall1912], pero otros supervivientes recordaban otra música [^gracie][^marshall1912]. No se sabe con certeza qué fue lo último que tocó la orquesta.
+Es el que más se nombra, en su versión inglesa, Nearer, My God, to Thee. Una mujer contó que lo había oído desde su bote salvavidas [^marshall1912], pero otros supervivientes recordaban otra música [^gracie][^marshall1912]. No se sabe con certeza qué fue lo último que tocó la orquesta.
 
 ### ¿Se puede cantar junto con la versión inglesa?
 
@@ -155,6 +158,8 @@ Sí. La música y la tonalidad son las mismas que en nuestro [Nearer, My God, to
 - [^hymnary]: Hymnary.org, "Cerca de Ti, Señor, quiero morar", con la letra de *El Himnario Presbiteriano*, n.º 285, y la lista de himnarios. https://hymnary.org/text/cerca_de_ti_senor_quiero_morar
 - [^once]: Carlos Gaiera, "Conociendo más de nuestros himnos tradicionales: Cerca de Tí", Iglesia Evangélica Bautista de Once, Buenos Aires. https://ibonce.org.ar/novedad_20240528_01.php
 - [^espinosa]: Hymnary.org, "Cerca de Ti, Señor, yo quiero estar", Juan A. Espinosa, © 1982. https://hymnary.org/text/cerca_de_ti_senor_yo_quiero_estar
+- [^eh1998]: Hymnary.org, *El Himnario* (1998), n.º 285, en inglés. https://hymnary.org/hymn/EH1998/285
+- [^oramos2013]: Hymnary.org, *Oramos Cantando* (Chicago: GIA, 2013), n.º 794, en inglés. https://hymnary.org/hymn/OC2013/794
 - [^fox1841]: William Johnson Fox (ed.), *Hymns and Anthems* (Londres: Charles Fox, 1841), n.º 85, en inglés; facsímil, imagen n70. https://archive.org/details/hymnsandanthems01foxgoog
 - [^julian]: John Julian, *A Dictionary of Hymnology* (Londres: John Murray, 1892), "Adams, Sarah", p. 16, en inglés; facsímil. https://archive.org/details/dictionaryofhymn01lond
 - [^sabbath1859]: Lowell Mason, Edwards A. Park y Austin Phelps (eds.), *The Sabbath Hymn and Tune Book* (Nueva York: Mason Brothers, 1859), p. 244, "Bethany", en inglés; facsímil, imagen n249. https://archive.org/details/sabbtune00maso
