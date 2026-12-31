@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "doxology",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 64,
+    "high": 76,
+    "semitones": 12
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 34,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 0.94,
+  "climaxAt": 0.73,
+  "opening": [
+    "do",
+    "ti",
+    "la",
+    "sol"
+  ],
+  "ending": [
+    "mi",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 20,
+    "parts": {
+      "soprano": 20,
+      "alto": 7,
+      "tenor": 17,
+      "bass": 43
+    }
+  },
+  "kin": [
+    {
+      "id": "white-coral-bells",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "ti",
+        "la",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "ach-herr-lass-dein-lieb-engelein",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "ti",
+        "la",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "joy-to-the-world",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "do",
+        "ti",
+        "la",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

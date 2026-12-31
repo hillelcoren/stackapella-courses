@@ -16,7 +16,7 @@ quote: He breaks the power of canceled sin, He sets the prisoner free
 quoteSource: mh1905
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: o for a thousand tongues to sing | o for a thousand tongues to sing lyrics | oh for a thousand tongues to sing | o for a thousand tongues to sing satb | o for a thousand tongues alto part | o for a thousand tongues to sing sheet music | o for a thousand tongues harmony | o for a thousand tongues tenor part | o for a thousand tongues bass part | o for a thousand tongues to sing meaning | o for a thousand tongues to sing history | who wrote o for a thousand tongues to sing | azmon hymn tune | he breaks the power of canceled sin meaning
 original: Hymns and Sacred Poems (London, 1740), p. 120, Internet Archive | https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1740/page/n135 || Songs of Zion (New York, 1851), p. 152, Internet Archive | https://archive.org/details/songsofzionmanua00amer
 ---

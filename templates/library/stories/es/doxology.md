@@ -2,7 +2,7 @@
 title: Doxology (Praise God, from Whom All Blessings Flow): voces SATB
 description: La Doxología en inglés, Praise God from whom all blessings flow, a cuatro voces (SATB): ensaya soprano, contralto, tenor o bajo, con la letra explicada.
 lead: Los cuatro versos de alabanza de Thomas Ken, con la melodía Old Hundredth, impresa en Ginebra en 1551. Una estrofa y un amén a cuatro voces, alrededor de medio minuto de música.
-translatedFrom: afc0c58abc92
+translatedFrom: 75e8da29322d
 words: Thomas Ken (1637 a 1711), impresa ya en 1693, con el penúltimo verso revisado después
 tune: Salterio de Ginebra, 1551, atribuida a Louis Bourgeois
 tuneName: OLD HUNDREDTH
@@ -17,7 +17,7 @@ quote: Praise God, from whom all blessings flow; Praise Him, all creatures here 
 quoteSource: h1911
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: doxología en inglés | doxology letra en español | praise god from whom all blessings flow en español | doxología himno | doxología a cuatro voces | doxología partitura | old hundredth a cuatro voces | salmo 100 melodía ginebra | qué es una doxología | doxology contralto | doxology tenor | a dios el padre celestial himno | a dios el padre celestial doxología en inglés
 original: Harmonia Sacra, segundo libro (Londres, 1693), p. 33, Internet Archive | https://archive.org/details/bim_early-english-books-1641-1700_harmonia-sacra-the-s_playford-henry_1693 || Hymns Ancient and Modern (Londres, edición de 1875), himno 166, Internet Archive | https://archive.org/details/hymnsancientmode00monk
 ---

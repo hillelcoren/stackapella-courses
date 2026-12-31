@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "joyful-joyful-we-adore-thee",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 62,
+    "high": 74,
+    "semitones": 12
+  },
+  "scale": {
+    "notes": 5,
+    "kind": "other",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol"
+    ],
+    "missing": [
+      "la",
+      "ti"
+    ]
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 124,
+    "scotchSnaps": 0,
+    "dottedPairs": 6,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.05,
+  "climaxAt": 0.02,
+  "opening": [
+    "mi",
+    "fa",
+    "sol",
+    "fa"
+  ],
+  "ending": [
+    "mi",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 23,
+    "parts": {
+      "soprano": 23,
+      "alto": 22,
+      "tenor": 30,
+      "bass": 38
+    }
+  },
+  "kin": [
+    {
+      "id": "ode-to-joy",
+      "kind": "sameTune",
+      "notes": 48,
+      "solfa": [
+        "mi",
+        "fa",
+        "sol",
+        "fa",
+        "mi",
+        "re",
+        "do",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "jesu-joy-of-mans-desiring",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "mi",
+        "fa",
+        "sol",
+        "fa"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

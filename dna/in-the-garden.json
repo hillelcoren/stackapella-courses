@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "in-the-garden",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 60,
+    "high": 73,
+    "semitones": 13
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "6/8",
+    "pickupBeats": 0.333333
+  },
+  "rhythm": {
+    "notes": 70,
+    "scotchSnaps": 1,
+    "dottedPairs": 0,
+    "syncopations": 8
+  },
+  "phraseEndHold": 2.77,
+  "climaxAt": 0.68,
+  "opening": [
+    "sol",
+    "mi",
+    "fa",
+    "sol"
+  ],
+  "ending": [
+    "ti",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 40,
+    "parts": {
+      "soprano": 40,
+      "alto": 34,
+      "tenor": 37,
+      "bass": 33
+    }
+  },
+  "kin": [
+    {
+      "id": "bully-in-the-alley",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "re",
+        "mi",
+        "re",
+        "do",
+        "re",
+        "do",
+        "la",
+        "do",
+        "sol"
+      ],
+      "beat": 2.0,
+      "theirBeat": 10.25
+    },
+    {
+      "id": "thine-be-the-glory",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "mi",
+        "fa",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "la-paloma",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "mi",
+        "fa",
+        "sol"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

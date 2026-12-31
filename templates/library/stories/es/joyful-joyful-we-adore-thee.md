@@ -2,7 +2,7 @@
 title: Joyful, Joyful, We Adore Thee: voces SATB, letra y significado
 description: Joyful, Joyful, We Adore Thee a cuatro voces (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con las cuatro estrofas explicadas en español.
 lead: El himno que Henry van Dyke escribió en 1907 para la melodía más famosa de Beethoven. Cantamos las cuatro estrofas con la letra del himnario, y las voces de contralto, tenor y bajo son nuestras.
-translatedFrom: f26dabcdf626
+translatedFrom: ebd302be5ee7
 words: Henry van Dyke (1852 a 1933), escrita a más tardar en 1907
 tune: Ludwig van Beethoven (1770 a 1827), del final de su Sinfonía n.º 9, estrenada en 1824
 tuneName: HYMN TO JOY
@@ -17,7 +17,7 @@ quote: Mortals, join the mighty chorus Which the morning stars began
 quoteSource: h1911
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: joyful joyful we adore thee | joyful joyful we adore thee letra en español | joyful joyful we adore thee significado | joyful joyful we adore thee historia | joyful joyful we adore thee traducción | joyful joyful we adore thee a cuatro voces | joyful joyful contralto | joyful joyful tenor | joyful joyful letra | himno a la alegría himno cristiano | himno a la alegría en inglés letra | himno a la alegría a cuatro voces | jubilosos te adoramos himno | jubilosos te adoramos en inglés
 original: The Hymnal (Filadelfia, 1911), n.º 115, Internet Archive | https://archive.org/details/hyprech00pres/page/n122 || The Poems of Henry van Dyke (Scribner's, 1911), p. 332, Internet Archive | https://archive.org/details/poemsofhenryva00vand
 ---

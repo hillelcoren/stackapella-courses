@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "leaning-on-the-everlasting-arms",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 64,
+    "high": 73,
+    "semitones": 9
+  },
+  "scale": {
+    "notes": 5,
+    "kind": "pentatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "sol",
+      "la"
+    ],
+    "missing": [
+      "fa",
+      "ti"
+    ]
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 63,
+    "scotchSnaps": 0,
+    "dottedPairs": 8,
+    "syncopations": 0
+  },
+  "phraseEndHold": 1.97,
+  "climaxAt": 0.0,
+  "opening": [
+    "mi",
+    "re",
+    "do",
+    "re"
+  ],
+  "ending": [
+    "mi",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 23,
+    "parts": {
+      "soprano": 23,
+      "alto": 17,
+      "tenor": 17,
+      "bass": 42
+    }
+  },
+  "kin": [
+    {
+      "id": "guide-me-o-thou-great-redeemer",
+      "kind": "sharedRun",
+      "notes": 11,
+      "solfa": [
+        "la",
+        "sol",
+        "do",
+        "ti",
+        "do",
+        "re",
+        "mi",
+        "re",
+        "mi",
+        "do",
+        "la"
+      ],
+      "beat": 38.0,
+      "theirBeat": 1.0
+    },
+    {
+      "id": "the-water-is-wide",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "re",
+        "do",
+        "la",
+        "sol",
+        "do",
+        "ti",
+        "do",
+        "re",
+        "mi"
+      ],
+      "beat": 4.0,
+      "theirBeat": 5.0
+    },
+    {
+      "id": "the-first-noel",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "mi",
+        "re",
+        "do",
+        "re"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

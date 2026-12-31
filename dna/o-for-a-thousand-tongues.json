@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "o-for-a-thousand-tongues",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 64,
+    "high": 76,
+    "semitones": 12
+  },
+  "scale": {
+    "notes": 6,
+    "kind": "hexatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la"
+    ],
+    "missing": [
+      "ti"
+    ]
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "3/4",
+    "pickupBeats": 1
+  },
+  "rhythm": {
+    "notes": 29,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.42,
+  "climaxAt": 0.5,
+  "opening": [
+    "sol",
+    "do",
+    "re",
+    "mi"
+  ],
+  "ending": [
+    "do",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 25,
+    "parts": {
+      "soprano": 25,
+      "alto": 16,
+      "tenor": 15,
+      "bass": 38
+    }
+  },
+  "kin": [
+    {
+      "id": "away-in-a-manger",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "do",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "simple-gifts",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "do",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "the-water-is-wide",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "do",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

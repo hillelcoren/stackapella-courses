@@ -16,7 +16,7 @@ quote: Leaning, leaning, Safe and secure from all alarms
 quoteSource: sowing1889
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: leaning on the everlasting arms | leaning on the everlasting arms lyrics | leaning on the everlasting arms satb | leaning on the everlasting arms alto part | leaning on the everlasting arms harmony | leaning on the everlasting arms tenor part | leaning on the everlasting arms bass part | leaning on the everlasting arms sheet music | leaning on the everlasting arms history | who wrote leaning on the everlasting arms | what a fellowship what a joy divine | leaning on the everlasting arms bible verse
 original: Sowing and Reaping (Harrisburg, 1889), p. 26, Internet Archive | https://archive.org/details/sowingreapinghymkurz || The Glad Evangel (Dalton, 1887), No. 1, reproduced at the Hymnology Archive | https://www.hymnologyarchive.com/leaning-on-the-everlasting-arms
 ---

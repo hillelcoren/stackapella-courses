@@ -2,7 +2,7 @@
 title: O for a Thousand Tongues to Sing: voces SATB, letra e historia
 description: O for a Thousand Tongues to Sing a cuatro voces (SATB): ensaya soprano, contralto, tenor o bajo, con la letra de Charles Wesley explicada en español.
 lead: El himno de Charles Wesley de 1740, escrito para el aniversario de su conversión, con la melodía Azmon. Cinco estrofas en las cuatro voces del propio Lowell Mason, con la letra en todas las voces.
-translatedFrom: 85820979e348
+translatedFrom: df0063ea5d2b
 words: Charles Wesley (1707 a 1788)
 tune: Carl Gotthelf Gläser (muerto en 1829), arreglo de Lowell Mason (1792 a 1872)
 tuneName: AZMON
@@ -17,7 +17,7 @@ quote: He breaks the power of canceled sin, He sets the prisoner free
 quoteSource: mh1905
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: o for a thousand tongues to sing en español | o for a thousand tongues to sing letra en español | mil voces para celebrar | mil voces para celebrar himno historia | quisiera yo con lenguas mil | himno charles wesley mil voces | o for a thousand tongues a cuatro voces | mil voces para celebrar partitura | azmon himno | himnos metodistas charles wesley
 original: Hymns and Sacred Poems (Londres, 1740), p. 120, Internet Archive | https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1740/page/n135 || Songs of Zion (Nueva York, 1851), p. 152, Internet Archive | https://archive.org/details/songsofzionmanua00amer
 ---

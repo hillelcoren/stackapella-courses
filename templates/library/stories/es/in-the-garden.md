@@ -2,7 +2,7 @@
 title: In the Garden: voces SATB, letra explicada e historia
 description: In the Garden (I Come to the Garden Alone) a cuatro voces (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con la letra explicada y su historia.
 lead: La canción evangélica de C. Austin Miles, de 1912, "I come to the garden alone", con su estribillo "And he walks with me". Cantamos las tres estrofas, con la voz de contralto y el estribillo del propio Miles.
-translatedFrom: 95a6cbc87577
+translatedFrom: 60ce226e03c2
 words: C. Austin Miles (1868 a 1946), 1912
 tune: C. Austin Miles, 1912
 tuneName: GARDEN
@@ -17,7 +17,7 @@ quote: I come to the garden alone, While the dew is still on the roses
 quoteSource: gm1912
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: in the garden himno | in the garden letra en español | i come to the garden alone letra en español | and he walks with me and he talks with me traducción | in the garden significado | in the garden himno historia | in the garden a cuatro voces | in the garden contralto | in the garden tenor | himnos de pascua a cuatro voces | a solas al huerto yo voy himno | a solas al huerto yo voy en inglés
 original: The Gospel Message No. 2 (Filadelfia, 1912), n.º 45, Internet Archive | https://archive.org/details/gospelmessage00hall
 ---

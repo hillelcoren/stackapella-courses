@@ -16,7 +16,7 @@ quote: Mortals, join the mighty chorus Which the morning stars began
 quoteSource: h1911
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: joyful joyful we adore thee | joyful joyful we adore thee lyrics | joyful joyful we adore thee satb | joyful joyful we adore thee alto part | joyful joyful we adore thee harmony | joyful joyful we adore thee tenor part | joyful joyful we adore thee bass part | joyful joyful we adore thee sheet music | joyful joyful we adore thee meaning | joyful joyful we adore thee history | who wrote joyful joyful we adore thee | joyful joyful hymn | hymn to joy satb
 original: The Hymnal (Philadelphia, 1911), No. 115, Internet Archive | https://archive.org/details/hyprech00pres/page/n122 || The Poems of Henry van Dyke (Scribner's, 1911), p. 332, Internet Archive | https://archive.org/details/poemsofhenryva00vand
 ---

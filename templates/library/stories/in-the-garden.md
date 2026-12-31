@@ -16,7 +16,7 @@ quote: I come to the garden alone, While the dew is still on the roses
 quoteSource: gm1912
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: in the garden hymn | in the garden lyrics | i come to the garden alone | i come to the garden alone lyrics | and he walks with me and he talks with me | in the garden satb | in the garden alto part | in the garden hymn harmony | in the garden tenor part | in the garden hymn sheet music | in the garden hymn meaning | who wrote in the garden | in the garden hymn history | in the garden hymn bible verse
 original: The Gospel Message No. 2 (Philadelphia, 1912), No. 45, Internet Archive | https://archive.org/details/gospelmessage00hall
 ---

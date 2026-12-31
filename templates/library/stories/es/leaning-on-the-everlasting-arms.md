@@ -2,7 +2,7 @@
 title: Leaning on the Everlasting Arms: voces SATB, letra e historia
 description: Leaning on the Everlasting Arms a cuatro voces (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con la letra explicada y la carta que le dio origen.
 lead: El himno evangélico de Elisha Hoffman y Anthony Showalter, de 1887, conocido también como What a Fellowship. Cantamos las tres estrofas en las cuatro voces de Showalter, con la respuesta de tenores y bajos en el estribillo.
-translatedFrom: be92763bc9ad
+translatedFrom: ae661f6e91bb
 words: Elisha A. Hoffman (1839 a 1929), las estrofas; Anthony J. Showalter (1858 a 1924), el estribillo
 tune: Anthony J. Showalter, copyright de 1887
 tuneName: SHOWALTER
@@ -17,7 +17,7 @@ quote: Leaning, leaning, Safe and secure from all alarms
 quoteSource: sowing1889
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: leaning on the everlasting arms | leaning on the everlasting arms letra en español | leaning on the everlasting arms significado | leaning on the everlasting arms traducción | leaning on the everlasting arms historia | leaning on the everlasting arms a cuatro voces | leaning on the everlasting arms contralto | leaning on the everlasting arms tenor | what a fellowship letra en español | himno de la noche del cazador | los brazos eternos himno | dulce comunión himno historia | dulce comunión himno en inglés
 original: Sowing and Reaping (Harrisburg, 1889), p. 26, Internet Archive | https://archive.org/details/sowingreapinghymkurz || The Glad Evangel (Dalton, 1887), n.º 1, reproducido en el Hymnology Archive | https://www.hymnologyarchive.com/leaning-on-the-everlasting-arms
 ---

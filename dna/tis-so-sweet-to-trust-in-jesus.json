@@ -1,0 +1,99 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "tis-so-sweet-to-trust-in-jesus",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 63,
+    "high": 75,
+    "semitones": 12
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 60,
+    "scotchSnaps": 0,
+    "dottedPairs": 7,
+    "syncopations": 0
+  },
+  "phraseEndHold": 1.88,
+  "climaxAt": 0.17,
+  "opening": [
+    "mi",
+    "re",
+    "do",
+    "ti"
+  ],
+  "ending": [
+    "do",
+    "ti",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 38,
+    "parts": {
+      "soprano": 38,
+      "alto": 19,
+      "tenor": 30,
+      "bass": 40
+    }
+  },
+  "kin": [
+    {
+      "id": "ye-banks-and-braes",
+      "kind": "sharedRun",
+      "notes": 10,
+      "solfa": [
+        "re",
+        "mi",
+        "sol",
+        "mi",
+        "re",
+        "do",
+        "re",
+        "mi",
+        "re",
+        "do"
+      ],
+      "beat": 39.0,
+      "theirBeat": 2.0
+    },
+    {
+      "id": "annie-laurie",
+      "kind": "sharedRun",
+      "notes": 10,
+      "solfa": [
+        "do",
+        "re",
+        "mi",
+        "re",
+        "do",
+        "ti",
+        "la",
+        "do",
+        "la",
+        "sol"
+      ],
+      "beat": 13.0,
+      "theirBeat": 20.0
+    }
+  ]
+}

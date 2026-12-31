@@ -2,7 +2,7 @@
 title: 'Tis So Sweet to Trust in Jesus: voces SATB, letra e historia
 description: 'Tis So Sweet to Trust in Jesus a cuatro voces (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con la letra explicada en español y su historia.
 lead: El himno de confianza de Louisa Stead, impreso en 1881, con la melodía que William Kirkpatrick le puso en 1882. Cantamos las cuatro estrofas y el estribillo en las cuatro voces de Kirkpatrick.
-translatedFrom: 3678792b6fe5
+translatedFrom: 4bd20d9e8a12
 words: Louisa M. R. Stead (1846 a 1917), impresa en 1881; no se dice quién escribió el estribillo
 tune: William J. Kirkpatrick (1838 a 1921), 1882
 meter: 8.7.8.7 con estribillo
@@ -16,7 +16,7 @@ quote: Jesus, Jesus, how I trust him; How I've prov'd him o'er and o'er.
 quoteSource: triumph1882
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: tis so sweet to trust in jesus | tis so sweet to trust in jesus letra en español | tis so sweet to trust in jesus significado | tis so sweet to trust in jesus traducción | tis so sweet to trust in jesus historia | tis so sweet to trust in jesus a cuatro voces | tis so sweet to trust in jesus contralto | tis so sweet to trust in jesus tenor | himnos cristianos a cuatro voces | louisa stead himno | oh cuán dulce es fiar en cristo himno | oh cuán dulce es fiar en cristo en inglés
 original: Guide to Holiness, vol. 67 (Nueva York, 1881), p. 48, "Just Trusting", Internet Archive | https://archive.org/details/guide-to-holiness-77-78 || Songs of Triumph (Filadelfia, 1882), n.º 46, Internet Archive | https://archive.org/details/songsoftriumphad00insk
 ---

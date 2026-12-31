@@ -16,7 +16,7 @@ quote: Praise God, from whom all blessings flow; Praise Him, all creatures here 
 quoteSource: h1911
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: doxology | doxology lyrics | doxology satb | praise god from whom all blessings flow | praise god from whom all blessings flow lyrics | doxology alto part | doxology harmony | doxology tenor part | doxology bass part | doxology sheet music | old hundredth satb | old 100th | who wrote the doxology | doxology meaning
 original: Harmonia Sacra, the Second Book (London, 1693), p. 33, Internet Archive | https://archive.org/details/bim_early-english-books-1641-1700_harmonia-sacra-the-s_playford-henry_1693 || Hymns Ancient and Modern (London, 1875 edition), Hymn 166, Internet Archive | https://archive.org/details/hymnsancientmode00monk
 ---

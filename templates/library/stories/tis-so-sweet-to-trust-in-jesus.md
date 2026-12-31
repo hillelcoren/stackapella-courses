@@ -15,7 +15,7 @@ quote: Jesus, Jesus, how I trust him; How I've prov'd him o'er and o'er.
 quoteSource: triumph1882
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: tis so sweet to trust in jesus | tis so sweet to trust in jesus lyrics | tis so sweet to trust in jesus satb | tis so sweet to trust in jesus alto part | tis so sweet to trust in jesus harmony | tis so sweet to trust in jesus tenor part | tis so sweet to trust in jesus sheet music | tis so sweet to trust in jesus story | tis so sweet to trust in jesus history | who wrote tis so sweet to trust in jesus | tis so sweet hymn | louisa stead
 original: Guide to Holiness, vol. 67 (New York, 1881), p. 48, "Just Trusting", Internet Archive | https://archive.org/details/guide-to-holiness-77-78 || Songs of Triumph (Philadelphia, 1882), No. 46, Internet Archive | https://archive.org/details/songsoftriumphad00insk
 ---

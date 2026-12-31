@@ -16,7 +16,7 @@ quote: Standing on the promises that cannot fail, When the howling storms of dou
 quoteSource: spl1886
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: standing on the promises | standing on the promises lyrics | standing on the promises of god | standing on the promises of christ my king | standing on the promises of god lyrics | standing on the promises satb | standing on the promises alto part | standing on the promises harmony | standing on the promises tenor part | standing on the promises bass part | standing on the promises sheet music | standing on the promises meaning | standing on the promises bible verse | who wrote standing on the promises
 original: Songs of Perfect Love (Philadelphia, 1886), No. 120, p. 101, Internet Archive | https://archive.org/details/songsofperfectlo00cart
 ---

@@ -2,7 +2,7 @@
 title: Standing on the Promises: voces SATB, letra explicada
 description: Standing on the Promises a cuatro voces (SATB): ensaya soprano, contralto, tenor o bajo, con la letra explicada, el eco del estribillo y su historia.
 lead: El animado himno evangélico de R. Kelso Carter, de 1886, en sus propias cuatro voces. La soprano sostiene "Standing, standing" y las demás voces contestan por debajo. Cantamos cuatro de las cinco estrofas.
-translatedFrom: 9ca2c9fe1161
+translatedFrom: b657a01d8044
 words: R. Kelso Carter (1849 a 1928), 1886
 tune: R. Kelso Carter, 1886
 tuneName: PROMISES
@@ -17,7 +17,7 @@ quote: Standing on the promises that cannot fail, When the howling storms of dou
 quoteSource: spl1886
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: standing on the promises en español | standing on the promises letra en español | todas las promesas del señor jesús himno | todas las promesas del señor jesús en inglés | las promesas de jesús himno | firme en las promesas himno | standing on the promises traducción | standing on the promises a cuatro voces | standing on the promises contralto | standing on the promises tenor | himnos evangélicos a cuatro voces
 original: Songs of Perfect Love (Filadelfia, 1886), n.º 120, p. 101, Internet Archive | https://archive.org/details/songsofperfectlo00cart
 ---
