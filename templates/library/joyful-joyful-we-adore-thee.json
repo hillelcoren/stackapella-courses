@@ -20,14 +20,14 @@
  "tempo": 100,
  "key": "G",
  "credits": {
-  "words": "Henry van Dyke (1907, published 1911)",
+  "words": "Henry van Dyke (1907; in a hymnal, 1911)",
   "tune": "Ludwig van Beethoven, Symphony No. 9 (1824)",
   "arrangement": "Stackapella"
  },
  "licence": {
-  "words": "public domain: Henry van Dyke died 1933 (1852-1933, hymnologyarchive.com; library catalogue heading). Sent to the editor Louis F. Benson in 1907 and published in 1911. All four verses as The Hymnal of 1911, No. 115, prints them, the version most hymnals follow (\"Opening to the sun above\", \"Flowery meadow\", \"Joyful music leads us Sunward\"), its capitals and \"Centre\" kept; van Dyke's own Poems of 1911 has \"Praising Thee their sun above\", \"Blooming meadow\" and \"lifts us sunward\"",
+  "words": "public domain: Henry van Dyke died 1933 (1852-1933, hymnologyarchive.com; library catalogue heading). Sent to the editor Louis F. Benson in 1907, reported in a church weekly, The Continent, of 17 November 1910 (hymnologyarchive.com; we could not open it), and in a hymnal in 1911, the earliest printing we have read. All four verses as The Hymnal of 1911, No. 115, prints them, the version most hymnals follow (\"Opening to the sun above\", \"Flowery meadow\", \"Joyful music leads us Sunward\"), its capitals and \"Centre\" kept; van Dyke's own Poems of 1911 has \"Praising Thee their sun above\", \"Blooming meadow\" and \"lifts us sunward\"",
   "tune": "public domain: Ludwig van Beethoven died 1827; Symphony No. 9, first performed 1824, score published 1826",
-  "arrangement": "original, written for Stackapella: the hymnals that print this tune don't name who harmonized it, so the alto, tenor and bass are ours. The tune is sung on the beat, as The Hymnal (1911) and Worship and Song (1913) print it, where Beethoven brings in the last line a beat early; it is in G, as in the 1913 book, a step below the A of 1911. Rests to breathe in come after every second line, breath marks at the others. Accepted exceptions (singable.py, app:templates:check): no rest at the middle of each pair of lines (rule 1), where the breath is a mark only; where the tune falls to its low D on \"way,\" (\"sea,\", \"Thine;\", \"strife,\") the alto sings F sharp above it, so the duet keeps the chord's third (rule C); the bass's leaps by fourths and fifths at the line ends, the alto's sixth down and the tenor's octave across a verse's rest, and the tenor's share of small moves, just under 70% (rule 5); fifths between tenor and bass across the rests; and for 2 singers a few passing chords without their third",
+  "arrangement": "original, written for Stackapella: the hymnals that print this tune don't name who harmonized it, so the alto, tenor and bass are ours. The tune is sung on the beat, as The Hymnal (1911) and Worship and Song (1913) print it, where Beethoven brings in the last line a beat early; it is in G, as in the 1913 book, a step below the A of 1911. Rests to breathe in come after every second line, breath marks at the others. Accepted exceptions (singable.py, app:templates:check): no rest at the middle of each pair of lines (rule 1), where the breath is a mark only; where the tune falls to its low D on \"way,\" (\"sea,\", \"Thine;\", \"strife,\") the alto sings F sharp above it, so the duet keeps the chord's third (rule C); the alto's sixth and the tenor's octave up to a new line after a rest (rule 5); fifths between tenor and bass across the rests; and for 2 or 3 singers a few passing chords without their third",
   "recordings": "synthesized guides",
   "checked": null,
   "source": "Words: The Hymnal, Published in 1895 and Revised in 1911 by Authority of the General Assembly of the Presbyterian Church in the United States of America, ed. Louis F. Benson (Philadelphia, 1911), No. 115, \"The Hymn to Joy\", \"Arr. from Ludwig van Beethoven, 1824\", in A, archive.org/details/hyprech00pres (leaf 123); compared with The Poems of Henry van Dyke (New York: Charles Scribner's Sons, 1911), \"Hymn of Joy, to the Music of Beethoven's Ninth Symphony\", pp. 332 and 333, archive.org/details/poemsofhenryva00vand (leaves 362 and 363). Tune: Worship and Song (Boston, 1913), No. 34, \"Arr. from Beethoven, 1826\", in G, archive.org/details/worshipsong0000benj_f1a3 (leaf 40), and the 1911 Hymnal"
@@ -342,21 +342,21 @@
   },
   {
    "beat": 24,
-   "root": 4,
-   "quality": "min",
-   "bass": null
+   "root": 7,
+   "quality": "maj",
+   "bass": 2
   },
   {
    "beat": 26,
-   "root": 9,
-   "quality": "min",
+   "root": 2,
+   "quality": "dom7",
    "bass": null
   },
   {
    "beat": 27,
    "root": 7,
    "quality": "maj",
-   "bass": null
+   "bass": 2
   },
   {
    "beat": 28,
@@ -480,21 +480,21 @@
   },
   {
    "beat": 56,
-   "root": 4,
-   "quality": "min",
-   "bass": null
+   "root": 7,
+   "quality": "maj",
+   "bass": 2
   },
   {
    "beat": 58,
-   "root": 9,
-   "quality": "min",
+   "root": 2,
+   "quality": "dom7",
    "bass": null
   },
   {
    "beat": 59,
    "root": 7,
    "quality": "maj",
-   "bass": null
+   "bass": 2
   },
   {
    "beat": 60,
@@ -612,21 +612,21 @@
   },
   {
    "beat": 88,
-   "root": 4,
-   "quality": "min",
-   "bass": null
+   "root": 7,
+   "quality": "maj",
+   "bass": 2
   },
   {
    "beat": 90,
-   "root": 9,
-   "quality": "min",
+   "root": 2,
+   "quality": "dom7",
    "bass": null
   },
   {
    "beat": 91,
    "root": 7,
    "quality": "maj",
-   "bass": null
+   "bass": 2
   },
   {
    "beat": 92,
@@ -750,21 +750,21 @@
   },
   {
    "beat": 120,
-   "root": 4,
-   "quality": "min",
-   "bass": null
+   "root": 7,
+   "quality": "maj",
+   "bass": 2
   },
   {
    "beat": 122,
-   "root": 9,
-   "quality": "min",
+   "root": 2,
+   "quality": "dom7",
    "bass": null
   },
   {
    "beat": 123,
    "root": 7,
    "quality": "maj",
-   "bass": null
+   "bass": 2
   },
   {
    "beat": 124,
@@ -882,21 +882,21 @@
   },
   {
    "beat": 152,
-   "root": 4,
-   "quality": "min",
-   "bass": null
+   "root": 7,
+   "quality": "maj",
+   "bass": 2
   },
   {
    "beat": 154,
-   "root": 9,
-   "quality": "min",
+   "root": 2,
+   "quality": "dom7",
    "bass": null
   },
   {
    "beat": 155,
    "root": 7,
    "quality": "maj",
-   "bass": null
+   "bass": 2
   },
   {
    "beat": 156,
@@ -1020,21 +1020,21 @@
   },
   {
    "beat": 184,
-   "root": 4,
-   "quality": "min",
-   "bass": null
+   "root": 7,
+   "quality": "maj",
+   "bass": 2
   },
   {
    "beat": 186,
-   "root": 9,
-   "quality": "min",
+   "root": 2,
+   "quality": "dom7",
    "bass": null
   },
   {
    "beat": 187,
    "root": 7,
    "quality": "maj",
-   "bass": null
+   "bass": 2
   },
   {
    "beat": 188,
@@ -1152,21 +1152,21 @@
   },
   {
    "beat": 216,
-   "root": 4,
-   "quality": "min",
-   "bass": null
+   "root": 7,
+   "quality": "maj",
+   "bass": 2
   },
   {
    "beat": 218,
-   "root": 9,
-   "quality": "min",
+   "root": 2,
+   "quality": "dom7",
    "bass": null
   },
   {
    "beat": 219,
    "root": 7,
    "quality": "maj",
-   "bass": null
+   "bass": 2
   },
   {
    "beat": 220,
@@ -1290,21 +1290,21 @@
   },
   {
    "beat": 248,
-   "root": 4,
-   "quality": "min",
-   "bass": null
+   "root": 7,
+   "quality": "maj",
+   "bass": 2
   },
   {
    "beat": 250,
-   "root": 9,
-   "quality": "min",
+   "root": 2,
+   "quality": "dom7",
    "bass": null
   },
   {
    "beat": 251,
    "root": 7,
    "quality": "maj",
-   "bass": null
+   "bass": 2
   },
   {
    "beat": 252,
@@ -3536,14 +3536,14 @@
      {
       "beat": 24,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "Open-",
       "br": true
      },
      {
       "beat": 25,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "ing"
      },
      {
@@ -3647,7 +3647,7 @@
      {
       "beat": 43,
       "length": 1,
-      "pitch": 66,
+      "pitch": 63,
       "lyric": "of"
      },
      {
@@ -3720,14 +3720,14 @@
      {
       "beat": 56,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "Fill",
       "br": true
      },
      {
       "beat": 57,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "us"
      },
      {
@@ -3904,14 +3904,14 @@
      {
       "beat": 88,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "Cen-",
       "br": true
      },
      {
       "beat": 89,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "tre"
      },
      {
@@ -4015,7 +4015,7 @@
      {
       "beat": 107,
       "length": 1,
-      "pitch": 66,
+      "pitch": 63,
       "lyric": "ow,"
      },
      {
@@ -4088,14 +4088,14 @@
      {
       "beat": 120,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "Call",
       "br": true
      },
      {
       "beat": 121,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "us"
      },
      {
@@ -4272,14 +4272,14 @@
      {
       "beat": 152,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "O-",
       "br": true
      },
      {
       "beat": 153,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "cean--"
      },
      {
@@ -4383,7 +4383,7 @@
      {
       "beat": 171,
       "length": 1,
-      "pitch": 66,
+      "pitch": 63,
       "lyric": "in"
      },
      {
@@ -4456,14 +4456,14 @@
      {
       "beat": 184,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "Lift",
       "br": true
      },
      {
       "beat": 185,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "us"
      },
      {
@@ -4640,14 +4640,14 @@
      {
       "beat": 216,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "Broth-",
       "br": true
      },
      {
       "beat": 217,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "er--"
      },
      {
@@ -4751,7 +4751,7 @@
      {
       "beat": 235,
       "length": 1,
-      "pitch": 66,
+      "pitch": 63,
       "lyric": "the"
      },
      {
@@ -4824,14 +4824,14 @@
      {
       "beat": 248,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "In",
       "br": true
      },
      {
       "beat": 249,
       "length": 1,
-      "pitch": 64,
+      "pitch": 59,
       "lyric": "the"
      },
      {
@@ -5021,7 +5021,7 @@
      {
       "beat": 24,
       "length": 1,
-      "pitch": 59,
+      "pitch": 55,
       "lyric": "Open-",
       "br": true
      },
@@ -5034,7 +5034,7 @@
      {
       "beat": 26,
       "length": 1,
-      "pitch": 52,
+      "pitch": 54,
       "lyric": "to"
      },
      {
@@ -5132,7 +5132,7 @@
      {
       "beat": 43,
       "length": 1,
-      "pitch": 63,
+      "pitch": 59,
       "lyric": "of"
      },
      {
@@ -5205,7 +5205,7 @@
      {
       "beat": 56,
       "length": 1,
-      "pitch": 59,
+      "pitch": 55,
       "lyric": "Fill",
       "br": true
      },
@@ -5218,7 +5218,7 @@
      {
       "beat": 58,
       "length": 1,
-      "pitch": 52,
+      "pitch": 54,
       "lyric": "with"
      },
      {
@@ -5389,7 +5389,7 @@
      {
       "beat": 88,
       "length": 1,
-      "pitch": 59,
+      "pitch": 55,
       "lyric": "Cen-",
       "br": true
      },
@@ -5402,7 +5402,7 @@
      {
       "beat": 90,
       "length": 1,
-      "pitch": 52,
+      "pitch": 54,
       "lyric": "of"
      },
      {
@@ -5500,7 +5500,7 @@
      {
       "beat": 107,
       "length": 1,
-      "pitch": 63,
+      "pitch": 59,
       "lyric": "ow,"
      },
      {
@@ -5573,7 +5573,7 @@
      {
       "beat": 120,
       "length": 1,
-      "pitch": 59,
+      "pitch": 55,
       "lyric": "Call",
       "br": true
      },
@@ -5586,7 +5586,7 @@
      {
       "beat": 122,
       "length": 1,
-      "pitch": 52,
+      "pitch": 54,
       "lyric": "to"
      },
      {
@@ -5757,7 +5757,7 @@
      {
       "beat": 152,
       "length": 1,
-      "pitch": 59,
+      "pitch": 55,
       "lyric": "O-",
       "br": true
      },
@@ -5770,7 +5770,7 @@
      {
       "beat": 154,
       "length": 1,
-      "pitch": 52,
+      "pitch": 54,
       "lyric": "depth"
      },
      {
@@ -5868,7 +5868,7 @@
      {
       "beat": 171,
       "length": 1,
-      "pitch": 63,
+      "pitch": 59,
       "lyric": "in"
      },
      {
@@ -5941,7 +5941,7 @@
      {
       "beat": 184,
       "length": 1,
-      "pitch": 59,
+      "pitch": 55,
       "lyric": "Lift",
       "br": true
      },
@@ -5954,7 +5954,7 @@
      {
       "beat": 186,
       "length": 1,
-      "pitch": 52,
+      "pitch": 54,
       "lyric": "to"
      },
      {
@@ -6125,7 +6125,7 @@
      {
       "beat": 216,
       "length": 1,
-      "pitch": 59,
+      "pitch": 55,
       "lyric": "Broth-",
       "br": true
      },
@@ -6138,7 +6138,7 @@
      {
       "beat": 218,
       "length": 1,
-      "pitch": 52,
+      "pitch": 54,
       "lyric": "love"
      },
      {
@@ -6236,7 +6236,7 @@
      {
       "beat": 235,
       "length": 1,
-      "pitch": 63,
+      "pitch": 59,
       "lyric": "the"
      },
      {
@@ -6309,7 +6309,7 @@
      {
       "beat": 248,
       "length": 1,
-      "pitch": 59,
+      "pitch": 55,
       "lyric": "In",
       "br": true
      },
@@ -6322,7 +6322,7 @@
      {
       "beat": 250,
       "length": 1,
-      "pitch": 52,
+      "pitch": 54,
       "lyric": "tri-"
      },
      {
@@ -6506,26 +6506,26 @@
      {
       "beat": 24,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "Open-",
       "br": true
      },
      {
       "beat": 25,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "ing"
      },
      {
       "beat": 26,
       "length": 1,
-      "pitch": 45,
+      "pitch": 50,
       "lyric": "to"
      },
      {
       "beat": 27,
       "length": 1,
-      "pitch": 43,
+      "pitch": 50,
       "lyric": "the"
      },
      {
@@ -6690,26 +6690,26 @@
      {
       "beat": 56,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "Fill",
       "br": true
      },
      {
       "beat": 57,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "us"
      },
      {
       "beat": 58,
       "length": 1,
-      "pitch": 45,
+      "pitch": 50,
       "lyric": "with"
      },
      {
       "beat": 59,
       "length": 1,
-      "pitch": 43,
+      "pitch": 50,
       "lyric": "the"
      },
      {
@@ -6874,26 +6874,26 @@
      {
       "beat": 88,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "Cen-",
       "br": true
      },
      {
       "beat": 89,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "tre"
      },
      {
       "beat": 90,
       "length": 1,
-      "pitch": 45,
+      "pitch": 50,
       "lyric": "of"
      },
      {
       "beat": 91,
       "length": 1,
-      "pitch": 43,
+      "pitch": 50,
       "lyric": "un-"
      },
      {
@@ -7058,26 +7058,26 @@
      {
       "beat": 120,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "Call",
       "br": true
      },
      {
       "beat": 121,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "us"
      },
      {
       "beat": 122,
       "length": 1,
-      "pitch": 45,
+      "pitch": 50,
       "lyric": "to"
      },
      {
       "beat": 123,
       "length": 1,
-      "pitch": 43,
+      "pitch": 50,
       "lyric": "re-"
      },
      {
@@ -7242,26 +7242,26 @@
      {
       "beat": 152,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "O-",
       "br": true
      },
      {
       "beat": 153,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "cean--"
      },
      {
       "beat": 154,
       "length": 1,
-      "pitch": 45,
+      "pitch": 50,
       "lyric": "depth"
      },
      {
       "beat": 155,
       "length": 1,
-      "pitch": 43,
+      "pitch": 50,
       "lyric": "of"
      },
      {
@@ -7426,26 +7426,26 @@
      {
       "beat": 184,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "Lift",
       "br": true
      },
      {
       "beat": 185,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "us"
      },
      {
       "beat": 186,
       "length": 1,
-      "pitch": 45,
+      "pitch": 50,
       "lyric": "to"
      },
      {
       "beat": 187,
       "length": 1,
-      "pitch": 43,
+      "pitch": 50,
       "lyric": "the"
      },
      {
@@ -7610,26 +7610,26 @@
      {
       "beat": 216,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "Broth-",
       "br": true
      },
      {
       "beat": 217,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "er--"
      },
      {
       "beat": 218,
       "length": 1,
-      "pitch": 45,
+      "pitch": 50,
       "lyric": "love"
      },
      {
       "beat": 219,
       "length": 1,
-      "pitch": 43,
+      "pitch": 50,
       "lyric": "binds"
      },
      {
@@ -7794,26 +7794,26 @@
      {
       "beat": 248,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "In",
       "br": true
      },
      {
       "beat": 249,
       "length": 1,
-      "pitch": 52,
+      "pitch": 50,
       "lyric": "the"
      },
      {
       "beat": 250,
       "length": 1,
-      "pitch": 45,
+      "pitch": 50,
       "lyric": "tri-"
      },
      {
       "beat": 251,
       "length": 1,
-      "pitch": 43,
+      "pitch": 50,
       "lyric": "umph--"
      },
      {
