@@ -4,7 +4,7 @@ description: Der Mond ist aufgegangen (The Moon Has Risen): the German lyrics wi
 lead: Der Mond ist aufgegangen, the moon has risen, is the evening song many Germans know from childhood. Here are the German words with a plain translation, help with saying them, and the parts to sing.
 words: Matthias Claudius (1740 to 1815)
 tune: Johann Abraham Peter Schulz (1747 to 1800), first printed in 1790
-meter: 7.7.8.7.7.8
+meter: 7.7.6.7.7.8
 earliestPrinting: Musen Almanach oder Poetische Blumenlese für das Jahr 1779, edited by Johann Heinrich Voß (Hamburg, 1778)
 earliestPrintingSource: canterbury
 language: German
@@ -20,11 +20,11 @@ reviewed: false
 searches: der mond ist aufgegangen lyrics | der mond ist aufgegangen translation | der mond ist aufgegangen english | der mond ist aufgegangen meaning | the moon has risen german lullaby | abendlied matthias claudius translation | der mond ist aufgegangen sheet music | der mond ist aufgegangen satb | german evening song | german lullaby lyrics
 ---
 
-Der Mond ist aufgegangen is a German evening song: a poem by Matthias Claudius, who called it "Abendlied", evening song, with a tune by Johann Abraham Peter Schulz [^asmus1782][^imslp]. It looks at the moon over a misty meadow, thinks about how little we see, and ends with a prayer for a quiet night, "and our sick neighbor too". The words were in print by 1778 and the tune in 1790 [^canterbury][^imslp]. We sing verses 1, 2, 3 and the last of seven, in German. The harmony is a plain one of our own. It isn't Max Reger's setting, which many German choirs know.
+Der Mond ist aufgegangen is a German evening song: a poem by Matthias Claudius, who called it "Abendlied", evening song, with a tune by Johann Abraham Peter Schulz [^asmus1782][^imslp]. It looks at the moon over a misty meadow, thinks about how little we see, and ends with a prayer for a quiet night, "and our sick neighbor too". The words were in print by 1778 and the tune in 1790 [^canterbury][^imslp]. We sing verses 1, 2, 3 and the last of seven, in German. The harmony is a plain one of our own. It isn't Max Reger's setting.
 
 ## Where it comes from
 
-**A poet with a newspaper.** Matthias Claudius was a pastor's son from Reinfeld in Holstein. From 1771 he edited the literary pages of the *Wandsbecker Bote*, the Wandsbeck messenger, a paper from a small place near Hamburg [^hymnary]. He later collected his writings as *Asmus*, "or complete works of the Wandsbeck messenger" [^liedernet].
+**A poet with a newspaper.** Matthias Claudius was a pastor's son from Reinfeld in Holstein. From 1771 he edited the literary pages of the *Wandsbecker Bote*, the Wandsbeck messenger, a paper from a small place near Hamburg [^julian]. He later collected his writings as *Asmus*, "or complete works of the Wandsbeck messenger" [^liedernet].
 
 **In print.** The poem came out in Hamburg in 1778, in a yearly book of verse for 1779 that Johann Heinrich Voß edited [^canterbury][^liedernet]. Johann Gottfried Herder put its first five verses into his *Volkslieder*, folk songs, in 1779 [^liedernet]. Claudius printed all seven in the fourth part of *Asmus*, usually dated 1782 [^asmus1782][^liedernet].
 
@@ -32,13 +32,13 @@ Der Mond ist aufgegangen is a German evening song: a poem by Matthias Claudius, 
 
 **The tune.** Schulz published it in Berlin in 1790, in the third part of his *Lieder im Volkston*, songs in the manner of the people [^imslp]. Other composers had set the poem before him, among them Johann Friedrich Reichardt [^liedernet]. It is Schulz's tune that the songbooks of 1914, 1915 and 1917 print [^boese1914][^peters1915][^werckmeister1917].
 
-**Myth and record.** Often told: Claudius wrote the poem in Darmstadt in 1762, on a footpath by the river. What the record shows: the same reference book that passes this on says that he got his post in Hesse-Darmstadt in 1776 [^hymnary]. So the date can't be right. Old songbooks date the words 1773 or 1778, and we have found no document that says where they were written [^boese1914][^peters1915].
+**Where was it written?** The tradition is that Claudius wrote the poem in Darmstadt, on a footpath by the river [^julian]. He did have a post there from 1776, was ill there in 1777, and then went back to Wandsbeck [^julian]. The poem was in print by 1778, so the story is possible [^canterbury]. But we have found no document that says where he wrote it. If you see the year 1762, it is a slip: the printed dictionary that passes the story on has "1766/7", probably meant as 1776/7 [^julian].
 
 ### Timeline
 
 - 1778: The poem is printed in Hamburg, in a book of verse for 1779 [^canterbury]
 - 1779: Herder includes five verses in his Volkslieder [^liedernet]
-- 1782: Claudius prints all seven in the fourth part of Asmus [^asmus1782]
+- 1782: Claudius prints all seven in the fourth part of Asmus [^asmus1782][^julian]
 - 1790: Schulz publishes the tune in Berlin [^imslp]
 - 1816: Franz Schubert sets five verses to music of his own [^liedernet]
 - 1855: Catherine Winkworth translates it as "The moon hath risen on high" [^winkworth]
@@ -77,7 +77,7 @@ How still the world is,
 > und in der Dämmrung Hülle
 and, wrapped in twilight,
 > so traulich und so hold
-as homely and as dear
+as cozy and as dear
 > als eine stille Kammer,
 as a quiet room
 > wo ihr des Tages Jammer
@@ -122,29 +122,31 @@ and our sick neighbor too.
 **Saying the German.** These are rough guides for English speakers:
 
 - "St" at the start of a word is "sht": "steht" is "shtayt", "stille" is "SHTILL-uh". "Schw" is "shv": "schwarz" is "shvarts".
-- "W" is an English v: "Wald" is "valt", "Welt" is "velt". The "v" of "verschlafen" is an f.
+- "W" is an English v: "wie" is "vee", "Welt" is "velt". The "v" of "verschlafen" is an f.
 - "Ei" rhymes with "eye": "weiße" is "VICE-uh". "Ie" is "ee": "Wiesen" is "VEE-zen".
+- "J" is an English y: "Jammer" is "YAH-mer". An "s" before a vowel buzzes like z: "so" is "zoh", "Seht" is "zayt".
+- A "d" at the end of a word sounds like t: "und" is "oont", "Wald" is "valt". "Eu" is "oy": "euch" is "oykh", with the soft ch.
 - "Ch" after a, o or u is made at the back of the throat, like the end of Scottish "loch": "doch", "Sachen", "auch". In "nicht" and "euch" it is softer, close to the h of "huge".
 - For the "ü" of "Hülle" and "Brüder", say "ee" with your lips rounded. For the "ö" of "schön", say "ay" with rounded lips.
 
 ## Versions and other words
 
-- **"Nachbar" or "Nachbarn":** Claudius has one sick neighbor, "unsern kranken Nachbar" [^asmus1782]. A songbook of 1917 has several, "Nachbarn", and so do many singers [^werckmeister1917]. We sing the one.
+- **"Nachbar" or "Nachbarn":** Claudius has one sick neighbor, "unsern kranken Nachbar" [^asmus1782]. A songbook of 1917 has several, "Nachbarn" [^werckmeister1917]. We sing the one.
 - **The verses we leave out:** in 4 the poet says that we proud people know very little and spin castles in the air. In 5 he asks to become simple, like children. In 6 he asks for a gentle death [^liedernet].
 - **"Wunderbar":** in our notes, and in the books of 1914 and 1917, the last word is two short notes and a long one [^boese1914][^werckmeister1917]. A choir book of 1915 has it slower [^peters1915].
-- **In English:** Catherine Winkworth's "The moon hath risen on high", from 1855, is a fine poem, but most of its lines are a syllable shorter than the German [^winkworth]. You would need to slur notes to fit it to this tune.
-- **Max Reger's setting:** it is a different arrangement of the same tune [^imslp]. If your choir has it in its folders, don't mix the two: the lower parts don't agree.
+- **In English:** Catherine Winkworth's "The moon hath risen on high", from 1855, is a fine poem, but it has another meter: most lines are a syllable shorter than the German, and the third is longer [^winkworth]. It doesn't fit this tune as it stands.
+- **Max Reger's setting:** it is a different arrangement of the same tune [^imslp]. If your choir has it in its folders, don't mix the two: the harmony is his, not ours.
 
 ## Did you know?
 
-- Claudius set the last two verses apart from the first five with three little stars, printed as a triangle [^asmus1782]. Herder and Schubert stopped at those stars [^liedernet].
+- Claudius set the last two verses apart from the first five with three little stars, printed as a triangle [^asmus1782]. Herder and Schubert have only the five verses before them [^liedernet].
 - In the book of verse for 1779, verse 6 ends "Du lieber treuer frommer Gott", you dear, true, gentle God. Claudius later changed it to "Du unser Herr und unser Gott", you our Lord and our God [^liedernet].
 
 ## Singing it
 
 - [Soprano](/songs/der-mond-ist-aufgegangen/soprano): you have the tune, from F up to D, most often on A. There are only six different notes. The top D comes on "Sternlein" and "Wiesen": let it float.
 - [Alto](/songs/der-mond-ist-aufgegangen/alto): you sing below the tune, mostly on F and E. The very last note of each verse goes down to a low A.
-- [Tenor](/songs/der-mond-ist-aufgegangen/tenor): you move between A and C most of the time. At "wunderbar" you go down to a low C.
+- [Tenor](/songs/der-mond-ist-aufgegangen/tenor): you move mostly between A and C, with many Fs below. At "wunderbar" you go down to a low C.
 - [Bass](/songs/der-mond-ist-aufgegangen/bass): F and C are your home notes. Save the low F for the last note of the verse.
 
 ## Questions
@@ -176,7 +178,7 @@ Say "OWF-guh-gahng-un", with the weight on the first syllable, which rhymes with
 - [^asmus1782]: Matthias Claudius, *Asmus omnia sua secum portans*, part IV, pp. 57 and 58; facsimile on Wikimedia Commons. https://commons.wikimedia.org/wiki/File:De_ASSOP_IV_071.jpg
 - [^canterbury]: "Der Mond ist aufgegangen", *The Canterbury Dictionary of Hymnology*, opening of the article. https://hymnology.hymnsam.co.uk/d/der-mond-ist-aufgegangen
 - [^liedernet]: "Der Mond ist aufgegangen", LiederNet, with the text checked against the printings of 1779 and 1782 and a list of settings. https://www.lieder.net/lieder/get_text.html?TextId=3844
-- [^hymnary]: "Matthias Claudius", from John Julian's *Dictionary of Hymnology*, Hymnary.org. https://hymnary.org/person/Claudius_M
+- [^julian]: John Julian (ed.), *A Dictionary of Hymnology* (London: John Murray, 1907), "Claudius, Matthias", pp. 236 and 237; facsimile, image n259. https://archive.org/details/b24850998
 - [^hymnary-text]: "Der Mond ist aufgegangen", Hymnary.org. https://hymnary.org/text/der_mond_ist_aufgegangen
 - [^imslp]: "Lieder im Volkston (Schulz)", IMSLP, with the date and contents of part 3 and a list of arrangements. https://imslp.org/wiki/Lieder_im_Volkston_(Schulz,_Johann_Abraham_Peter)
 - [^boese1914]: Georg Böse, *Volkslieder für Heim und Wanderung* (Berlin, 1914), No. 104, p. 88; facsimile, image n103. https://archive.org/details/BoeseVolkslfHuWBerlin1914
