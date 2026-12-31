@@ -6,7 +6,7 @@ words: Henry van Dyke (1852 a 1933), escrita a más tardar en 1907
 tune: Ludwig van Beethoven (1770 a 1827), del final de su Sinfonía n.º 9, estrenada en 1824
 tuneName: HYMN TO JOY
 meter: 8.7.8.7 D
-earliestPrinting: la letra del himno, 1911, The Poems of Henry van Dyke (Scribner's), y el mismo año en The Hymnal de la Iglesia presbiteriana, con la melodía; son las páginas más antiguas que hemos visto
+earliestPrinting: la letra del himno, 1911, The Poems of Henry van Dyke (Scribner's), y el mismo año en The Hymnal de la Iglesia presbiteriana, con la melodía; son las páginas más antiguas que hemos visto; según el Hymnology Archive, la letra salió en un periódico religioso, The Continent, el 17 de noviembre de 1910
 earliestPrintingSource: poems1911
 language: inglés (el poema de Schiller en la sinfonía está en alemán)
 origin: Viena (la melodía); Estados Unidos (la letra del himno)
@@ -19,7 +19,7 @@ updated: 2026-12-31
 checked: 2026-11-13
 reviewed: true
 searches: himno a la alegría | himno a la alegría letra | himno a la alegría voces | himno a la alegría partitura coro | oda a la alegría | himno a la alegría historia | himno a la alegría significado | quién escribió el himno a la alegría | himno a la alegría himno europeo
-translatedFrom: 5981ab57b615
+translatedFrom: 595416d87922
 original: The Poems of Henry van Dyke (Scribner's, 1911), Internet Archive | https://archive.org/details/cu31924021507672
 ---
 
@@ -41,7 +41,7 @@ Ode to Joy (el "Himno a la alegría") es la melodía del último movimiento de l
 
 **La letra de van Dyke.** Henry van Dyke fue pastor presbiteriano, profesor de literatura inglesa en Princeton y, más tarde, ministro plenipotenciario de Estados Unidos en los Países Bajos [^tvd][^hymnarchive][^statehist]. Se conserva un manuscrito del himno entre los papeles de su amigo Louis F. Benson, el himnólogo que preparó la edición revisada de The Hymnal de la Iglesia presbiteriana, publicada en 1911; lleva una fecha de 1907 escrita a lápiz [^hymnarchive][^tvd][^h1911]. En una carta a Benson, van Dyke escribió que el himno "se escribió con la música presente en todo momento" [^hymnarchive].
 
-Según el Hymnology Archive, la letra salió en un periódico religioso, The Continent, el 17 de noviembre de 1910; no hemos visto esa página [^hymnarchive]. En 1911 la publicaron dos libros. The Poems of Henry van Dyke, de Scribner's, la titula "Hymn of Joy" (himno de gozo), "To the Music of Beethoven's Ninth Symphony" (con la música de la Novena Sinfonía de Beethoven): cuatro estrofas de ocho versos, fechadas en 1908 [^poems1911][^hymnarchive]. The Hymnal de la Iglesia presbiteriana la pone como n.º 115 con "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", y la firma "Rev. Henry van Dyke, 1907"; el ejemplar escaneado es el del propio Benson [^h1911][^hymnarchive]. Así que los dos libros discrepan en un año. The Hymnal for American Youth, de 1919, que tomó la letra "From Poems of Henry van Dyke" con permiso de Scribner's, sigue la fecha de 1908 del libro; la fecha a lápiz del manuscrito favorece 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. El texto del himnario, no el del libro de poemas, es el que acabó imprimiendo la mayoría de los himnarios [^hymnarchive].
+Según el Hymnology Archive, la letra salió en un periódico religioso, The Continent, el 17 de noviembre de 1910; no hemos visto esa página [^hymnarchive]. En 1911 salió en dos libros. The Poems of Henry van Dyke, de Scribner's, la titula "Hymn of Joy" (himno de gozo), "To the Music of Beethoven's Ninth Symphony" (con la música de la Novena Sinfonía de Beethoven): cuatro estrofas de ocho versos, fechadas en 1908 [^poems1911][^hymnarchive]. The Hymnal de la Iglesia presbiteriana la pone como n.º 115 con "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", y la firma "Rev. Henry van Dyke, 1907"; el ejemplar escaneado es el del propio Benson [^h1911][^hymnarchive]. Así que los dos libros discrepan en un año. The Hymnal for American Youth, de 1919, que tomó la letra "From Poems of Henry van Dyke" con permiso de Scribner's, sigue la fecha de 1908 del libro; la fecha a lápiz del manuscrito favorece 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. El texto del himnario, no el del libro de poemas, es el que acabó imprimiendo la mayoría de los himnarios [^hymnarchive].
 
 ![[4]]
 

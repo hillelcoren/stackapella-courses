@@ -6,7 +6,7 @@ words: Henry van Dyke (1852 to 1933), written by 1907
 tune: Ludwig van Beethoven (1770 to 1827), from the finale of his Symphony No. 9, first performed in 1824
 tuneName: HYMN TO JOY
 meter: 8.7.8.7 D
-earliestPrinting: The hymn words, 1911, The Poems of Henry van Dyke (Scribner's), and the same year in The Hymnal of the Presbyterian Church with the tune, the earliest pages we have seen
+earliestPrinting: The hymn words, 1911, The Poems of Henry van Dyke (Scribner's), and the same year in The Hymnal of the Presbyterian Church with the tune, the earliest pages we have seen; the Hymnology Archive reports the words in a church paper, The Continent, of 17 November 1910
 earliestPrintingSource: poems1911
 language: English (Schiller's poem in the symphony is German)
 origin: Vienna (the tune); the United States (the hymn words)
@@ -40,7 +40,7 @@ Ode to Joy is the tune of the last movement of Beethoven's Ninth Symphony, first
 
 **Van Dyke's words.** Henry van Dyke was a Presbyterian minister, a Princeton professor of English literature and later the United States minister to the Netherlands [^tvd][^hymnarchive][^statehist]. A manuscript of the hymn survives in the papers of his friend Louis F. Benson, the hymnologist who edited the revised edition of the Presbyterian Church's The Hymnal, published in 1911; it carries a pencilled date in 1907 [^hymnarchive][^tvd][^h1911]. In a letter to Benson, van Dyke wrote that the hymn "was written with the music steadily in mind" [^hymnarchive].
 
-The Hymnology Archive reports the words in a church paper, The Continent, of 17 November 1910, a page we have not seen [^hymnarchive]. In 1911 two books had them. Scribner's The Poems of Henry van Dyke calls them "Hymn of Joy", "To the Music of Beethoven's Ninth Symphony", four eight-line stanzas dated 1908 [^poems1911][^hymnarchive]. The Presbyterian Church's The Hymnal sets them as No. 115 to "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", signed "Rev. Henry van Dyke, 1907"; the scanned copy is Benson's own [^h1911][^hymnarchive]. So the two books disagree by a year. The Hymnal for American Youth of 1919, which took the words "From Poems of Henry van Dyke" by Scribner's permission, follows the book's 1908; the manuscript's pencilled date favors 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. The hymnal's text, not the book of poems', became the one most hymnals print [^hymnarchive].
+The Hymnology Archive reports the words in a church paper, The Continent, of 17 November 1910; we have not seen that page [^hymnarchive]. In 1911 they came out in two books. Scribner's The Poems of Henry van Dyke calls them "Hymn of Joy", "To the Music of Beethoven's Ninth Symphony", four eight-line stanzas dated 1908 [^poems1911][^hymnarchive]. The Presbyterian Church's The Hymnal sets them as No. 115 to "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", signed "Rev. Henry van Dyke, 1907"; the scanned copy is Benson's own [^h1911][^hymnarchive]. So the two books disagree by a year. The Hymnal for American Youth of 1919, which took the words "From Poems of Henry van Dyke" by Scribner's permission, follows the book's 1908; the manuscript's pencilled date favors 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. The hymnal's text, not the book of poems', became the one most hymnals print [^hymnarchive].
 
 ![[4]]
 
