@@ -25,13 +25,13 @@ Standing on the Promises is a gospel hymn of 1886. R. Kelso Carter wrote the wor
 
 ## Where it comes from
 
-**The professor with a songbook.** Russell Kelso Carter was born in Baltimore in 1849. He studied at the Pennsylvania Military Academy in Chester, and then he taught there: chemistry first, and from 1881 civil engineering and higher mathematics [^appletons]. He was also active in the Holiness movement in the Methodist church, and he wrote about healing through prayer [^appletons]. His own heart disease, he said, was healed that way in 1879 [^carter1897]. Later he became a doctor [^hymnary-carter]. In a book of 1894, eight years after this hymn, he wrote that he was strongly inclined to believe that Cain, the son of Adam and Eve in the Bible, was the actual son of Satan; some racist groups later taught a form of that idea, and none of it is in this hymn [^carter1894][^schamber].
+**The professor with a songbook.** Russell Kelso Carter was born in Baltimore in 1849. He studied at the Pennsylvania Military Academy in Chester, and then he taught there: chemistry first, and from 1881 civil engineering and higher mathematics [^appletons]. He was also active in the Holiness movement in the Methodist church, and he wrote about healing through prayer [^appletons]. His own heart disease, he said, was healed that way in 1879 [^carter1897]. Later he became a doctor [^hymnary-carter]. In a book of 1894, eight years after this hymn, he wrote that he was strongly inclined to believe that Cain, the son of Adam and Eve in the Bible, was the actual son of Satan; some antisemitic groups later taught a form of that idea, and none of it is in this hymn [^carter1894][^schamber].
 
 **Into print, 1886.** The hymn came out in Songs of Perfect Love, a songbook that Carter edited with John R. Sweney. It is No. 120, on page 101, "Copyright, 1886, by John J. Hood", with "R. K. C." over the words and "R. Kelso Carter" over the music [^spl1886]. Hymnary also dates the hymn to 1886 [^hymnary-text]. We have seen the page, and our notes and words come from it.
 
-**Into other books.** In 1891 Carter put it into a bigger book, Hymns of the Christian Life, which he edited with A. B. Simpson [^hcl1891]. In 1908 it was in a Spanish hymnal printed in Nashville [^hc1908]. Hymnary now counts it in 606 hymnals [^hymnary-text]. In 2025 the Church of Jesus Christ of Latter-day Saints added it to its new hymnbook [^churchnews].
+**Into other books.** In 1891 Carter put it into a bigger book, Hymns of the Christian Life, which he edited with A. B. Simpson [^hcl1891]. By 1911 it was in a Spanish hymnal printed in Nashville, with a copyright of 1908 [^hc1908]. Hymnary now counts it in 606 hymnals [^hymnary-text]. In 2025 the Church of Jesus Christ of Latter-day Saints added it to its new hymnbook [^churchnews].
 
-**Myth and record.** Often told: it sounds like a march because Carter taught at a military academy [^lds-about]. What the record shows: he did teach there in those years [^appletons], and the rhythm does march. But we have found no page where he says that one led to the other. The preface of his book of 1891 gives another reason for lively hymns: people "will have new tunes and hymns that move in a more spirited time than those which our fathers sang" [^hcl1891].
+**Myth and record.** Often told in one breath: Carter wrote it "while teaching at a military academy", and the music has "cadence and energy" [^lds-about]. So did the academy give the hymn its march? What the record shows: he did teach there in those years [^appletons], and the rhythm does march. But we have found no page where he says that one led to the other. The publishers' preface to his book of 1891 gives another reason for lively hymns: people "will have new tunes and hymns that move in a more spirited time than those which our fathers sang" [^hcl1891].
 
 ### Timeline
 
@@ -39,7 +39,7 @@ Standing on the Promises is a gospel hymn of 1886. R. Kelso Carter wrote the wor
 - 1869: He begins to teach at the Pennsylvania Military Academy in Chester [^appletons]
 - 1886: Songs of Perfect Love prints the hymn [^spl1886]
 - 1891: Hymns of the Christian Life prints it again, with small corrections [^hcl1891]
-- 1908: Himnario Cristiano has it in Spanish, by Vicente Mendoza [^hc1908]
+- 1911: Himnario Cristiano has it in Spanish, by Vicente Mendoza [^hc1908]
 - 1928: Carter dies [^churchnews]
 
 ## What the words mean
@@ -114,7 +114,7 @@ Standing on the promises of God.
 - **"Christ my King" or "Christ our King":** the book of 1891 has "our" [^hcl1891]. We keep "my", as in 1886.
 - **"God my Saviour" or "Christ, my Savior":** the hymnbook of the Church of Jesus Christ of Latter-day Saints has "Christ, my Savior" in the chorus [^lds-hymn].
 - **Four verses or five:** that hymnbook leaves out the third verse, as we do [^lds-hymn].
-- **In Spanish:** Vicente Mendoza's version is in Himnario Cristiano of 1908 as "Las promesas de Jesús". Its first line is "Todas las promesas del Señor Jesús", and people look for it by that too [^hc1908][^hymnary-es]. A newer translation, of 2025, is called "Firme en las promesas" [^lds-es].
+- **In Spanish:** Vicente Mendoza's version is in Himnario Cristiano, in a printing of 1911, as "Las promesas de Jesús". Its first line is "Todas las promesas del Señor Jesús", and people look for it by that too [^hc1908][^hymnary-es]. A newer translation, of 2025, is called "Firme en las promesas" [^lds-es].
 
 ## Did you know?
 
@@ -159,7 +159,7 @@ Yes. With two, the soprano has the tune and the alto has the harmony and the ans
 
 ## Sources
 
-- [^spl1886]: R. Kelso Carter and John R. Sweney, editors, *Songs of Perfect Love* (Philadelphia: John J. Hood, 1886), No. 120, p. 101, "Standing on the Promises", "R. K. C.", "R. Kelso Carter", image n101, with the price on the cover and the preface on p. 2. https://archive.org/details/songsofperfectlo00cart
+- [^spl1886]: R. Kelso Carter and John R. Sweney, editors, *Songs of Perfect Love* (Philadelphia: John J. Hood, 1886), No. 120, p. 101, "Standing on the Promises", "R. K. C.", "R. Kelso Carter", image n98, with the price on the cover and the preface on p. 2. https://archive.org/details/songsofperfectlo00cart
 - [^hcl1891]: R. Kelso Carter and A. B. Simpson, editors, *Hymns of the Christian Life* (New York: Christian Alliance Publishing Co., 1891), No. 309, p. 210, image n213, with the preface. https://archive.org/details/hychristian00cart
 - [^appletons]: "Carter, Russel Kelso", *Appletons' Cyclopædia of American Biography*, vol. 1 (New York, 1887), p. 542, image n575. https://archive.org/details/appletonscyclop01wils
 - [^carter1897]: R. Kelso Carter, *"Faith Healing" Reviewed after Twenty Years* (1897), p. 15, on September 1879, and p. 33, on the promises. https://archive.org/details/faithhealingrevi00cart
@@ -171,6 +171,6 @@ Yes. With two, the soprano has the tune and the alto has the harmony and the ans
 - [^lds-about]: "About the Hymns: Standing on the Promises", The Church of Jesus Christ of Latter-day Saints (2025), on the academy and the energy of the music. https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1023-standing-on-the-promises?lang=eng
 - [^lds-hymn]: "Standing on the Promises", No. 1023, *Hymns for Home and Church*, The Church of Jesus Christ of Latter-day Saints. https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/standing-on-the-promises?lang=eng
 - [^lds-es]: "Firme en las promesas", No. 1023, the same hymnbook in Spanish, translation of 2025. https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/standing-on-the-promises?lang=spa
-- [^hc1908]: *Himnario Cristiano para uso de las iglesias evangélicas* (Nashville, Tennessee, 1908), No. 217, pp. 228 and 229, "Las promesas de Jesús", with the name "Vicente Mendoza", images n247 and n248. https://archive.org/details/himnariocristian0000unse
+- [^hc1908]: *Himnario Cristiano para uso de las iglesias evangélicas* (Nashville, Tennessee: Smith y Lamar, 1911, copyright 1908), No. 217, pp. 228 and 229, "Las promesas de Jesús", with the name "Vicente Mendoza", images n247 and n248. https://archive.org/details/himnariocristian0000unse
 - [^hymnary-es]: Hymnary.org, "Todas las promesas del Señor Jesús", Spanish text by Vicente Mendoza. https://hymnary.org/text/todas_las_promesas_del_senor_jesus
 - [^kjv]: The Holy Bible, King James Version, 2 Corinthians 1:20, 2 Peter 1:4, Ephesians 6:17, Galatians 5:1 and Luke 2:14, at Bible Gateway. https://www.biblegateway.com/passage/?search=2+Corinthians+1%3A20%3B2+Peter+1%3A4%3BEphesians+6%3A17%3BGalatians+5%3A1%3BLuke+2%3A14&version=KJV
