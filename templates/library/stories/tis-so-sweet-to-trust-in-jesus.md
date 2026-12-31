@@ -24,11 +24,13 @@ original: Guide to Holiness, vol. 67 (New York, 1881), p. 48, "Just Trusting", I
 
 ## Where it comes from
 
-**A poem in a magazine.** The earliest known printing is in the Guide to Holiness, in the first half of 1881, signed "Mrs. Louise M. R. Stead". It has the four verses we sing, almost word for word, and then a fifth [^guide1881]. The magazine knew her well: it called her one of its "poetical correspondents", formerly of Hempstead on Long Island [^guide1881b].
+**A poem in a magazine.** The earliest printing we have found is in the Guide to Holiness for February 1881, signed "Mrs. Louise M. R. Stead". It has the four verses we sing, almost word for word, and then a fifth [^guide1881]. The magazine knew her well: it called her one of its "poetical correspondents", formerly of Hempstead on Long Island [^guide1881b].
 
 **A letter from South Africa.** By May 1881 Stead had left the United States. That year the same magazine printed a letter from her, dated May 9, from Port Elizabeth in South Africa. The church there was "in a cold state", Stead wrote, remembering "the precious privileges I enjoyed in America" [^guide1881b]. A second letter says that women there never spoke or prayed aloud in the meetings, and that she did it anyway, "the only woman who did so" [^guide1881b].
 
 **Louisa Stead's life.** The Canterbury Dictionary of Hymnology gives the outline. She was born in Dover, England, in 1846, and moved to the United States in about 1871. She wanted to be a missionary, but poor health held her back. In 1873 she married George Stead, and they had one daughter. She died in 1917 near Umtali, today's Mutare, in Zimbabwe [^cdh-stead].
+
+**A missionary after all?** It seems so. The dictionary calls George Stead her "first husband" [^cdh-tis]. And in 1908 a New York magazine printed a letter from "Mrs. Louise M. Wodehouse", an American missionary at Umtali, about a long journey with her husband, Rev. Robert Wodehouse [^herald1908]. The first name, the place and the work all fit Stead, but we haven't read a page that says so outright.
 
 **The tune.** William J. Kirkpatrick (1838 to 1921) came to Philadelphia as a young man to study music and learn a trade. The trade was carpentry, but he gave all his free time to music, and his violin and cello were soon in demand at choir rehearsals [^hall1914]. In the end he put together about a hundred gospel songbooks [^hymnary-kirk]. His tune for Stead's words is marked "Copyright, 1882, by W. J. Kirkpatrick". It came out that year as No. 46 in Songs of Triumph, edited by the preacher John S. Inskip [^triumph1882].
 
@@ -109,9 +111,11 @@ Wilt be with me to the end.
 - **"Just" or "And":** some people now sing "And to take Him at His word" and "And in simple faith to plunge me". Both printings we read, 1881 and 1882, have "Just" in both places, and so do we [^guide1881][^triumph1882].
 - **Verse 1:** the magazine has "'Tis enough" where the songbook has "Just to know" [^guide1881][^triumph1882].
 - **The lost verse:** the fifth verse of 1881 was dropped when the refrain came in: "Jesus, Jesus, precious Jesus! Let me name Thee o'er and o'er; I will always love and trust Thee, Now, henceforth, and evermore" [^guide1881].
+- **In Spanish:** it is sung as "¡Oh, cuán dulce es fiar en Cristo!", in a translation by Vicente Mendoza [^hymnary-es].
 
 ## Did you know?
 
+- In November 1880 the Guide to Holiness printed another poem of hers, "The Precious Blood". Its line "Let me plunge beneath Thy tide" is close to our verse 2 [^guide1880].
 - Later in 1881 the same magazine printed another poem from Stead, sent from Port Elizabeth. In it she remembers Jesus's promise, "Lo, I am with you", and says: "It hushes my grief and quiets my fears" [^guide1881b].
 
 ## Singing it
@@ -151,11 +155,14 @@ Yes. The words are gentle, and verse 4 is about not being alone: "And I know tha
 
 ## Sources
 
-- [^guide1881]: *Guide to Holiness*, vol. 67 (New York: January to July 1881), p. 48, "Just Trusting", signed "Mrs. Louise M. R. Stead", five verses, words only; scan at the Internet Archive, leaf 63. https://archive.org/details/guide-to-holiness-77-78
+- [^guide1881]: *Guide to Holiness*, vol. 67 (New York: January to July 1881), p. 48, in the issue for February 1881, "Just Trusting", signed "Mrs. Louise M. R. Stead", five verses, words only; scan at the Internet Archive, leaf 63. https://archive.org/details/guide-to-holiness-77-78
 - [^guide1881b]: *Guide to Holiness*, vol. 68 (New York, 1881), in the same scan: p. 21, "Another Voice from Africa", Stead's letter from Port Elizabeth, May 9; pp. 52 to 53, "South Africa", a second letter; p. 118, "Our Social Meeting", the later poem. https://archive.org/details/guide-to-holiness-77-78
+- [^guide1880]: *Guide to Holiness* (New York), November 1880, p. 138, "The Precious Blood", "Mrs. Louise M. R. Stead", image n345. https://archive.org/details/guide-to-holiness-75-76
+- [^herald1908]: *The Christian Herald* (New York), 24 June 1908, p. 511, "A Perilous African Journey", with the letter of Mrs. Louise M. Wodehouse, image n512. https://archive.org/details/christianherald31unse
 - [^triumph1882]: John S. Inskip, editor, *Songs of Triumph* (Philadelphia: National Publishing Association for the Promotion of Holiness, 1882; preface dated May 1, 1882), No. 46, "Mrs. Louisa M. R. Stead", "W. J. Kirkpatrick. By per.", "Copyright, 1882, by W. J. Kirkpatrick", leaf 52. https://archive.org/details/songsoftriumphad00insk
 - [^cdh-stead]: "Louisa M. R. Stead", *The Canterbury Dictionary of Hymnology* (Canterbury Press), the free part of the entry, read 31 December 2026. https://hymnology.hymnsam.co.uk/l/louisa-mr-stead
 - [^cdh-tis]: "'Tis so sweet to trust in Jesus", *The Canterbury Dictionary of Hymnology* (Canterbury Press), the free part of the entry, read 31 December 2026; it reports Kenneth W. Osbeck's suggestion of Ephesians 1:12 to 13. https://hymnology.hymnsam.co.uk/t/%E2%80%99tis-so-sweet-to-trust-in-jesus
 - [^hall1914]: J. H. Hall, *Biography of Gospel Song and Hymn Writers* (New York: Fleming H. Revell, 1914), pp. 155 to 157, "Wm. J. Kirkpatrick". https://archive.org/details/biographyofgospe00hall
 - [^hymnary-kirk]: Hymnary.org, "William J. Kirkpatrick" (1838 to 1921), with a short life by Bert Polman. https://hymnary.org/person/Kirkpatrick_WJ
 - [^kjv]: The Holy Bible, King James Version, Ephesians 1:12 to 13, at Bible Gateway. https://www.biblegateway.com/passage/?search=Ephesians+1%3A12-13&version=KJV
+- [^hymnary-es]: Hymnary.org, "¡Oh, cuán dulce es fiar en Cristo!", Spanish text by Vicente Mendoza. https://hymnary.org/text/oh_cuan_dulce_es_fiar_en_cristo
