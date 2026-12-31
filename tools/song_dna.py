@@ -57,8 +57,8 @@ JEWISH = {'jewish'}
 CHRISTIAN = {'carol', 'christmas', 'easter', 'gospel', 'hymn', 'sacred', 'spiritual', 'thanksgiving'}
 # Songs that name no Jewish or Christian song as kin, and are named by none: a toddler's song about chicks shares only
 # the first four notes of the scale with a few carols, which tells a singer nothing about either. The same for the ring
-# game Arroz con leche, which opens on the same four notes as Amazing Grace.
-SECULAR_KIN = {'arroz-con-leche', 'los-pollitos-dicen'}
+# game Arroz con leche and for Die Gedanken sind frei, which open on the same four notes as Amazing Grace.
+SECULAR_KIN = {'arroz-con-leche', 'die-gedanken-sind-frei', 'los-pollitos-dicen'}
 
 NOTE_PC = {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}
 # Semitones above do. 8 is si in a minor key (the raised 7th) and le in a major one.
