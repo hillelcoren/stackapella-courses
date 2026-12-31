@@ -13,7 +13,7 @@ occasion: Trinity Sunday; the opening of a service at any time of the year
 alsoKnownAs: Santo, santo, santo, Señor omnipotente; Holy, Holy, Holy in Spanish
 quote: Dios en tres personas, bendita Trinidad
 quoteSource: h1893
-original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n11 || Cabrera's hymnal of 1878, Internet Archive | https://archive.org/details/himnarioparausod00cabr/page/n91
+original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n10 || Cabrera's hymnal of 1878, Internet Archive | https://archive.org/details/himnarioparausod00cabr/page/n91
 updated: 2026-12-31
 checked: 2026-12-31
 reviewed: false
@@ -30,9 +30,9 @@ Santo, santo, santo is Holy, Holy, Holy in Spanish: a hymn to God in three perso
 
 **The earliest printing we have found.** In 1878 Cabrera was a pastor in Madrid. He published the Himnario para uso de la Iglesia Cristiana Española, a hymnal "collected and in part composed" by him [^h1878]. "¡Santo, santo, santo!" is No. 83, without music, among the hymns to the Trinity. The book doesn't say that it comes from English, and it doesn't name Heber [^h1878]. We don't know in which year Cabrera made his translation.
 
-**Words touched up.** El Himnario evangélico, a hymnal made in New York, printed the hymn in 1893 as No. 1, with Dykes's tune [^h1893]. The first verse is the one of 1878. The other four have changes, and the page names no translator. The preface admits that in some hymns "we have allowed ourselves to change the wording a little" [^h1893]. It doesn't say in which ones, or who did it.
+**Words touched up.** El Himnario evangélico, a hymnal made in New York, printed the hymn in 1893 as No. 1, with Dykes's tune [^h1893]. The first verse is the one of 1878. The other four have changes, and neither the page nor the index names a translator. The preface admits that in some hymns "we have allowed ourselves to change the wording a little" [^h1893]. It doesn't say in which ones, or who did it.
 
-**Two sets of words side by side.** The version of 1893 went into other books, such as an Episcopal hymnal of 1907 [^h1907]. The words of 1878 lived on too: Himnario Cristiano, in a printing of 1911, still has them, with Cabrera's name [^h1908].
+**Two sets of words side by side.** The version of 1893 went into other books, such as an Episcopal hymnal of 1907 [^h1907]. Under those words the 1907 book prints "Adaptación de J. B. Cabrera" [^h1907]. That can mean an adaptation by Cabrera or an adaptation of his words; it doesn't settle who made the changes. The words of 1878 lived on too: Himnario Cristiano, in a printing of 1911, still has them, with Cabrera's name [^h1908].
 
 ### Timeline
 
@@ -63,7 +63,7 @@ These are the words of the hymnal of 1893, in modern spelling and punctuation [^
 **Verse 1**
 > ¡Santo! ¡Santo! ¡Santo! Señor omnipotente,
 Holy, holy, holy, Lord almighty,
-> Siempre el labio mío loores te dará.
+> siempre el labio mío loores te dará.
 my lips will always give you praise.
 > ¡Santo! ¡Santo! ¡Santo! Te adoro reverente,
 Holy, holy, holy! I adore you in reverence,
@@ -168,8 +168,8 @@ Yes. The notes are the same in all five verses, so you learn them once. Everybod
 ## Sources
 
 - [^h1878]: Juan B. Cabrera, *Himnario para uso de la Iglesia Cristiana Española* (Madrid: Imprenta de José Cruzado, 1878), title page, preface and No. 83, pp. 80 and 81, signed "J. B. Cabrera"; the Princeton Theological Seminary copy, facsimile, images n91 and n92. https://archive.org/details/himnarioparausod00cabr
-- [^h1893]: *El Himnario evangélico, para el uso de todas las iglesias* (New York: Sociedad Americana de Tratados, 1893), preface and No. 1, p. 5, "¡Santo! Santo! Santo!", NICÆA, J. B. Dykes; facsimile, image n11. https://archive.org/details/elhimevangl93amer
-- [^h1907]: *Himnario provisional con los cánticos* (Philadelphia: John C. Winston, 1907), for the Episcopal Church, "¡Santo! Santo! Santo!"; facsimile, read in its text. https://archive.org/details/himnarioprovisi00churgoog
+- [^h1893]: *El Himnario evangélico, para el uso de todas las iglesias* (New York: Sociedad Americana de Tratados, 1893), preface and No. 1, p. 5, "¡Santo! Santo! Santo!", NICÆA, J. B. Dykes; facsimile, image n10. https://archive.org/details/elhimevangl93amer
+- [^h1907]: *Himnario provisional con los cánticos* (Philadelphia: John C. Winston, 1907), for the Episcopal Church, No. 76, "La Trinidad", with the words "Adaptación de J. B. Cabrera"; facsimile, image n70. https://archive.org/details/himnari00vanb
 - [^h1908]: *Himnario Cristiano para uso de las iglesias evangélicas* (Nashville, Tennessee: Smith y Lamar, 1911, copyright 1908), No. 84, p. 86, with the name "J. B. Cabrera", image n105, and the preface, p. vi; facsimile. https://archive.org/details/himnariocristian0000unse
 - [^canterbury]: *The Canterbury Dictionary of Hymnology*, "Juan Bautista Cabrera" (Canterbury Press), opening section. https://hymnology.hymnsam.co.uk/j/juan-bautista-cabrera
 - [^robles2001]: Cristóbal Robles Muñoz, "La otra Catedral y el otro Obispo de Madrid", *Anales de Historia Contemporánea*, 17 (Universidad de Murcia, 2001), pp. 228 and 229. https://revistas.um.es/analeshc/article/download/56351/54321/238391

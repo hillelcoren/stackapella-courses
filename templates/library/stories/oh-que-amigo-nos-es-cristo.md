@@ -13,7 +13,7 @@ occasion: Prayer meetings, worship at any time of the year, and hard times
 alsoKnownAs: ¡Oh, qué amigo nos es Cristo!; Todo a Dios en oración; What a Friend We Have in Jesus in Spanish
 quote: ¡Oh, qué amigo nos es Cristo! Él llevó nuestro dolor
 quoteSource: h1893
-original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n16 || Himnario de la Iglesia Metodista Episcopal, 1881, Internet Archive | https://archive.org/details/himnariodelaigl00churgoog/page/n165
+original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n15 || Himnario de la Iglesia Metodista Episcopal, 1881, Internet Archive | https://archive.org/details/himnariodelaigl00churgoog/page/n164
 updated: 2026-12-31
 checked: 2026-12-31
 reviewed: false
@@ -38,7 +38,7 @@ Oh, qué amigo nos es Cristo is What a Friend We Have in Jesus in Spanish. It is
 - 1870: Converse publishes the tune, in four parts [^harchive]
 - 1881: A Methodist hymnal in Mexico City has the Spanish words, the earliest printing we have found [^h1881]
 - 1893: El Himnario evangélico, New York, has the three verses we sing and names L. Garza y Mora [^h1893]
-- 1938: Leandro Garza Mora dies, according to Hymnary.org [^hymnary-garza]
+- 1938: Leandro Garza Mora dies, according to Hymnary.org [^hymnary-garza]; in January 1945 a Presbyterian magazine said he had died only a few years before [^ps1945]
 
 ## What the words mean
 
@@ -105,7 +105,7 @@ The punishment of his people
 he suffered in his death;
 > Cristo es un amigo eterno;
 Christ is an eternal friend;
-> sólo en él confío yo.
+> solo en él confío yo.
 I trust in him alone.
 
 ## How it is sung
@@ -122,7 +122,7 @@ We sing it at 80 beats a minute, in F. Every line takes two bars and ends in a r
 
 **The words of 1881.** The Methodist hymnal has "Muéstraselo en oración", show it to him in prayer, where the book of 1893 has "dile todo" and "Cuénteselo". Its last verse begins "Sólo Cristo es un amigo", only Christ is a friend, and ends "¡Bendito quien fía en Él!", blessed is the one who trusts in him [^h1881][^h1893].
 
-**Another question in verse 1.** El Nuevo himnario evangélico, of 1915, has "¿Vive el hombre desprovisto" in place of "¿Está el hombre desprovisto" [^h1915].
+**The words of 1915.** El Nuevo himnario evangélico asks "¿Vive el hombre desprovisto" and "¿Vives débil y cargado", and its third verse is mostly different: it ends "Fiando en este Amigo eterno / Y esperando en su bondad", trusting in this eternal Friend and hoping in his goodness. It too names L. Garza Mora as the translator [^h1915].
 
 **How it differs from the English.** The first verse stays close to Scriven. The second comes from his third, the one about friends who despise you. His second, "Have we trials and temptations?", isn't in the Spanish. Our third, about Christ becoming human and dying, matches none of the English verses.
 
@@ -164,12 +164,13 @@ Yes, very. The lower parts repeat many of their notes, everyone sings the same s
 
 ## Sources
 
-- [^h1881]: *Himnario de la Iglesia Metodista Episcopal* (Mexico City: Imprenta de la Iglesia Metodista Episcopal, 1881), No. 254, p. 151, "El valor de la oración", tune "El amigo fiel", C. C. Converse; facsimile, image n165. https://archive.org/details/himnariodelaigl00churgoog
-- [^h1893]: *El Himnario evangélico, para el uso de todas las iglesias* (New York: Sociedad Americana de Tratados, 1893), No. 9, p. 10, "L. Garza y Mora"; facsimile, image n16. https://archive.org/details/elhimevangl93amer
+- [^h1881]: *Himnario de la Iglesia Metodista Episcopal* (Mexico City: Imprenta de la Iglesia Metodista Episcopal, 1881), No. 254, p. 151, "El valor de la oración", tune "El amigo fiel", C. C. Converse; facsimile, image n164. https://archive.org/details/himnariodelaigl00churgoog
+- [^h1893]: *El Himnario evangélico, para el uso de todas las iglesias* (New York: Sociedad Americana de Tratados, 1893), No. 9, p. 10, "L. Garza y Mora"; facsimile, image n15. https://archive.org/details/elhimevangl93amer
 - [^f1905]: *Libro de fórmulas* (Iglesia Presbiteriana en México, El Faro, 1905), pp. 164 and 165; facsimile. https://archive.org/details/librodeformulasp00igle
 - [^h1915]: *El Nuevo himnario evangélico* (1915), No. 96; facsimile. https://archive.org/details/elnuev00newy
 - [^phs]: Presbyterian Historical Society, guide to the Mexico Mission records, RG 502, with a history of the mission. https://pcusa.org/historical-society/collections/research-tools/guides-archival-collections/rg-502
 - [^hymnary-garza]: Hymnary.org, "Leandro Garza Mora", biographical note. https://hymnary.org/person/GarzaMora_Leandro
+- [^ps1945]: "The Church of Christ in Mexico", *Presbyterian Survey*, vol. 35, no. 1 (January 1945), p. 24; facsimile, image n25. https://archive.org/details/sim_presbyterians-today_1945-01_35_1
 - [^hymnary]: Hymnary.org, "¡Oh, qué amigo nos es Cristo!" (text), with its list of hymnals. https://hymnary.org/text/o_que_amigo_nos_es_cristo
 - [^harchive]: Chris Fenner, "What a friend we have in Jesus", *Hymnology Archive* (25 July 2019, revised 12 September 2023). https://www.hymnologyarchive.com/what-a-friend-we-have-in-jesus
 - [^dcb]: Jay Macpherson, "Scriven, Joseph Medlicott", *Dictionary of Canadian Biography*, vol. 11 (University of Toronto and Université Laval). https://www.biographi.ca/en/bio/scriven_joseph_medlicott_11E.html

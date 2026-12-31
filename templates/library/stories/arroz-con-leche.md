@@ -19,13 +19,13 @@ reviewed: false
 searches: arroz con leche lyrics | arroz con leche lyrics in english | arroz con leche me quiero casar meaning | arroz con leche song | arroz con leche nursery rhyme | arroz con leche game | arroz con leche chords | arroz con leche sheet music | spanish songs for kids | arroz con leche me quiero casar english translation
 ---
 
-Arroz con leche is a ring game: children go round hand in hand while someone in the middle looks for a person to marry. The name means rice pudding. Nobody is known to have written it. The oldest words that we have found are from 1868, in a Barcelona magazine [^barretina1868]. They change from country to country, so the ones you know may be different. We sing two short verses, with lines taken from printings of 1868 and 1918 [^barretina1868][^rh1918], and the tune as it was printed for Puerto Rico in 1921 [^luce1921]. First the one who wants to marry sings, and then the little widow answers. We wrote the alto, tenor and bass.
+Arroz con leche is a ring game: children go round hand in hand while someone in the middle looks for a person to marry. The name means rice pudding. Nobody is known to have written it. The oldest words that we have found are from 1868, in a Barcelona magazine [^barretina1868]. They change from country to country, so yours may be different, perhaps the ones with the young lady from San Nicolás, which are further down too. We sing two short verses, with lines taken from printings of 1868 and 1918 [^barretina1868][^rh1918], and the tune as it was printed for Puerto Rico in 1921 [^luce1921]. First the one who wants to marry sings, and then the little widow answers. We wrote the alto, tenor and bass.
 
 ## Where it comes from
 
-**A joke in Barcelona.** On 1 February 1868 the Catalan magazine La barretina printed a mocking letter. To laugh at verses in Spanish, it copies out "Arroz con leche / me quiero casar", with a young lady from around here who can sew, who can embroider and "que sepa decir / la P. con la A.", who can say P with A [^barretina1868]. For the joke to work, people had to know the rhyme already.
+**A joke in Barcelona.** On 1 February 1868 the Catalan magazine La barretina printed a mocking letter. To laugh at verses in Spanish, it copies out "Arroz con leche / me quiero casar", with a young lady from around here who can sew, who can embroider and "que sepa decir / la P. con la A.", who can say P with A [^barretina1868]. For the joke to work, people probably knew the rhyme already.
 
-**A game in Extremadura.** In 1884 Sergio Hernández de Soto collected the children's games of his part of western Spain. In "Arroz con leche" the ring chooses: "No es con ésta, / Ni con ésta, / Sólo con ésta / Quiero casar", not this one, nor this one, only this one do I want to marry [^soto1884]. It was played like the game of the widow that comes before it in the book. At the end the girls all let go and hug the one beside them, and the one left alone goes into the ring [^soto1884]. In Asturias, in the north, Braulio Vigón printed another version in 1895 [^vigon1895].
+**A game in Extremadura.** In 1884 Sergio Hernández de Soto collected the children's games of his part of western Spain. In "Arroz con leche" the rhyme goes round choosing: "No es con ésta, / Ni con ésta, / Sólo con ésta / Quiero casar", not this one, nor this one, only this one do I want to marry [^soto1884]. It was played like the game of the widow that comes before it in the book. At the end the chosen girl gets a hug, the others hug in pairs too, and the one left without a partner goes into the ring [^soto1884]. In Asturias, in the north, Braulio Vigón printed another version in 1895 [^vigon1895].
 
 **The widow in Puerto Rico.** In 1918 a journal of Hispanic studies published two versions from Puerto Rico. They have "una viudita de la capital", a little widow from the capital, the needle and thimble, and her answer: "Yo soy la viudita, la hija del rey" [^rh1918].
 
@@ -87,6 +87,7 @@ Many people now sing other words, and they aren't wrong: this song lives by bein
 - **"Con una señorita de San Nicolás"**, a young lady from San Nicolás, and **"abrir la puerta para ir a jugar"**, open the door to go out and play: many people sing it this way, in Argentina and Mexico for example [^mamalisa][^mamalisa-mx]. The lines are in Orestes Di Lullo's collection from Santiago del Estero in Argentina, published in 1940 [^plath]. We haven't found them in print before 1931.
 - **"Con esta sí, con esta no"**, this one yes, this one no: the best known ending, in Chile too [^plath]. The game of 1884 already had something like it: "No es con ésta, / Ni con ésta" [^soto1884].
 - **Where the bride is from:** Portugal in Chile, the "barrio oriental" in Uruguay, the capital in the Dominican Republic [^plath].
+- **With coconut:** in Cuba it is called "Arroz con coco", rice with coconut, and Venezuela uses both names [^plath].
 - **In Luce's book:** "Con una mocita / De este lugar", a girl from around here, as in Extremadura, and then the ending "Contigo sí, contigo no" [^luce1921].
 
 ## Did you know?
@@ -113,7 +114,7 @@ No original is known. The oldest that we have found, from Barcelona in 1868, hav
 
 ### How do you play Arroz con leche?
 
-In a ring. The children go round hand in hand while one person in the middle sings about who they want to marry, and at the end chooses someone. The chosen one goes into the middle and the song starts again. In Extremadura in 1884 everyone hugged a neighbor at the end, and the one left over went into the ring [^soto1884].
+In a ring. The children go round hand in hand while one person in the middle sings about who they want to marry, and at the end chooses someone. The chosen one goes into the middle and the song starts again. In Extremadura in 1884 the chosen girl got a hug at the end, the others hugged in pairs too, and the one left over went into the ring [^soto1884].
 
 ### Is it good for learning Spanish?
 
@@ -128,10 +129,10 @@ Yes. The lines are short, the music is nearly the same twice in each verse, and 
 ## Sources
 
 - [^barretina1868]: *La barretina* (Barcelona), No. 5, 1 February 1868, p. 17, a letter in Catalan signed Antonet Serra; facsimile, image n22. https://archive.org/details/gri_33125018489555
-- [^soto1884]: Sergio Hernández de Soto, "Juegos infantiles de Extremadura", *Biblioteca de las tradiciones populares españolas*, vol. III (Madrid, 1884), pp. 91 to 94, No. 8, "Arroz con leche"; facsimile, image n103. https://archive.org/details/folkloreespaol03mach
+- [^soto1884]: Sergio Hernández de Soto, "Juegos infantiles de Extremadura", *Biblioteca de las tradiciones populares españolas*, vol. III (Madrid, 1884), pp. 94 and 95, No. 8, "Arroz con leche", and pp. 91 to 94 for the games of the widow; facsimile, images n103 and n104. https://archive.org/details/folkloreespaol03mach
 - [^vigon1895]: Braulio Vigón, *Juegos y rimas infantiles* (Asturias, 1895), p. 72; facsimile, image n76. https://archive.org/details/juegosyrimasinf00viggoog
 - [^rh1918]: "Romances de Puerto Rico", *Revue Hispanique*, 43 (1918), p. 356, Nos. 30 and 31, "Escogiendo novia"; facsimile, image n363. https://archive.org/details/revuehispaniquer43hispuoft
-- [^luce1921]: Allena Luce, *Canciones populares* (Boston: Silver, Burdett, 1921), pp. 131 and 132; facsimile, images n141 and n142. https://archive.org/details/cancionespopular0000unse_b7h2
+- [^luce1921]: Allena Luce, *Canciones populares* (Boston: Silver, Burdett, 1921), pp. 131 and 132; facsimile, images n140 and n141. https://archive.org/details/cancionespopular0000unse_b7h2
 - [^plath]: Oreste Plath, *Origen y folclor de los juegos en Chile*, "Arroz con leche", the online edition of the Universidad de Chile. https://uchile.cl/cultura/oplath/antologia/origyfolc5.htm
 - [^mamalisa]: Mama Lisa's World, "Arroz con leche", the version from Argentina. https://www.mamalisa.com/?p=720&t=es
 - [^mamalisa-mx]: Mama Lisa's World, "Arroz con leche", the version from Mexico. https://www.mamalisa.com/?p=310&t=es
