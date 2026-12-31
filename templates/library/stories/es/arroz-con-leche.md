@@ -15,9 +15,9 @@ quoteSource: rh1918
 original: Canciones populares, 1921, Internet Archive | https://archive.org/details/cancionespopular0000unse_b7h2 || Juegos infantiles de Extremadura, 1884, Internet Archive | https://archive.org/details/folkloreespaol03mach
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: arroz con leche letra | arroz con leche me quiero casar letra | arroz con leche canción infantil | arroz con leche acordes | arroz con leche partitura | arroz con leche ronda infantil | arroz con leche me quiero casar con una señorita de san nicolás | cómo se juega arroz con leche | arroz con leche canción origen | arroz con leche coro
-translatedFrom: bdcf4d60b41f
+translatedFrom: 9067f4d1243e
 ---
 
 Arroz con leche es una ronda infantil, o canción de corro: los niños giran tomados de la mano mientras alguien, en el centro, busca con quién casarse. No tiene autor conocido. La letra más antigua que hemos encontrado es de 1868, en una revista de Barcelona [^barretina1868]. Cambia de un país a otro, y es muy posible que la que tú sabes no sea igual a esta; quizá sea la de la señorita de San Nicolás, que también está más abajo. Cantamos dos estrofas cortas, con versos tomados de impresiones de 1868 y 1918 [^barretina1868][^rh1918], y la melodía como se imprimió para Puerto Rico en 1921 [^luce1921]. Primero habla quien quiere casarse, y luego contesta la viudita. Las voces de contralto, tenor y bajo las escribimos nosotros.

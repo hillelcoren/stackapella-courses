@@ -16,7 +16,7 @@ quoteSource: h1893
 original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n15 || Himnario de la Iglesia Metodista Episcopal, 1881, Internet Archive | https://archive.org/details/himnariodelaigl00churgoog/page/n164
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: what a friend we have in jesus in spanish | oh que amigo nos es cristo lyrics | oh que amigo nos es cristo in english | oh que amigo nos es cristo chords | oh que amigo nos es cristo sheet music | oh que amigo nos es cristo hymn | what a friend we have in jesus spanish lyrics | oh que amigo nos es cristo satb | spanish hymns for choir | oh que amigo nos es cristo piano
 ---
 

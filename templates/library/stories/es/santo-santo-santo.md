@@ -16,9 +16,9 @@ quoteSource: h1893
 original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n10 || Himnario de Cabrera, 1878, Internet Archive | https://archive.org/details/himnarioparausod00cabr/page/n91
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: santo santo santo señor omnipotente letra | santo santo santo himno | santo santo santo himno letra | santo santo santo partitura | santo santo santo coro a cuatro voces | santo santo santo acordes | santo santo santo himno historia | quién escribió santo santo santo señor omnipotente | siempre el labio mío loores te dará
-translatedFrom: 8a5a274e5bf0
+translatedFrom: 198fbeb1f591
 ---
 
 Santo, santo, santo es un himno a Dios en tres personas. Muchos lo conocen por su primer verso entero: "Santo, santo, santo, Señor omnipotente". Hymnary.org lo registra en 49 himnarios [^hymnary]. Es la versión en español de Holy, Holy, Holy, con letra inglesa de Reginald Heber (1783 a 1826) y la melodía NICAEA, de John Bacchus Dykes (1823 a 1876) [^holy]. La impresión más antigua que hemos encontrado de la letra española está en un himnario de Madrid de 1878, con la firma "J. B. Cabrera" [^h1878]. Cantamos cinco estrofas, tal como se imprimieron en Nueva York en 1893 [^h1893], a dos, tres o cuatro voces. Todas las voces cantan la letra a la vez, y la música es la misma en cada estrofa.

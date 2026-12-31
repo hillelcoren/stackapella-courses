@@ -16,9 +16,9 @@ quoteSource: h1893
 original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n15 || Himnario de la Iglesia Metodista Episcopal, 1881, Internet Archive | https://archive.org/details/himnariodelaigl00churgoog/page/n164
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: oh que amigo nos es cristo letra | oh que amigo nos es cristo acordes | oh que amigo nos es cristo partitura | oh que amigo nos es cristo himno | oh que amigo nos es cristo historia | quién escribió oh que amigo nos es cristo | todo a dios en oración himno | oh que amigo nos es cristo coro | oh que amigo nos es cristo satb | oh que amigo nos es cristo piano
-translatedFrom: 5fc0c93e19cf
+translatedFrom: 7f082a495b7c
 ---
 
 Oh, qué amigo nos es Cristo es un himno sobre la oración: Cristo es un amigo, y a un amigo se le cuenta todo. Es la versión en español de What a Friend We Have in Jesus. La letra inglesa es de Joseph Scriven y la melodía, de Charles C. Converse [^harchive]. La impresión en español más antigua que hemos encontrado es de 1881, de la Ciudad de México, y no nombra a quien la tradujo [^h1881]. Cantamos las tres estrofas de un himnario de 1893, que atribuye la traducción a L. Garza y Mora [^h1893]. Las cuatro voces son las que Converse publicó en 1870, sin cambiar una sola nota, y son fáciles de aprender.

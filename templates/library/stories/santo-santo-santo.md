@@ -16,7 +16,7 @@ quoteSource: h1893
 original: El Himnario evangélico, 1893, Internet Archive | https://archive.org/details/elhimevangl93amer/page/n10 || Cabrera's hymnal of 1878, Internet Archive | https://archive.org/details/himnarioparausod00cabr/page/n91
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: holy holy holy in spanish | santo santo santo lyrics in english | santo santo santo hymn | santo santo santo hymn lyrics | santo santo santo señor omnipotente lyrics | santo santo santo satb | santo santo santo sheet music | holy holy holy spanish lyrics | santo santo santo hymn meaning | spanish hymns for choir
 ---
 

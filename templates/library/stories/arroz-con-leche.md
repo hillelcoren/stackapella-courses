@@ -15,7 +15,7 @@ quoteSource: rh1918
 original: Canciones populares, 1921, Internet Archive | https://archive.org/details/cancionespopular0000unse_b7h2 || Juegos infantiles de Extremadura, 1884, Internet Archive | https://archive.org/details/folkloreespaol03mach
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: arroz con leche lyrics | arroz con leche lyrics in english | arroz con leche me quiero casar meaning | arroz con leche song | arroz con leche nursery rhyme | arroz con leche game | arroz con leche chords | arroz con leche sheet music | spanish songs for kids | arroz con leche me quiero casar english translation
 ---
 
