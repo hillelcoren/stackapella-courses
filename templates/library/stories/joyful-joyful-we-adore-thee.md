@@ -17,7 +17,7 @@ quoteSource: h1911
 updated: 2026-12-31
 checked: 2026-12-31
 reviewed: false
-searches: joyful joyful we adore thee | joyful joyful we adore thee lyrics | joyful joyful we adore thee satb | joyful joyful we adore thee alto part | joyful joyful we adore thee harmony | joyful joyful we adore thee tenor part | joyful joyful we adore thee bass part | joyful joyful we adore thee sheet music | joyful joyful we adore thee meaning | who wrote joyful joyful we adore thee | joyful joyful hymn | hymn to joy satb
+searches: joyful joyful we adore thee | joyful joyful we adore thee lyrics | joyful joyful we adore thee satb | joyful joyful we adore thee alto part | joyful joyful we adore thee harmony | joyful joyful we adore thee tenor part | joyful joyful we adore thee bass part | joyful joyful we adore thee sheet music | joyful joyful we adore thee meaning | joyful joyful we adore thee history | who wrote joyful joyful we adore thee | joyful joyful hymn | hymn to joy satb
 original: The Hymnal (Philadelphia, 1911), No. 115, Internet Archive | https://archive.org/details/hyprech00pres/page/n122 || The Poems of Henry van Dyke (Scribner's, 1911), p. 332, Internet Archive | https://archive.org/details/poemsofhenryva00vand
 ---
 
@@ -27,13 +27,13 @@ Joyful, Joyful, We Adore Thee is a hymn of praise by the American minister and p
 
 **The words are van Dyke's.** Henry van Dyke was a Presbyterian minister, and professor of English literature at Princeton when he wrote the hymn [^tvd][^hymnarchive]. He sent it to his friend Louis F. Benson, who was editing a new hymnal for the Presbyterian Church. The copy he sent still exists, with a date penciled on it, 27 November 1907. A week later he told Benson that it "was written with the music steadily in mind", and that whatever was good in it came from Beethoven's melody [^hymnarchive].
 
-**The last verse came later.** The first draft of verse 4 called on "Millions of the mortal clan". Benson suggested a change, and in October 1910 van Dyke sent him four new lines on the back of a letter. They are the ones we sing: "Mortals, join the mighty chorus" [^hymnarchive].
+**The last verse changed.** In the copy of 1907, verse 4 began "Blend your voices in the chorus, Millions of the mortal clan". Benson suggested a change, and in October 1910 van Dyke sent him a new opening on the back of a letter. It is the one we sing: "Mortals, join the mighty chorus Which the morning stars began" [^hymnarchive].
 
-**Into print.** The Hymnology Archive reports the words in a church paper, The Continent, of 17 November 1910; we have not seen that page ourselves [^hymnarchive]. In 1911 they came out in two books, and the two don't quite agree. Van Dyke's collected Poems calls them "Hymn of Joy" and dates them 1908 [^poems1911]. The Hymnal puts them under Beethoven's tune, as No. 115, and dates them 1907 [^h1911].
+**Into print.** The Hymnology Archive reports the words in a church paper, The Continent, of 17 November 1910; we have not seen that page [^hymnarchive]. In 1911 they came out in two books, and the two don't quite agree. Van Dyke's collected Poems calls them "Hymn of Joy" and dates them 1908 [^poems1911]. The Hymnal puts them under Beethoven's tune, as No. 115, and dates them 1907 [^h1911].
 
 **The tune is Beethoven's.** Ludwig van Beethoven (1770 to 1827) wrote it for the last movement of his Ninth Symphony, first played in Vienna on 7 May 1824 [^thayer3][^score1826]. It was in print as a hymn tune long before van Dyke: a New York collection of 1846 already has it, with other words [^ives][^hymnarchive].
 
-**The other three parts are ours.** The 1911 hymnal says "Arr. from Ludwig van Beethoven" but doesn't name the person who put the tune in four parts [^h1911]. We couldn't find out who it was, so we wrote a new alto, tenor and bass.
+**The other three parts are ours.** The 1911 hymnal says "Arr. from Ludwig van Beethoven" but doesn't name the person who put the tune in four parts [^h1911]. The harmony is very close to the four parts that Elam Ives printed in New York in 1846 [^ives]. We wrote a new alto, tenor and bass, to be easy to learn.
 
 **Myth and record.** Often told: van Dyke wrote the hymn as a guest at Williams College in Massachusetts, moved by the Berkshire mountains, and handed it to the college's president, Harry Garfield, at breakfast. What the record shows: the story comes from van Dyke's son, who told it many years later and said he had it from Garfield. Garfield didn't move to Williamstown until 1908, and the penciled date is from November 1907 [^hymnarchive][^garfield]. Van Dyke may have given him a copy later on.
 
@@ -119,10 +119,11 @@ In the triumph-song of life.
 - **Van Dyke's own book:** in his Poems the fourth line is "Praising Thee their sun above", the meadow is "blooming", and the music "lifts us sunward" [^poems1911]. A Boston hymnal of 1913 has "Hail thee as the sun above" and a "blossoming meadow" [^worship1913].
 - **Newer hymnals:** many change "Father-love" and "Brother-love binds man to man", so that the words include everyone, and some leave out verse 3 [^hymnarchive]. If your choir sings from a book, check verse 4 before you practice.
 - **Sister Act 2:** the film Sister Act 2: Back in the Habit made a gospel version famous, and choirs can buy an arrangement of it in print [^halleonard][^hymnary-text]. It is a different arrangement from ours.
+- **In Spanish:** some hymnals print it as "Jubilosos, te adoramos", in a translation by Federico J. Pagura [^hymnary-es].
 
 ## Did you know?
 
-- The 1911 hymnal we read, in a scan, was Louis Benson's own copy. He is the friend van Dyke sent the hymn to [^h1911].
+- The 1911 hymnal we read, in a scan, was the copy of Louis Benson, the friend van Dyke sent the hymn to. He noted in pencil that it was the first copy sent out, and that it reached him on 11 September 1911 [^h1911].
 
 ## Singing it
 
@@ -173,3 +174,4 @@ Yes. With two singers you have soprano and alto, the tune and a close part under
 - [^kjv]: The Holy Bible, King James Version, Psalm 148:3 and Job 38:7, at Bible Gateway. https://www.biblegateway.com/passage/?search=Psalm+148%3A3%3BJob+38%3A7&version=KJV
 - [^halleonard]: Hal Leonard, "Joyful, Joyful (from Sister Act 2: Back in the Habit)", choral octavo, SATB. https://www.halleonard.com/product/40326319/joyful-joyful
 - [^hymnary-text]: Hymnary.org, "Joyful, Joyful, We Adore Thee", with notes on how it is sung and on the film's version. https://hymnary.org/text/joyful_joyful_we_adore_thee
+- [^hymnary-es]: Hymnary.org, "Jubilosos, te adoramos", Spanish text by Federico J. Pagura. https://hymnary.org/text/jubilosos_te_adoramos

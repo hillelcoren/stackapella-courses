@@ -2,41 +2,41 @@
 title: Joyful, Joyful, We Adore Thee: voces SATB, letra y significado
 description: Joyful, Joyful, We Adore Thee a cuatro voces (SATB): escucha y ensaya soprano, contralto, tenor o bajo, con las cuatro estrofas explicadas en español.
 lead: El himno que Henry van Dyke escribió en 1907 para la melodía más famosa de Beethoven. Cantamos las cuatro estrofas con la letra del himnario, y las voces de contralto, tenor y bajo son nuestras.
-translatedFrom: 6c36e8e4d1f9
+translatedFrom: f26dabcdf626
 words: Henry van Dyke (1852 a 1933), escrita a más tardar en 1907
 tune: Ludwig van Beethoven (1770 a 1827), del final de su Sinfonía n.º 9, estrenada en 1824
 tuneName: HYMN TO JOY
 meter: 8.7.8.7 D
-earliestPrinting: 1911, letra y melodía juntas, en The Hymnal (Filadelfia), la más antigua que hemos visto; el Hymnology Archive señala la letra en un periódico religioso, The Continent, del 17 de noviembre de 1910
+earliestPrinting: 1911, letra y melodía juntas, en The Hymnal (Filadelfia), la más antigua que hemos visto; según el Hymnology Archive, la letra salió en un periódico religioso, The Continent, el 17 de noviembre de 1910
 earliestPrintingSource: h1911
 language: inglés
 origin: Estados Unidos (la letra); Viena (la melodía)
 occasion: culto cristiano durante todo el año, como himno de alabanza
-alsoKnownAs: Hymn of Joy; Hymn to Joy; Joyful Joyful; Himno a la alegría (la melodía)
+alsoKnownAs: Hymn of Joy; Hymn to Joy; Joyful Joyful; Jubilosos, te adoramos; Himno a la alegría (la melodía)
 quote: Mortals, join the mighty chorus Which the morning stars began
 quoteSource: h1911
 updated: 2026-12-31
 checked: 2026-12-31
 reviewed: false
-searches: joyful joyful we adore thee | joyful joyful we adore thee letra en español | joyful joyful we adore thee significado | joyful joyful we adore thee traducción | joyful joyful we adore thee a cuatro voces | joyful joyful contralto | joyful joyful tenor | joyful joyful letra | himno a la alegría himno cristiano | himno a la alegría en inglés letra | himno a la alegría a cuatro voces
+searches: joyful joyful we adore thee | joyful joyful we adore thee letra en español | joyful joyful we adore thee significado | joyful joyful we adore thee historia | joyful joyful we adore thee traducción | joyful joyful we adore thee a cuatro voces | joyful joyful contralto | joyful joyful tenor | joyful joyful letra | himno a la alegría himno cristiano | himno a la alegría en inglés letra | himno a la alegría a cuatro voces | jubilosos te adoramos himno | jubilosos te adoramos en inglés
 original: The Hymnal (Filadelfia, 1911), n.º 115, Internet Archive | https://archive.org/details/hyprech00pres/page/n122 || The Poems of Henry van Dyke (Scribner's, 1911), p. 332, Internet Archive | https://archive.org/details/poemsofhenryva00vand
 ---
 
-Joyful, Joyful, We Adore Thee ("Con alegría, con alegría, te adoramos") es un himno de alabanza del pastor y poeta estadounidense Henry van Dyke (1852 a 1933). Lo escribió a más tardar en 1907 para una melodía que ya era famosa, la del Himno a la alegría de la Novena Sinfonía de Beethoven [^h1911][^hymnarchive]. El himnario presbiteriano de 1911 imprimió juntas la letra y la melodía, y la mayoría de los himnarios han seguido después su letra [^h1911][^hymnarchive]. Nosotros también. Esta página es para cantar el himno: las cuatro estrofas, para dos a cuatro cantantes, con la letra en todas las voces. La soprano lleva la melodía de Beethoven. La contralto, el tenor y el bajo son nuestros.
+Joyful, Joyful, We Adore Thee ("Con alegría, con alegría, te adoramos"; en algunos himnarios en español es "Jubilosos, te adoramos") es un himno de alabanza del pastor y poeta estadounidense Henry van Dyke (1852 a 1933). Lo escribió a más tardar en 1907 para una melodía que ya era famosa, la del Himno a la alegría de la Novena Sinfonía de Beethoven [^h1911][^hymnarchive]. El himnario presbiteriano de 1911 imprimió juntas la letra y la melodía, y desde entonces la mayoría de los himnarios han seguido su letra [^h1911][^hymnarchive]. Nosotros también. Esta página es para cantar el himno: las cuatro estrofas, para dos a cuatro cantantes, con la letra en todas las voces. La soprano lleva la melodía de Beethoven. Las voces de contralto, tenor y bajo las escribimos nosotros.
 
 ## De dónde viene
 
 **La letra es de van Dyke.** Henry van Dyke era pastor presbiteriano, y profesor de literatura inglesa en Princeton cuando escribió el himno [^tvd][^hymnarchive]. Se lo envió a su amigo Louis F. Benson, que preparaba un nuevo himnario para la Iglesia presbiteriana. La copia que le mandó se conserva, con una fecha escrita a lápiz: 27 de noviembre de 1907. Una semana después le contó a Benson que el himno "was written with the music steadily in mind" (se escribió con la música siempre en mente), y que lo que tuviera de bueno se debía a la melodía de Beethoven [^hymnarchive].
 
-**La última estrofa llegó más tarde.** El primer borrador de la estrofa 4 llamaba a los "Millions of the mortal clan" (los millones del clan mortal). Benson propuso un cambio, y en octubre de 1910 van Dyke le mandó cuatro versos nuevos al dorso de una carta. Son los que cantamos: "Mortals, join the mighty chorus" (mortales, únanse al gran coro) [^hymnarchive].
+**La última estrofa cambió.** En la copia de 1907, la estrofa 4 empezaba "Blend your voices in the chorus, Millions of the mortal clan" (unan sus voces en el coro, millones del clan mortal). Benson propuso un cambio, y en octubre de 1910 van Dyke le mandó un comienzo nuevo al dorso de una carta. Es el que cantamos: "Mortals, join the mighty chorus Which the morning stars began" (mortales, únanse al gran coro que empezaron las estrellas de la mañana) [^hymnarchive].
 
-**A la imprenta.** El Hymnology Archive señala que la letra salió en un periódico religioso, The Continent, el 17 de noviembre de 1910; nosotros no hemos visto esa página [^hymnarchive]. En 1911 salió en dos libros, que no coinciden del todo. El libro de poemas reunidos de van Dyke, Poems, la llama "Hymn of Joy" (himno de alegría) y la fecha en 1908 [^poems1911]. The Hymnal la pone bajo la melodía de Beethoven, con el n.º 115, y la fecha en 1907 [^h1911].
+**A la imprenta.** Según el Hymnology Archive, la letra salió en un periódico religioso, The Continent, el 17 de noviembre de 1910; no hemos visto esa página [^hymnarchive]. En 1911 salió en dos libros, que no coinciden del todo. El libro de poemas reunidos de van Dyke, Poems, la titula "Hymn of Joy" (himno de alegría) y la fecha en 1908 [^poems1911]. The Hymnal la pone bajo la melodía de Beethoven, con el n.º 115, y la fecha en 1907 [^h1911].
 
 **La melodía es de Beethoven.** Ludwig van Beethoven (1770 a 1827) la escribió para el último movimiento de su Novena Sinfonía, estrenada en Viena el 7 de mayo de 1824 [^thayer3][^score1826]. Ya estaba impresa como melodía de himno mucho antes de van Dyke: una colección de Nueva York de 1846 la trae, con otra letra [^ives][^hymnarchive].
 
-**Las otras tres voces son nuestras.** El himnario de 1911 dice "Arr. from Ludwig van Beethoven" (arreglo a partir de Beethoven), pero no nombra a quien puso la melodía a cuatro voces [^h1911]. No pudimos averiguar quién fue, así que escribimos una contralto, un tenor y un bajo nuevos.
+**Las otras tres voces son nuestras.** El himnario de 1911 dice "Arr. from Ludwig van Beethoven" (arreglo a partir de Beethoven), pero no nombra a quien puso la melodía a cuatro voces [^h1911]. La armonía se parece mucho a las cuatro voces que Elam Ives publicó en Nueva York en 1846 [^ives]. Nosotros escribimos nuevas voces de contralto, tenor y bajo, fáciles de aprender.
 
-**Mito y documentos.** Se cuenta a menudo: van Dyke escribió el himno cuando estaba invitado en el Williams College, en Massachusetts, inspirado por las montañas de Berkshire, y se lo entregó en el desayuno a Harry Garfield, el presidente de la universidad. Lo que muestran los documentos: la historia viene del hijo de van Dyke, que la contó muchos años después y dijo que la sabía por Garfield. Garfield no se mudó a Williamstown hasta 1908, y la fecha a lápiz es de noviembre de 1907 [^hymnarchive][^garfield]. Quizá van Dyke le regaló una copia más adelante.
+**Mito y documentos.** Se suele contar que van Dyke escribió el himno cuando estaba invitado en el Williams College, en Massachusetts, inspirado por las montañas de Berkshire, y se lo entregó en el desayuno a Harry Garfield, el presidente de la universidad. Lo que muestran los documentos: la historia viene del hijo de van Dyke, que la contó muchos años después y dijo que la sabía por Garfield. Garfield no se mudó a Williamstown hasta 1908, y la fecha a lápiz es de noviembre de 1907 [^hymnarchive][^garfield]. Quizá van Dyke le dio una copia más adelante.
 
 ### Cronología
 
@@ -48,11 +48,11 @@ Joyful, Joyful, We Adore Thee ("Con alegría, con alegría, te adoramos") es un 
 
 ## Qué dice la letra
 
-El himno no es una traducción del poema alemán que usó Beethoven. Van Dyke escribió una letra nueva, sobre el Dios de la Biblia y la alegría del mundo que Dios creó [^poems1911][^h1911].
+El himno no es una traducción del poema alemán al que Beethoven puso música. Van Dyke escribió una letra nueva, sobre el Dios de la Biblia y la alegría del mundo que Dios creó [^poems1911][^h1911].
 
 **Estrofa 1.** Te adoramos con alegría, Dios. Nuestros corazones se abren como las flores se abren al sol. Deshaz como nubes el pecado y la tristeza, ahuyenta la duda como si fuera oscuridad y llénanos de luz. "Immortal gladness" es una alegría que nunca muere.
 
-**Estrofa 2.** Todo lo que hiciste se alegra a tu alrededor. La tierra y el cielo reflejan tu luz, y las estrellas y los ángeles cantan en círculo, contigo en medio de una alabanza que no se interrumpe. Los campos, los bosques, las montañas, el mar, los pájaros y los arroyos nos llaman a alegrarnos también. El Salmo 148 tiene la misma imagen: "Praise ye him, sun and moon: praise him, all ye stars of light" (alábenlo, sol y luna; alábenlo, todas las estrellas de luz) [^kjv].
+**Estrofa 2.** Todo lo que hiciste se alegra a tu alrededor. La tierra y el cielo reflejan tu luz, y las estrellas y los ángeles cantan en círculo, contigo como centro de una alabanza que no se interrumpe. Los campos, los bosques, las montañas, el mar, los pájaros y los arroyos nos llaman a alegrarnos también. El Salmo 148 tiene la misma imagen: "Praise ye him, sun and moon: praise him, all ye stars of light" (alábenlo, sol y luna; alábenlo, todas las estrellas de luz) [^kjv].
 
 **Estrofa 3.** Tú das y perdonas. Eres el manantial de donde brota la alegría de vivir, y un descanso hondo como el océano. Dios es nuestro Padre y Cristo nuestro Hermano, y todos los que viven en el amor son tuyos. Enséñanos a amarnos unos a otros.
 
@@ -70,7 +70,7 @@ Con alegría, con alegría, te adoramos,
 > God of glory, Lord of love;
 Dios de gloria, Señor de amor;
 > Hearts unfold like flowers before Thee,
-los corazones se abren ante ti como flores,
+los corazones se despliegan ante ti como flores
 > Opening to the sun above.
 que se abren al sol en lo alto.
 > Melt the clouds of sin and sadness,
@@ -128,7 +128,7 @@ un amor de Padre reina sobre nosotros,
 > Brother-love binds man to man.
 un amor de hermanos une a las personas.
 > Ever singing, march we onward,
-Siempre cantando marchamos adelante,
+Siempre cantando, marchamos adelante,
 > Victors in the midst of strife,
 vencedores en medio de la lucha;
 > Joyful music leads us Sunward
@@ -138,39 +138,40 @@ en el canto de triunfo de la vida.
 
 ## Cómo se canta
 
-**Cuándo se canta.** Sirve para cualquier domingo del año. El himnario de 1911 lo pone en una sección llamada "His Fatherhood and Love" (su paternidad y su amor) [^h1911]. No pertenece a ninguna época del año, así que también va bien en bodas, en celebraciones de acción de gracias y al comienzo de un culto.
+**Cuándo se canta.** Sirve para cualquier domingo del año. El himnario de 1911 lo incluye en una sección llamada "His Fatherhood and Love" (su paternidad y su amor) [^h1911]. No pertenece a ninguna época del año, así que también va bien en bodas, en celebraciones de acción de gracias y al comienzo de un culto.
 
-**Cómo está construido.** Cada estrofa tiene ocho versos, que se cantan en cuatro parejas, dieciséis compases en total. La primera, la segunda y la cuarta pareja tienen casi la misma melodía. La tercera, desde "Melt the clouds", es la distinta: tiene algunas notas más rápidas, y en "away" baja a la nota más grave de la melodía.
+**Cómo está construido.** Cada estrofa tiene ocho versos, que se cantan en cuatro pares, dieciséis compases en total. El primer par, el segundo y el cuarto tienen casi la misma melodía. El tercero, desde "Melt the clouds", es el distinto: tiene algunas notas más rápidas, y en "away" baja a la nota más grave de la melodía.
 
 **El "Giver" adelantado.** En la partitura de Beethoven, después de esa nota grave la melodía vuelve un pulso antes de lo esperado, así que empieza a contratiempo. El himnario de 1911 la empieza sobre el pulso, y nosotros también [^h1911][^score1826]. Algunos himnarios más nuevos han recuperado la entrada adelantada de Beethoven [^hymnarchive][^hymnary-text]. Si en tu iglesia se hace así, mira ahí a quien dirige.
 
-**Nuestra versión.** Está en Sol, a 100 pulsos por minuto, y dura algo más de dos minutos y medio. Todas las voces cantan las mismas palabras al mismo tiempo. Cada pareja de versos termina con un pulso de silencio, así que siempre hay dónde respirar.
+**Nuestra versión.** Está en Sol, a 100 pulsos por minuto, y dura algo más de dos minutos y medio. Todas las voces cantan las mismas palabras al mismo tiempo. Cada par de versos termina con un pulso de silencio, así que siempre hay dónde respirar.
 
-**Para ensayarlo.** Aprende bien la estrofa 1 y casi te sabes el himno, porque las notas son las mismas en todas las estrofas. Luego trabaja "Drive the dark of doubt away", el verso donde la soprano, la contralto y el bajo tienen sus notas más difíciles. La melodía es casi toda de notas sencillas e iguales, así que dale una línea larga: canta hasta el final de cada pareja de versos, sin acentuar todos los pulsos.
+**Para ensayarlo.** Aprende bien la estrofa 1 y casi te sabes el himno, porque las notas son las mismas en todas las estrofas. Luego trabaja "Drive the dark of doubt away", el verso donde la soprano, la contralto y el bajo tienen sus notas más difíciles. La melodía es casi toda de notas sencillas e iguales, así que cántala en frases largas: llega hasta el final de cada par de versos, sin acentuar todos los pulsos.
 
 ## Versiones y otras letras
 
 - **Ode to Joy:** nuestra página de [Ode to Joy](/songs/ode-to-joy) trata de la melodía, la sinfonía, el poema alemán de Schiller y el himno europeo. Allí se canta una sola estrofa sobre un bajo en "oo" (una u). Aquí tienes el himno en sí, con las cuatro estrofas y la letra en todas las voces.
 - **El libro de van Dyke:** en sus Poems el cuarto verso es "Praising Thee their sun above" (alabándote a ti, su sol en lo alto), el prado es "blooming" (en flor) y la música "lifts us sunward" (nos eleva hacia el sol) [^poems1911]. Un himnario de Boston de 1913 dice "Hail thee as the sun above" (te saludan como al sol en lo alto) y "blossoming meadow" (prado que florece) [^worship1913].
-- **Himnarios más nuevos:** muchos cambian "Father-love" (amor de Padre) y "Brother-love binds man to man" (el amor de hermanos une al hombre con el hombre) para que la letra incluya a todos, y algunos quitan la estrofa 3 [^hymnarchive]. Si tu coro canta con un libro, mira la estrofa 4 antes de ensayar.
+- **Himnarios más nuevos:** muchos cambian "Father-love" (amor de Padre) y "Brother-love binds man to man" (el amor de hermanos une al hombre con el hombre) para que la letra incluya a todos, y algunos omiten la estrofa 3 [^hymnarchive]. Si tu coro canta con un himnario, revisa la estrofa 4 antes de ensayar.
 - **Sister Act 2:** la película Sister Act 2: Back in the Habit hizo famosa una versión góspel, y los coros pueden comprar un arreglo impreso [^halleonard][^hymnary-text]. Es un arreglo distinto del nuestro.
+- **En español:** algunos himnarios lo traen como "Jubilosos, te adoramos", en traducción de Federico J. Pagura [^hymnary-es].
 
 ## ¿Sabías que...?
 
-- El himnario de 1911 que leímos, digitalizado, era el ejemplar del propio Louis Benson, el amigo a quien van Dyke envió el himno [^h1911].
+- El himnario de 1911 que leímos, digitalizado, era el de Louis Benson, el amigo a quien van Dyke envió el himno. Anotó a lápiz que fue el primer ejemplar que se envió, y que lo recibió el 11 de septiembre de 1911 [^h1911].
 
 ## Cómo cantarla
 
 - [Soprano](/songs/joyful-joyful-we-adore-thee/soprano): cantas la melodía de Beethoven, desde el Re que está justo encima del Do central hasta el Re de una octava más arriba. Va casi siempre por grados conjuntos. Las excepciones que debes vigilar son "away" en la estrofa 1, donde bajas de golpe del La a tu Re grave, y "Giver", justo después, donde saltas hacia arriba al Si.
-- [Contralto](/songs/joyful-joyful-we-adore-thee/alto): vas muy cerca, por debajo de la melodía, casi siempre a una tercera. En "Opening to the sun above" y en "Fill us with the light of day" bajas a una sexta de distancia, y empiezas y terminas en tu nota más grave, el Si que está debajo del Do central. En "of", en "dark of doubt", bajas al Re sostenido. Luego, en "-way", las sopranos pasan por debajo de ti: mantén tu Fa sostenido y déjalas pasar.
-- [Tenor](/songs/joyful-joyful-we-adore-thee/tenor): más de la mitad de tus notas son el mismo Re, justo encima del Do central, así que mantenlo brillante y afinado. De vez en cuando sales de él, un grado arriba, al Mi o una tercera abajo al Si. En "Opening to the sun above" y en "Fill us with the light of day" bajas al Sol y al Fa sostenido y terminas en tu Re grave, una octava por debajo de donde empezaste. Luego vuelves a saltar hacia arriba.
-- [Bajo](/songs/joyful-joyful-we-adore-thee/bass): caminas por debajo de la melodía, con más frecuencia en el Re, luego en el Sol, dentro de una octava, de Sol a Sol. En "Opening to the sun" y en "Fill us with the light" te quedas en el Re durante cinco notas, como un pedal de órgano, mientras las demás voces se mueven por encima. En "doubt away" cantas Mi, Do sostenido, Re, y llegas al mismo Re que las sopranos, una octava más abajo. Cada estrofa termina en tu Sol grave.
+- [Contralto](/songs/joyful-joyful-we-adore-thee/alto): vas muy cerca, por debajo de la melodía, casi siempre a una tercera. En "Opening to the sun above" y en "Fill us with the light of day" bajas a una sexta de distancia, y empiezas y terminas en tu nota más grave, el Si que está debajo del Do central. En el "of" de "dark of doubt" bajas al Re sostenido. Luego, en "-way", las sopranos pasan por debajo de ti: mantén tu Fa sostenido y déjalas pasar.
+- [Tenor](/songs/joyful-joyful-we-adore-thee/tenor): más de la mitad de tus notas son el mismo Re, justo encima del Do central, así que mantenlo brillante y afinado. De vez en cuando sales de él: un grado hacia arriba, al Mi, o una tercera hacia abajo, al Si. En "Opening to the sun above" y en "Fill us with the light of day" bajas al Sol y al Fa sostenido y terminas en tu Re grave, una octava por debajo de donde empezaste. Luego vuelves a saltar hacia arriba.
+- [Bajo](/songs/joyful-joyful-we-adore-thee/bass): caminas por debajo de la melodía, con más frecuencia en el Re, luego en el Sol, dentro de una octava, de Sol a Sol. En "Opening to the sun" y en "Fill us with the light" te quedas en el Re durante cinco notas, como un pedal de órgano, mientras las demás voces se mueven por encima. En "doubt away" cantas Mi, Do sostenido, Re, y te encuentras con el Re grave de las sopranos, una octava por debajo de ellas. Cada estrofa termina en tu Sol grave.
 
 ## Preguntas
 
 ### ¿Quién escribió Joyful, Joyful, We Adore Thee?
 
-La letra es de Henry van Dyke y la melodía, de Ludwig van Beethoven. No se conocieron: Beethoven murió en 1827 y van Dyke nació en 1852 [^tvd][^hymnarchive]. Van Dyke, pastor y profesor en Princeton, escribió el himno a más tardar en noviembre de 1907, para que encajara con la melodía del final de la Novena Sinfonía de Beethoven [^hymnarchive][^h1911].
+La letra es de Henry van Dyke y la melodía, de Ludwig van Beethoven. Nunca se conocieron: Beethoven murió en 1827 y van Dyke nació en 1852 [^tvd][^hymnarchive]. Van Dyke, pastor y profesor en Princeton, escribió el himno a más tardar en noviembre de 1907, para que encajara con la melodía del final de la Novena Sinfonía de Beethoven [^hymnarchive][^h1911].
 
 ### ¿Es lo mismo que el Himno a la alegría?
 
@@ -208,3 +209,4 @@ Sí. Con dos cantantes tienes soprano y contralto: la melodía y una voz cercana
 - [^kjv]: La Biblia, King James Version, Salmos 148:3 y Job 38:7, en Bible Gateway, y Job 38:7 en la Reina-Valera de 1909. https://www.biblegateway.com/passage/?search=Psalm+148%3A3%3BJob+38%3A7&version=KJV
 - [^halleonard]: Hal Leonard, "Joyful, Joyful (from Sister Act 2: Back in the Habit)", octavo coral, SATB. https://www.halleonard.com/product/40326319/joyful-joyful
 - [^hymnary-text]: Hymnary.org, "Joyful, Joyful, We Adore Thee", con notas sobre cómo se canta y sobre la versión de la película. https://hymnary.org/text/joyful_joyful_we_adore_thee
+- [^hymnary-es]: Hymnary.org, "Jubilosos, te adoramos", letra en español de Federico J. Pagura. https://hymnary.org/text/jubilosos_te_adoramos
