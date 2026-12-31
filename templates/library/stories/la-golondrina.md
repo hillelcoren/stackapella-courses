@@ -8,7 +8,7 @@ earliestPrinting: A sheet of 1883, given away by the Mexican National Railroad, 
 earliestPrintingSource: levy1883
 language: Spanish
 origin: Mexico
-occasion: Farewells, graduations, retirements and funerals
+occasion: Farewells, retirements and funerals
 alsoKnownAs: Las golondrinas; Adónde irá veloz y fatigada; The Swallow
 quote: ¿Adónde irá veloz y fatigada la golondrina que de aquí se va?
 quoteSource: luce1921
@@ -19,7 +19,7 @@ reviewed: false
 searches: la golondrina lyrics | las golondrinas lyrics english | la golondrina meaning | las golondrinas song meaning | la golondrina the swallow song | mexican farewell song | mexican funeral song las golondrinas | la golondrina sheet music | la golondrina serradell | la golondrina chords
 ---
 
-La golondrina, the swallow, is a Mexican song of farewell. The singer watches a tired swallow leave, offers it a nest, and tells it: I am far from home too. Most people in Mexico call it Las golondrinas, the swallows [^frontera]. The tune is by Narciso Serradell, from Alvarado in Veracruz [^friedenthal1911][^frontera]. Who wrote the poem isn't proved. The earliest printing that we have seen is a sheet of 1883 [^levy1883]. We sing two verses, with the words and tune of a songbook of 1921 [^luce1921]. The soprano and alto have the words, and the men accompany them with a soft "oo". We wrote the alto, tenor and bass.
+La golondrina, the swallow, is a Mexican song of farewell. The singer watches a tired swallow leave, offers it a nest, and tells it: I am far from home too. In Mexico it is commonly called Las golondrinas, the swallows [^frontera]. The tune is by Narciso Serradell, from Alvarado in Veracruz [^friedenthal1911][^frontera]. Who wrote the poem isn't proved. The earliest printing that we have seen is a sheet of 1883 [^levy1883]. We sing two verses, with the words and tune of a songbook of 1921 [^luce1921]. The soprano and alto have the words, and the tenor and bass accompany them with a soft "oo". We wrote the alto, tenor and bass.
 
 ## Where it comes from
 
@@ -31,7 +31,7 @@ La golondrina, the swallow, is a Mexican song of farewell. The singer watches a 
 
 **The railroad's sheet.** In 1883 the Mexican National Railroad gave the music away to advertise its line to Mexico City. It has English words by the Rev. Thomas M. Westrup and a subtitle, "An Exile to a Swallow" [^levy1883].
 
-**And the poem?** It is now usually credited to Niceto de Zamacois, a Basque writer who moved to Mexico when he was young [^frontera]. Others name Francisco Martínez de la Rosa. None of the three old printings we have read, of 1883, 1911 and 1921, names the poet of the Spanish words [^levy1883][^friedenthal1911][^luce1921]. That is why we say it isn't proved.
+**And the poem?** It is now usually credited to Niceto de Zamacois, a Basque writer who moved to Mexico when he was young [^frontera]. None of the four old printings we have read, of 1883, 1890, 1911 and 1921, names the poet of the Spanish words [^levy1883][^campbell1890][^friedenthal1911][^luce1921]. That is why we say it isn't proved.
 
 **Myth and record.** Often told: the poem was written in Arabic by Abén Humeya, who led the revolt of the Moriscos of Granada in the 16th century, on the ship that took him into exile. What the record shows: Abén Humeya was killed before the revolt ended, so there was no such voyage [^frontera]. The journalist Agustín Gurza thinks the tale grew out of a play by Martínez de la Rosa, of 1830, in which someone sings of the pain of leaving Granada. The words of La golondrina name no Moor and no country [^frontera]. They also hide a message in Spanish, letter by letter (see below), so they can hardly be a translation of an Arabic poem.
 
@@ -40,6 +40,7 @@ La golondrina, the swallow, is a Mexican song of farewell. The singer watches a 
 - 1843: Narciso Serradell is born in Alvarado, Veracruz [^frontera]
 - 1862: He joins the army against the French invasion, and is later exiled to France [^frontera]
 - 1883: The Mexican National Railroad gives away the music with English words, the earliest printing we have seen [^levy1883]
+- 1890: A travel book about Mexico prints it with both Spanish verses, and names no author [^campbell1890]
 - 1910: Serradell dies [^frontera]
 - 1911: Friedenthal prints it in Berlin in Spanish, German, French and English [^friedenthal1911]
 - 1921: Canciones populares has the two verses we sing [^luce1921]
@@ -94,7 +95,7 @@ I will remember my homeland and I will cry.
 
 ## How it is sung
 
-**When.** When someone leaves. It is often played at funerals, and in Mexico it is so tied to goodbyes that another song, by Tomás Méndez, asks for Las golondrinas to be played for a departure [^frontera]. The songbook of 1921 says that it matches "in spirit" another song of longing, Home, Sweet Home [^luce1921].
+**When.** When someone leaves. It is often played at funerals, and in Mexico it is so tied to goodbyes that another song, by Tomás Méndez, asks for Las golondrinas to be played for a departure [^frontera]. The journalist Agustín Gurza writes that when it was played at the funeral of the singer José José, in 2019, it touched above all the Mexicans watching from far away [^frontera]. The songbook of 1921 says that it matches "in spirit" another song of longing, Home, Sweet Home [^luce1921].
 
 **The pace.** We sing it at 60 beats a minute, in C. It is slow, but it doesn't stop: the line begins with three light syllables that lead to the long note, "¿A-dón-de i-RÁ". The sheet of 1883 and the books of 1911 and 1921 have it in F. We moved it down so that the top is comfortable.
 
@@ -104,7 +105,7 @@ I will remember my homeland and I will cry.
 
 ## Versions and other words
 
-- **"Pecho" or "lecho":** many people sing "Junto a mi pecho", beside my breast. The books of 1911 and 1921 have "lecho", bed, and in the sheet of 1883 the English puts the nest "near to my couch" [^friedenthal1911][^luce1921][^levy1883]. If your family sings "pecho", there is nothing to correct. Just agree on one word in the group.
+- **"Pecho" or "lecho":** you may also hear "Junto a mi pecho", beside my breast. The old books we have read, of 1890, 1911 and 1921, all have "lecho", bed, and in the sheet of 1883 the English puts the nest "near to my couch" [^campbell1890][^friedenthal1911][^luce1921][^levy1883]. If your family sings "pecho", there is nothing to correct. Just agree on one word in the group.
 - **"Y no lo encontrará":** you may also hear "sin poderlo hallar", unable to find it, in that line, and "acercaré" for "estrecharé" [^frontera].
 - **In English:** She Wears My Ring, by Felice and Boudleaux Bryant, of 1960, uses the tune for a love song. Roy Orbison and Elvis Presley recorded it, with no swallow and no exile left in it [^frontera].
 
@@ -128,11 +129,11 @@ It is about someone far from home who sees a swallow fly away. They offer it a n
 
 ### Who wrote La golondrina?
 
-The music is by Narciso Serradell, from Alvarado in Veracruz, Mexico [^friedenthal1911][^frontera]. The words are usually credited to Niceto de Zamacois and sometimes to Francisco Martínez de la Rosa, but we have found no old printing that names the poet. The honest answer is that nobody knows for certain.
+The music is by Narciso Serradell, from Alvarado in Veracruz, Mexico [^friedenthal1911][^frontera]. The words are usually credited to Niceto de Zamacois, but we have found no old printing that names the poet. The honest answer is that nobody knows for certain.
 
 ### Is it La golondrina or Las golondrinas?
 
-The old printings have La golondrina, the swallow, because the words speak to one bird [^levy1883][^luce1921]. In Mexico people nearly always say Las golondrinas, the swallows [^frontera]. It is the same song. Many other songs have the word in their titles, so check the first line, "¿Adónde irá veloz y fatigada".
+The old printings have La golondrina, the swallow, because the words speak to one bird [^levy1883][^luce1921]. In Mexico it is commonly called Las golondrinas, the swallows [^frontera]. It is the same song. Many other songs have the word in their titles, so check the first line, "¿Adónde irá veloz y fatigada".
 
 ### Can we sing it at a farewell or a funeral?
 
@@ -147,6 +148,7 @@ Yes, that is what it is for in Mexico [^frontera]. Two singers are enough, becau
 ## Sources
 
 - [^levy1883]: *La Golondrina: An Exile to a Swallow*, words by Rev. Thos. M. Westrup (Mexican National Railroad, 1883), Lester S. Levy Sheet Music Collection, Johns Hopkins University; facsimile. https://archive.org/details/hdl-levy-058-033
+- [^campbell1890]: Reau Campbell, *Mexico: Tours through the Egypt of the New World* (New York: C. G. Crawford, 1890), "La Golondrina. Cancion", before p. 12; facsimile, images n15 and n16. https://archive.org/details/mexicotoursthrou00camp
 - [^friedenthal1911]: Albert Friedenthal, *Stimmen der Völker*, I (Berlin: Schlesinger, 1911), No. 9, pp. 25 to 27; facsimile, images n44 to n46. https://archive.org/details/stimmendervlkeri00frie
 - [^luce1921]: Allena Luce, *Canciones populares* (Boston: Silver, Burdett, 1921), pp. 62 and 63; facsimile, images n71 and n72. https://archive.org/details/cancionespopular0000unse_b7h2
 - [^frontera]: Agustín Gurza, "'La Golondrina': A Song that Soars Across Centuries and Crosses Cultures", Strachwitz Frontera Collection, UCLA (November 2019). https://frontera.library.ucla.edu/blog/2019/11/la-golondrina-song-soars-across-centuries-and-crosses-cultures

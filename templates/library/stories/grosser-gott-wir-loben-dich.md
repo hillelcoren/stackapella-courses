@@ -21,19 +21,19 @@ reviewed: false
 searches: grosser gott wir loben dich lyrics | grosser gott wir loben dich translation | grosser gott wir loben dich english | grosser gott wir loben dich meaning | holy god we praise thy name in german | holy god we praise thy name german lyrics | grosser gott wir loben dich sheet music | grosser gott wir loben dich satb | grosser gott wir loben dich pronunciation | german te deum hymn
 ---
 
-Großer Gott, wir loben dich is a German hymn of praise. Ignaz Franz, a Catholic priest in Silesia, made it from an old Latin hymn, the Te Deum, and it was printed in 1768 [^hymnologyarchive][^kloppers]. English speakers know it as Holy God, We Praise Thy Name, with the same tune. We sing the tune as German Catholics have it in their hymnal, *Gotteslob* [^kloppers]. Some Protestant books have another form of it, so compare the first lines before you sing with a congregation. We sing verses 1, 2, 3 and the last of twelve, in German, for two to four singers. The alto, tenor and bass are ours.
+Großer Gott, wir loben dich is a German hymn of praise. Ignaz Franz, a Catholic priest in Silesia, made it from an old Latin hymn, the Te Deum, and it was printed in 1768 [^hymnologyarchive][^kloppers]. English speakers know it as Holy God, We Praise Thy Name, with the same tune. We sing the tune as German Catholics have it in their hymnal, *Gotteslob* [^kloppers]. Some older Protestant books have another form of it, so compare the first lines before you sing with a congregation. We sing verses 1, 2, 3 and the last of twelve, in German, for two to four singers. The alto, tenor and bass are ours.
 
 ## Where it comes from
 
-**Which tune is this?** Three forms are in the books we have read. All of them end alike, on "so bleibst du in Ewigkeit":
+**Which tune is this?** The books we have read have three main forms, with small differences besides. All of them end alike, on "so bleibst du in Ewigkeit":
 
 - *Ours, and Gotteslob's:* the first line comes back to the note it began on, and "preisen" goes down [^kloppers].
 - *A Protestant hymnal of 1915:* the first line is the same, but "preisen" climbs, and "Wie du warst" is different too [^kloppers].
 - *A choir book of 1915:* the first line already ends a third higher, on "dich" [^peters1915].
 
-The German Protestant hymnal of 1993 took over the version of the words that Protestants and Catholics share [^smelik]. For the notes, trust the book in your hand.
+The German Protestant hymnal of 1993 took over the version of the words that Protestants and Catholics share [^smelik]. Its notes are the same as those of *Gotteslob* too [^smelik]. Older books and books from other countries may differ, so trust the one in your hand.
 
-**The words.** Franz was head of the Catholic seminary in Breslau, now Wrocław in Poland [^kloppers]. His hymn came out in a book of songs printed in Sagan in 1768, with twelve verses and no tune [^hymnologyarchive]. Ten years later he published a new version that began "Herr und Gott, wir loben dich" [^hymnologyarchive]. It was the first one that people kept [^smelik].
+**The words.** Franz was head of the Catholic seminary in Breslau, now Wrocław in Poland [^kloppers]. His hymn came out in a book of songs printed in Sagan in 1768, with twelve verses and, in the only known copy, no tune [^hymnologyarchive]. Ten years later he published a new version that began "Herr und Gott, wir loben dich" [^hymnologyarchive]. It was the first one that lasted, in a reworded form [^smelik].
 
 **The tune.** It is first found in a *Katholisches Gesangbuch*, a Catholic hymnal made in Vienna by order of Maria Theresa [^vienna]. The book gives no year. Scholars say 1774 or 1776 [^hymnologyarchive][^smelik]. On that page the tune is No. XLII, in 6/8 [^vienna]. A Leipzig collection of 1819 has it much as it is sung now, and through it the hymn reached Protestant churches [^kloppers][^smelik].
 
@@ -99,7 +99,7 @@ Holy, Lord God of hosts!
 > Heilig, Herr der Himmelsheere!
 Holy, Lord of the armies of heaven!
 > Starker Helfer in der Not!
-Strong helper in need!
+Strong helper in time of need!
 > Himmel, Erde, Luft und Meere
 Heaven, earth, air and seas
 > sind erfüllt von deinem Ruhm;
@@ -135,13 +135,14 @@ do not let us be lost.
 - "St" at the start of a word is "sht": "Stärke" is "SHTAIR-kuh", "Starker" is "SHTAR-ker".
 - "W" is an English v: "wir" is "veer", "Werke" is "VAIR-kuh". "Vor" starts with f.
 - "Ei" rhymes with "eye": "preisen" is "PRY-zen", "Heilig" is "HI-likh".
+- An "s" before a vowel buzzes like z: "so" is "zoh", "sind" is "zint". "Cherubim" doesn't start like "cherry": say a k, or the soft ch of "dich".
 - The "ch" of "dich" and "sich" is soft, like the h of "huge" held on. Don't say "dick". The "ig" at the end of "Heilig" sounds the same.
 
 ## Versions and other words
 
 - **Holy God, We Praise Thy Name:** Walworth's first verse runs "Holy God, we praise Thy Name, / Lord of all, we bow before Thee; / All on earth Thy sceptre claim, / All in Heav'n above adore Thee" [^gregory1920]. It has as many syllables as the German, so you can sing it with our notes.
-- **One small slur:** on "warst" we sing two notes, as the books of 1890 and 1897 do [^gesangbuch1890][^evangeliums1897]. *Gotteslob* has one [^kloppers].
-- **"Himmelsheere" or "Kriegesheere":** older books call God Lord of the "Kriegesheere", armies of war [^vienna][^evangeliums1897]. We sing "Himmelsheere", armies of heaven, which is already in a book of 1897 [^vierstimmige1897].
+- **In Spanish:** there are several texts. A Lutheran hymnal of 2021 has "Te alabamos, ¡oh gran Dios!" by Federico Fliedner [^luterano2021], and a hymn with that first line was in print in New York by 1895, with another tune [^himnos1895]. The Baptist hymnal of 1978 has "Santo Dios, te damos loor" [^bautista1978], and a Catholic guide from the United States has "Santo Dios, te alabamos" [^greenbay2026].
+- **"Himmelsheere" or "Kriegesheere":** older books call God Lord of the "Kriegesheere", armies of war [^vienna][^evangeliums1897]. We sing "Himmelsheere", armies of heaven, which is already in a book of 1890 [^gesangbuch1890][^vierstimmige1897].
 - **The last verse:** the Vienna book asks "Uiber uns, Herr! sey dein Segen!", let your blessing be on us, Lord [^vienna]. You may know that line from your own hymnal.
 - **HURSLEY:** the tune of Sun of My Soul in many English hymnals is a shortened relative of this one [^hymnologyarchive].
 
@@ -185,10 +186,14 @@ Nobody knows. It appears without a name in the Vienna hymnal of 1774 or 1776 [^v
 
 - [^vienna]: *Katholisches Gesangbuch, auf allerhöchsten Befehl Ihrer k. k. apost. Majestät Marien Theresiens* (Vienna, no year), No. 76, pp. 46 and 47, "Das Te Deum laudamus deutsch", and Melodie No. XLII; facsimiles at Wikisource. https://de.wikisource.org/wiki/Gro%C3%9Fer_Gott,_wir_loben_dich
 - [^hymnologyarchive]: Chris Fenner, "Te Deum laudamus", *Hymnology Archive* (26 October 2018, revised 22 September 2024). https://hymnologyarchive.com/te-deum-laudamus
-- [^kloppers]: Elsabé Kloppers, "Grosser Gott, wir loben dich", *Vir die Musiekleier* (2020), pp. 106 to 123, in Afrikaans, with pictures of the tune in Leipzig 1819, in Gotteslob No. 380 and in a Protestant hymnal of 1915; North-West University. https://dspace.nwu.ac.za/handle/10394/36463
+- [^kloppers]: Elsabé Kloppers, "Grosser Gott, wir loben dich", *Vir die Musiekleier* (2019), pp. 106 to 123, in Afrikaans, with pictures of the tune in Leipzig 1819, in Gotteslob No. 380 and in a Protestant hymnal of 1915; North-West University. http://hdl.handle.net/10394/36463
 - [^smelik]: Jan Smelik, "Grote God, wij loven U", *Liedboekcompendium*, No. 413, in Dutch. https://www.liedboekcompendium.nl/lied/413-grote-god-wij-loven-u-3_8_6
 - [^gregory1920]: *The St. Gregory Hymnal* (Philadelphia, 1920), No. 39, p. 60; facsimile, image n75. https://archive.org/details/stgregoryhymnalc00mont
 - [^evangeliums1897]: *Evangeliums-Lieder* (1897), No. 308; facsimile, image n313. https://archive.org/details/evang00raus
 - [^gesangbuch1890]: *Gesangbuch mit Noten* (1890), No. 276, pp. 184 and 185; facsimile, images n195 and n196. https://archive.org/details/gesangbuchmitnot1890gene
 - [^vierstimmige1897]: *Vierstimmige Melodien* (1897), No. 48; facsimile, image n55. https://archive.org/details/vierstimmigemelo00unse_0
+- [^luterano2021]: "Te alabamos, ¡oh, gran Dios!", *Himnario Luterano* (2021), No. 978, on Hymnary.org. https://hymnary.org/hymn/HL2021/978
+- [^himnos1895]: *Himnos evangélicos* (New York: American Tract Society, 1895), No. 443, p. 178; facsimile, image n179. https://archive.org/details/himnosevanglicos00amer
+- [^bautista1978]: "Santo Dios, te damos loor", *Himnario Bautista* (1978), No. 25, on Hymnary.org. https://hymnary.org/hymn/HB1978/25
+- [^greenbay2026]: *Guía para la Hora Santa Eucarística 2026*, Catholic Diocese of Green Bay, Wisconsin, in Spanish. https://www.gbdioc.org/wp-content/uploads/2026/01/Spanish-Eucharistic-Holy-Hour-Guide-2026-Compressed.pdf
 - [^peters1915]: *Volksliederbuch für gemischten Chor*, I (Leipzig: Peters, 1915), No. 58, p. 119, "Der Ambrosianische Lobgesang"; facsimile, image n142. https://archive.org/details/volksliederbuchf01unse
