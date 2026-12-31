@@ -220,6 +220,7 @@ SONGS = {
     "los-pollitos-dicen": "with the song",
     # Spanish and German songs people look for (2026-12-31).
     "santo-santo-santo": "with the song",
+    "oh-que-amigo-nos-es-cristo": "with the song",
     # (end of the Spanish and German songs)
     # For Easter: two choruses from Messiah's second part, and Mozart's Requiem again (2026-12-29).
     "surely-he-hath-borne-our-griefs": "with the song",
