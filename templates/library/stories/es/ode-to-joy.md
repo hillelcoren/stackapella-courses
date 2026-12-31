@@ -1,29 +1,29 @@
 ---
 title: Ode to Joy (Himno a la alegría): voces, letra e historia
-description: Ode to Joy, el Himno a la alegría, a cuatro voces (SATB), una estrofa en inglés: ensaya tu voz. Con la letra alemana de Schiller explicada y su historia.
-lead: La melodía del último movimiento de la Novena Sinfonía de Beethoven, estrenada en Viena en 1824 con el poema alemán de Schiller. Cantamos una estrofa en inglés, con el bajo en "oo" (una u).
+description: Ode to Joy, el Himno a la alegría, a cuatro voces (SATB), con una estrofa en inglés: ensaya tu voz. El poema alemán de Schiller, explicado, y su historia.
+lead: La melodía del último movimiento de la Novena Sinfonía de Beethoven, estrenada en Viena en 1824 con el poema alemán de Schiller. Cantamos una estrofa de un himno inglés con esta melodía, Joyful, Joyful, con el bajo en "oo" (una u).
 words: Henry van Dyke (1852 a 1933), escrita a más tardar en 1907
 tune: Ludwig van Beethoven (1770 a 1827), del final de su Sinfonía n.º 9, estrenada en 1824
 tuneName: HYMN TO JOY
 meter: 8.7.8.7 D
-earliestPrinting: la letra del himno, 1911, The Poems of Henry van Dyke (Scribner's), y el mismo año en The Hymnal de la Iglesia presbiteriana, con la melodía, las páginas más antiguas que hemos visto
+earliestPrinting: la letra del himno, 1911, The Poems of Henry van Dyke (Scribner's), y el mismo año en The Hymnal de la Iglesia presbiteriana, con la melodía; son las páginas más antiguas que hemos visto
 earliestPrintingSource: poems1911
 language: inglés (el poema de Schiller en la sinfonía está en alemán)
 origin: Viena (la melodía); Estados Unidos (la letra del himno)
-occasion: culto cristiano, como himno de alabanza
+occasion: conciertos, como final de la Novena Sinfonía; el himno europeo; culto cristiano, como himno de alabanza
 alsoKnownAs: Himno a la alegría; Oda a la alegría; An die Freude; Ode an die Freude; Hymn to Joy; el final coral de la Novena de Beethoven
 wikidata: Q119586188
-quote: Joyful music lifts us sunward In the triumph song of life.
-quoteSource: poems1911
-updated: 2026-11-13
+quote: Freude, schöner Götterfunken, Tochter aus Elisium
+quoteSource: gedichte1803
+updated: 2026-12-31
 checked: 2026-11-13
 reviewed: true
 searches: himno a la alegría | himno a la alegría letra | himno a la alegría voces | himno a la alegría partitura coro | oda a la alegría | himno a la alegría historia | himno a la alegría significado | quién escribió el himno a la alegría | himno a la alegría himno europeo
-translatedFrom: 087bf39658e4
+translatedFrom: 5981ab57b615
 original: The Poems of Henry van Dyke (Scribner's, 1911), Internet Archive | https://archive.org/details/cu31924021507672
 ---
 
-Ode to Joy (el "Himno a la alegría") es la melodía del último movimiento de la Novena Sinfonía de Beethoven, que se oyó por primera vez en Viena el 7 de mayo de 1824. En ella, solistas y coro cantan el poema alemán de Friedrich Schiller An die Freude, "A la alegría", de 1785 [^thayer3][^elbphil][^score1826][^gedichte1803]. En las iglesias de habla inglesa, la misma melodía lleva Joyful, Joyful, We Adore Thee (con alegría, con alegría, te adoramos), que el pastor y poeta estadounidense Henry van Dyke escribió para ella a más tardar en 1907 y llamó su "Hymn of Joy" (himno de gozo) [^h1911][^poems1911][^hymnarchive]. Desde 1972, la melodía, sin letra, es también el himno europeo [^coe][^eu]. Aquí cantamos una estrofa, para dos a cuatro cantantes; el himno completo está en [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
+Ode to Joy (el "Himno a la alegría") es la melodía del último movimiento de la Novena Sinfonía de Beethoven, que se oyó por primera vez en Viena el 7 de mayo de 1824. En ella, solistas y coro cantan el poema alemán de Friedrich Schiller An die Freude, "A la alegría", de 1785 [^thayer3][^elbphil][^score1826][^gedichte1803]. En las iglesias de habla inglesa, la misma melodía lleva Joyful, Joyful, We Adore Thee (con alegría, con alegría, te adoramos), que el pastor y poeta estadounidense Henry van Dyke escribió para ella a más tardar en 1907 y llamó su "Hymn of Joy" (himno de gozo) [^h1911][^poems1911][^hymnarchive]. Desde 1972, la melodía, sin letra, es también el himno europeo [^coe][^eu]. Aquí cantamos una estrofa del himno de van Dyke, para dos a cuatro cantantes; las cuatro están en [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
 
 ## De dónde viene
 
@@ -41,7 +41,7 @@ Ode to Joy (el "Himno a la alegría") es la melodía del último movimiento de l
 
 **La letra de van Dyke.** Henry van Dyke fue pastor presbiteriano, profesor de literatura inglesa en Princeton y, más tarde, ministro plenipotenciario de Estados Unidos en los Países Bajos [^tvd][^hymnarchive][^statehist]. Se conserva un manuscrito del himno entre los papeles de su amigo Louis F. Benson, el himnólogo que preparó la edición revisada de The Hymnal de la Iglesia presbiteriana, publicada en 1911; lleva una fecha de 1907 escrita a lápiz [^hymnarchive][^tvd][^h1911]. En una carta a Benson, van Dyke escribió que el himno "se escribió con la música presente en todo momento" [^hymnarchive].
 
-El Hymnology Archive señala que la letra salió en un periódico religioso, The Continent, el 17 de noviembre de 1910, una página que no hemos visto [^hymnarchive]. En 1911 la tenían dos libros. The Poems of Henry van Dyke, de Scribner's, la titula "Hymn of Joy" (himno de gozo), "To the Music of Beethoven's Ninth Symphony" (con la música de la Novena Sinfonía de Beethoven): cuatro estrofas de ocho versos, fechadas en 1908 [^poems1911][^hymnarchive]. The Hymnal de la Iglesia presbiteriana la pone como n.º 115 con "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", y la firma "Rev. Henry van Dyke, 1907"; el ejemplar escaneado es el del propio Benson [^h1911][^hymnarchive]. Así que los dos libros discrepan en un año. The Hymnal for American Youth, de 1919, que tomó la letra "From Poems of Henry van Dyke" con permiso de Scribner's, sigue la fecha de 1908 del libro; la fecha a lápiz del manuscrito favorece 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. El texto del himnario, no el del libro de poemas, es el que acabó imprimiendo la mayoría de los himnarios [^hymnarchive].
+Según el Hymnology Archive, la letra salió en un periódico religioso, The Continent, el 17 de noviembre de 1910; no hemos visto esa página [^hymnarchive]. En 1911 la publicaron dos libros. The Poems of Henry van Dyke, de Scribner's, la titula "Hymn of Joy" (himno de gozo), "To the Music of Beethoven's Ninth Symphony" (con la música de la Novena Sinfonía de Beethoven): cuatro estrofas de ocho versos, fechadas en 1908 [^poems1911][^hymnarchive]. The Hymnal de la Iglesia presbiteriana la pone como n.º 115 con "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", y la firma "Rev. Henry van Dyke, 1907"; el ejemplar escaneado es el del propio Benson [^h1911][^hymnarchive]. Así que los dos libros discrepan en un año. The Hymnal for American Youth, de 1919, que tomó la letra "From Poems of Henry van Dyke" con permiso de Scribner's, sigue la fecha de 1908 del libro; la fecha a lápiz del manuscrito favorece 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. El texto del himnario, no el del libro de poemas, es el que acabó imprimiendo la mayoría de los himnarios [^hymnarchive].
 
 ![[4]]
 
@@ -58,7 +58,7 @@ El Hymnology Archive señala que la letra salió en un periódico religioso, The
 
 ## Qué dice la letra
 
-Nuestra letra no es una traducción de Schiller: van Dyke escribió un nuevo himno cristiano de alabanza para la melodía de Beethoven [^poems1911][^hymnarchive]. Tiene cuatro estrofas; cantamos la primera. Nuestro cuarto verso es el de su libro, "Praising Thee their sun above" (te alaban, su sol en lo alto); el himnario de 1911 dice "Opening to the sun above" (se abren al sol de lo alto), y el Hymnal for American Youth de 1919, "Hail thee as the sun above" (te saludan como al sol de lo alto) [^poems1911][^h1911][^hay1919].
+La primera estrofa del propio Schiller está más abajo, en alemán y con el sentido en español. Nuestra letra no es una traducción de ella: van Dyke escribió un nuevo himno cristiano de alabanza para la melodía de Beethoven [^poems1911][^hymnarchive]. Tiene cuatro estrofas; cantamos la primera. Nuestro cuarto verso es el de su libro, "Praising Thee their sun above" (te alaban, su sol en lo alto); el himnario de 1911 dice "Opening to the sun above" (se abren al sol de lo alto), y el Hymnal for American Youth de 1919, "Hail thee as the sun above" (te saludan como al sol de lo alto) [^poems1911][^h1911][^hay1919].
 
 **Estrofa 1.** Te adoramos con alegría, Dios de gloria y de amor. Los corazones se abren a Dios como las flores se abren al sol. Derrite las nubes de nuestras faltas y de la tristeza, ahuyenta la duda y llénanos de la luz del día, tú que das una alegría que nunca muere.
 
@@ -200,11 +200,11 @@ Nuestra melodía y nuestra letra vienen del Hymnal for American Youth de H. Augu
 
 ### ¿Qué significa en español la letra del Himno a la alegría?
 
-El poema de Schiller saluda a la alegría como "hermosa chispa de los dioses", cuya magia vuelve a unir lo que la costumbre separó, de modo que "todos los seres humanos se vuelven hermanos" [^gedichte1803]. Las estrofas a las que Beethoven puso música continúan así: quien ha ganado un amigo verdadero o una esposa amada, o puede llamar suya aunque sea una sola alma, que se una al júbilo, y todas las criaturas, buenas y malas, beben alegría de la naturaleza [^wsbeethoven]. Los estribillos abrazan a los millones con un beso para el mundo entero, los animan a recorrer su camino tan alegres como los soles, y a buscar al Creador por encima de las estrellas, donde ha de vivir un Padre amoroso [^wsbeethoven][^gedichte1803].
+El poema de Schiller saluda a la alegría como "hermosa chispa de los dioses", cuya magia vuelve a unir lo que la costumbre separó, de modo que "todos los seres humanos se vuelven hermanos" [^gedichte1803]. Las estrofas a las que Beethoven puso música continúan así: quien ha ganado un amigo verdadero o una esposa amada, o puede llamar suya aunque sea una sola alma, que se una al júbilo, y todas las criaturas, buenas y malas, beben alegría de la naturaleza [^wsbeethoven]. Los estribillos abrazan a los millones con un beso para el mundo entero y los animan a buscar al Creador por encima de las estrellas, donde ha de vivir un Padre amoroso [^wsbeethoven][^gedichte1803].
 
 ### ¿Quién escribió el Himno a la alegría, Beethoven o Schiller?
 
-Los dos: Friedrich Schiller escribió el poema, An die Freude, en 1785, y Beethoven le puso música en el final de su Novena Sinfonía, estrenada en 1824 [^gedichte1803][^thalia][^thayer3][^elbphil]. El himno inglés Joyful, Joyful, We Adore Thee es de Henry van Dyke, que lo escribió para la melodía de Beethoven a más tardar en 1907 [^h1911][^hymnarchive]. Tiene su propia página: [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
+Los dos: Friedrich Schiller escribió el poema, An die Freude, en 1785, y Beethoven le puso música en el final de su Novena Sinfonía, estrenada en 1824 [^gedichte1803][^thalia][^thayer3][^elbphil]. El himno inglés Joyful, Joyful, We Adore Thee es de Henry van Dyke, que lo escribió para la melodía de Beethoven a más tardar en 1907 [^h1911][^hymnarchive]. El himno tiene su propia página: [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
 
 ### ¿Estaba sordo Beethoven cuando lo escribió?
 
@@ -224,7 +224,7 @@ La soprano canta la melodía de Beethoven, que se mueve casi por completo por gr
 
 ## Canta después
 
-- [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee): el himno completo con esta melodía, sus cuatro estrofas y todas las voces con letra.
+- [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee): el himno completo con esta melodía, con sus cuatro estrofas y la letra en todas las voces.
 - [Joy to the World](/songs/joy-to-the-world): otra música de un gran compositor convertida en melodía de himno, "arranged from Handel" (arreglada a partir de Händel).
 - [Now Thank We All Our God](/songs/now-thank-we-all-our-god): un himno alemán de alabanza, cantado a cuatro voces.
 - [Holy, Holy, Holy](/songs/holy-holy-holy): otro himno de alabanza, con todas las voces en la letra.

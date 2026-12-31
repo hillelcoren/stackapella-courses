@@ -1,7 +1,7 @@
 ---
 title: Ode to Joy: SATB Parts, Lyrics, Meaning and History
 description: Ode to Joy in SATB harmony, one verse in English: practice soprano, alto, tenor or bass. With Schiller's German words, their meaning and Beethoven's story.
-lead: The tune from the last movement of Beethoven's Ninth Symphony, first heard in Vienna in 1824 with Schiller's German poem. We sing one verse in English, with the bass on "oo".
+lead: The tune from the last movement of Beethoven's Ninth Symphony, first heard in Vienna in 1824 with Schiller's German poem. We sing one verse of an English hymn to it, Joyful, Joyful, with the bass on "oo".
 words: Henry van Dyke (1852 to 1933), written by 1907
 tune: Ludwig van Beethoven (1770 to 1827), from the finale of his Symphony No. 9, first performed in 1824
 tuneName: HYMN TO JOY
@@ -10,19 +10,19 @@ earliestPrinting: The hymn words, 1911, The Poems of Henry van Dyke (Scribner's)
 earliestPrintingSource: poems1911
 language: English (Schiller's poem in the symphony is German)
 origin: Vienna (the tune); the United States (the hymn words)
-occasion: Christian worship, as a hymn of praise
+occasion: Concerts, as the end of the Ninth Symphony; the European anthem; Christian worship, as a hymn of praise
 alsoKnownAs: An die Freude; Ode an die Freude; To Joy; Hymn to Joy; Beethoven's Ninth, the choral finale; Himno a la alegría
 wikidata: Q119586188
-quote: Joyful music lifts us sunward In the triumph song of life.
-quoteSource: poems1911
-updated: 2026-11-13
+quote: Freude, schöner Götterfunken, Tochter aus Elisium
+quoteSource: gedichte1803
+updated: 2026-12-31
 checked: 2026-11-13
 reviewed: true
 searches: ode to joy | ode to joy lyrics | ode to joy satb | ode to joy choir parts | ode to joy alto part | ode to joy harmony | who wrote ode to joy | who wrote ode to joy beethoven or schiller | ode to joy meaning | ode to joy meaning in english | ode to joy lyrics meaning line by line | ode to joy history | is ode to joy part of beethoven's ninth symphony | is ode to joy the eu anthem | is ode to joy a christian song | was beethoven deaf when he wrote ode to joy | is ode to joy sung in german
 original: The Poems of Henry van Dyke (Scribner's, 1911), Internet Archive | https://archive.org/details/cu31924021507672
 ---
 
-Ode to Joy is the tune of the last movement of Beethoven's Ninth Symphony, first heard in Vienna on 7 May 1824. There soloists and a chorus sing Friedrich Schiller's German poem An die Freude, "To Joy", from 1785 [^thayer3][^elbphil][^score1826][^gedichte1803]. In English-speaking churches the same tune carries Joyful, Joyful, We Adore Thee, which the American minister and poet Henry van Dyke wrote for it by 1907 and called his Hymn of Joy [^h1911][^poems1911][^hymnarchive]. Since 1972 the tune, with no words, has also been the European anthem [^coe][^eu]. We sing one verse of it here, for two to four singers. For the whole hymn, all four verses with every part on the words, see [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
+Ode to Joy is the tune of the last movement of Beethoven's Ninth Symphony, first heard in Vienna on 7 May 1824. There soloists and a chorus sing Friedrich Schiller's German poem An die Freude, "To Joy", from 1785 [^thayer3][^elbphil][^score1826][^gedichte1803]. In English-speaking churches the same tune carries Joyful, Joyful, We Adore Thee, which the American minister and poet Henry van Dyke wrote for it by 1907 and called his Hymn of Joy [^h1911][^poems1911][^hymnarchive]. Since 1972 the tune, with no words, has also been the European anthem [^coe][^eu]. We sing one verse of van Dyke's hymn here, for two to four singers. All four, with every part on the words, are at [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
 
 ## Where it comes from
 
@@ -57,7 +57,7 @@ The Hymnology Archive reports the words in a church paper, The Continent, of 17 
 
 ## What the words mean
 
-Our words are not a translation of Schiller: van Dyke wrote a new Christian hymn of praise for Beethoven's tune [^poems1911][^hymnarchive]. It has four stanzas; we sing the first. Our fourth line is his book's "Praising Thee their sun above"; the 1911 hymnal has "Opening to the sun above", and the 1919 Hymnal for American Youth "Hail thee as the sun above" [^poems1911][^h1911][^hay1919].
+Schiller's own first verse is further down, in German with plain English under each line. Our words are not a translation of it: van Dyke wrote a new Christian hymn of praise for Beethoven's tune [^poems1911][^hymnarchive]. It has four stanzas; we sing the first. Our fourth line is his book's "Praising Thee their sun above"; the 1911 hymnal has "Opening to the sun above", and the 1919 Hymnal for American Youth "Hail thee as the sun above" [^poems1911][^h1911][^hay1919].
 
 **Verse 1.** We worship you with joy, God of glory and love. Hearts open to God as flowers open to the sun. Melt the clouds of wrongdoing and sorrow, chase off doubt, and fill us with daylight, giver of a gladness that never dies.
 
@@ -167,7 +167,7 @@ Our melody and words come from H. Augustine Smith's Hymnal for American Youth of
 
 ### What do the words of Ode to Joy mean in English?
 
-Schiller's poem hails joy as a "beautiful spark of the gods", whose magic joins again what custom divided, so that "all people become brothers" [^gedichte1803]. The verses Beethoven set go on: whoever has won a true friend or a loving wife, or can call even one soul his own, should join the rejoicing, and all creatures, good and bad alike, drink joy from nature [^wsbeethoven]. The choruses embrace "you millions" with a kiss for the whole world, bid them run their course as gladly as the suns, and seek the Creator above the stars, where a loving Father must dwell [^wsbeethoven][^gedichte1803].
+Schiller's poem hails joy as a "beautiful spark of the gods", whose magic joins again what custom divided, so that "all people become brothers" [^gedichte1803]. The verses Beethoven set go on: whoever has won a true friend or a loving wife, or can call even one soul his own, should join the rejoicing, and all creatures, good and bad, drink joy from nature [^wsbeethoven]. The choruses embrace "you millions" with a kiss for the whole world, and seek the Creator above the stars, where a loving Father must dwell [^wsbeethoven][^gedichte1803].
 
 ### Who wrote Ode to Joy, Beethoven or Schiller?
 
