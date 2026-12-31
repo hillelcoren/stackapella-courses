@@ -14,7 +14,7 @@
   "folk"
  ],
  "style": "straight",
- "tempo": 90,
+ "tempo": 108,
  "key": "G",
  "timeSignature": "3/4",
  "pickupBeats": 0,
@@ -26,7 +26,7 @@
  "licence": {
   "words": "traditional, public domain, with no known author. Verses 1 and 2 are verses 1 and 3 of F. S. Curtis Jr., \"Spanish Songs of New Mexico\", Publications of the Texas Folk-Lore Society No. IV (January 1925), pp. 25 and 26, texashistory.unt.edu/ark:/67531/metadc67650. Verse 3 and the refrain's \"dinero para gastar\" are in El laúd hispano-americano (Los Angeles: Carlos Santos, 1921), pp. 105 and 106, https://archive.org/details/ellaudhispanoame00sant (images n111 and n112); \"ya no puede caminar\" is in Edward S. O'Reilly, Roving and Fighting (1918). The song has always had a line for every joke, some of them for adults: we leave out the refrain about marijuana, the verses on Villa, Carranza and Zapata, and the ones that mock women. The line many children sing today, about two missing back legs, we have not found in print before 1931. A 1917 recording is credited to A. de Macías C., as far as we can tell only for the arrangement",
   "tune": "traditional, public domain: the notes in Curtis's article of 1925, written down by C. H. Sword, and the same tune in Carl Sandburg, The American Songbag (New York: Harcourt, Brace, 1927), pp. 290 and 291, https://archive.org/details/americansongbag00sand",
-  "arrangement": "ours, for Stackapella: the tune note for note as printed in 1925, moved up from C to G, with the refrain's small dotted notes as the 1927 page has them; alto, tenor and bass written by us, and nothing taken from the 1927 piano part. Three things differ from the way many sing it today: on \"ya no puede caminar\" the printed tune climbs by half steps to its last note where today's usually falls; the 1925 page is in three beats, where today's is often in four; and it goes slowly enough here for every quick syllable to be clear. The pause printed on the last note of each verse is written out as one more bar, and long notes at the ends of lines are shortened for a breath. In verse 2 the lower voices hum \"oo\" under the tune. Accepted exceptions (singable.py): the alto sings a third above the tune where it starts a line on its low D (\"es lo\", \"porque no\"), so that the pair keeps the chord's third; on the last quick syllable before the refrain's last note the tenor alone has that third; and in the refrain the bass steps from G to D and back, the chord's root and fifth, while the alto moves by thirds within the chord, just under seven moves in ten a repeat or a step (rule 5)",
+  "arrangement": "ours, for Stackapella: the tune note for note as printed in 1925, moved up from C to G, with the refrain's small dotted notes sung as even eighths, the way the 1925 page writes the first of them; alto, tenor and bass written by us, and nothing taken from the 1927 piano part. Two things differ from the way many sing it today: on \"ya no puede caminar\" the printed tune climbs by half steps to its last note where today's usually falls; and the 1925 page is in three beats, where today's is often in four. The pause printed on the last note of each verse is written out as one more bar, and long notes at the ends of lines are shortened for a breath. In verse 2 the lower voices hum \"oo\" under the tune. Accepted exceptions (singable.py): the alto starts some lines in unison with the tune, on its low D; the line \"ya no puede caminar\" is quick, 3.4 syllables a second (rule 3), and the breath after it is three quarters of a beat (rule 1); on the last quick syllable before the refrain's last note the tenor alone has that third; and in the refrain the bass steps from G to D and back, the chord's root and fifth, while the alto moves by thirds within the chord, just under seven moves in ten a repeat or a step (rule 5)",
   "recordings": "synthesized guides",
   "source": "F. S. Curtis Jr., \"Spanish Songs of New Mexico\", Publications of the Texas Folk-Lore Society No. IV (1925), pp. 25 and 26, \"La Cucaracha\", one voice, in C, 3/4, read in the facsimile reprint at texashistory.unt.edu/ark:/67531/metadc67650/m1/29 and /30; compared with The American Songbag (1927), pp. 290 and 291 (images n318 and n319); the words also as above",
   "checked": null
@@ -560,7 +560,7 @@
      },
      {
       "beat": 4,
-      "length": 1.25,
+      "length": 1,
       "pitch": 71,
       "lyric": "na"
      },
@@ -609,7 +609,7 @@
      },
      {
       "beat": 10,
-      "length": 1.25,
+      "length": 1,
       "pitch": 69,
       "lyric": "re,"
      },
@@ -658,7 +658,7 @@
      },
      {
       "beat": 16,
-      "length": 1.25,
+      "length": 1,
       "pitch": 69,
       "lyric": "vo"
      },
@@ -738,25 +738,25 @@
      },
      {
       "beat": 28,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 71,
       "lyric": "cha,"
      },
      {
-      "beat": 28.75,
-      "length": 0.25,
+      "beat": 28.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "la"
      },
      {
       "beat": 29,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "cu-"
      },
      {
-      "beat": 29.75,
-      "length": 0.25,
+      "beat": 29.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "ca-"
      },
@@ -768,7 +768,7 @@
      },
      {
       "beat": 31,
-      "length": 1.25,
+      "length": 1,
       "pitch": 71,
       "lyric": "cha,"
      },
@@ -842,25 +842,25 @@
      },
      {
       "beat": 40,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 69,
       "lyric": "ne,"
      },
      {
-      "beat": 40.75,
-      "length": 0.25,
+      "beat": 40.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "por-"
      },
      {
       "beat": 41,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "que"
      },
      {
-      "beat": 41.75,
-      "length": 0.25,
+      "beat": 41.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "le"
      },
@@ -872,7 +872,7 @@
      },
      {
       "beat": 43,
-      "length": 1.25,
+      "length": 1,
       "pitch": 69,
       "lyric": "ta"
      },
@@ -915,7 +915,7 @@
      },
      {
       "beat": 48,
-      "length": 2.25,
+      "length": 2,
       "pitch": 67,
       "lyric": "tar."
      },
@@ -964,7 +964,7 @@
      },
      {
       "beat": 55,
-      "length": 1.25,
+      "length": 1,
       "pitch": 71,
       "lyric": "te"
      },
@@ -1013,7 +1013,7 @@
      },
      {
       "beat": 61,
-      "length": 1.25,
+      "length": 1,
       "pitch": 69,
       "lyric": "ra,"
      },
@@ -1062,7 +1062,7 @@
      },
      {
       "beat": 67,
-      "length": 1.25,
+      "length": 1,
       "pitch": 69,
       "lyric": "to,"
      },
@@ -1142,25 +1142,25 @@
      },
      {
       "beat": 79,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 71,
       "lyric": "cha,"
      },
      {
-      "beat": 79.75,
-      "length": 0.25,
+      "beat": 79.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "la"
      },
      {
       "beat": 80,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "cu-"
      },
      {
-      "beat": 80.75,
-      "length": 0.25,
+      "beat": 80.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "ca-"
      },
@@ -1172,7 +1172,7 @@
      },
      {
       "beat": 82,
-      "length": 1.25,
+      "length": 1,
       "pitch": 71,
       "lyric": "cha,"
      },
@@ -1246,25 +1246,25 @@
      },
      {
       "beat": 91,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 69,
       "lyric": "ne,"
      },
      {
-      "beat": 91.75,
-      "length": 0.25,
+      "beat": 91.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "por-"
      },
      {
       "beat": 92,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "que"
      },
      {
-      "beat": 92.75,
-      "length": 0.25,
+      "beat": 92.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "le"
      },
@@ -1276,7 +1276,7 @@
      },
      {
       "beat": 94,
-      "length": 1.25,
+      "length": 1,
       "pitch": 69,
       "lyric": "ta"
      },
@@ -1319,7 +1319,7 @@
      },
      {
       "beat": 99,
-      "length": 2.25,
+      "length": 2,
       "pitch": 67,
       "lyric": "tar."
      },
@@ -1368,7 +1368,7 @@
      },
      {
       "beat": 106,
-      "length": 1.25,
+      "length": 1,
       "pitch": 71,
       "lyric": "cha,"
      },
@@ -1417,7 +1417,7 @@
      },
      {
       "beat": 112,
-      "length": 1.25,
+      "length": 1,
       "pitch": 69
      },
      {
@@ -1465,7 +1465,7 @@
      },
      {
       "beat": 118,
-      "length": 1.25,
+      "length": 1,
       "pitch": 69,
       "lyric": "da"
      },
@@ -1544,25 +1544,25 @@
      },
      {
       "beat": 130,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 71,
       "lyric": "cha,"
      },
      {
-      "beat": 130.75,
-      "length": 0.25,
+      "beat": 130.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "la"
      },
      {
       "beat": 131,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "cu-"
      },
      {
-      "beat": 131.75,
-      "length": 0.25,
+      "beat": 131.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "ca-"
      },
@@ -1574,7 +1574,7 @@
      },
      {
       "beat": 133,
-      "length": 1.25,
+      "length": 1,
       "pitch": 71,
       "lyric": "cha,"
      },
@@ -1648,25 +1648,25 @@
      },
      {
       "beat": 142,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 69,
       "lyric": "ne,"
      },
      {
-      "beat": 142.75,
-      "length": 0.25,
+      "beat": 142.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "por-"
      },
      {
       "beat": 143,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "que"
      },
      {
-      "beat": 143.75,
-      "length": 0.25,
+      "beat": 143.5,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "le"
      },
@@ -1678,7 +1678,7 @@
      },
      {
       "beat": 145,
-      "length": 1.25,
+      "length": 1,
       "pitch": 69,
       "lyric": "ta"
      },
@@ -1783,7 +1783,7 @@
      },
      {
       "beat": 4,
-      "length": 1.25,
+      "length": 1,
       "pitch": 67,
       "lyric": "na"
      },
@@ -1832,21 +1832,21 @@
      },
      {
       "beat": 10,
-      "length": 1.25,
+      "length": 1,
       "pitch": 66,
       "lyric": "re,"
      },
      {
       "beat": 12,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "es",
       "br": true
      },
      {
       "beat": 12.5,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "lo"
      },
      {
@@ -1881,7 +1881,7 @@
      },
      {
       "beat": 16,
-      "length": 1.25,
+      "length": 1,
       "pitch": 66,
       "lyric": "vo"
      },
@@ -1961,25 +1961,25 @@
      },
      {
       "beat": 28,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "cha,"
      },
      {
-      "beat": 28.75,
-      "length": 0.25,
+      "beat": 28.5,
+      "length": 0.5,
       "pitch": 59,
       "lyric": "la"
      },
      {
       "beat": 29,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 59,
       "lyric": "cu-"
      },
      {
-      "beat": 29.75,
-      "length": 0.25,
+      "beat": 29.5,
+      "length": 0.5,
       "pitch": 59,
       "lyric": "ca-"
      },
@@ -1991,7 +1991,7 @@
      },
      {
       "beat": 31,
-      "length": 1.25,
+      "length": 1,
       "pitch": 62,
       "lyric": "cha,"
      },
@@ -2041,20 +2041,20 @@
      {
       "beat": 37.5,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "por-",
       "br": true
      },
      {
       "beat": 38,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "que"
      },
      {
       "beat": 38.5,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "no"
      },
      {
@@ -2065,26 +2065,26 @@
      },
      {
       "beat": 40,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 66,
       "lyric": "ne,"
      },
      {
-      "beat": 40.75,
-      "length": 0.25,
-      "pitch": 66,
+      "beat": 40.5,
+      "length": 0.5,
+      "pitch": 62,
       "lyric": "por-"
      },
      {
       "beat": 41,
-      "length": 0.75,
-      "pitch": 66,
+      "length": 0.5,
+      "pitch": 62,
       "lyric": "que"
      },
      {
-      "beat": 41.75,
-      "length": 0.25,
-      "pitch": 66,
+      "beat": 41.5,
+      "length": 0.5,
+      "pitch": 62,
       "lyric": "le"
      },
      {
@@ -2095,7 +2095,7 @@
      },
      {
       "beat": 43,
-      "length": 1.25,
+      "length": 1,
       "pitch": 66,
       "lyric": "ta"
      },
@@ -2138,13 +2138,13 @@
      },
      {
       "beat": 48,
-      "length": 2.25,
+      "length": 2,
       "pitch": 59,
       "lyric": "tar."
      },
      {
       "beat": 51,
-      "length": 5.25,
+      "length": 5,
       "pitch": 62,
       "lyric": "oo",
       "br": true
@@ -2163,7 +2163,7 @@
      },
      {
       "beat": 63,
-      "length": 2.25,
+      "length": 2,
       "pitch": 62
      },
      {
@@ -2210,25 +2210,25 @@
      },
      {
       "beat": 79,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "cha,"
      },
      {
-      "beat": 79.75,
-      "length": 0.25,
+      "beat": 79.5,
+      "length": 0.5,
       "pitch": 59,
       "lyric": "la"
      },
      {
       "beat": 80,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 59,
       "lyric": "cu-"
      },
      {
-      "beat": 80.75,
-      "length": 0.25,
+      "beat": 80.5,
+      "length": 0.5,
       "pitch": 59,
       "lyric": "ca-"
      },
@@ -2240,7 +2240,7 @@
      },
      {
       "beat": 82,
-      "length": 1.25,
+      "length": 1,
       "pitch": 62,
       "lyric": "cha,"
      },
@@ -2290,20 +2290,20 @@
      {
       "beat": 88.5,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "por-",
       "br": true
      },
      {
       "beat": 89,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "que"
      },
      {
       "beat": 89.5,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "no"
      },
      {
@@ -2314,26 +2314,26 @@
      },
      {
       "beat": 91,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 66,
       "lyric": "ne,"
      },
      {
-      "beat": 91.75,
-      "length": 0.25,
-      "pitch": 66,
+      "beat": 91.5,
+      "length": 0.5,
+      "pitch": 62,
       "lyric": "por-"
      },
      {
       "beat": 92,
-      "length": 0.75,
-      "pitch": 66,
+      "length": 0.5,
+      "pitch": 62,
       "lyric": "que"
      },
      {
-      "beat": 92.75,
-      "length": 0.25,
-      "pitch": 66,
+      "beat": 92.5,
+      "length": 0.5,
+      "pitch": 62,
       "lyric": "le"
      },
      {
@@ -2344,7 +2344,7 @@
      },
      {
       "beat": 94,
-      "length": 1.25,
+      "length": 1,
       "pitch": 66,
       "lyric": "ta"
      },
@@ -2387,7 +2387,7 @@
      },
      {
       "beat": 99,
-      "length": 2.25,
+      "length": 2,
       "pitch": 59,
       "lyric": "tar."
      },
@@ -2436,7 +2436,7 @@
      },
      {
       "beat": 106,
-      "length": 1.25,
+      "length": 1,
       "pitch": 67,
       "lyric": "cha,"
      },
@@ -2479,21 +2479,21 @@
      },
      {
       "beat": 111,
-      "length": 2.25,
+      "length": 2,
       "pitch": 66,
       "lyric": "zón"
      },
      {
       "beat": 114,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "de",
       "br": true
      },
      {
       "beat": 114.5,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "no u-"
      },
      {
@@ -2528,7 +2528,7 @@
      },
      {
       "beat": 118,
-      "length": 1.25,
+      "length": 1,
       "pitch": 66,
       "lyric": "da"
      },
@@ -2608,25 +2608,25 @@
      },
      {
       "beat": 130,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 62,
       "lyric": "cha,"
      },
      {
-      "beat": 130.75,
-      "length": 0.25,
+      "beat": 130.5,
+      "length": 0.5,
       "pitch": 59,
       "lyric": "la"
      },
      {
       "beat": 131,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 59,
       "lyric": "cu-"
      },
      {
-      "beat": 131.75,
-      "length": 0.25,
+      "beat": 131.5,
+      "length": 0.5,
       "pitch": 59,
       "lyric": "ca-"
      },
@@ -2638,7 +2638,7 @@
      },
      {
       "beat": 133,
-      "length": 1.25,
+      "length": 1,
       "pitch": 62,
       "lyric": "cha,"
      },
@@ -2688,20 +2688,20 @@
      {
       "beat": 139.5,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "por-",
       "br": true
      },
      {
       "beat": 140,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "que"
      },
      {
       "beat": 140.5,
       "length": 0.5,
-      "pitch": 66,
+      "pitch": 62,
       "lyric": "no"
      },
      {
@@ -2712,26 +2712,26 @@
      },
      {
       "beat": 142,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 66,
       "lyric": "ne,"
      },
      {
-      "beat": 142.75,
-      "length": 0.25,
-      "pitch": 66,
+      "beat": 142.5,
+      "length": 0.5,
+      "pitch": 62,
       "lyric": "por-"
      },
      {
       "beat": 143,
-      "length": 0.75,
-      "pitch": 66,
+      "length": 0.5,
+      "pitch": 62,
       "lyric": "que"
      },
      {
-      "beat": 143.75,
-      "length": 0.25,
-      "pitch": 66,
+      "beat": 143.5,
+      "length": 0.5,
+      "pitch": 62,
       "lyric": "le"
      },
      {
@@ -2742,7 +2742,7 @@
      },
      {
       "beat": 145,
-      "length": 1.25,
+      "length": 1,
       "pitch": 66,
       "lyric": "ta"
      },
@@ -2847,7 +2847,7 @@
      },
      {
       "beat": 4,
-      "length": 1.25,
+      "length": 1,
       "pitch": 62,
       "lyric": "na"
      },
@@ -2896,7 +2896,7 @@
      },
      {
       "beat": 10,
-      "length": 1.25,
+      "length": 1,
       "pitch": 60,
       "lyric": "re,"
      },
@@ -2945,7 +2945,7 @@
      },
      {
       "beat": 16,
-      "length": 1.25,
+      "length": 1,
       "pitch": 60,
       "lyric": "vo"
      },
@@ -3025,25 +3025,25 @@
      },
      {
       "beat": 28,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "cha,"
      },
      {
-      "beat": 28.75,
-      "length": 0.25,
+      "beat": 28.5,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "la"
      },
      {
       "beat": 29,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "cu-"
      },
      {
-      "beat": 29.75,
-      "length": 0.25,
+      "beat": 29.5,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "ca-"
      },
@@ -3055,7 +3055,7 @@
      },
      {
       "beat": 31,
-      "length": 1.25,
+      "length": 1,
       "pitch": 55,
       "lyric": "cha,"
      },
@@ -3129,25 +3129,25 @@
      },
      {
       "beat": 40,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "ne,"
      },
      {
-      "beat": 40.75,
-      "length": 0.25,
+      "beat": 40.5,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "por-"
      },
      {
       "beat": 41,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "que"
      },
      {
-      "beat": 41.75,
-      "length": 0.25,
+      "beat": 41.5,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "le"
      },
@@ -3159,7 +3159,7 @@
      },
      {
       "beat": 43,
-      "length": 1.25,
+      "length": 1,
       "pitch": 60,
       "lyric": "ta"
      },
@@ -3202,7 +3202,7 @@
      },
      {
       "beat": 48,
-      "length": 2.25,
+      "length": 2,
       "pitch": 50,
       "lyric": "tar."
      },
@@ -3215,12 +3215,12 @@
      },
      {
       "beat": 54,
-      "length": 5.25,
+      "length": 5,
       "pitch": 59
      },
      {
       "beat": 60,
-      "length": 8.25,
+      "length": 8,
       "pitch": 57,
       "lyric": "oo",
       "br": true
@@ -3269,25 +3269,25 @@
      },
      {
       "beat": 79,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "cha,"
      },
      {
-      "beat": 79.75,
-      "length": 0.25,
+      "beat": 79.5,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "la"
      },
      {
       "beat": 80,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "cu-"
      },
      {
-      "beat": 80.75,
-      "length": 0.25,
+      "beat": 80.5,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "ca-"
      },
@@ -3299,7 +3299,7 @@
      },
      {
       "beat": 82,
-      "length": 1.25,
+      "length": 1,
       "pitch": 55,
       "lyric": "cha,"
      },
@@ -3373,25 +3373,25 @@
      },
      {
       "beat": 91,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "ne,"
      },
      {
-      "beat": 91.75,
-      "length": 0.25,
+      "beat": 91.5,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "por-"
      },
      {
       "beat": 92,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "que"
      },
      {
-      "beat": 92.75,
-      "length": 0.25,
+      "beat": 92.5,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "le"
      },
@@ -3403,7 +3403,7 @@
      },
      {
       "beat": 94,
-      "length": 1.25,
+      "length": 1,
       "pitch": 60,
       "lyric": "ta"
      },
@@ -3446,7 +3446,7 @@
      },
      {
       "beat": 99,
-      "length": 2.25,
+      "length": 2,
       "pitch": 50,
       "lyric": "tar."
      },
@@ -3495,7 +3495,7 @@
      },
      {
       "beat": 106,
-      "length": 1.25,
+      "length": 1,
       "pitch": 62,
       "lyric": "cha,"
      },
@@ -3538,7 +3538,7 @@
      },
      {
       "beat": 111,
-      "length": 2.25,
+      "length": 2,
       "pitch": 62,
       "lyric": "zón"
      },
@@ -3587,7 +3587,7 @@
      },
      {
       "beat": 118,
-      "length": 1.25,
+      "length": 1,
       "pitch": 60,
       "lyric": "da"
      },
@@ -3667,25 +3667,25 @@
      },
      {
       "beat": 130,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "cha,"
      },
      {
-      "beat": 130.75,
-      "length": 0.25,
+      "beat": 130.5,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "la"
      },
      {
       "beat": 131,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "cu-"
      },
      {
-      "beat": 131.75,
-      "length": 0.25,
+      "beat": 131.5,
+      "length": 0.5,
       "pitch": 55,
       "lyric": "ca-"
      },
@@ -3697,7 +3697,7 @@
      },
      {
       "beat": 133,
-      "length": 1.25,
+      "length": 1,
       "pitch": 55,
       "lyric": "cha,"
      },
@@ -3771,25 +3771,25 @@
      },
      {
       "beat": 142,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "ne,"
      },
      {
-      "beat": 142.75,
-      "length": 0.25,
+      "beat": 142.5,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "por-"
      },
      {
       "beat": 143,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "que"
      },
      {
-      "beat": 143.75,
-      "length": 0.25,
+      "beat": 143.5,
+      "length": 0.5,
       "pitch": 60,
       "lyric": "le"
      },
@@ -3801,7 +3801,7 @@
      },
      {
       "beat": 145,
-      "length": 1.25,
+      "length": 1,
       "pitch": 60,
       "lyric": "ta"
      },
@@ -3906,7 +3906,7 @@
      },
      {
       "beat": 4,
-      "length": 1.25,
+      "length": 1,
       "pitch": 43,
       "lyric": "na"
      },
@@ -3955,7 +3955,7 @@
      },
      {
       "beat": 10,
-      "length": 1.25,
+      "length": 1,
       "pitch": 50,
       "lyric": "re,"
      },
@@ -4004,7 +4004,7 @@
      },
      {
       "beat": 16,
-      "length": 1.25,
+      "length": 1,
       "pitch": 50,
       "lyric": "vo"
      },
@@ -4084,25 +4084,25 @@
      },
      {
       "beat": 28,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "cha,"
      },
      {
-      "beat": 28.75,
-      "length": 0.25,
+      "beat": 28.5,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "la"
      },
      {
       "beat": 29,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "cu-"
      },
      {
-      "beat": 29.75,
-      "length": 0.25,
+      "beat": 29.5,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "ca-"
      },
@@ -4114,7 +4114,7 @@
      },
      {
       "beat": 31,
-      "length": 1.25,
+      "length": 1,
       "pitch": 43,
       "lyric": "cha,"
      },
@@ -4188,25 +4188,25 @@
      },
      {
       "beat": 40,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "ne,"
      },
      {
-      "beat": 40.75,
-      "length": 0.25,
+      "beat": 40.5,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "por-"
      },
      {
       "beat": 41,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "que"
      },
      {
-      "beat": 41.75,
-      "length": 0.25,
+      "beat": 41.5,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "le"
      },
@@ -4218,7 +4218,7 @@
      },
      {
       "beat": 43,
-      "length": 1.25,
+      "length": 1,
       "pitch": 50,
       "lyric": "ta"
      },
@@ -4261,7 +4261,7 @@
      },
      {
       "beat": 48,
-      "length": 2.25,
+      "length": 2,
       "pitch": 43,
       "lyric": "tar."
      },
@@ -4274,12 +4274,19 @@
      },
      {
       "beat": 60,
-      "length": 2.25,
+      "length": 2,
       "pitch": 45
      },
      {
       "beat": 63,
-      "length": 9,
+      "length": 5,
+      "pitch": 50,
+      "lyric": "oo",
+      "br": true
+     },
+     {
+      "beat": 69,
+      "length": 3,
       "pitch": 50,
       "lyric": "oo",
       "br": true
@@ -4316,25 +4323,25 @@
      },
      {
       "beat": 79,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "cha,"
      },
      {
-      "beat": 79.75,
-      "length": 0.25,
+      "beat": 79.5,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "la"
      },
      {
       "beat": 80,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "cu-"
      },
      {
-      "beat": 80.75,
-      "length": 0.25,
+      "beat": 80.5,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "ca-"
      },
@@ -4346,7 +4353,7 @@
      },
      {
       "beat": 82,
-      "length": 1.25,
+      "length": 1,
       "pitch": 43,
       "lyric": "cha,"
      },
@@ -4420,25 +4427,25 @@
      },
      {
       "beat": 91,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "ne,"
      },
      {
-      "beat": 91.75,
-      "length": 0.25,
+      "beat": 91.5,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "por-"
      },
      {
       "beat": 92,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "que"
      },
      {
-      "beat": 92.75,
-      "length": 0.25,
+      "beat": 92.5,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "le"
      },
@@ -4450,7 +4457,7 @@
      },
      {
       "beat": 94,
-      "length": 1.25,
+      "length": 1,
       "pitch": 50,
       "lyric": "ta"
      },
@@ -4493,7 +4500,7 @@
      },
      {
       "beat": 99,
-      "length": 2.25,
+      "length": 2,
       "pitch": 43,
       "lyric": "tar."
      },
@@ -4542,7 +4549,7 @@
      },
      {
       "beat": 106,
-      "length": 1.25,
+      "length": 1,
       "pitch": 43,
       "lyric": "cha,"
      },
@@ -4585,7 +4592,7 @@
      },
      {
       "beat": 111,
-      "length": 2.25,
+      "length": 2,
       "pitch": 50,
       "lyric": "zón"
      },
@@ -4634,7 +4641,7 @@
      },
      {
       "beat": 118,
-      "length": 1.25,
+      "length": 1,
       "pitch": 50,
       "lyric": "da"
      },
@@ -4714,25 +4721,25 @@
      },
      {
       "beat": 130,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "cha,"
      },
      {
-      "beat": 130.75,
-      "length": 0.25,
+      "beat": 130.5,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "la"
      },
      {
       "beat": 131,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "cu-"
      },
      {
-      "beat": 131.75,
-      "length": 0.25,
+      "beat": 131.5,
+      "length": 0.5,
       "pitch": 50,
       "lyric": "ca-"
      },
@@ -4744,7 +4751,7 @@
      },
      {
       "beat": 133,
-      "length": 1.25,
+      "length": 1,
       "pitch": 43,
       "lyric": "cha,"
      },
@@ -4818,25 +4825,25 @@
      },
      {
       "beat": 142,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "ne,"
      },
      {
-      "beat": 142.75,
-      "length": 0.25,
+      "beat": 142.5,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "por-"
      },
      {
       "beat": 143,
-      "length": 0.75,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "que"
      },
      {
-      "beat": 143.75,
-      "length": 0.25,
+      "beat": 143.5,
+      "length": 0.5,
       "pitch": 45,
       "lyric": "le"
      },
@@ -4848,7 +4855,7 @@
      },
      {
       "beat": 145,
-      "length": 1.25,
+      "length": 1,
       "pitch": 50,
       "lyric": "ta"
      },
