@@ -218,6 +218,9 @@ SONGS = {
     "america-the-beautiful": "with the song",
     # The game's Spanish singers: every song offered to them was in English (2026-12-27).
     "los-pollitos-dicen": "with the song",
+    # Spanish and German songs people look for (2026-12-31).
+    "santo-santo-santo": "with the song",
+    # (end of the Spanish and German songs)
     # For Easter: two choruses from Messiah's second part, and Mozart's Requiem again (2026-12-29).
     "surely-he-hath-borne-our-griefs": "with the song",
     "behold-the-lamb-of-god": "with the song",
