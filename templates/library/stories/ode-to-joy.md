@@ -1,28 +1,28 @@
 ---
-title: Ode to Joy and Joyful, Joyful, We Adore Thee: history, meaning and the words
-description: Beethoven's Ode to Joy tune, first heard in Vienna on 7 May 1824, sung with Henry van Dyke's 1907 hymn Joyful, Joyful, We Adore Thee. Its story and words.
-lead: The tune from the last movement of Beethoven's Ninth Symphony, first heard in Vienna in 1824, sung with the hymn words Henry van Dyke wrote for it in 1907, Joyful, Joyful, We Adore Thee.
+title: Ode to Joy: SATB Parts, Lyrics, Meaning and History
+description: Ode to Joy in SATB harmony, one verse in English: practice soprano, alto, tenor or bass. With Schiller's German words, their meaning and Beethoven's story.
+lead: The tune from the last movement of Beethoven's Ninth Symphony, first heard in Vienna in 1824 with Schiller's German poem. We sing one verse in English, with the bass on "oo".
 words: Henry van Dyke (1852 to 1933), written by 1907
 tune: Ludwig van Beethoven (1770 to 1827), from the finale of his Symphony No. 9, first performed in 1824
 tuneName: HYMN TO JOY
 meter: 8.7.8.7 D
-earliestPrinting: 1911, The Poems of Henry van Dyke (Scribner's), and the same year in The Hymnal of the Presbyterian Church with the tune
+earliestPrinting: The hymn words, 1911, The Poems of Henry van Dyke (Scribner's), and the same year in The Hymnal of the Presbyterian Church with the tune, the earliest pages we have seen
 earliestPrintingSource: poems1911
 language: English (Schiller's poem in the symphony is German)
 origin: Vienna (the tune); the United States (the hymn words)
 occasion: Christian worship, as a hymn of praise
-alsoKnownAs: Joyful, Joyful, We Adore Thee; Hymn of Joy; Hymn to Joy; An die Freude; Ode an die Freude
+alsoKnownAs: An die Freude; Ode an die Freude; To Joy; Hymn to Joy; Beethoven's Ninth, the choral finale; Himno a la alegría
 wikidata: Q119586188
 quote: Joyful music lifts us sunward In the triumph song of life.
 quoteSource: poems1911
 updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
-searches: who wrote ode to joy | who wrote ode to joy beethoven or schiller | ode to joy meaning | ode to joy meaning in english | ode to joy lyrics meaning line by line | ode to joy history | is ode to joy part of beethoven's ninth symphony | is ode to joy the eu anthem | is ode to joy a christian song | was beethoven deaf when he wrote ode to joy | is ode to joy sung in german | joyful joyful we adore thee history | joyful joyful we adore thee meaning | joyful joyful we adore thee original
+searches: ode to joy | ode to joy lyrics | ode to joy satb | ode to joy choir parts | ode to joy alto part | ode to joy harmony | who wrote ode to joy | who wrote ode to joy beethoven or schiller | ode to joy meaning | ode to joy meaning in english | ode to joy lyrics meaning line by line | ode to joy history | is ode to joy part of beethoven's ninth symphony | is ode to joy the eu anthem | is ode to joy a christian song | was beethoven deaf when he wrote ode to joy | is ode to joy sung in german
 original: The Poems of Henry van Dyke (Scribner's, 1911), Internet Archive | https://archive.org/details/cu31924021507672
 ---
 
-Ode to Joy is the tune of the last movement of Beethoven's Ninth Symphony, first heard in Vienna on 7 May 1824. There soloists and a chorus sing Friedrich Schiller's German poem An die Freude, "To Joy", from 1785 [^thayer3][^elbphil][^score1826][^gedichte1803]. In English-speaking churches the same tune carries Joyful, Joyful, We Adore Thee, which the American minister and poet Henry van Dyke wrote for it by 1907 and called his Hymn of Joy [^h1911][^poems1911][^hymnarchive]. Since 1972 the tune, with no words, has also been the European anthem [^coe][^eu]. We sing the first verse of van Dyke's hymn for two to four singers.
+Ode to Joy is the tune of the last movement of Beethoven's Ninth Symphony, first heard in Vienna on 7 May 1824. There soloists and a chorus sing Friedrich Schiller's German poem An die Freude, "To Joy", from 1785 [^thayer3][^elbphil][^score1826][^gedichte1803]. In English-speaking churches the same tune carries Joyful, Joyful, We Adore Thee, which the American minister and poet Henry van Dyke wrote for it by 1907 and called his Hymn of Joy [^h1911][^poems1911][^hymnarchive]. Since 1972 the tune, with no words, has also been the European anthem [^coe][^eu]. We sing one verse of it here, for two to four singers. For the whole hymn, all four verses with every part on the words, see [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
 
 ## Where it comes from
 
@@ -40,7 +40,7 @@ Ode to Joy is the tune of the last movement of Beethoven's Ninth Symphony, first
 
 **Van Dyke's words.** Henry van Dyke was a Presbyterian minister, a Princeton professor of English literature and later the United States minister to the Netherlands [^tvd][^hymnarchive][^statehist]. A manuscript of the hymn survives in the papers of his friend Louis F. Benson, the hymnologist who edited the revised edition of the Presbyterian Church's The Hymnal, published in 1911; it carries a pencilled date in 1907 [^hymnarchive][^tvd][^h1911]. In a letter to Benson, van Dyke wrote that the hymn "was written with the music steadily in mind" [^hymnarchive].
 
-The words reached print twice in 1911. Scribner's The Poems of Henry van Dyke calls them "Hymn of Joy", "To the Music of Beethoven's Ninth Symphony", four eight-line stanzas dated 1908 [^poems1911][^hymnarchive]. The Presbyterian Church's The Hymnal sets them as No. 115 to "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", signed "Rev. Henry van Dyke, 1907"; the scanned copy is Benson's own [^h1911][^hymnarchive]. So the two books disagree by a year. The Hymnal for American Youth of 1919, which took the words "From Poems of Henry van Dyke" by Scribner's permission, follows the book's 1908; the manuscript's pencilled date favors 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. The hymnal's text, not the book of poems', became the one most hymnals print [^hymnarchive].
+The Hymnology Archive reports the words in a church paper, The Continent, of 17 November 1910, a page we have not seen [^hymnarchive]. In 1911 two books had them. Scribner's The Poems of Henry van Dyke calls them "Hymn of Joy", "To the Music of Beethoven's Ninth Symphony", four eight-line stanzas dated 1908 [^poems1911][^hymnarchive]. The Presbyterian Church's The Hymnal sets them as No. 115 to "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", signed "Rev. Henry van Dyke, 1907"; the scanned copy is Benson's own [^h1911][^hymnarchive]. So the two books disagree by a year. The Hymnal for American Youth of 1919, which took the words "From Poems of Henry van Dyke" by Scribner's permission, follows the book's 1908; the manuscript's pencilled date favors 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. The hymnal's text, not the book of poems', became the one most hymnals print [^hymnarchive].
 
 ![[4]]
 
@@ -171,7 +171,7 @@ Schiller's poem hails joy as a "beautiful spark of the gods", whose magic joins 
 
 ### Who wrote Ode to Joy, Beethoven or Schiller?
 
-Both: Friedrich Schiller wrote the poem, An die Freude, in 1785, and Beethoven set it in the finale of his Ninth Symphony, first played in 1824 [^gedichte1803][^thalia][^thayer3][^elbphil]. The English hymn Joyful, Joyful, We Adore Thee is Henry van Dyke's, written for Beethoven's tune by 1907 [^h1911][^hymnarchive].
+Both: Friedrich Schiller wrote the poem, An die Freude, in 1785, and Beethoven set it in the finale of his Ninth Symphony, first played in 1824 [^gedichte1803][^thalia][^thayer3][^elbphil]. The English hymn Joyful, Joyful, We Adore Thee is Henry van Dyke's, written for Beethoven's tune by 1907 [^h1911][^hymnarchive]. Its own page is [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
 
 ### Was Beethoven deaf when he wrote it?
 
@@ -191,6 +191,7 @@ The soprano sings Beethoven's tune, which moves almost entirely by step, from th
 
 ## Sing next
 
+- [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee): the whole hymn to this tune, all four verses, with every part on the words.
 - [Joy to the World](/songs/joy-to-the-world): another great composer's music made into a hymn tune, "arranged from Handel".
 - [Now Thank We All Our God](/songs/now-thank-we-all-our-god): a German hymn of praise, sung in four parts.
 - [Holy, Holy, Holy](/songs/holy-holy-holy): another hymn of praise, all parts on the words.

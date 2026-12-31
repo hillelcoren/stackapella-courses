@@ -1,29 +1,29 @@
 ---
-title: Ode to Joy y Joyful, Joyful, We Adore Thee: historia, significado y la letra explicada
-description: La melodía de Beethoven que se oyó en Viena el 7 de mayo de 1824, con el himno de Henry van Dyke de 1907, Joyful, Joyful, We Adore Thee. Su historia y su letra.
-lead: La melodía del último movimiento de la Novena Sinfonía de Beethoven, estrenada en Viena en 1824, con la letra de himno que Henry van Dyke escribió para ella en 1907, Joyful, Joyful, We Adore Thee.
+title: Ode to Joy (Himno a la alegría): voces, letra e historia
+description: Ode to Joy, el Himno a la alegría, a cuatro voces (SATB), una estrofa en inglés: ensaya tu voz. Con la letra alemana de Schiller explicada y su historia.
+lead: La melodía del último movimiento de la Novena Sinfonía de Beethoven, estrenada en Viena en 1824 con el poema alemán de Schiller. Cantamos una estrofa en inglés, con el bajo en "oo" (una u).
 words: Henry van Dyke (1852 a 1933), escrita a más tardar en 1907
 tune: Ludwig van Beethoven (1770 a 1827), del final de su Sinfonía n.º 9, estrenada en 1824
 tuneName: HYMN TO JOY
 meter: 8.7.8.7 D
-earliestPrinting: 1911, The Poems of Henry van Dyke (Scribner's), y el mismo año en The Hymnal de la Iglesia presbiteriana, con la melodía
+earliestPrinting: la letra del himno, 1911, The Poems of Henry van Dyke (Scribner's), y el mismo año en The Hymnal de la Iglesia presbiteriana, con la melodía, las páginas más antiguas que hemos visto
 earliestPrintingSource: poems1911
 language: inglés (el poema de Schiller en la sinfonía está en alemán)
 origin: Viena (la melodía); Estados Unidos (la letra del himno)
 occasion: culto cristiano, como himno de alabanza
-alsoKnownAs: Joyful, Joyful, We Adore Thee; Hymn of Joy; Hymn to Joy; An die Freude; Ode an die Freude; Himno a la alegría
+alsoKnownAs: Himno a la alegría; Oda a la alegría; An die Freude; Ode an die Freude; Hymn to Joy; el final coral de la Novena de Beethoven
 wikidata: Q119586188
 quote: Joyful music lifts us sunward In the triumph song of life.
 quoteSource: poems1911
 updated: 2026-11-13
 checked: 2026-11-13
 reviewed: true
-searches: himno a la alegría historia | himno a la alegría significado | quién escribió el himno a la alegría | himno a la alegría himno europeo | joyful joyful we adore thee significado | joyful joyful we adore thee historia
-translatedFrom: 8221f21ee492
+searches: himno a la alegría | himno a la alegría letra | himno a la alegría voces | himno a la alegría partitura coro | oda a la alegría | himno a la alegría historia | himno a la alegría significado | quién escribió el himno a la alegría | himno a la alegría himno europeo
+translatedFrom: 087bf39658e4
 original: The Poems of Henry van Dyke (Scribner's, 1911), Internet Archive | https://archive.org/details/cu31924021507672
 ---
 
-Ode to Joy (el "Himno a la alegría") es la melodía del último movimiento de la Novena Sinfonía de Beethoven, que se oyó por primera vez en Viena el 7 de mayo de 1824. En ella, solistas y coro cantan el poema alemán de Friedrich Schiller An die Freude, "A la alegría", de 1785 [^thayer3][^elbphil][^score1826][^gedichte1803]. En las iglesias de habla inglesa, la misma melodía lleva Joyful, Joyful, We Adore Thee (con alegría, con alegría, te adoramos), que el pastor y poeta estadounidense Henry van Dyke escribió para ella a más tardar en 1907 y llamó su "Hymn of Joy" (himno de gozo) [^h1911][^poems1911][^hymnarchive]. Desde 1972, la melodía, sin letra, es también el himno europeo [^coe][^eu]. Cantamos la primera estrofa del himno de van Dyke, para dos a cuatro cantantes.
+Ode to Joy (el "Himno a la alegría") es la melodía del último movimiento de la Novena Sinfonía de Beethoven, que se oyó por primera vez en Viena el 7 de mayo de 1824. En ella, solistas y coro cantan el poema alemán de Friedrich Schiller An die Freude, "A la alegría", de 1785 [^thayer3][^elbphil][^score1826][^gedichte1803]. En las iglesias de habla inglesa, la misma melodía lleva Joyful, Joyful, We Adore Thee (con alegría, con alegría, te adoramos), que el pastor y poeta estadounidense Henry van Dyke escribió para ella a más tardar en 1907 y llamó su "Hymn of Joy" (himno de gozo) [^h1911][^poems1911][^hymnarchive]. Desde 1972, la melodía, sin letra, es también el himno europeo [^coe][^eu]. Aquí cantamos una estrofa, para dos a cuatro cantantes; el himno completo está en [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
 
 ## De dónde viene
 
@@ -41,7 +41,7 @@ Ode to Joy (el "Himno a la alegría") es la melodía del último movimiento de l
 
 **La letra de van Dyke.** Henry van Dyke fue pastor presbiteriano, profesor de literatura inglesa en Princeton y, más tarde, ministro plenipotenciario de Estados Unidos en los Países Bajos [^tvd][^hymnarchive][^statehist]. Se conserva un manuscrito del himno entre los papeles de su amigo Louis F. Benson, el himnólogo que preparó la edición revisada de The Hymnal de la Iglesia presbiteriana, publicada en 1911; lleva una fecha de 1907 escrita a lápiz [^hymnarchive][^tvd][^h1911]. En una carta a Benson, van Dyke escribió que el himno "se escribió con la música presente en todo momento" [^hymnarchive].
 
-La letra llegó a la imprenta dos veces en 1911. The Poems of Henry van Dyke, de Scribner's, la titula "Hymn of Joy" (himno de gozo), "To the Music of Beethoven's Ninth Symphony" (con la música de la Novena Sinfonía de Beethoven): cuatro estrofas de ocho versos, fechadas en 1908 [^poems1911][^hymnarchive]. The Hymnal de la Iglesia presbiteriana la pone como n.º 115 con "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", y la firma "Rev. Henry van Dyke, 1907"; el ejemplar escaneado es el del propio Benson [^h1911][^hymnarchive]. Así que los dos libros discrepan en un año. The Hymnal for American Youth, de 1919, que tomó la letra "From Poems of Henry van Dyke" con permiso de Scribner's, sigue la fecha de 1908 del libro; la fecha a lápiz del manuscrito favorece 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. El texto del himnario, no el del libro de poemas, es el que acabó imprimiendo la mayoría de los himnarios [^hymnarchive].
+El Hymnology Archive señala que la letra salió en un periódico religioso, The Continent, el 17 de noviembre de 1910, una página que no hemos visto [^hymnarchive]. En 1911 la tenían dos libros. The Poems of Henry van Dyke, de Scribner's, la titula "Hymn of Joy" (himno de gozo), "To the Music of Beethoven's Ninth Symphony" (con la música de la Novena Sinfonía de Beethoven): cuatro estrofas de ocho versos, fechadas en 1908 [^poems1911][^hymnarchive]. The Hymnal de la Iglesia presbiteriana la pone como n.º 115 con "The Hymn to Joy", "Arr. from Ludwig van Beethoven, 1824", y la firma "Rev. Henry van Dyke, 1907"; el ejemplar escaneado es el del propio Benson [^h1911][^hymnarchive]. Así que los dos libros discrepan en un año. The Hymnal for American Youth, de 1919, que tomó la letra "From Poems of Henry van Dyke" con permiso de Scribner's, sigue la fecha de 1908 del libro; la fecha a lápiz del manuscrito favorece 1907 [^poems1911][^h1911][^hay1919][^hymnarchive]. El texto del himnario, no el del libro de poemas, es el que acabó imprimiendo la mayoría de los himnarios [^hymnarchive].
 
 ![[4]]
 
@@ -204,7 +204,7 @@ El poema de Schiller saluda a la alegría como "hermosa chispa de los dioses", c
 
 ### ¿Quién escribió el Himno a la alegría, Beethoven o Schiller?
 
-Los dos: Friedrich Schiller escribió el poema, An die Freude, en 1785, y Beethoven le puso música en el final de su Novena Sinfonía, estrenada en 1824 [^gedichte1803][^thalia][^thayer3][^elbphil]. El himno inglés Joyful, Joyful, We Adore Thee es de Henry van Dyke, que lo escribió para la melodía de Beethoven a más tardar en 1907 [^h1911][^hymnarchive].
+Los dos: Friedrich Schiller escribió el poema, An die Freude, en 1785, y Beethoven le puso música en el final de su Novena Sinfonía, estrenada en 1824 [^gedichte1803][^thalia][^thayer3][^elbphil]. El himno inglés Joyful, Joyful, We Adore Thee es de Henry van Dyke, que lo escribió para la melodía de Beethoven a más tardar en 1907 [^h1911][^hymnarchive]. Tiene su propia página: [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee).
 
 ### ¿Estaba sordo Beethoven cuando lo escribió?
 
@@ -224,6 +224,7 @@ La soprano canta la melodía de Beethoven, que se mueve casi por completo por gr
 
 ## Canta después
 
+- [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee): el himno completo con esta melodía, sus cuatro estrofas y todas las voces con letra.
 - [Joy to the World](/songs/joy-to-the-world): otra música de un gran compositor convertida en melodía de himno, "arranged from Handel" (arreglada a partir de Händel).
 - [Now Thank We All Our God](/songs/now-thank-we-all-our-god): un himno alemán de alabanza, cantado a cuatro voces.
 - [Holy, Holy, Holy](/songs/holy-holy-holy): otro himno de alabanza, con todas las voces en la letra.
