@@ -107,7 +107,7 @@
                 },
                 {
                     "id": "song-arroz-con-leche-soprano-3",
-                    "title": {"en": "Lines 3 to 6", "es": "Frases 3 a 6"},
+                    "title": {"en": "Lines 3 and 4", "es": "Frases 3 y 4"},
                     "strictness": "relaxed",
                     "steps": [
                         {
@@ -125,17 +125,37 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Line 4 is the tune of line 2 again, with new words. Sing it with the guide.", "es": "La frase 4 repite la melodía de la frase 2, con otra letra. Cántala con la guía."},
+                            "text": {"en": "Hear line 4, then sing it back.", "es": "Escucha la frase 4 y repítela."},
                             "exercise": {
                                 "song": {
                                     "template": "arroz-con-leche",
                                     "part": "soprano",
                                     "phrases": [3]
                                 },
-                                "turn": false
+                                "turn": true
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         },
+                        {
+                            "kind": "play",
+                            "text": {"en": "Now lines 3 and 4 joined: hear them, then sing them back.", "es": "Ahora las frases 3 y 4 seguidas: escúchalas y repítelas."},
+                            "exercise": {
+                                "song": {
+                                    "template": "arroz-con-leche",
+                                    "part": "soprano",
+                                    "phrases": [2, 3]
+                                },
+                                "turn": true
+                            },
+                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
+                        }
+                    ]
+                },
+                {
+                    "id": "song-arroz-con-leche-soprano-4",
+                    "title": {"en": "Lines 5 to 8", "es": "Frases 5 a 8"},
+                    "strictness": "relaxed",
+                    "steps": [
                         {
                             "kind": "play",
                             "text": {"en": "Hear line 5, then sing it back.", "es": "Escucha la frase 5 y repítela."},
@@ -164,26 +184,6 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Now lines 3 to 6 joined, with the guide.", "es": "Ahora las frases 3 a 6 seguidas, con la guía."},
-                            "exercise": {
-                                "song": {
-                                    "template": "arroz-con-leche",
-                                    "part": "soprano",
-                                    "phrases": [2, 3, 4, 5]
-                                },
-                                "turn": false
-                            },
-                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
-                        }
-                    ]
-                },
-                {
-                    "id": "song-arroz-con-leche-soprano-4",
-                    "title": {"en": "Lines 7 and 8", "es": "Frases 7 y 8"},
-                    "strictness": "relaxed",
-                    "steps": [
-                        {
-                            "kind": "play",
                             "text": {"en": "Hear line 7, then sing it back.", "es": "Escucha la frase 7 y repítela."},
                             "exercise": {
                                 "song": {
@@ -210,14 +210,14 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Now lines 7 and 8 joined: hear them, then sing them back.", "es": "Ahora las frases 7 y 8 seguidas: escúchalas y repítelas."},
+                            "text": {"en": "Now lines 5 to 8 joined, with the guide.", "es": "Ahora las frases 5 a 8 seguidas, con la guía."},
                             "exercise": {
                                 "song": {
                                     "template": "arroz-con-leche",
                                     "part": "soprano",
-                                    "phrases": [6, 7]
+                                    "phrases": [4, 5, 6, 7]
                                 },
-                                "turn": true
+                                "turn": false
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         }
@@ -439,7 +439,7 @@
                 },
                 {
                     "id": "song-arroz-con-leche-alto-3",
-                    "title": {"en": "Lines 3 to 5", "es": "Frases 3 a 5"},
+                    "title": {"en": "Lines 3 and 4", "es": "Frases 3 y 4"},
                     "strictness": "relaxed",
                     "steps": [
                         {
@@ -457,17 +457,37 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Line 4 is the tune of line 2 again, with new words. Sing it with the guide.", "es": "La frase 4 repite la melodía de la frase 2, con otra letra. Cántala con la guía."},
+                            "text": {"en": "Hear line 4, then sing it back.", "es": "Escucha la frase 4 y repítela."},
                             "exercise": {
                                 "song": {
                                     "template": "arroz-con-leche",
                                     "part": "alto",
                                     "phrases": [3]
                                 },
-                                "turn": false
+                                "turn": true
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         },
+                        {
+                            "kind": "play",
+                            "text": {"en": "Now lines 3 and 4 joined: hear them, then sing them back.", "es": "Ahora las frases 3 y 4 seguidas: escúchalas y repítelas."},
+                            "exercise": {
+                                "song": {
+                                    "template": "arroz-con-leche",
+                                    "part": "alto",
+                                    "phrases": [2, 3]
+                                },
+                                "turn": true
+                            },
+                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
+                        }
+                    ]
+                },
+                {
+                    "id": "song-arroz-con-leche-alto-4",
+                    "title": {"en": "Lines 5 and 6", "es": "Frases 5 y 6"},
+                    "strictness": "relaxed",
+                    "steps": [
                         {
                             "kind": "play",
                             "text": {"en": "Hear line 5, then sing it back.", "es": "Escucha la frase 5 y repítela."},
@@ -483,26 +503,6 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Now lines 3 to 5 joined, with the guide.", "es": "Ahora las frases 3 a 5 seguidas, con la guía."},
-                            "exercise": {
-                                "song": {
-                                    "template": "arroz-con-leche",
-                                    "part": "alto",
-                                    "phrases": [2, 3, 4]
-                                },
-                                "turn": false
-                            },
-                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
-                        }
-                    ]
-                },
-                {
-                    "id": "song-arroz-con-leche-alto-4",
-                    "title": {"en": "Lines 6 to 8", "es": "Frases 6 a 8"},
-                    "strictness": "relaxed",
-                    "steps": [
-                        {
-                            "kind": "play",
                             "text": {"en": "Hear line 6, then sing it back.", "es": "Escucha la frase 6 y repítela."},
                             "exercise": {
                                 "song": {
@@ -514,6 +514,26 @@
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         },
+                        {
+                            "kind": "play",
+                            "text": {"en": "Now lines 5 and 6 joined: hear them, then sing them back.", "es": "Ahora las frases 5 y 6 seguidas: escúchalas y repítelas."},
+                            "exercise": {
+                                "song": {
+                                    "template": "arroz-con-leche",
+                                    "part": "alto",
+                                    "phrases": [4, 5]
+                                },
+                                "turn": true
+                            },
+                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
+                        }
+                    ]
+                },
+                {
+                    "id": "song-arroz-con-leche-alto-5",
+                    "title": {"en": "Lines 7 and 8", "es": "Frases 7 y 8"},
+                    "strictness": "relaxed",
+                    "steps": [
                         {
                             "kind": "play",
                             "text": {"en": "Hear line 7, then sing it back.", "es": "Escucha la frase 7 y repítela."},
@@ -542,21 +562,21 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Now lines 6 to 8 joined, with the guide.", "es": "Ahora las frases 6 a 8 seguidas, con la guía."},
+                            "text": {"en": "Now lines 7 and 8 joined: hear them, then sing them back.", "es": "Ahora las frases 7 y 8 seguidas: escúchalas y repítelas."},
                             "exercise": {
                                 "song": {
                                     "template": "arroz-con-leche",
                                     "part": "alto",
-                                    "phrases": [5, 6, 7]
+                                    "phrases": [6, 7]
                                 },
-                                "turn": false
+                                "turn": true
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         }
                     ]
                 },
                 {
-                    "id": "song-arroz-con-leche-alto-5",
+                    "id": "song-arroz-con-leche-alto-6",
                     "title": {"en": "The whole song", "es": "La canción entera"},
                     "steps": [
                         {
@@ -601,7 +621,7 @@
                     ]
                 },
                 {
-                    "id": "song-arroz-con-leche-alto-6",
+                    "id": "song-arroz-con-leche-alto-7",
                     "title": {"en": "With the others", "es": "Con los demás"},
                     "steps": [
                         {
@@ -621,7 +641,7 @@
                     ]
                 },
                 {
-                    "id": "song-arroz-con-leche-alto-7",
+                    "id": "song-arroz-con-leche-alto-8",
                     "title": {"en": "On your own", "es": "Sin guía"},
                     "steps": [
                         {
@@ -659,7 +679,7 @@
                     ]
                 },
                 {
-                    "id": "song-arroz-con-leche-alto-8",
+                    "id": "song-arroz-con-leche-alto-9",
                     "title": {"en": "Record it", "es": "Grabar"},
                     "steps": [
                         {"kind": "record", "text": {"en": "Record the alto part of Arroz con leche in Sing, with the other parts playing.", "es": "Graba la voz de contralto de Arroz con leche en Cantar, con las demás voces sonando."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "arroz-con-leche", "singers": 4, "part": "alto"}
@@ -770,7 +790,7 @@
                 },
                 {
                     "id": "song-arroz-con-leche-bass-3",
-                    "title": {"en": "Lines 3 to 5", "es": "Frases 3 a 5"},
+                    "title": {"en": "Lines 3 and 4", "es": "Frases 3 y 4"},
                     "strictness": "relaxed",
                     "steps": [
                         {
@@ -788,17 +808,37 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Line 4 is the tune of line 2 again, with new words. Sing it with the guide.", "es": "La frase 4 repite la melodía de la frase 2, con otra letra. Cántala con la guía."},
+                            "text": {"en": "Hear line 4, then sing it back.", "es": "Escucha la frase 4 y repítela."},
                             "exercise": {
                                 "song": {
                                     "template": "arroz-con-leche",
                                     "part": "bass",
                                     "phrases": [3]
                                 },
-                                "turn": false
+                                "turn": true
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         },
+                        {
+                            "kind": "play",
+                            "text": {"en": "Now lines 3 and 4 joined: hear them, then sing them back.", "es": "Ahora las frases 3 y 4 seguidas: escúchalas y repítelas."},
+                            "exercise": {
+                                "song": {
+                                    "template": "arroz-con-leche",
+                                    "part": "bass",
+                                    "phrases": [2, 3]
+                                },
+                                "turn": true
+                            },
+                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
+                        }
+                    ]
+                },
+                {
+                    "id": "song-arroz-con-leche-bass-4",
+                    "title": {"en": "Lines 5 and 6", "es": "Frases 5 y 6"},
+                    "strictness": "relaxed",
+                    "steps": [
                         {
                             "kind": "play",
                             "text": {"en": "Hear line 5, then sing it back.", "es": "Escucha la frase 5 y repítela."},
@@ -814,26 +854,6 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Now lines 3 to 5 joined, with the guide.", "es": "Ahora las frases 3 a 5 seguidas, con la guía."},
-                            "exercise": {
-                                "song": {
-                                    "template": "arroz-con-leche",
-                                    "part": "bass",
-                                    "phrases": [2, 3, 4]
-                                },
-                                "turn": false
-                            },
-                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
-                        }
-                    ]
-                },
-                {
-                    "id": "song-arroz-con-leche-bass-4",
-                    "title": {"en": "Lines 6 to 8", "es": "Frases 6 a 8"},
-                    "strictness": "relaxed",
-                    "steps": [
-                        {
-                            "kind": "play",
                             "text": {"en": "Hear line 6, then sing it back.", "es": "Escucha la frase 6 y repítela."},
                             "exercise": {
                                 "song": {
@@ -845,6 +865,26 @@
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         },
+                        {
+                            "kind": "play",
+                            "text": {"en": "Now lines 5 and 6 joined: hear them, then sing them back.", "es": "Ahora las frases 5 y 6 seguidas: escúchalas y repítelas."},
+                            "exercise": {
+                                "song": {
+                                    "template": "arroz-con-leche",
+                                    "part": "bass",
+                                    "phrases": [4, 5]
+                                },
+                                "turn": true
+                            },
+                            "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
+                        }
+                    ]
+                },
+                {
+                    "id": "song-arroz-con-leche-bass-5",
+                    "title": {"en": "Lines 7 and 8", "es": "Frases 7 y 8"},
+                    "strictness": "relaxed",
+                    "steps": [
                         {
                             "kind": "play",
                             "text": {"en": "Hear line 7, then sing it back.", "es": "Escucha la frase 7 y repítela."},
@@ -873,21 +913,21 @@
                         },
                         {
                             "kind": "play",
-                            "text": {"en": "Now lines 6 to 8 joined, with the guide.", "es": "Ahora las frases 6 a 8 seguidas, con la guía."},
+                            "text": {"en": "Now lines 7 and 8 joined: hear them, then sing them back.", "es": "Ahora las frases 7 y 8 seguidas: escúchalas y repítelas."},
                             "exercise": {
                                 "song": {
                                     "template": "arroz-con-leche",
                                     "part": "bass",
-                                    "phrases": [5, 6, 7]
+                                    "phrases": [6, 7]
                                 },
-                                "turn": false
+                                "turn": true
                             },
                             "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}
                         }
                     ]
                 },
                 {
-                    "id": "song-arroz-con-leche-bass-5",
+                    "id": "song-arroz-con-leche-bass-6",
                     "title": {"en": "The whole song", "es": "La canción entera"},
                     "steps": [
                         {
@@ -932,7 +972,7 @@
                     ]
                 },
                 {
-                    "id": "song-arroz-con-leche-bass-6",
+                    "id": "song-arroz-con-leche-bass-7",
                     "title": {"en": "With the others", "es": "Con los demás"},
                     "steps": [
                         {
@@ -952,7 +992,7 @@
                     ]
                 },
                 {
-                    "id": "song-arroz-con-leche-bass-7",
+                    "id": "song-arroz-con-leche-bass-8",
                     "title": {"en": "On your own", "es": "Sin guía"},
                     "steps": [
                         {
@@ -990,7 +1030,7 @@
                     ]
                 },
                 {
-                    "id": "song-arroz-con-leche-bass-8",
+                    "id": "song-arroz-con-leche-bass-9",
                     "title": {"en": "Record it", "es": "Grabar"},
                     "steps": [
                         {"kind": "record", "text": {"en": "Record the bass part of Arroz con leche in Sing, with the other parts playing.", "es": "Graba la voz de bajo de Arroz con leche en Cantar, con las demás voces sonando."}, "measures": {"en": "Scored on the notes.", "es": "Se puntúan las notas."}, "template": "arroz-con-leche", "singers": 4, "part": "bass"}
