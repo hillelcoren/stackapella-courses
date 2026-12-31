@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "la-golondrina",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 55,
+    "high": 76,
+    "semitones": 21
+  },
+  "scale": {
+    "notes": 8,
+    "kind": "chromatic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "fi",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "4/4",
+    "pickupBeats": 1.25
+  },
+  "rhythm": {
+    "notes": 194,
+    "scotchSnaps": 24,
+    "dottedPairs": 36,
+    "syncopations": 68
+  },
+  "phraseEndHold": 1.22,
+  "climaxAt": 0.31,
+  "opening": [
+    "sol",
+    "do",
+    "re",
+    "mi"
+  ],
+  "ending": [
+    "fa",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 66,
+    "parts": {
+      "soprano": 66,
+      "alto": 44,
+      "tenor": 41,
+      "bass": 51
+    }
+  },
+  "kin": [
+    {
+      "id": "shenandoah",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "do",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "home-on-the-range",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "do",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    },
+    {
+      "id": "how-can-i-keep-from-singing",
+      "kind": "sameOpening",
+      "notes": 4,
+      "solfa": [
+        "sol",
+        "do",
+        "re",
+        "mi"
+      ],
+      "beat": 0.0,
+      "theirBeat": 0.0
+    }
+  ]
+}

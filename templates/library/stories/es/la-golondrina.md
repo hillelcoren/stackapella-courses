@@ -15,9 +15,9 @@ quoteSource: luce1921
 original: Canciones populares, 1921, Internet Archive | https://archive.org/details/cancionespopular0000unse_b7h2/page/n71 || La Golondrina, 1883, Lester S. Levy Collection | https://archive.org/details/hdl-levy-058-033
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: la golondrina letra | las golondrinas letra | las golondrinas canción de despedida | a donde irá veloz y fatigada letra | la golondrina acordes | las golondrinas acordes | la golondrina partitura | quién escribió la golondrina | la golondrina narciso serradell | la golondrina significado
-translatedFrom: 95e63e6b627e
+translatedFrom: bd036b2658ea
 ---
 
 La golondrina es una canción mexicana de despedida. Quien canta ve partir una golondrina cansada, le ofrece un nido y le confiesa que también está lejos de su tierra. En México es muy común llamarla Las golondrinas, en plural [^frontera]. La melodía es de Narciso Serradell, de Alvarado, Veracruz [^friedenthal1911][^frontera]. No está probado de quién son los versos. La impresión más antigua que hemos visto es una hoja de música de 1883 [^levy1883]. Cantamos dos estrofas, con la letra y la melodía de un cancionero de 1921 [^luce1921]. La soprano y la contralto llevan la letra, y el tenor y el bajo las acompañan con un "oo" (una u) suave. Las voces de contralto, tenor y bajo las escribimos nosotros.

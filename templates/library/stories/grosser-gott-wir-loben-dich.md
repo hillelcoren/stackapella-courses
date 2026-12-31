@@ -17,7 +17,7 @@ quoteSource: vienna
 original: Katholisches Gesangbuch, Vienna, the pages with the hymn, Wikisource | https://de.wikisource.org/wiki/Gro%C3%9Fer_Gott,_wir_loben_dich || The St. Gregory Hymnal, 1920, Internet Archive | https://archive.org/details/stgregoryhymnalc00mont/page/n75
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: grosser gott wir loben dich lyrics | grosser gott wir loben dich translation | grosser gott wir loben dich english | grosser gott wir loben dich meaning | holy god we praise thy name in german | holy god we praise thy name german lyrics | grosser gott wir loben dich sheet music | grosser gott wir loben dich satb | grosser gott wir loben dich pronunciation | german te deum hymn
 ---
 

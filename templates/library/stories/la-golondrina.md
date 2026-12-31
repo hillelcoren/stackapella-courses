@@ -15,7 +15,7 @@ quoteSource: luce1921
 original: Canciones populares, 1921, Internet Archive | https://archive.org/details/cancionespopular0000unse_b7h2/page/n71 || La Golondrina, 1883, Lester S. Levy Collection | https://archive.org/details/hdl-levy-058-033
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: la golondrina lyrics | las golondrinas lyrics english | la golondrina meaning | las golondrinas song meaning | la golondrina the swallow song | mexican farewell song | mexican funeral song las golondrinas | la golondrina sheet music | la golondrina serradell | la golondrina chords
 ---
 

@@ -17,9 +17,9 @@ quoteSource: vienna
 original: Katholisches Gesangbuch, Viena, las páginas del himno, Wikisource | https://de.wikisource.org/wiki/Gro%C3%9Fer_Gott,_wir_loben_dich || The St. Gregory Hymnal, 1920, Internet Archive | https://archive.org/details/stgregoryhymnalc00mont/page/n75
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: grosser gott wir loben dich letra | grosser gott wir loben dich traducción | grosser gott wir loben dich español | grosser gott wir loben dich letra en español | grosser gott wir loben dich significado | grosser gott wir loben dich partitura | te deum en alemán | himno alemán te deum | holy god we praise thy name en español | santo dios te alabamos letra | te alabamos oh gran dios letra
-translatedFrom: 300090728eb5
+translatedFrom: 59bf05b07ada
 ---
 
 Großer Gott, wir loben dich es un himno alemán de alabanza. Ignaz Franz, sacerdote católico de Silesia, lo hizo a partir de un himno latino antiguo, el Te Deum, y se imprimió en 1768 [^hymnologyarchive][^kloppers]. En inglés se conoce como Holy God, We Praise Thy Name (Santo Dios, alabamos tu nombre), con la misma melodía. La cantamos como está en *Gotteslob*, el himnario de los católicos alemanes [^kloppers]. Algunos libros protestantes antiguos tienen otra forma de la melodía, así que conviene comparar los primeros versos antes de cantarla con tu iglesia. Cantamos las estrofas 1, 2, 3 y la última de las doce, en alemán, para dos a cuatro cantantes. Las voces de contralto, tenor y bajo las escribimos nosotros.

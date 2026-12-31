@@ -16,7 +16,7 @@ quoteSource: asmus1782
 original: Claudius, Asmus, part IV, p. 57, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:De_ASSOP_IV_071.jpg || The last verses, p. 58, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:De_ASSOP_IV_072.jpg
 updated: 2026-12-31
 checked: 2026-12-31
-reviewed: false
+reviewed: true
 searches: der mond ist aufgegangen lyrics | der mond ist aufgegangen translation | der mond ist aufgegangen english | der mond ist aufgegangen meaning | the moon has risen german lullaby | abendlied matthias claudius translation | der mond ist aufgegangen sheet music | der mond ist aufgegangen satb | german evening song | german lullaby lyrics
 ---
 

@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "generatedBy": "tools/song_dna.py",
+  "id": "grosser-gott-wir-loben-dich",
+  "templateVersion": 1,
+  "melodyPart": "soprano",
+  "range": {
+    "low": 64,
+    "high": 74,
+    "semitones": 10
+  },
+  "scale": {
+    "notes": 7,
+    "kind": "diatonic",
+    "solfa": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "sol",
+      "la",
+      "ti"
+    ],
+    "missing": []
+  },
+  "mode": "major",
+  "meter": {
+    "timeSignature": "3/4",
+    "pickupBeats": 0
+  },
+  "rhythm": {
+    "notes": 108,
+    "scotchSnaps": 0,
+    "dottedPairs": 0,
+    "syncopations": 0
+  },
+  "phraseEndHold": 2.44,
+  "climaxAt": 0.42,
+  "opening": [
+    "do",
+    "ti",
+    "do",
+    "re"
+  ],
+  "ending": [
+    "mi",
+    "re",
+    "do"
+  ],
+  "difficulty": {
+    "melody": 17,
+    "parts": {
+      "soprano": 17,
+      "alto": 21,
+      "tenor": 25,
+      "bass": 39
+    }
+  },
+  "kin": [
+    {
+      "id": "three-blind-mice",
+      "kind": "sharedRun",
+      "notes": 9,
+      "solfa": [
+        "mi",
+        "re",
+        "do",
+        "mi",
+        "re",
+        "do",
+        "sol",
+        "fa",
+        "mi"
+      ],
+      "beat": 7.0,
+      "theirBeat": 0.0
+    }
+  ]
+}
