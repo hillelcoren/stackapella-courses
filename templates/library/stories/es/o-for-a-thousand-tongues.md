@@ -65,7 +65,7 @@ Quien canta siente tanta gratitud que una sola voz no le basta. "O for" quiere d
 
 En la Reina-Valera de 1909: "los muertos oirán la voz del Hijo de Dios: y los que oyeren vivirán" [^kjv].
 
-**Estrofa 6, que está en el himnario de 1905 pero no en nuestra versión.** Retoma Isaías 35, que en la Reina-Valera de 1909 dice: "Entonces el cojo saltará como un ciervo, y cantará la lengua del mudo" [^kjv]. La dejamos fuera. Usa a las personas sordas, ciegas o con otras discapacidades como imagen de lo que está mal en el mundo, y en ellas no hay nada malo. "Cojo" y "mudo" son palabras de esa Biblia antigua, y "dumb" lo es del himno; no son nuestras. "Dumb" se decía de quienes no hablan, y hoy es un insulto. Los editores de un himnario británico, Praise!, también dejaron fuera la estrofa. Las personas con estas discapacidades, dicen, "often feel demeaned" (a menudo se sienten rebajadas) cuando se las mete así en un mismo saco [^praise].
+**Estrofa 6, que está en el himnario de 1905 pero no en nuestra versión.** Retoma Isaías 35, que en la Reina-Valera de 1909 dice: "Entonces el cojo saltará como un ciervo, y cantará la lengua del mudo" [^kjv]. La dejamos fuera. Usa a las personas sordas, ciegas o con otras discapacidades como imagen de lo que está mal en el mundo, y en ellas no hay nada malo. "Cojo" y "mudo" son palabras de esa Biblia antigua, y "dumb" lo es del himno; no son nuestras. "Dumb" se decía de quienes no hablan, y hoy es un insulto. Los editores de un himnario británico, Praise!, también dejaron fuera la estrofa. Las personas con estas discapacidades, dicen, "often feel demeaned" (a menudo se sienten rebajadas) cuando se las agrupa así, sin distinción [^praise].
 
 ### La letra completa
 
