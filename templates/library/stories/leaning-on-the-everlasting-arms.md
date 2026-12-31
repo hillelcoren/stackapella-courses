@@ -98,13 +98,15 @@ Leaning on the everlasting arms.
 ## Versions and other words
 
 - **Verse 3:** the page of 1887 has "I have peace complete with my Lord so near" [^hymnarchive]. By 1889 it was "blessed peace", sung "bless-ed", and that is what people sing today [^sowing1889].
-- **"Oh, how sweet" or "O how sweet":** both are in the old books, and they sound the same [^sowing1889][^christianmel].
+- **"Oh, how sweet" or "O how sweet":** the page of 1887 has "O" here and in "O how bright", and the book of 1889 has "Oh". They sound the same [^hymnarchive][^sowing1889][^christianmel].
 - **More echoes:** many groups add extra echoes, or have everyone sing "leaning on Jesus". In the old printings the echo belongs to the tenors and basses [^sowing1889][^christianmel].
+- **In Spanish:** it is sung as "Dulce comunión", in a translation by Pedro Grado [^hymnary-es].
 
 ## Did you know?
 
-- In the film The Night of the Hunter (1955) a murderous preacher sings this hymn in the dark outside a house, and the woman on guard inside, with a rifle, joins in [^loc][^filmsite].
+- In the film The Night of the Hunter (1955) a murderous preacher sings this hymn in the dark outside a house, and the woman on guard inside, with a gun in her lap, joins in [^loc][^filmsite].
 - The score of the 2010 film True Grit, set in the old West, uses it as a quiet piano solo at one of the most dangerous moments [^kunc].
+- The page of 1887 is printed in shape notes, where the shape of each note head shows its step in the scale [^hymnarchive].
 - By 1924 it had been reprinted in "nearly five hundred" different songbooks, by Showalter's count [^garrett1924].
 
 ## Singing it
@@ -118,7 +120,7 @@ Leaning on the everlasting arms.
 
 ### Who wrote Leaning on the Everlasting Arms?
 
-Two people did. Anthony J. Showalter wrote the tune and the words of the refrain, and Elisha A. Hoffman wrote the three verses at his request [^garrett1924]. We know this from Showalter's own account, printed in 1924. The song came out in Showalter's songbooks of 1887, in Dalton, Georgia [^hymnarchive].
+Two people did. Anthony J. Showalter wrote the tune and the words of the refrain, and Elisha A. Hoffman wrote the three verses at his request [^garrett1924]. We know this from Showalter's own account, printed in 1924. The old songbooks name only Hoffman for the words [^hymnarchive][^sowing1889]. The song came out in Showalter's songbooks of 1887, in Dalton, Georgia [^hymnarchive].
 
 ### Which Bible verse is it based on?
 
@@ -146,7 +148,7 @@ Yes. With two singers you have soprano and alto, tune and harmony on the same wo
 
 - [^sowing1889]: J. H. Kurzenknabe, *Sowing and Reaping* (Harrisburg, Pennsylvania, 1889), p. 26, "Leaning on the Everlasting Arms", "By per. A. J. Showalter", leaf 30. https://archive.org/details/sowingreapinghymkurz
 - [^hymnarchive]: Chris Fenner, "Leaning on the Everlasting Arms", Hymnology Archive (30 July 2019), with a reproduction of No. 1 in *The Glad Evangel* (Dalton, Georgia: A. J. Showalter, 1887), on the two books of 1887, the family and church traditions, and the tune's name and range. https://www.hymnologyarchive.com/leaning-on-the-everlasting-arms
-- [^garrett1924]: Marguerite Garrett, *History and Message of Hymns* (Elgin, Illinois: Elgin Press, 1924), pp. 113 to 114, Showalter's own account. https://archive.org/details/historymessageat0000maru
+- [^garrett1924]: Margueritte Bixler Garrett and William Beery, *History and Message of Hymns* (Elgin, Illinois: Elgin Press, 1924), pp. 113 to 114, Showalter's own account. https://archive.org/details/historymessageat0000maru
 - [^hall1914]: J. H. Hall, *Biography of Gospel Song and Hymn Writers* (New York: Fleming H. Revell, 1914), pp. 163 to 165, "Elisha A. Hoffman", and pp. 361 to 363, "A. J. Showalter". https://archive.org/details/biographyofgospe00hall
 - [^christianmel]: Wm. J. Kirkpatrick, editor, *Christian Melodies* (Chicago: The Christian Century Company, no date), No. 50, "Copyright, 1887, by A. J. Showalter. Used by per.", with "Psalm 89: 13", leaf 54. https://archive.org/details/christianmelodie0000wmjk_w1r4
 - [^hymnary-show]: Hymnary.org, "A. J. Showalter" (1858 to 1924). https://hymnary.org/person/Showalter_AJ
@@ -154,3 +156,4 @@ Yes. With two singers you have soprano and alto, tune and harmony on the same wo
 - [^loc]: Library of Congress, Now See Hear!, "Happy Halloween: It's the Night of the Hunter (1955)" (25 October 2023), with Peter Rainer's essay on the film. https://blogs.loc.gov/now-see-hear/2023/10/happy-halloween-its-the-night-of-the-hunter-1955/
 - [^filmsite]: Tim Dirks, "The Night of the Hunter (1955)", Filmsite. https://www.filmsite.org/nightofthehunter.html
 - [^kunc]: "True Grit: A New Score from Old, Familiar Tunes", NPR, at KUNC (19 February 2011). https://www.kunc.org/2011-02-19/true-grit-a-new-score-from-old-familiar-tunes
+- [^hymnary-es]: Hymnary.org, "Dulce comunión", Spanish text by Pedro Grado. https://hymnary.org/text/dulce_comunion_la_que_gozo_ya
