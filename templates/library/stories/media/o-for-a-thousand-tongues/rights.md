@@ -8,4 +8,4 @@
 
 ## 1-wc-*: the watercolor (2026-12-31)
 
-Painted from 1.jpg, whose own file is not changed; its rights are the painting's too. In the painting the two people and a few birds are left out, with the water and grass beside them in their place, and the browned paper is given a blue sky, green woods and a blue river again.
+Painted from 1.jpg, whose own file is not changed; its rights are the painting's too. In the painting the people and a few birds are left out, with the water and grass beside them in their place, and the browned paper is given a blue sky, green woods and a blue river again.
