@@ -31,9 +31,9 @@ O for a Thousand Tongues to Sing is a hymn of praise by Charles Wesley (1707 to 
 
 **Hymn number 1.** The first six stanzas are mostly about Charles's own experience [^hymnary-text]. In 1753 his brother John left them out and printed a shorter hymn that starts at stanza 7, "O for a thousand tongues to sing" [^canterbury]. In 1780 he put it at the front of A Collection of Hymns, for the Use of the People Called Methodists, with nine stanzas [^coll1780].
 
-**The tune, Germany and Boston.** Azmon comes from a melody by Carl Gotthelf Gläser, a music teacher in Barmen, Germany. It is usually dated 1828, but we haven't seen his own printing [^hymnary-azmon]. Lowell Mason of Boston printed it in 1839, in The Modern Psalmist, as "Azmon", "From Glaser", with four even beats in a bar [^psalmist]. Later he changed it to three. That is how it stands in Songs of Zion, a New York book of 1851, "Arr'd by L. Mason" [^zion1851].
+**The tune, Germany and Boston.** Azmon comes from a melody by Carl Gotthelf Gläser, a music teacher in Barmen, Germany. It is usually dated 1828, but we haven't seen his own printing [^hymnary-azmon]. So we can't tell how much of the tune is his and how much is Mason's. Lowell Mason of Boston printed it in 1839, in The Modern Psalmist, as "Azmon", "From Glaser", with four even beats in a bar [^psalmist]. Later he changed it to three. That is how it stands in Songs of Zion, a New York book of 1851, "Arr'd by L. Mason" [^zion1851].
 
-**Words and tune meet.** In both of those books the tune has other words. In 1839 they are "Come, let us lift our joyful eyes", and in 1851 "O Lord, our languid souls inspire" [^psalmist][^zion1851]. So Mason didn't make his arrangement for this hymn, as far as these pages show. We don't know who first put Wesley's words to it. The earliest printing of the two together that we have read is the Methodist Hymnal of 1905 [^mh1905].
+**Words and tune meet.** In both of those books the tune has other words. In 1839 they are "Come, let us lift our joyful eyes", and in 1851 "O Lord, our languid souls inspire" [^psalmist][^zion1851]. So Mason didn't make his arrangement for this hymn, as far as these pages show. Even in 1866, a new edition of Mason's own hymnbook had Wesley's words under another tune, St. Ann's [^sabbath1866]. We don't know who first put Wesley's words to it. The earliest printing of the two together that we have read is the Hymnal of the Methodist Episcopal Church of 1878, where they are hymn number 1, with the same four parts [^mh1878].
 
 **Myth and record.** Often told: Peter Böhler, a Moravian friend, said to Wesley, "Had I a thousand tongues, I would praise Him with them all", and that gave him the first line. What the record shows: it may be so, but the writer who tells it in 1906 only says "It is said". The idea was older. The German hymn "O dass ich tausend Zungen hätte" had been in print since 1704, and the preacher George Whitefield wrote "O that I had a thousand tongues" in April 1739 [^telford]. A modern hymnal handbook tells the story as fact, and says that Böhler was quoting the German hymn [^hymnary-text]. Wesley's early journal, as printed in 1909, doesn't have the phrase [^journal].
 
@@ -45,7 +45,8 @@ O for a Thousand Tongues to Sing is a hymn of praise by Charles Wesley (1707 to 
 - 1780: The hymn opens John Wesley's Collection of Hymns, with nine stanzas [^coll1780]
 - 1839: Lowell Mason prints the tune Azmon, in four time, to other words [^psalmist]
 - 1851: Songs of Zion has Azmon in three time, with the four parts we sing [^zion1851]
-- 1905: The Methodist Hymnal opens with these words to this tune [^mh1905]
+- 1878: The Hymnal of the Methodist Episcopal Church opens with these words to this tune [^mh1878]
+- 1905: The Methodist Hymnal, whose text we sing, opens with them again [^mh1905]
 
 ## What the words mean
 
@@ -61,7 +62,7 @@ The singer is so thankful that one voice isn't enough. "O for" means "I wish I h
 
 **Verse 5.** The dead hear his voice and live. This is close to John 5:25: "the dead shall hear the voice of the Son of God: and they that hear shall live" [^kjv].
 
-**Verse 6, in the 1905 hymnal but not in our version.** The verse takes up Isaiah 35: "Then shall the lame man leap as an hart, and the tongue of the dumb sing" [^kjv]. "Dumb" here means unable to speak. We leave the verse out because it calls people by their disabilities, as things to be cured.
+**Verse 6, in the 1905 hymnal but not in our version.** The verse takes up Isaiah 35: "Then shall the lame man leap as an hart, and the tongue of the dumb sing" [^kjv]. We leave it out. It uses deaf, blind and disabled people as a picture of what is wrong in the world, and nothing is wrong with them. The old words are the Bible's and the hymn's, not ours: "dumb" meant people who don't speak, and today it is an insult. The editors of a British hymnal, Praise!, left the verse out too. People with these disabilities, they say, "often feel demeaned" by being lumped together like that [^praise].
 
 ### The full words
 
@@ -97,7 +98,7 @@ New life the dead receive;
 The mournful, broken hearts rejoice;
 The humble poor believe.
 
-**Verse 6**
+**Verse 6 (we don't sing this verse; see above for the reason)**
 Hear him, ye deaf; his praise, ye dumb,
 Your loosened tongues employ;
 Ye blind, behold your Saviour come;
@@ -115,7 +116,7 @@ And leap, ye lame, for joy.
 
 ## Versions and other words
 
-- **"Great" or "dear":** Wesley wrote "My dear Redeemer's praise", and it was still "dear" in 1780 [^hsp1740][^coll1780]. The 1905 book has "great", which most people sing today [^mh1905]. We don't know who changed it.
+- **"Great" or "dear":** Wesley wrote "My dear Redeemer's praise", and it was still "dear" in 1780 [^hsp1740][^coll1780]. American Methodist hymnals have had "great" since 1878 at the latest, and most people sing that today [^mh1878][^mh1905]. We don't know who changed it.
 - **"Availed" or "avails":** some hymnals now have "his blood avails for me", in the present [^hymnary-text].
 - **Other tunes:** in Britain it is often sung to Richmond or to Lyngham, where the voices enter one after another [^hymnary-azmon].
 - **Blessed Be the Name:** a gospel song that puts Wesley's lines between shouts of "Blessed be the name of the Lord", with a refrain. Hymnals credit it to Wesley and Ralph E. Hudson [^hymnary-text].
@@ -158,7 +159,7 @@ Yes. With two you have the tune and the alto, and with three you add the tenor, 
 ## Sing next
 
 - [Christ the Lord Is Risen Today](/songs/christ-the-lord-is-risen-today): Charles Wesley again, for Easter morning.
-- [When I Survey the Wondrous Cross](/songs/when-i-survey-the-wondrous-cross): another tune and four parts by Lowell Mason, slow and quiet.
+- [When I Survey the Wondrous Cross](/songs/when-i-survey-the-wondrous-cross): a tune by Lowell Mason, in his own four parts, slow and quiet.
 - [Joyful, Joyful, We Adore Thee](/songs/joyful-joyful-we-adore-thee): a big hymn of praise, with every voice on the words.
 
 ## Sources
@@ -170,7 +171,10 @@ Yes. With two you have the tune and the alto, and with three you add the tenor, 
 - [^telford]: John Telford, *The Methodist Hymn-Book Illustrated* (London, 1906), Hymn 1, on the date, Böhler, Whitefield and Mentzer's German hymn. https://archive.org/details/methodisthymnboo00telf
 - [^psalmist]: Lowell Mason, *The Modern Psalmist* (Boston, 1839), p. 169, "Azmon. C. M.", "From Glaser", in A-flat. https://archive.org/details/modernpsalmistco00maso
 - [^zion1851]: *Songs of Zion* (New York: American Tract Society, 1851), p. 152 (No. 164), "Azmon. C. M.", "Arr'd by L. Mason", in A. https://archive.org/details/songsofzionmanua00amer
+- [^sabbath1866]: *The New Sabbath Hymn and Tune Book* (New York: Mason Brothers, 1866), p. 178, No. 247, "Oh, for a thousand tongues to sing", under "St. Ann's". https://archive.org/details/newsabba00maso
+- [^mh1878]: *Hymnal of the Methodist Episcopal Church, with Tunes* (Cincinnati and New York, 1878), p. 5, No. 1, "Azmon. C. M.", "Carl Gotthelf Glaser, arr. by Lowell Mason", in A. https://archive.org/details/hydis00meth
 - [^mh1905]: *The Methodist Hymnal* (1905), No. 1, "Carl G. Glaser. Arr. by Lowell Mason", in A. https://archive.org/details/methodi00meth
 - [^hymnary-text]: "O for a thousand tongues to sing", Hymnary.org, with notes from the *Psalter Hymnal Handbook*, on its use, the changed words, Blessed Be the Name and the Spanish versions. https://hymnary.org/text/o_for_a_thousand_tongues_to_sing_my
 - [^hymnary-azmon]: "Azmon", Hymnary.org, with notes from the *Psalter Hymnal Handbook*, on Gläser, Mason, the name, the keys and the British tunes. https://hymnary.org/tune/azmon_glaser
+- [^praise]: "O for a thousand tongues to sing", notes to the hymnal *Praise!*, on the stanzas left out. https://www.praise.org.uk/hymns/o-for-a-thousand-tongues-to-sing
 - [^kjv]: The Holy Bible, King James Version, Isaiah 35:5-6, John 5:25 and Numbers 34:4, at Bible Gateway. https://www.biblegateway.com/passage/?search=Isaiah+35%3A5-6%3B+John+5%3A25%3B+Numbers+34%3A4&version=KJV
